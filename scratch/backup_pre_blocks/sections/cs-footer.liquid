@@ -1,0 +1,134 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.sticky_btn_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-sticky-btn { background: {{ section.settings.sticky_btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.sticky_btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .cs-sticky-btn { color: {{ section.settings.sticky_btn_text_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 14. FOOTER INSTITUCIONAL Y GARANTÍAS COLASTEEL -->
+<footer class="cs-landing-footer cs-colasteel-section" style="background:#04091A; border-top:1px solid rgba(56,189,248,0.2); padding:44px 20px 96px; text-align:center; color:#94A3B8;">
+  <div style="max-width:900px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:18px;">
+    
+    <div style="display:flex; align-items:center; gap:8px;">
+      <img src="{{ 'logo-white-text.png' | asset_url }}" alt="World TV Colombia" width="130" height="36" style="height:36px; width:auto;" loading="lazy">
+    </div>
+
+    <p style="font-size:12.5px; line-height:1.6; max-width:650px; color:#CBD5E1; margin:0;">
+      World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y envíos a todo el país.
+    </p>
+
+    <!-- Sellos y transportadoras oficiales -->
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:16px; align-items:center; opacity:0.9; margin:6px 0;">
+      <span style="font-size:11px; font-weight:700; color:#38BDF8; display:inline-flex; align-items:center; gap:6px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        COMPRA 100% PROTEGIDA
+      </span>
+      <span style="font-size:11px; font-weight:700; color:#38BDF8; display:inline-flex; align-items:center; gap:6px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+        COMPRA PROTEGIDA SSL
+      </span>
+      <span style="font-size:11px; font-weight:700; color:#38BDF8; display:inline-flex; align-items:center; gap:6px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        SERVIENTREGA · COORDINADORA · INTERRAPIDÍSIMO · ENVÍA
+      </span>
+    </div>
+
+    <p style="font-size:11px; color:#64748B; margin:0;">
+      &copy; {{ 'now' | date: '%Y' }} World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.
+    </p>
+
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "12. Cierre, Modal y Pie",
+  "settings": [
+    {
+      "type": "header",
+      "content": "🚀 Caja de Cierre Final"
+    },
+    {
+      "type": "textarea",
+      "id": "cta_title",
+      "label": "Título de Cierre",
+      "default": "Tus articulaciones te lo van a agradecer cada mañana"
+    },
+    {
+      "type": "textarea",
+      "id": "cta_subtitle",
+      "label": "Subtítulo de Cierre",
+      "default": "Aprovecha la promoción de hoy con Envío Gratis antes de que se agoten los cupos de despacho con descuento."
+    },
+    {
+      "type": "text",
+      "id": "cta_btn_text",
+      "label": "Texto Botón Cierre",
+      "default": "COMPRAR AHORA"
+    },
+    {
+      "type": "header",
+      "content": "📱 Barra Flotante Inferior"
+    },
+    {
+      "type": "text",
+      "id": "sticky_price",
+      "label": "Precio Barra Flotante",
+      "default": "$179.800 COP"
+    },
+    {
+      "type": "text",
+      "id": "sticky_badge",
+      "label": "Badge Barra Flotante",
+      "default": "Lleva 2 · Envío Gratis"
+    },
+    {
+      "type": "text",
+      "id": "sticky_btn_text",
+      "label": "Texto Botón Barra Flotante",
+      "default": "PEDIR AHORA"
+    },
+    {
+      "type": "color",
+      "id": "sticky_btn_bg",
+      "label": "Color Botón Barra Flotante"
+    },
+    {
+      "type": "color",
+      "id": "sticky_btn_text_color",
+      "label": "Color Texto Botón Barra Flotante"
+    },
+    {
+      "type": "header",
+      "content": "📄 Pie de Página Simple"
+    },
+    {
+      "type": "text",
+      "id": "footer_text",
+      "label": "Texto Copyright",
+      "default": "World TV Colombia • Todos los derechos reservados ©"
+    },
+    {
+      "type": "textarea",
+      "id": "footer_subtext",
+      "label": "Texto Descargo Legal",
+      "default": "Suplemento dietario / Alimento funcional. No reemplaza una alimentación balanceada. Consulte a su médico ante cualquier duda."
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    }
+  ],
+  "presets": [
+    {
+      "name": "12. Cierre, Modal y Pie"
+    }
+  ]
+}
+{% endschema %}

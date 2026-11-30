@@ -43,11 +43,15 @@
         <span class="stock-text"><strong>Disponible para despacho hoy</strong> &bull; Entrega en 24-48h a toda Colombia</span>
       </div>
 
+      <input type="hidden" id="selectedVariantId" value="46782984356014">
+      <input type="hidden" id="selectedProductHandle" value="cloruro-500-gr-formula-unica">
+      <input type="hidden" id="selectedProductTitle" value="Colasteel Cloruro de Magnesio">
+
       <!-- SELECTOR DE PAQUETES -->
       <div class="packages-section">
         <span class="pack-label">Paquetes</span>
         <div class="packages-grid">
-          <div class="pack-option" onclick="selectPackage(this, '127.500','101.031')">
+          <div class="pack-option" data-variant-id="46782984323246" data-pack-title="Lleva 1" data-price="101031" data-old-price="127500" onclick="selectPackage(this, '127.500','101.031')">
             <span class="pack-title">Lleva 1</span>
             <img src="{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url }}" alt="1 Frasco" width="823" height="823" loading="lazy" decoding="async">
             <div class="pack-prices">
@@ -55,7 +59,7 @@
               <strong>$101.031</strong>
             </div>
           </div>
-          <div class="pack-option active" onclick="selectPackage(this, '202.062','179.800')">
+          <div class="pack-option active" data-variant-id="46782984356014" data-pack-title="Lleva 2" data-price="179800" data-old-price="202062" onclick="selectPackage(this, '202.062','179.800')">
             <span class="badge-best">MAS VENDIDO</span>
             <span class="pack-title">Lleva 2</span>
             <img src="{{ 'cloruroX2.png' | asset_url }}" alt="2 Frascos" width="158" height="158" loading="lazy" decoding="async">
@@ -64,7 +68,7 @@
               <strong>$179.800</strong>
             </div>
           </div>
-          <div class="pack-option" onclick="selectPackage(this, '303.093','221.250')">
+          <div class="pack-option" data-variant-id="46782984388782" data-pack-title="Lleva 3" data-price="221250" data-old-price="303093" onclick="selectPackage(this, '303.093','221.250')">
             <span class="pack-title">Lleva 3</span>
             <img src="{{ 'CloruroX3.png' | asset_url }}" alt="3 Frascos" width="141" height="141" loading="lazy" decoding="async">
             <div class="pack-prices">

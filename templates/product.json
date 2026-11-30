@@ -2,11 +2,21 @@
   "sections": {
     "main": {
       "type": "main-product",
-      "settings": {}
+      "settings": {
+        "btn_online_text": "COMPRAR AHORA",
+        "btn_cod_text": "PAGO CONTRAENTREGA",
+        "shipping_notice": "Despacho prioritario hoy en 24-48 horas a toda Colombia",
+        "trust_1": "Registro Sanitario INVIMA",
+        "trust_2": "Envío Incluido a Colombia",
+        "trust_3": "Pagas en Efectivo al Recibir",
+        "show_whatsapp_banner": true,
+        "whatsapp_text": "¿Tienes dudas sobre el producto? Chatea con un asesor oficial por WhatsApp",
+        "related_title": "PRODUCTOS RELACIONADOS",
+        "related_subtitle": "Completa tu rutina de salud y bienestar con nuestras fórmulas recomendadas."
+      }
     }
   },
   "order": [
     "main"
   ]
 }
-

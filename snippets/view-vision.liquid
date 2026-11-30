@@ -10,10 +10,10 @@
   <div class="filters-container">
     <div class="filter-group">
       <span>Filtrar por:</span>
-      <select class="filter-select">
-        <option>Modelos Destacados</option>
-        <option>Precio: Menor a Mayor</option>
-        <option>Precio: Mayor a Menor</option>
+      <select class="filter-select" onchange="WTVCart.sortCollectionGrid(this);">
+        <option value="manual">Modelos Destacados</option>
+        <option value="price-ascending">Precio: Menor a Mayor</option>
+        <option value="price-descending">Precio: Mayor a Menor</option>
       </select>
     </div>
     <div class="catalog-counter">
@@ -26,9 +26,9 @@
 <section class="bestsellers-section" style="margin-top: 20px;">
   <div class="products-grid">
     <!-- 1. Relax Vision Premium -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/relax-vision-premium-gafas-con-filtro-uv-400-antirreflejo-y-proteccion-visual-world-tv-copia'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="217651" onclick="window.location.href='/products/relax-vision-premium-gafas-con-filtro-uv-400-antirreflejo-y-proteccion-visual-world-tv-copia'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'realx_vision_premuim_uso.webp' | asset_url }}" alt="Relax Vision Premium" width="1254" height="1254" loading="lazy" decoding="async">
+        <img src="{{ 'realx_vision_premuim_uso.webp' | asset_url }}" alt="Relax Vision Premium" width="1254" height="1254" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Relax Vision Premium - Gafas con filtro azul, UV 400 y antirreflejo</h3>
       <p class="product-subtitle">Protección visual avanzada</p>
@@ -37,14 +37,14 @@
           <span class="new-p" style="color:var(--brand-dark);">$217.651 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'rv-premium', title: 'Relax Vision Premium', packTitle: '1 Unidad + Estuche', price: 217651, oldPrice: 260000, image: '{{ 'realx_vision_premuim_uso.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'rv-premium', variantId: 46426835779758, title: 'Relax Vision Premium', packTitle: '1 Unidad + Estuche', price: 217651, oldPrice: 260000, image: '{{ 'realx_vision_premuim_uso.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
 
     <!-- 2. Relax Vision Clásicas -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/relax-vision-clasicas-lentes-de-proteccion-visual'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="202181" onclick="window.location.href='/products/relax-vision-clasicas-lentes-de-proteccion-visual'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'clasicas_en_uso.webp' | asset_url }}" alt="Relax Vision Clásicas" width="1254" height="1254" loading="lazy" decoding="async">
+        <img src="{{ 'clasicas_en_uso.webp' | asset_url }}" alt="Relax Vision Clásicas" width="1254" height="1254" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Relax Vision Clásicas - Gafas con filtro UV 400 y antirreflejo</h3>
       <p class="product-subtitle">Diseño clásico y liviano</p>
@@ -58,9 +58,9 @@
     </article>
 
     <!-- 3. Relax Vision Chromax -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/relax-vision-premium-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv-copia'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="231931" onclick="window.location.href='/products/relax-vision-premium-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv-copia'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'cromax_uso_pareja.webp' | asset_url }}" alt="Relax Vision Chromax" width="1254" height="1254" loading="lazy" decoding="async">
+        <img src="{{ 'cromax_uso_pareja.webp' | asset_url }}" alt="Relax Vision Chromax" width="1254" height="1254" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Relax Vision Chromax - Gafas con UV 400 y protección visual avanzada</h3>
       <p class="product-subtitle">Contraste mejorado</p>
@@ -70,14 +70,14 @@
           <span class="new-p">$231.931 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'rv-chromax', title: 'Relax Vision Chromax', packTitle: '1 Unidad + Estuche', price: 231931, oldPrice: 275000, image: '{{ 'cromax_uso_pareja.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'rv-chromax', variantId: 46426867040430, title: 'Relax Vision Chromax', packTitle: '1 Unidad + Estuche', price: 231931, oldPrice: 275000, image: '{{ 'cromax_uso_pareja.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
 
     <!-- 4. Relax Vision Sky -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/relax-vision-sky-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="206900" onclick="window.location.href='/products/relax-vision-sky-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'SKY_uso.webp' | asset_url }}" alt="Relax Vision Sky" width="1254" height="1254" loading="lazy" decoding="async">
+        <img src="{{ 'SKY_uso.webp' | asset_url }}" alt="Relax Vision Sky" width="1254" height="1254" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Relax Vision Sky - Gafas con filtro azul, UV 400 y antirreflejo</h3>
       <p class="product-subtitle">Estilo Aviador Moderno</p>
@@ -86,14 +86,14 @@
           <span class="new-p" style="color:var(--brand-dark);">$206.900 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'rv-sky', title: 'Relax Vision Sky', packTitle: '1 Unidad + Estuche', price: 206900, oldPrice: 245000, image: '{{ 'SKY_uso.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'rv-sky', variantId: 46426922549422, title: 'Relax Vision Sky', packTitle: '1 Unidad + Estuche', price: 206900, oldPrice: 245000, image: '{{ 'SKY_uso.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
 
     <!-- 5. Relax Vision Venturi -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/relax-vision-venturi-gafas-con-filtro-azul-uv-400-y-tecnologia-antirreflejo-world-tv'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="204900" onclick="window.location.href='/products/relax-vision-venturi-gafas-con-filtro-azul-uv-400-y-tecnologia-antirreflejo-world-tv'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'ventury_uso.webp' | asset_url }}" alt="Relax Vision Venturi" width="1254" height="1254" loading="lazy" decoding="async">
+        <img src="{{ 'ventury_uso.webp' | asset_url }}" alt="Relax Vision Venturi" width="1254" height="1254" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Relax Vision Venturi - Gafas con filtro azul, UV 400 y tecnología antirreflejo</h3>
       <p class="product-subtitle">Máxima ergonomía</p>
@@ -102,7 +102,7 @@
           <span class="new-p" style="color:var(--brand-dark);">$204.900 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'rv-venturi', title: 'Relax Vision Venturi', packTitle: '1 Unidad + Estuche', price: 204900, oldPrice: 240000, image: '{{ 'ventury_uso.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'rv-venturi', variantId: 46426902921390, title: 'Relax Vision Venturi', packTitle: '1 Unidad + Estuche', price: 204900, oldPrice: 240000, image: '{{ 'ventury_uso.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
   </div>

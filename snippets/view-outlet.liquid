@@ -10,10 +10,10 @@
   <div class="filters-container">
     <div class="filter-group">
       <span>Filtrar por:</span>
-      <select class="filter-select">
-        <option>Más relevantes</option>
-        <option>Precio: Menor a Mayor</option>
-        <option>Precio: Mayor a Menor</option>
+      <select class="filter-select" onchange="WTVCart.sortCollectionGrid(this);">
+        <option value="manual">Más relevantes</option>
+        <option value="price-ascending">Precio: Menor a Mayor</option>
+        <option value="price-descending">Precio: Mayor a Menor</option>
       </select>
     </div>
     <div class="catalog-counter">
@@ -26,9 +26,9 @@
 <section class="bestsellers-section" style="margin-top: 20px;">
   <div class="products-grid">
     <!-- 1. Cinturilla Reductora Dama Power Belt -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/cinturilla-reductora-dama-power-belt'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="195041" onclick="window.location.href='/products/cinturilla-reductora-dama-power-belt'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'cinmarisol.webp' | asset_url }}" alt="Cinturilla Reductora Dama Power Belt" width="823" height="823" loading="lazy" decoding="async">
+        <img src="{{ 'cinmarisol.webp' | asset_url }}" alt="Cinturilla Reductora Dama Power Belt" width="823" height="823" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Cinturilla Reductora Dama Power Belt</h3>
       <div class="product-bottom beauty-bottom">
@@ -37,14 +37,14 @@
           <span class="new-p">$195.041 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-power-belt', title: 'Cinturilla Reductora Dama Power Belt', packTitle: 'Talla Única Ajustable', price: 195041, oldPrice: 297800, image: '{{ 'cinmarisol.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-power-belt', variantId: 48001795621038, title: 'Cinturilla Reductora Dama Power Belt', packTitle: 'Talla S', price: 195041, oldPrice: 297800, image: '{{ 'cinmarisol.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
 
     <!-- 2. Hot Slim Dama - Pantalón Reductor -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/hot-slim-dama-pantalon-reductor'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="136731" onclick="window.location.href='/products/hot-slim-dama-pantalon-reductor'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'hotapantalonsauna2.webp' | asset_url }}" alt="Hot Slim Dama - Pantalón Reductor" width="823" height="823" loading="lazy" decoding="async">
+        <img src="{{ 'hotapantalonsauna2.webp' | asset_url }}" alt="Hot Slim Dama - Pantalón Reductor" width="823" height="823" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Hot Slim Dama - Pantalón Reductor</h3>
       <div class="product-bottom beauty-bottom">
@@ -53,14 +53,14 @@
           <span class="new-p">$136.731 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-pantalon-dama', title: 'Hot Slim Dama - Pantalón Reductor', packTitle: 'Prenda Térmica', price: 136731, oldPrice: 199800, image: '{{ 'hotapantalonsauna2.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-pantalon-dama', variantId: 48001779269806, title: 'Hot Slim Dama - Pantalón Reductor', packTitle: 'Talla S-M', price: 136731, oldPrice: 199800, image: '{{ 'hotapantalonsauna2.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
 
     <!-- 3. Hot Slim Hombre - Camisilla Reductora -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/hot-slim-hombre-camisilla-reductora'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="136731" onclick="window.location.href='/products/hot-slim-hombre-camisilla-reductora'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'camisillahombre.webp' | asset_url }}" alt="Hot Slim Hombre - Camisilla Reductora" width="823" height="823" loading="lazy" decoding="async">
+        <img src="{{ 'camisillahombre.webp' | asset_url }}" alt="Hot Slim Hombre - Camisilla Reductora" width="823" height="823" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Hot Slim Hombre - Camisilla Reductora</h3>
       <div class="product-bottom beauty-bottom">
@@ -69,14 +69,14 @@
           <span class="new-p">$136.731 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-camisilla-hombre', title: 'Hot Slim Hombre - Camisilla Reductora', packTitle: 'Prenda Térmica', price: 136731, oldPrice: 199800, image: '{{ 'camisillahombre.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-camisilla-hombre', variantId: 48001774485678, title: 'Hot Slim Hombre - Camisilla Reductora', packTitle: 'Talla M', price: 136731, oldPrice: 199800, image: '{{ 'camisillahombre.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
 
     <!-- 4. Cinturilla Sport Styliza Mujer -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/cinturilla-sport-styliza-mujer'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="112336" onclick="window.location.href='/products/cinturilla-sport-styliza-mujer'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'cinturillastoliza2.webp' | asset_url }}" alt="Cinturilla Sport Styliza Mujer" width="823" height="823" loading="lazy" decoding="async">
+        <img src="{{ 'cinturillastoliza2.webp' | asset_url }}" alt="Cinturilla Sport Styliza Mujer" width="823" height="823" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Cinturilla Sport Styliza Mujer</h3>
       <div class="product-bottom beauty-bottom">
@@ -85,14 +85,14 @@
           <span class="new-p">$112.336 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-cinturilla-sport', title: 'Cinturilla Sport Styliza Mujer', packTitle: 'Prenda Moldeadora', price: 112336, oldPrice: 158800, image: '{{ 'cinturillastoliza2.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-cinturilla-sport', title: 'Cinturilla Sport Styliza Mujer', packTitle: 'Talla S', price: 112336, oldPrice: 158800, image: '{{ 'cinturillastoliza2.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
 
     <!-- 5. Pantalón Sauna Styliza -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/pantalon-sauna-styliza'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="196231" onclick="window.location.href='/products/pantalon-sauna-styliza'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'pantalonsaunastilyza1.webp' | asset_url }}" alt="Pantalón Sauna Styliza" width="823" height="823" loading="lazy" decoding="async">
+        <img src="{{ 'pantalonsaunastilyza1.webp' | asset_url }}" alt="Pantalón Sauna Styliza" width="823" height="823" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Pantalón Sauna Styliza</h3>
       <div class="product-bottom beauty-bottom">
@@ -101,14 +101,14 @@
           <span class="new-p">$196.231 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-pantalon-styliza', title: 'Pantalón Sauna Styliza', packTitle: 'Prenda Térmica', price: 196231, oldPrice: 300000, image: '{{ 'pantalonsaunastilyza1.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-pantalon-styliza', title: 'Pantalón Sauna Styliza', packTitle: 'Talla S', price: 196231, oldPrice: 300000, image: '{{ 'pantalonsaunastilyza1.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
 
     <!-- 6. Hombre Chaleco Sauna -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/chaleco-hot-slim-sauna-hombre'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="196231" onclick="window.location.href='/products/chaleco-hot-slim-sauna-hombre'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'hotslimhombre1.webp' | asset_url }}" alt="Hombre Chaleco Sauna" width="823" height="823" loading="lazy" decoding="async">
+        <img src="{{ 'hotslimhombre1.webp' | asset_url }}" alt="Hombre Chaleco Sauna" width="823" height="823" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Hombre Chaleco Sauna</h3>
       <div class="product-bottom beauty-bottom">
@@ -117,14 +117,14 @@
           <span class="new-p">$196.231 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-chaleco-hombre', title: 'Hombre Chaleco Sauna', packTitle: 'Prenda Térmica', price: 196231, oldPrice: 299800, image: '{{ 'hotslimhombre1.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-chaleco-hombre', variantId: 47995732295854, title: 'Hombre Chaleco Sauna', packTitle: 'Talla M', price: 196231, oldPrice: 299800, image: '{{ 'hotslimhombre1.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
 
     <!-- 7. Hot Slim Dama Camisilla Reductora -->
-    <article class="product-card beauty-card" onclick="window.location.href='/products/chaleco-slim-sauna-dama'" style="cursor: pointer;">
+    <article class="product-card beauty-card" data-price="136731" onclick="window.location.href='/products/chaleco-slim-sauna-dama'" style="cursor: pointer;">
       <div class="product-img-box">
-        <img src="{{ 'hotslimdama2.webp' | asset_url }}" alt="Hot Slim Dama Camisilla Reductora" width="360" height="360" loading="lazy" decoding="async">
+        <img src="{{ 'hotslimdama2.webp' | asset_url }}" alt="Hot Slim Dama Camisilla Reductora" width="360" height="360" loading="eager" decoding="async">
       </div>
       <h3 class="product-title">Hot Slim Dama Camisilla Reductora</h3>
       <div class="product-bottom beauty-bottom">
@@ -133,7 +133,7 @@
           <span class="new-p">$136.731 COP</span>
           <span class="tax-tag" style="font-size:10px; font-weight:700; color:#15803D; background:#DCFCE7; padding:2px 6px; border-radius:10px; display:inline-block; margin-top:2px;">IVA INCLUIDO</span>
         </div>
-        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-camisilla-dama', title: 'Hot Slim Dama Camisilla Reductora', packTitle: 'Prenda Térmica', price: 136731, oldPrice: 199800, image: '{{ 'hotslimdama2.webp' | asset_url }}' }, true);">AÑADIR +</button>
+        <button class="btn-beauty-add" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'outlet-camisilla-dama', variantId: 48001742962862, title: 'Hot Slim Dama Camisilla Reductora', packTitle: 'Talla S-M', price: 136731, oldPrice: 199800, image: '{{ 'hotslimdama2.webp' | asset_url }}' }, true);">AÑADIR +</button>
       </div>
     </article>
   </div>

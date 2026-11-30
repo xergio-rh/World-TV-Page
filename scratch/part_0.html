@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Melena de León Cappuccino | Elixir Cognitivo y Enfoque Láser | Pago Contra Entrega</title>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-lowest": "#0e0e10",
+            "on-error": "#690005",
+            "surface": "#131315",
+            "on-error-container": "#ffdad6",
+            "outline-variant": "#4d4635",
+            "surface-bright": "#39393b",
+            "surface-container-low": "#1c1b1d",
+            "primary": "#f2ca50",
+            "on-tertiary-container": "#005035",
+            "error": "#ffb4ab",
+            "on-primary-fixed-variant": "#574500",
+            "tertiary-fixed": "#6ffbbe",
+            "tertiary-fixed-dim": "#4edea3",
+            "surface-container-highest": "#353437",
+            "primary-fixed": "#ffe088",
+            "background": "#131315",
+            "inverse-primary": "#735c00",
+            "on-tertiary-fixed-variant": "#005236",
+            "surface-dim": "#131315",
+            "on-primary-container": "#554300",
+            "inverse-surface": "#e5e1e4",
+            "on-primary": "#3c2f00",
+            "inverse-on-surface": "#313032",
+            "secondary-container": "#813401",
+            "on-background": "#e5e1e4",
+            "surface-container": "#201f22",
+            "on-tertiary-fixed": "#002113",
+            "tertiary": "#58e7aa",
+            "on-surface": "#e5e1e4",
+            "primary-container": "#d4af37",
+            "outline": "#99907c",
+            "secondary-fixed": "#ffdbcb",
+            "primary-fixed-dim": "#e9c349",
+            "surface-container-high": "#2a2a2c",
+            "secondary": "#ffb693",
+            "surface-variant": "#353437",
+            "surface-tint": "#e9c349",
+            "on-secondary-fixed-variant": "#7a3000",
+            "on-primary-fixed": "#241a00",
+            "on-tertiary": "#003824",
+            "tertiary-container": "#33ca90",
+            "secondary-fixed-dim": "#ffb693",
+            "on-secondary-container": "#ffa67a",
+            "on-secondary-fixed": "#341000",
+            "error-container": "#93000a",
+            "on-secondary": "#562000",
+            "on-surface-variant": "#d0c5af"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem",
+            "margin": "1rem",
+            "margin-desktop": "2.5rem",
+            "gutter": "1.25rem",
+            "gutter-desktop": "2rem"
+          },
+          "fontFamily": {
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "display-mobile": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "title-md": ["16px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "display": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "title-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["30px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-md": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "display-mobile": ["38px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined';
+      font-weight: normal;
+      font-style: normal;
+      font-size: 20px;
+      line-height: 1;
+      letter-spacing: normal;
+      text-transform: none;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      -webkit-font-feature-settings: 'liga';
+      -webkit-font-smoothing: antialiased;
+    }
+    
+    .gold-glow {
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.28);
+    }
+    .gold-glow-hover:hover {
+      box-shadow: 0 12px 32px rgba(212, 175, 55, 0.42);
+    }
+    .deep-card-shadow {
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased font-body-md text-body-md overflow-x-hidden selection:bg-primary-container selection:text-surface">
+<!-- TOP TICKER ANNOUNCEMENT BAR -->
+<div class="w-full bg-surface-container-lowest border-b border-outline-variant/30 py-2.5 px-4 text-center z-50 relative overflow-hidden">
+<div class="max-w-7xl mx-auto flex items-center justify-center gap-2 md:gap-4 flex-wrap">
+<span class="inline-flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm tracking-wider uppercase bg-tertiary-container/10 px-2.5 py-0.5 rounded-full border border-tertiary/20">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+        Envío Express Gratis a toda Colombia
+      </span>
+<span class="text-on-surface-variant/40 hidden md:inline">|</span>
+<span class="inline-flex items-center gap-1.5 text-primary-fixed font-label-sm text-label-sm tracking-wide">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">payments</span>
+        Pago Contra Entrega: Pagas en efectivo o transferencia al recibir en tu puerta
+      </span>
+</div>
+</div>

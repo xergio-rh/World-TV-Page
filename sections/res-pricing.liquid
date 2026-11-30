@@ -1,0 +1,443 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-pricing-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-bundle-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_featured_bg != blank %}
+    #shopify-section-{{ section.id }} .res-bundle-card.featured { background: {{ section.settings.card_featured_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .res-bundle-select-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .res-bundle-select-btn { color: {{ section.settings.btn_text_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 6. SECCIÓN DE PAQUETES Y OFERTAS EXCLUSIVAS -->
+<section class="res-pricing-section res-resveratrol-section" id="ofertas" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="res-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="res-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="res-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="res-bundles-grid">
+    
+    <!-- PAQUETE 1: LLEVA 1 FRASCO -->
+    <div class="res-bundle-card" onclick="openResveratrolModal('{{ section.settings.p1_variant }}', 101500, '1 Frasco (500 ml)')">
+      {% if section.settings.p1_title != blank %}
+        <div class="res-bundle-title">{{ section.settings.p1_title }}</div>
+      {% endif %}
+      {% if section.settings.p1_subtitle != blank %}
+        <div class="res-bundle-subtitle">{{ section.settings.p1_subtitle }}</div>
+      {% endif %}
+      {% if section.settings.p1_image != blank %}
+        <img class="res-bundle-img" src="{{ section.settings.p1_image | image_url: width: 350 }}" alt="{{ section.settings.p1_title }}" width="150" height="150" loading="lazy">
+      {% else %}
+        <img class="res-bundle-img" src="{{ 'resveratrol_x1.png' | asset_url }}" alt="1 Frasco Resveratrol" width="150" height="150" loading="lazy">
+      {% endif %}
+      <div class="res-bundle-pricing">
+        {% if section.settings.p1_old_price != blank %}
+          <div class="res-bundle-old-price">{{ section.settings.p1_old_price }}</div>
+        {% endif %}
+        <div class="res-bundle-main-price">{{ section.settings.p1_price }} <small style="font-size:14px; color:var(--res-gold);">COP</small></div>
+        {% if section.settings.p1_unit_text != blank %}
+          <div class="res-bundle-per-unit">{{ section.settings.p1_unit_text }}</div>
+        {% endif %}
+        {% if section.settings.p1_save_tag != blank %}
+          <div class="res-bundle-savings-pill">{{ section.settings.p1_save_tag }}</div>
+        {% endif %}
+      </div>
+      <ul class="res-bundle-perks">
+        {% if section.settings.p1_perk1 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p1_perk1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p1_perk2 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p1_perk2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p1_perk3 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p1_perk3 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+      {% if section.settings.btn_text != blank %}
+        <button type="button" class="res-bundle-select-btn">{{ section.settings.btn_text }}</button>
+      {% endif %}
+    </div>
+
+    <!-- PAQUETE 2: LLEVA 2 FRASCOS (MÁS VENDIDO) -->
+    <div class="res-bundle-card featured" onclick="openResveratrolModal('{{ section.settings.p2_variant }}', 144900, 'Paquete x 2 (Más Vendido - 1.000 ml)')">
+      <span class="res-bundle-badge-top">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-1px; margin-right:4px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        {{ section.settings.p2_badge }}
+      </span>
+      {% if section.settings.p2_title != blank %}
+        <div class="res-bundle-title">{{ section.settings.p2_title }}</div>
+      {% endif %}
+      {% if section.settings.p2_subtitle != blank %}
+        <div class="res-bundle-subtitle">{{ section.settings.p2_subtitle }}</div>
+      {% endif %}
+      {% if section.settings.p2_image != blank %}
+        <img class="res-bundle-img" src="{{ section.settings.p2_image | image_url: width: 350 }}" alt="{{ section.settings.p2_title }}" width="150" height="150" loading="lazy">
+      {% else %}
+        <img class="res-bundle-img" src="{{ 'resveratrol_x2_official.png' | asset_url }}" alt="2 Frascos Resveratrol" width="150" height="150" loading="lazy">
+      {% endif %}
+      <div class="res-bundle-pricing">
+        {% if section.settings.p2_old_price != blank %}
+          <div class="res-bundle-old-price">{{ section.settings.p2_old_price }}</div>
+        {% endif %}
+        <div class="res-bundle-main-price">{{ section.settings.p2_price }} <small style="font-size:14px; color:var(--res-gold);">COP</small></div>
+        {% if section.settings.p2_unit_text != blank %}
+          <div class="res-bundle-per-unit">{{ section.settings.p2_unit_text }}</div>
+        {% endif %}
+        {% if section.settings.p2_save_tag != blank %}
+          <div class="res-bundle-savings-pill">{{ section.settings.p2_save_tag }}</div>
+        {% endif %}
+      </div>
+      <ul class="res-bundle-perks">
+        {% if section.settings.p2_perk1 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p2_perk2 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p2_perk3 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk3 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p2_perk4 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk4 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+      {% if section.settings.btn_text != blank %}
+        <button type="button" class="res-bundle-select-btn">{{ section.settings.btn_text }}</button>
+      {% endif %}
+    </div>
+
+    <!-- PAQUETE 3: LLEVA 3 FRASCOS (MÁXIMO AHORRO) -->
+    <div class="res-bundle-card" onclick="openResveratrolModal('{{ section.settings.p3_variant }}', 194900, 'Paquete x 3 (Mayor Ahorro - 1.500 ml)')">
+      {% if section.settings.p3_badge != blank %}
+        <span class="res-bundle-badge-top" style="background:#34D399; color:#0A1D13;">
+          {{ section.settings.p3_badge }}
+        </span>
+      {% endif %}
+      {% if section.settings.p3_title != blank %}
+        <div class="res-bundle-title">{{ section.settings.p3_title }}</div>
+      {% endif %}
+      {% if section.settings.p3_subtitle != blank %}
+        <div class="res-bundle-subtitle">{{ section.settings.p3_subtitle }}</div>
+      {% endif %}
+      {% if section.settings.p3_image != blank %}
+        <img class="res-bundle-img" src="{{ section.settings.p3_image | image_url: width: 350 }}" alt="{{ section.settings.p3_title }}" width="150" height="150" loading="lazy">
+      {% else %}
+        <img class="res-bundle-img" src="{{ 'resveratrol_x3.png' | asset_url }}" alt="3 Frascos Resveratrol" width="150" height="150" loading="lazy">
+      {% endif %}
+      <div class="res-bundle-pricing">
+        {% if section.settings.p3_old_price != blank %}
+          <div class="res-bundle-old-price">{{ section.settings.p3_old_price }}</div>
+        {% endif %}
+        <div class="res-bundle-main-price">{{ section.settings.p3_price }} <small style="font-size:14px; color:var(--res-gold);">COP</small></div>
+        {% if section.settings.p3_unit_text != blank %}
+          <div class="res-bundle-per-unit">{{ section.settings.p3_unit_text }}</div>
+        {% endif %}
+        {% if section.settings.p3_save_tag != blank %}
+          <div class="res-bundle-savings-pill">{{ section.settings.p3_save_tag }}</div>
+        {% endif %}
+      </div>
+      <ul class="res-bundle-perks">
+        {% if section.settings.p3_perk1 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p3_perk2 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p3_perk3 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk3 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p3_perk4 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk4 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+      {% if section.settings.btn_text != blank %}
+        <button type="button" class="res-bundle-select-btn">{{ section.settings.btn_text }}</button>
+      {% endif %}
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "6. Ofertas y Paquetes",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "PROMOCIONES EXCLUSIVAS DE HOY"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Mientras más llevas, menos pagas por frasco"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Elige tu tratamiento de juventud y vitalidad celular. Envío incluido a toda Colombia y pagas solo cuando el repartidor te entregue en casa."
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto Botones",
+      "default": "ELEGIR ESTE PAQUETE"
+    },
+    {
+      "type": "header",
+      "content": "📦 Paquete 1 (1 Frasco)"
+    },
+    {
+      "type": "text",
+      "id": "p1_title",
+      "label": "Título P1",
+      "default": "Lleva 1 Frasco"
+    },
+    {
+      "type": "text",
+      "id": "p1_subtitle",
+      "label": "Subtítulo P1",
+      "default": "Tratamiento inicial de 25-30 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p1_image",
+      "label": "Imagen P1"
+    },
+    {
+      "type": "text",
+      "id": "p1_price",
+      "label": "Precio P1",
+      "default": "$101.500"
+    },
+    {
+      "type": "text",
+      "id": "p1_old_price",
+      "label": "Precio Tachado P1",
+      "default": "$125.000"
+    },
+    {
+      "type": "text",
+      "id": "p1_unit_text",
+      "label": "Precio por Unidad P1",
+      "default": "$101.500 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p1_save_tag",
+      "label": "Etiqueta Ahorro P1",
+      "default": "Ahorras $23.500"
+    },
+    {
+      "type": "text",
+      "id": "p1_variant",
+      "label": "ID Variante P1",
+      "default": "46782983700654"
+    },
+    {
+      "type": "header",
+      "content": "📦 Paquete 2 (2 Frascos - Más Vendido)"
+    },
+    {
+      "type": "text",
+      "id": "p2_badge",
+      "label": "Badge Destacado P2",
+      "default": "MÁS VENDIDO · RECOMENDADO"
+    },
+    {
+      "type": "text",
+      "id": "p2_title",
+      "label": "Título P2",
+      "default": "Lleva 2 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p2_subtitle",
+      "label": "Subtítulo P2",
+      "default": "Tratamiento continuo de 60 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p2_image",
+      "label": "Imagen P2"
+    },
+    {
+      "type": "text",
+      "id": "p2_price",
+      "label": "Precio P2",
+      "default": "$144.900"
+    },
+    {
+      "type": "text",
+      "id": "p2_old_price",
+      "label": "Precio Tachado P2",
+      "default": "$203.000"
+    },
+    {
+      "type": "text",
+      "id": "p2_unit_text",
+      "label": "Precio por Unidad P2",
+      "default": "Solo $72.450 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p2_save_tag",
+      "label": "Etiqueta Ahorro P2",
+      "default": "Ahorras $58.100 · El Más Popular"
+    },
+    {
+      "type": "text",
+      "id": "p2_variant",
+      "label": "ID Variante P2",
+      "default": "46782983733422"
+    },
+    {
+      "type": "header",
+      "content": "📦 Paquete 3 (3 Frascos - Máximo Ahorro)"
+    },
+    {
+      "type": "text",
+      "id": "p3_badge",
+      "label": "Badge Destacado P3",
+      "default": "MÁXIMO AHORRO"
+    },
+    {
+      "type": "text",
+      "id": "p3_title",
+      "label": "Título P3",
+      "default": "Lleva 3 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p3_subtitle",
+      "label": "Subtítulo P3",
+      "default": "Renovación antioxidante de 90 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p3_image",
+      "label": "Imagen P3"
+    },
+    {
+      "type": "text",
+      "id": "p3_price",
+      "label": "Precio P3",
+      "default": "$194.900"
+    },
+    {
+      "type": "text",
+      "id": "p3_old_price",
+      "label": "Precio Tachado P3",
+      "default": "$304.500"
+    },
+    {
+      "type": "text",
+      "id": "p3_unit_text",
+      "label": "Precio por Unidad P3",
+      "default": "Solo $64.966 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p3_save_tag",
+      "label": "Etiqueta Ahorro P3",
+      "default": "Ahorro masivo de $109.600"
+    },
+    {
+      "type": "text",
+      "id": "p3_variant",
+      "label": "ID Variante P3",
+      "default": "46782983766190"
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjeta Normal"
+    },
+    {
+      "type": "color",
+      "id": "card_featured_bg",
+      "label": "Color Fondo Tarjeta Destacada"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color Fondo Botón"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Color Texto Botón"
+    }
+  ],
+  "presets": [
+    {
+      "name": "6. Ofertas y Paquetes"
+    }
+  ]
+}
+{% endschema %}
+

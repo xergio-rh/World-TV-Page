@@ -1,0 +1,168 @@
+<section class="cs-section" style="padding-top: 0;">
+  <div class="cs-gifts-stack-box">
+    <div class="cs-gifts-header">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.3"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>
+      {% if section.settings.gifts_box_title != blank %}
+        <span>{{ section.settings.gifts_box_title }}</span>
+      {% endif %}
+    </div>
+    <div class="cs-gifts-grid">
+      <div class="cs-gift-item">
+        <div class="cs-gift-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        </div>
+        {% if section.settings.gift1_tag != blank %}
+          <span class="cs-gift-tag">{{ section.settings.gift1_tag }}</span>
+        {% endif %}
+        {% if section.settings.gift1_title != blank %}
+          <h5>{{ section.settings.gift1_title }}</h5>
+        {% endif %}
+        {% if section.settings.gift1_desc != blank %}
+          <p>{{ section.settings.gift1_desc }}</p>
+        {% endif %}
+        <div class="cs-gift-val"><del>{{ section.settings.gift1_value }}</del> GRATIS</div>
+      </div>
+
+      <div class="cs-gift-item">
+        <div class="cs-gift-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+        </div>
+        {% if section.settings.gift2_tag != blank %}
+          <span class="cs-gift-tag">{{ section.settings.gift2_tag }}</span>
+        {% endif %}
+        {% if section.settings.gift2_title != blank %}
+          <h5>{{ section.settings.gift2_title }}</h5>
+        {% endif %}
+        {% if section.settings.gift2_desc != blank %}
+          <p>{{ section.settings.gift2_desc }}</p>
+        {% endif %}
+        <div class="cs-gift-val"><del>{{ section.settings.gift2_value }}</del> GRATIS</div>
+      </div>
+
+      <div class="cs-gift-item">
+        <div class="cs-gift-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+        </div>
+        {% if section.settings.gift3_tag != blank %}
+          <span class="cs-gift-tag">{{ section.settings.gift3_tag }}</span>
+        {% endif %}
+        {% if section.settings.gift3_title != blank %}
+          <h5>{{ section.settings.gift3_title }}</h5>
+        {% endif %}
+        {% if section.settings.gift3_desc != blank %}
+          <p>{{ section.settings.gift3_desc }}</p>
+        {% endif %}
+        <div class="cs-gift-val"><del>{{ section.settings.gift3_value }}</del> GRATIS</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "9. Regalos Gratuitos",
+  "tag": "section",
+  "class": "section-cs-gifts",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Caja de Beneficios Incluidos"
+    },
+    {
+      "type": "text",
+      "id": "gifts_box_title",
+      "label": "Título de la Caja",
+      "default": "3 BENEFICIOS EXCLUSIVOS INCLUIDOS EN TU ORDEN HOY"
+    },
+    {
+      "type": "header",
+      "content": "Regalo 1: Envío"
+    },
+    {
+      "type": "text",
+      "id": "gift1_tag",
+      "label": "Etiqueta Regalo 1",
+      "default": "BENEFICIO #1"
+    },
+    {
+      "type": "text",
+      "id": "gift1_title",
+      "label": "Título Regalo 1",
+      "default": "ENVÍO NACIONAL GRATIS"
+    },
+    {
+      "type": "textarea",
+      "id": "gift1_desc",
+      "label": "Descripción Regalo 1",
+      "default": "Despacho asegurado a cualquier ciudad o municipio de Colombia."
+    },
+    {
+      "type": "text",
+      "id": "gift1_value",
+      "label": "Valor Tachado Regalo 1",
+      "default": "$20.000"
+    },
+    {
+      "type": "header",
+      "content": "Regalo 2: Garantía"
+    },
+    {
+      "type": "text",
+      "id": "gift2_tag",
+      "label": "Etiqueta Regalo 2",
+      "default": "BENEFICIO #2"
+    },
+    {
+      "type": "text",
+      "id": "gift2_title",
+      "label": "Título Regalo 2",
+      "default": "GARANTÍA DE SATISFACCIÓN"
+    },
+    {
+      "type": "textarea",
+      "id": "gift2_desc",
+      "label": "Descripción Regalo 2",
+      "default": "Respaldamos tu producto con política oficial de tranquilidad."
+    },
+    {
+      "type": "text",
+      "id": "gift2_value",
+      "label": "Valor Tachado Regalo 2",
+      "default": "$15.000"
+    },
+    {
+      "type": "header",
+      "content": "Regalo 3: Guía Digital"
+    },
+    {
+      "type": "text",
+      "id": "gift3_tag",
+      "label": "Etiqueta Regalo 3",
+      "default": "BENEFICIO #3"
+    },
+    {
+      "type": "text",
+      "id": "gift3_title",
+      "label": "Título Regalo 3",
+      "default": "GUÍA DIGITAL DE SALUD ARTICULAR"
+    },
+    {
+      "type": "textarea",
+      "id": "gift3_desc",
+      "label": "Descripción Regalo 3",
+      "default": "Ejercicios suaves y consejos nutricionales para regenerar cartílagos."
+    },
+    {
+      "type": "text",
+      "id": "gift3_value",
+      "label": "Valor Tachado Regalo 3",
+      "default": "$25.000"
+    }
+  ],
+  "presets": [
+    {
+      "name": "9. Regalos Gratuitos"
+    }
+  ]
+}
+{% endschema %}

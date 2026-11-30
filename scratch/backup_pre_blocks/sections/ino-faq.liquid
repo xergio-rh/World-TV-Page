@@ -1,0 +1,173 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-faq-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 10. PREGUNTAS FRECUENTES (FAQ) -->
+<section class="ino-faq-section ino-inositol-section" {{ section.shopify_attributes }}>
+  <div class="ino-section-container small">
+    <div class="ino-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ino-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ino-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ino-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ino-faq-accordion">
+      {% if section.settings.q1 != blank and section.settings.a1 != blank %}
+        <div class="ino-faq-item" onclick="toggleInositolFaq(this)">
+          <div class="ino-faq-question">
+            <span>{{ section.settings.q1 }}</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="ino-faq-answer">
+            <p>{{ section.settings.a1 }}</p>
+          </div>
+        </div>
+      {% endif %}
+
+      {% if section.settings.q2 != blank and section.settings.a2 != blank %}
+        <div class="ino-faq-item" onclick="toggleInositolFaq(this)">
+          <div class="ino-faq-question">
+            <span>{{ section.settings.q2 }}</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="ino-faq-answer">
+            <p>{{ section.settings.a2 }}</p>
+          </div>
+        </div>
+      {% endif %}
+
+      {% if section.settings.q3 != blank and section.settings.a3 != blank %}
+        <div class="ino-faq-item" onclick="toggleInositolFaq(this)">
+          <div class="ino-faq-question">
+            <span>{{ section.settings.q3 }}</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="ino-faq-answer">
+            <p>{{ section.settings.a3 }}</p>
+          </div>
+        </div>
+      {% endif %}
+
+      {% if section.settings.q4 != blank and section.settings.a4 != blank %}
+        <div class="ino-faq-item" onclick="toggleInositolFaq(this)">
+          <div class="ino-faq-question">
+            <span>{{ section.settings.q4 }}</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="ino-faq-answer">
+            <p>{{ section.settings.a4 }}</p>
+          </div>
+        </div>
+      {% endif %}
+
+      {% if section.settings.q5 != blank and section.settings.a5 != blank %}
+        <div class="ino-faq-item" onclick="toggleInositolFaq(this)">
+          <div class="ino-faq-question">
+            <span>{{ section.settings.q5 }}</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </div>
+          <div class="ino-faq-answer">
+            <p>{{ section.settings.a5 }}</p>
+          </div>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "10. Preguntas Frecuentes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Etiqueta",
+      "default": "RESUELVE TUS DUDAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Preguntas Frecuentes sobre Inositol"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Subtítulo",
+      "default": "Todo lo que necesitas saber antes de iniciar tu tratamiento."
+    },
+    {
+      "type": "text",
+      "id": "q1",
+      "label": "Pregunta 1",
+      "default": "¿Cómo se debe tomar el Inositol y en qué momento?"
+    },
+    {
+      "type": "textarea",
+      "id": "a1",
+      "label": "Respuesta 1",
+      "default": "Disuelve 1 porción dosificada en un vaso con 200 ml de agua, jugo natural o infusión. Se recomienda tomarlo diariamente por la mañana con el desayuno o junto a una comida principal para maximizar la absorción y el control glucémico."
+    },
+    {
+      "type": "text",
+      "id": "q2",
+      "label": "Pregunta 2",
+      "default": "¿Sirve para el Síndrome de Ovario Poliquístico (SOP)?"
+    },
+    {
+      "type": "textarea",
+      "id": "a2",
+      "label": "Respuesta 2",
+      "default": "Sí, el Myo-Inositol es uno de los suplementos naturales más recomendados a nivel mundial para el SOP, ya que actúa sobre la resistencia a la insulina, promueve la regularidad en la ovulación y ayuda a equilibrar los niveles de andrógenos que causan acné y caída del cabello."
+    },
+    {
+      "type": "text",
+      "id": "q3",
+      "label": "Pregunta 3",
+      "default": "¿Tiene azúcar añadida o engorda?"
+    },
+    {
+      "type": "textarea",
+      "id": "a3",
+      "label": "Respuesta 3",
+      "default": "No contiene azúcar añadida ni calorías significativas. De hecho, al mejorar la respuesta insulínica de las células, ayuda a reducir los antojos descontrolados por carbohidratos refinados, facilitando el mantenimiento o pérdida de peso saludable."
+    },
+    {
+      "type": "text",
+      "id": "q4",
+      "label": "Pregunta 4",
+      "default": "¿Cómo funciona el envío y el pago contraentrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "a4",
+      "label": "Respuesta 4",
+      "default": "El envío es 100% gratuito a cualquier ciudad o municipio de Colombia. Diligencias tu pedido en la página, te lo despachamos por Coordinadora, Servientrega o Envía en 24 a 48 horas, y pagas en efectivo únicamente cuando lo recibas en la puerta de tu casa."
+    },
+    {
+      "type": "text",
+      "id": "q5",
+      "label": "Pregunta 5"
+    },
+    {
+      "type": "textarea",
+      "id": "a5",
+      "label": "Respuesta 5"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    }
+  ]
+}
+{% endschema %}

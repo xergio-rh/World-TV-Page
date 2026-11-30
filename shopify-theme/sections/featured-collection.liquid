@@ -1,8 +1,18 @@
-<!-- LO MÁS VENDIDO (CONECTADO A PRODUCTOS REALES DE SHOPIFY) -->
-<section class="bestsellers-section">
+<!-- LO MÁS VENDIDO -->
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .bestsellers-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<section class="bestsellers-section" {{ section.shopify_attributes }}>
   <div class="section-header">
-    <h2>{{ section.settings.heading | default: 'LO MÁS VENDIDO' }}</h2>
-    <p>{{ section.settings.subheading | default: 'Fórmulas seleccionadas por miles de colombianos para su bienestar diario.' }}</p>
+    {% if section.settings.heading != blank %}
+      <h2>{{ section.settings.heading }}</h2>
+    {% endif %}
+    {% if section.settings.subheading != blank %}
+      <p>{{ section.settings.subheading }}</p>
+    {% endif %}
   </div>
 
   <div class="products-grid">
@@ -16,6 +26,25 @@
 
     {% if target_collection != blank and target_collection.products_count > 0 %}
       {% for product in target_collection.products limit: section.settings.products_to_show %}
+        {% assign p_handle = product.handle | downcase %}
+        {% assign p_title = product.title | downcase %}
+        {% if section.settings.hide_test_products != false %}
+          {% if p_handle contains 'prueba' or p_handle contains 'test' or p_title contains 'prueba' or p_title contains 'test' %}
+            {% continue %}
+          {% endif %}
+        {% endif %}
+        {% if section.settings.excluded_products != blank %}
+          {% assign excl_items = section.settings.excluded_products | downcase | split: ',' %}
+          {% assign is_excl = false %}
+          {% for item in excl_items %}
+            {% assign clean_item = item | strip %}
+            {% if clean_item != blank and p_handle contains clean_item or p_title contains clean_item %}
+              {% assign is_excl = true %}
+              {% break %}
+            {% endif %}
+          {% endfor %}
+          {% if is_excl %}{% continue %}{% endif %}
+        {% endif %}
         {% assign first_var = product.selected_or_first_available_variant %}
         {% assign v_raw = first_var.price | divided_by: 100 %}
         {% assign v_old_raw = first_var.compare_at_price | default: 0 | divided_by: 100 %}
@@ -25,7 +54,7 @@
         {% elsif product.handle contains 'serum' %}
           {% assign prod_price_cop = 118405 %}
           {% assign prod_old_cop = 130000 %}
-        {% elsif product.handle contains 'cloruro' or product.handle contains 'colageno' or product.handle contains 'citrato' %}
+        {% elsif product.handle contains 'cloruro' or product.handle contains 'colasteel' or product.handle contains 'colageno' or product.handle contains 'citrato' %}
           {% assign prod_price_cop = 101031 %}
           {% assign prod_old_cop = 127500 %}
         {% elsif first_var.taxable %}
@@ -57,64 +86,24 @@
                       oldPrice: {{ prod_old_cop | default: 0 }},
                       image: '{% if product.featured_image %}{{ product.featured_image | image_url: width: 300 }}{% else %}{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}{% endif %}'
                     }, true);">
-              Añadir +
+              {{ section.settings.btn_text | default: 'Añadir +' }}
             </button>
           </div>
         </article>
       {% endfor %}
-    {% else %}
-      <!-- Fallback con enlaces y adición directa a los productos reales de World TV en Shopify -->
-      <article class="product-card" onclick="window.location.href='/products/melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino'" style="cursor: pointer;">
-        <div class="product-img-box">
-          <img src="{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}" alt="Melena de León" width="1080" height="1080" loading="lazy" decoding="async">
-        </div>
-        <h3 class="product-title">Melena de León en Polvo SI100</h3>
-        <p class="product-subtitle">Fórmula Única - Sabor Capuchino</p>
-        <div class="product-bottom">
-          <div class="product-price">$94.900</div>
-          <button class="add-btn" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'melena-1', variantId: 46764428198062, title: 'Melena de León en Polvo SI100', packTitle: 'Una unidad', price: 94900, oldPrice: 127500, image: '{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}' }, true);">Añadir +</button>
-        </div>
-      </article>
-
-      <article class="product-card" onclick="window.location.href='/products/cloruro-500-gr-formula-unica'" style="cursor: pointer;">
-        <div class="product-img-box">
-          <img src="{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url }}" alt="Cloruro de Magnesio" width="1080" height="1080" loading="lazy" decoding="async">
-        </div>
-        <h3 class="product-title">Colasteel Cloruro de Magnesio</h3>
-        <p class="product-subtitle">Con Colágeno, Biotina y Complejo B</p>
-        <div class="product-bottom">
-          <div class="product-price">$101.031</div>
-          <button class="add-btn" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'cloruro-1', variantId: 46782984323246, title: 'Colasteel Cloruro de Magnesio', packTitle: 'Una Unidad', price: 101031, oldPrice: 127500, image: '{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url }}' }, true);">Añadir +</button>
-        </div>
-      </article>
-
-      <article class="product-card" onclick="window.location.href='/products/serum-facil-con-formula-unica-con-vitamina-c'" style="cursor: pointer;">
-        <div class="product-img-box">
-          <img src="{{ 'suerox2.webp' | asset_url }}" alt="Vitamina C" width="1080" height="1080" loading="lazy" decoding="async">
-        </div>
-        <h3 class="product-title">Serum Facial Vitamina C</h3>
-        <p class="product-subtitle">Fórmula Única con Ácido Hialurónico</p>
-        <div class="product-bottom">
-          <div class="product-price">$118.405</div>
-          <button class="add-btn" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'serum-1', variantId: 47994789134510, title: 'Serum Facial Vitamina C', packTitle: 'Una Unidad', price: 118405, oldPrice: 130000, image: '{{ 'suerox2.webp' | asset_url }}' }, true);">Añadir +</button>
-        </div>
-      </article>
-
-      <article class="product-card" onclick="window.location.href='/products/inositol-en-polvo-con-biotina-acido-folico-y-vitamina-b12'" style="cursor: pointer;">
-        <div class="product-img-box">
-          <img src="{{ 'inositol_x_1_IA-removebg-preview.png' | asset_url }}" alt="Inositol" width="1080" height="1080" loading="lazy" decoding="async">
-        </div>
-        <h3 class="product-title">Inositol en Polvo Orebitol</h3>
-        <p class="product-subtitle">Con Biotina, Ácido Fólico y Vitamina B12</p>
-        <div class="product-bottom">
-          <div class="product-price">$94.900</div>
-          <button class="add-btn" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'inositol-1', variantId: 47972060758190, title: 'Inositol en Polvo Orebitol', packTitle: 'Una unidad', price: 94900, oldPrice: 118000, image: '{{ 'inositol_x_1_IA-removebg-preview.png' | asset_url }}' }, true);">Añadir +</button>
-        </div>
-      </article>
     {% endif %}
   </div>
 </section>
 
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
 {% schema %}
 {
   "name": "Lo Más Vendido",
@@ -122,28 +111,104 @@
     {
       "type": "text",
       "id": "heading",
-      "label": "Título",
+      "label": "Título de la Sección",
       "default": "LO MÁS VENDIDO"
     },
     {
       "type": "text",
       "id": "subheading",
-      "label": "Subtítulo",
-      "default": "Nuestras fórmulas favoritas para transformar tu salud diaria."
+      "label": "Subtítulo de la Sección",
+      "default": "Fórmulas seleccionadas por miles de colombianos para su bienestar diario."
     },
     {
       "type": "collection",
       "id": "collection",
-      "label": "Colección de productos"
+      "label": "Colección de Productos"
     },
     {
       "type": "range",
       "id": "products_to_show",
       "min": 2,
-      "max": 8,
+      "max": 12,
       "step": 1,
       "default": 4,
       "label": "Cantidad de productos a mostrar"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto del Botón",
+      "default": "Añadir +"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "header",
+      "content": "🛡️ Filtro de Productos y Pruebas"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_test_products",
+      "label": "Ocultar automáticamente productos de prueba ('prueba' / 'test')",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "excluded_products",
+      "label": "Ocultar productos específicos por nombre o handle",
+      "default": "prueba",
+      "info": "Escribe palabras clave o handles separados por coma para ocultarlos directamente desde el editor."
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
     }
   ],
   "presets": [

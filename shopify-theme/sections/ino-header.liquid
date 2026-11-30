@@ -1,0 +1,188 @@
+{%- style -%}
+  {% if section.settings.nav_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-landing-nav { background-color: {{ section.settings.nav_bg }} !important; }
+  {% endif %}
+  {% if section.settings.ticker_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-marquee-strip { background: {{ section.settings.ticker_bg }} !important; }
+  {% endif %}
+  {% if section.settings.ticker_text_color != blank %}
+    #shopify-section-{{ section.id }} .ino-marquee-strip { color: {{ section.settings.ticker_text_color }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-nav-cta-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_color != blank %}
+    #shopify-section-{{ section.id }} .ino-nav-cta-btn { color: {{ section.settings.btn_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 1. BARRA SUPERIOR DE ANUNCIO CON TICKER CONTINUO -->
+<div class="ino-marquee-strip ino-inositol-section" {{ section.shopify_attributes }}>
+  <div class="ino-marquee-track">
+    <div class="ino-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F472B6" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+      {% if section.settings.ticker_1 != blank %}
+        <span>{{ section.settings.ticker_1 }}</span>
+      {% endif %}
+    </div>
+    <div class="ino-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      {% if section.settings.ticker_2 != blank %}
+        <span>{{ section.settings.ticker_2 }}</span>
+      {% endif %}
+    </div>
+    <div class="ino-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      {% if section.settings.ticker_3 != blank %}
+        <span>{{ section.settings.ticker_3 }}</span>
+      {% endif %}
+    </div>
+    <div class="ino-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      {% if section.settings.ticker_4 != blank %}
+        <span>{{ section.settings.ticker_4 }}</span>
+      {% endif %}
+    </div>
+
+    <!-- Duplicado para loop infinito fluido -->
+    <div class="ino-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F472B6" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+      {% if section.settings.ticker_1 != blank %}
+        <span>{{ section.settings.ticker_1 }}</span>
+      {% endif %}
+    </div>
+    <div class="ino-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      {% if section.settings.ticker_2 != blank %}
+        <span>{{ section.settings.ticker_2 }}</span>
+      {% endif %}
+    </div>
+    <div class="ino-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      {% if section.settings.ticker_3 != blank %}
+        <span>{{ section.settings.ticker_3 }}</span>
+      {% endif %}
+    </div>
+    <div class="ino-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      {% if section.settings.ticker_4 != blank %}
+        <span>{{ section.settings.ticker_4 }}</span>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<!-- NAVEGACIÓN PRINCIPAL LANDING -->
+<nav class="ino-landing-nav ino-inositol-section" {{ section.shopify_attributes }}>
+  <a href="/" class="ino-nav-logo" aria-label="World TV Colombia">
+    {% if section.settings.logo != blank %}
+      <img src="{{ section.settings.logo | image_url: width: 300 }}" alt="{{ shop.name }}" width="150" height="42" loading="eager">
+    {% else %}
+      <img src="{{ 'logo-white-text.png' | asset_url }}" alt="World TV Colombia" width="150" height="42" loading="eager">
+    {% endif %}
+  </a>
+
+  <div class="ino-nav-trust-pill">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F472B6" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+    {% if section.settings.trust_badge != blank %}
+      <span>{{ section.settings.trust_badge }}</span>
+    {% endif %}
+  </div>
+
+  <button type="button" class="ino-nav-cta-btn" onclick="openInositolModal('47972060758190', 94900, '1 Frasco (450g)')">
+    {% if section.settings.cta_text != blank %}
+      <span>{{ section.settings.cta_text }}</span>
+    {% endif %}
+  </button>
+</nav>
+
+{% schema %}
+{
+  "name": "1. Header y Ticker",
+  "settings": [
+    {
+      "type": "header",
+      "content": "📢 Ticker Superior"
+    },
+    {
+      "type": "text",
+      "id": "ticker_1",
+      "label": "Mensaje 1",
+      "default": "DESPACHO PRIORITARIO HOY EN 24-48H"
+    },
+    {
+      "type": "text",
+      "id": "ticker_2",
+      "label": "Mensaje 2",
+      "default": "REGISTRO SANITARIO INVIMA OFICIAL"
+    },
+    {
+      "type": "text",
+      "id": "ticker_3",
+      "label": "Mensaje 3",
+      "default": "ENVÍO INCLUIDO A TODA COLOMBIA"
+    },
+    {
+      "type": "text",
+      "id": "ticker_4",
+      "label": "Mensaje 4",
+      "default": "PAGAS AL RECIBIR EN EFECTIVO EN CASA"
+    },
+    {
+      "type": "header",
+      "content": "🧭 Barra de Navegación"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo Personalizado"
+    },
+    {
+      "type": "text",
+      "id": "trust_badge",
+      "label": "Sello de Confianza",
+      "default": "Fórmula Hormonal Certificada"
+    },
+    {
+      "type": "text",
+      "id": "cta_text",
+      "label": "Texto Botón CTA",
+      "default": "PEDIR CONTRAENTREGA"
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores"
+    },
+    {
+      "type": "color",
+      "id": "ticker_bg",
+      "label": "Color Fondo Ticker"
+    },
+    {
+      "type": "color",
+      "id": "ticker_text_color",
+      "label": "Color Texto Ticker"
+    },
+    {
+      "type": "color",
+      "id": "nav_bg",
+      "label": "Color Fondo Navegación"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color Botón CTA"
+    },
+    {
+      "type": "color",
+      "id": "btn_color",
+      "label": "Color Texto Botón CTA"
+    }
+  ],
+  "presets": [
+    {
+      "name": "1. Header y Ticker"
+    }
+  ]
+}
+{% endschema %}

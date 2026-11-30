@@ -1,0 +1,119 @@
+<!-- 8. PASOS PAGO CONTRAENTREGA -->
+<section class="cnx-section" style="background: #08140E; border-top: 1px solid var(--cnx-border); border-bottom: 1px solid var(--cnx-border);" {{ section.shopify_attributes }}>
+  <div class="cnx-section-header">
+    {% if section.settings.badge_text != blank %}
+      <span class="cnx-section-badge">{{ section.settings.badge_text }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cnx-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead_text != blank %}
+      <p class="cnx-section-lead">
+        {{ section.settings.lead_text }}
+      </p>
+    {% endif %}
+  </div>
+
+  <div class="cnx-cod-steps-grid">
+    <div class="cnx-cod-card">
+      <div class="cnx-cod-step-num">PASO 1</div>
+      <div class="cnx-cod-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
+      </div>
+      {% if section.settings.step_1_title != blank %}
+        <h4>{{ section.settings.step_1_title }}</h4>
+      {% endif %}
+      {% if section.settings.step_1_desc != blank %}
+        <p>{{ section.settings.step_1_desc }}</p>
+      {% endif %}
+    </div>
+
+    <div class="cnx-cod-card">
+      <div class="cnx-cod-step-num">PASO 2</div>
+      <div class="cnx-cod-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      </div>
+      {% if section.settings.step_2_title != blank %}
+        <h4>{{ section.settings.step_2_title }}</h4>
+      {% endif %}
+      {% if section.settings.step_2_desc != blank %}
+        <p>{{ section.settings.step_2_desc }}</p>
+      {% endif %}
+    </div>
+
+    <div class="cnx-cod-card">
+      <div class="cnx-cod-step-num">PASO 3</div>
+      <div class="cnx-cod-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      </div>
+      {% if section.settings.step_3_title != blank %}
+        <h4>{{ section.settings.step_3_title }}</h4>
+      {% endif %}
+      {% if section.settings.step_3_desc != blank %}
+        <p>{{ section.settings.step_3_desc }}</p>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cannabix - Pasos COD",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Etiqueta Superior",
+      "default": "SIN RIESGO · PAGO EN CASA"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "¿Cómo Funciona el Envío y Pago Contraentrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "lead_text",
+      "label": "Descripción Introductoria",
+      "default": "Pedir tu tratamiento en World TV es seguro, rápido y 100% confiable. No necesitas tarjeta de crédito."
+    },
+    {
+      "type": "text",
+      "id": "step_1_title",
+      "label": "Título Paso 1",
+      "default": "Diligencias el Formulario"
+    },
+    {
+      "type": "textarea",
+      "id": "step_1_desc",
+      "label": "Detalle Paso 1",
+      "default": "Selecciona tu paquete de Cannabix e ingresa tus datos de entrega en menos de 1 minuto."
+    },
+    {
+      "type": "text",
+      "id": "step_2_title",
+      "label": "Título Paso 2",
+      "default": "Despachamos Gratis a tu Puerta"
+    },
+    {
+      "type": "textarea",
+      "id": "step_2_desc",
+      "label": "Detalle Paso 2",
+      "default": "Enviamos tu pedido el mismo día vía Servientrega, Coordinadora o Envía con número de guía."
+    },
+    {
+      "type": "text",
+      "id": "step_3_title",
+      "label": "Título Paso 3",
+      "default": "Pagas al Recibir en Efectivo"
+    },
+    {
+      "type": "textarea",
+      "id": "step_3_desc",
+      "label": "Detalle Paso 3",
+      "default": "Revisas el paquete sellado y le entregas el dinero en efectivo al transportador. Cero riesgo para ti."
+    }
+  ]
+}
+{% endschema %}

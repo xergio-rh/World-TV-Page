@@ -1,0 +1,269 @@
+<!-- 5. INGREDIENTES ACTIVOS AMALAKI -->
+<section class="ama-ingredients-section ama-amalaki-section" id="ingredientes" {{ section.shopify_attributes }}>
+  <div class="ama-section-container">
+    <div class="ama-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ama-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ama-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ama-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ama-ing-grid">
+      {%- for block in section.blocks -%}
+{%- if block.type == 'item_ing' -%}
+{% if block.settings.title != blank %}
+        <div class="ama-ing-card" {{ block.shopify_attributes }} {% if block.settings.wtv_bg != blank or block.settings.wtv_color != blank %}style="{% if block.settings.wtv_bg != blank %}background:{{ block.settings.wtv_bg }} !important;{% endif %}{% if block.settings.wtv_color != blank %}color:{{ block.settings.wtv_color }} !important;{% endif %}"{% endif %}>
+          {% if block.settings.image != blank %}
+            <img class="ama-ing-icon-img" src="{{ block.settings.image | image_url: width: 150 }}" alt="{{ block.settings.title }}" width="74" height="74" loading="lazy">
+          {% else %}
+            <img class="ama-ing-icon-img" src="{{ block.settings.archivo_imagen | default: 'amalaki_ing_fruta.png' | asset_url }}" alt="Fruta Amalaki" width="74" height="74" loading="lazy">
+          {% endif %}
+          {% if block.settings.badge != blank %}
+            <div class="ama-ing-badge">{{ block.settings.badge }}</div>
+          {% endif %}
+          <h3>{{ block.settings.title }}</h3>
+          {% if block.settings.desc != blank %}
+            <p>{{ block.settings.desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+{%- endif -%}
+{%- endfor -%}
+
+      
+
+      
+
+      
+    </div>
+
+    <!-- MODO DE USO -->
+    {% if section.settings.usage_title != blank %}
+      <div class="ama-usage-banner">
+        <div class="ama-usage-card">
+          {% if section.settings.usage_badge != blank %}
+            <span class="ama-section-badge">{{ section.settings.usage_badge }}</span>
+          {% endif %}
+          <h3>{{ section.settings.usage_title }}</h3>
+          <ul class="ama-usage-list">
+            {% if section.settings.usage_1 != blank %}
+              <li><strong>{% if section.settings.txt_1 != blank %}{{ section.settings.txt_1 }}{% endif %}</strong> {{ section.settings.usage_1 }}</li>
+            {% endif %}
+            {% if section.settings.usage_2 != blank %}
+              <li><strong>{% if section.settings.txt_2 != blank %}{{ section.settings.txt_2 }}{% endif %}</strong> {{ section.settings.usage_2 }}</li>
+            {% endif %}
+            {% if section.settings.usage_3 != blank %}
+              <li><strong>{% if section.settings.txt_3 != blank %}{{ section.settings.txt_3 }}{% endif %}</strong> {{ section.settings.usage_3 }}</li>
+            {% endif %}
+            {% if section.settings.usage_4 != blank %}
+              <li><strong>{% if section.settings.txt_4 != blank %}{{ section.settings.txt_4 }}{% endif %}</strong> {{ section.settings.usage_4 }}</li>
+            {% endif %}
+          </ul>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "5. Ingredientes Activos",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "COMPLEJO BOTÁNICO ANTIOXIDANTE"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Ingredientes de Grado Premium y Alta Pureza"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Fórmula balanceada sin azúcar añadida que nutre tus células y promueve la regeneración dérmica."
+    },
+    {
+      "type": "header",
+      "content": "Modo de Uso"
+    },
+    {
+      "type": "text",
+      "id": "usage_badge",
+      "label": "Badge Modo de Uso",
+      "default": "RUTINA DIARIA SALUDABLE"
+    },
+    {
+      "type": "text",
+      "id": "usage_title",
+      "label": "Título Modo de Uso",
+      "default": "¿Cómo disfrutar tu bebida de Amalaki?"
+    },
+    {
+      "type": "text",
+      "id": "usage_1",
+      "label": "Punto 1 Porción",
+      "default": "1 cucharada dosificadora (15-20g) al día."
+    },
+    {
+      "type": "text",
+      "id": "usage_2",
+      "label": "Punto 2 Momento",
+      "default": "En las mañanas en ayunas o con el desayuno para maximizar la absorción."
+    },
+    {
+      "type": "text",
+      "id": "usage_3",
+      "label": "Punto 3 Preparación",
+      "default": "Disuelve en un vaso con agua fría o tibia, zumo o tu batido favorito."
+    },
+    {
+      "type": "text",
+      "id": "usage_4",
+      "label": "Punto 4 Sabor",
+      "default": "Delicioso sabor natural a frutos rojos, sin azúcar y con estevia pura."
+    },
+    {
+      "type": "header",
+      "content": "Otros textos de la sección"
+    },
+    {
+      "type": "text",
+      "id": "txt_1",
+      "label": "Texto: Porción:",
+      "default": "Porción:"
+    },
+    {
+      "type": "text",
+      "id": "txt_2",
+      "label": "Texto: Momento:",
+      "default": "Momento:"
+    },
+    {
+      "type": "text",
+      "id": "txt_3",
+      "label": "Texto: Preparación:",
+      "default": "Preparación:"
+    },
+    {
+      "type": "text",
+      "id": "txt_4",
+      "label": "Texto: Sabor:",
+      "default": "Sabor:"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item_ing",
+      "name": "Ingrediente",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Icono Ingrediente"
+        },
+        {
+          "type": "text",
+          "id": "badge",
+          "label": "Badge Ingrediente",
+          "default": "Superfruta Sagrada"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Título Ingrediente",
+          "default": "Extracto de Amalaki"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Descripción Ingrediente",
+          "default": "La fruta con mayor concentración de antioxidantes naturales del mundo, clave para frenar el envejecimiento celular."
+        },
+        {
+          "type": "text",
+          "id": "archivo_imagen",
+          "label": "Imagen por defecto del tema (nombre de archivo, avanzado)"
+        },
+        {
+          "type": "color",
+          "id": "wtv_bg",
+          "label": "Color de fondo de este cuadro"
+        },
+        {
+          "type": "color",
+          "id": "wtv_color",
+          "label": "Color de texto de este cuadro"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}
+{% endschema %}

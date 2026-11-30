@@ -1,8 +1,18 @@
-<!-- LO MÁS VENDIDO (CONECTADO A PRODUCTOS REALES DE SHOPIFY) -->
-<section class="bestsellers-section">
+<!-- LO MÁS VENDIDO -->
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .bestsellers-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<section class="bestsellers-section" {{ section.shopify_attributes }}>
   <div class="section-header">
-    <h2>{{ section.settings.heading | default: 'LO MÁS VENDIDO' }}</h2>
-    <p>{{ section.settings.subheading | default: 'Fórmulas seleccionadas por miles de colombianos para su bienestar diario.' }}</p>
+    {% if section.settings.heading != blank %}
+      <h2>{{ section.settings.heading }}</h2>
+    {% endif %}
+    {% if section.settings.subheading != blank %}
+      <p>{{ section.settings.subheading }}</p>
+    {% endif %}
   </div>
 
   <div class="products-grid">
@@ -16,6 +26,25 @@
 
     {% if target_collection != blank and target_collection.products_count > 0 %}
       {% for product in target_collection.products limit: section.settings.products_to_show %}
+        {% assign p_handle = product.handle | downcase %}
+        {% assign p_title = product.title | downcase %}
+        {% if section.settings.hide_test_products != false %}
+          {% if p_handle contains 'prueba' or p_handle contains 'test' or p_title contains 'prueba' or p_title contains 'test' %}
+            {% continue %}
+          {% endif %}
+        {% endif %}
+        {% if section.settings.excluded_products != blank %}
+          {% assign excl_items = section.settings.excluded_products | downcase | split: ',' %}
+          {% assign is_excl = false %}
+          {% for item in excl_items %}
+            {% assign clean_item = item | strip %}
+            {% if clean_item != blank and p_handle contains clean_item or p_title contains clean_item %}
+              {% assign is_excl = true %}
+              {% break %}
+            {% endif %}
+          {% endfor %}
+          {% if is_excl %}{% continue %}{% endif %}
+        {% endif %}
         {% assign first_var = product.selected_or_first_available_variant %}
         {% assign v_raw = first_var.price | divided_by: 100 %}
         {% assign v_old_raw = first_var.compare_at_price | default: 0 | divided_by: 100 %}
@@ -25,7 +54,7 @@
         {% elsif product.handle contains 'serum' %}
           {% assign prod_price_cop = 118405 %}
           {% assign prod_old_cop = 130000 %}
-        {% elsif product.handle contains 'cloruro' or product.handle contains 'colageno' or product.handle contains 'citrato' %}
+        {% elsif product.handle contains 'cloruro' or product.handle contains 'colasteel' or product.handle contains 'colageno' or product.handle contains 'citrato' %}
           {% assign prod_price_cop = 101031 %}
           {% assign prod_old_cop = 127500 %}
         {% elsif first_var.taxable %}
@@ -35,82 +64,78 @@
           {% assign prod_price_cop = v_raw %}
           {% assign prod_old_cop = v_old_raw %}
         {% endif %}
+        {% assign clean_card_title = product.title %}
+        {% assign clean_card_subtitle = product.type | default: 'Fórmula Exclusiva World TV' %}
+        {% assign card_unit_img = '' %}
+        {% if p_handle contains 'cloruro' or p_handle contains 'colasteel' %}
+          {% assign clean_card_title = 'Cloruro de Magnesio 500 ml – Fórmula Única' %}
+          {% assign clean_card_subtitle = 'Bebida funcional con Colágeno y Biotina' %}
+          {% assign card_unit_img = 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url %}
+        {% elsif p_handle contains 'melena' %}
+          {% assign clean_card_title = 'Melena de León en Polvo – Fórmula Única Sabor a Capuchino' %}
+          {% assign clean_card_subtitle = 'Suplemento adaptógeno con Ganoderma y Shiitake' %}
+          {% assign card_unit_img = 'melena_x_1_IA-removebg-preview.png' | asset_url %}
+        {% elsif p_handle contains 'resveratrol' %}
+          {% assign clean_card_title = 'Resveratrol 500 ml – Fórmula Única' %}
+          {% assign clean_card_subtitle = 'Bebida funcional antioxidante con Colágeno' %}
+          {% assign card_unit_img = 'resveratrol_x1.png' | asset_url %}
+        {% elsif p_handle contains 'inositol' %}
+          {% assign clean_card_title = 'Inositol en Polvo con Biotina, Ácido Fólico y Vitamina B12' %}
+          {% assign clean_card_subtitle = 'Equilibrio metabólico y bienestar diario' %}
+          {% assign card_unit_img = 'inositol_x_1_IA-removebg-preview.png' | asset_url %}
+        {% elsif p_handle contains 'amalaki' or p_handle contains 'gamaki' %}
+          {% assign clean_card_title = 'Amalaki – Bebida funcional con extracto de té y colágeno (500 ml)' %}
+          {% assign clean_card_subtitle = 'Bebida funcional antioxidante' %}
+          {% assign card_unit_img = 'amalaki_x_1-removebg-preview.png' | asset_url %}
+        {% elsif p_handle contains 'colageno' %}
+          {% assign clean_card_title = 'Colágeno Marino – Fórmula Única con ajonjolí, cúrcuma y jengibre' %}
+          {% assign clean_card_subtitle = 'Bebida funcional articular y dérmica (500 ml)' %}
+          {% assign card_unit_img = 'colageno_marino_x_1_IA-removebg-preview.png' | asset_url %}
+        {% elsif p_handle contains 'citrato' %}
+          {% assign clean_card_title = 'Citrato de Magnesio – Fórmula Única con hierbas aromáticas' %}
+          {% assign clean_card_subtitle = 'Bebida funcional relajante con Manzanilla y Menta' %}
+          {% assign card_unit_img = 'citrato_x_1_IA-removebg-preview.png' | asset_url %}
+        {% elsif p_handle contains 'serum' %}
+          {% assign clean_card_title = 'Sérum facial con fórmula única – con vitamina C' %}
+          {% assign clean_card_subtitle = 'Cuidado facial antioxidante y ácido hialurónico' %}
+          {% assign card_unit_img = 'serum_x1.png' | asset_url %}
+        {% elsif p_handle contains 'cannabi' or p_handle contains 'canabi' %}
+          {% assign clean_card_title = 'Cannabix – Fórmula Única con árnica, vainilla, colágeno y magnesio' %}
+          {% assign clean_card_subtitle = 'Crema tópica de alivio muscular con CBD' %}
+          {% assign card_unit_img = 'cannabix_x_1-removebg-preview.png' | asset_url %}
+        {% elsif p_handle contains 'relax-vision' or p_handle contains 'gafas' or p_handle contains 'lentes' %}
+          {% assign clean_card_subtitle = 'Lentes de protección visual UV 400 y antirreflejo' %}
+        {% endif %}
+        {% if card_unit_img == blank %}
+          {% if product.featured_image %}
+            {% assign card_unit_img = product.featured_image | image_url: width: 500 %}
+          {% else %}
+            {% assign card_unit_img = 'melena_x_1_IA-removebg-preview.png' | asset_url %}
+          {% endif %}
+        {% endif %}
         <article class="product-card" onclick="window.location.href='{{ product.url }}'" style="cursor: pointer;">
           <div class="product-img-box">
-            {% if product.featured_image %}
-              <img src="{{ product.featured_image | image_url: width: 500 }}" alt="{{ product.title | escape }}" width="500" height="500" loading="lazy" decoding="async">
-            {% else %}
-              <img src="{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}" alt="{{ product.title | escape }}" width="1080" height="1080" loading="lazy" decoding="async">
-            {% endif %}
+            <img src="{{ card_unit_img }}" alt="{{ clean_card_title | escape }}" width="500" height="500" loading="eager" decoding="async">
           </div>
-          <h3 class="product-title">{{ product.title }}</h3>
-          <p class="product-subtitle">{{ product.type | default: 'Fórmula Exclusiva World TV' }}</p>
+          <h3 class="product-title">{{ clean_card_title }}</h3>
+          <p class="product-subtitle">{{ clean_card_subtitle }}</p>
           <div class="product-bottom">
             <div class="product-price">{{ prod_price_cop | times: 100 | money }}</div>
             <button class="add-btn" type="button"
                     onclick="event.stopPropagation(); WTVCart.addItem({
                       id: '{{ product.handle }}-{{ first_var.id }}',
                       variantId: {{ first_var.id }},
-                      title: {{ product.title | json | escape }},
-                      packTitle: {{ first_var.title | json | escape }},
+                      title: {{ clean_card_title | json | escape }},
+                      packTitle: 'Una Unidad',
                       price: {{ prod_price_cop }},
                       oldPrice: {{ prod_old_cop | default: 0 }},
-                      image: '{% if product.featured_image %}{{ product.featured_image | image_url: width: 300 }}{% else %}{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}{% endif %}'
+                      image: '{{ card_unit_img }}'
                     }, true);">
-              Añadir +
+              {{ section.settings.btn_text | default: 'Añadir +' }}
             </button>
           </div>
         </article>
       {% endfor %}
-    {% else %}
-      <!-- Fallback con enlaces y adición directa a los productos reales de World TV en Shopify -->
-      <article class="product-card" onclick="window.location.href='/products/melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino'" style="cursor: pointer;">
-        <div class="product-img-box">
-          <img src="{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}" alt="Melena de León" width="1080" height="1080" loading="lazy" decoding="async">
-        </div>
-        <h3 class="product-title">Melena de León en Polvo SI100</h3>
-        <p class="product-subtitle">Fórmula Única - Sabor Capuchino</p>
-        <div class="product-bottom">
-          <div class="product-price">$94.900</div>
-          <button class="add-btn" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'melena-1', variantId: 46764428198062, title: 'Melena de León en Polvo SI100', packTitle: 'Una unidad', price: 94900, oldPrice: 127500, image: '{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}' }, true);">Añadir +</button>
-        </div>
-      </article>
-
-      <article class="product-card" onclick="window.location.href='/products/cloruro-500-gr-formula-unica'" style="cursor: pointer;">
-        <div class="product-img-box">
-          <img src="{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url }}" alt="Cloruro de Magnesio" width="1080" height="1080" loading="lazy" decoding="async">
-        </div>
-        <h3 class="product-title">Colasteel Cloruro de Magnesio</h3>
-        <p class="product-subtitle">Con Colágeno, Biotina y Complejo B</p>
-        <div class="product-bottom">
-          <div class="product-price">$101.031</div>
-          <button class="add-btn" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'cloruro-1', variantId: 46782984323246, title: 'Colasteel Cloruro de Magnesio', packTitle: 'Una Unidad', price: 101031, oldPrice: 127500, image: '{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url }}' }, true);">Añadir +</button>
-        </div>
-      </article>
-
-      <article class="product-card" onclick="window.location.href='/products/serum-facil-con-formula-unica-con-vitamina-c'" style="cursor: pointer;">
-        <div class="product-img-box">
-          <img src="{{ 'suerox2.webp' | asset_url }}" alt="Vitamina C" width="1080" height="1080" loading="lazy" decoding="async">
-        </div>
-        <h3 class="product-title">Serum Facial Vitamina C</h3>
-        <p class="product-subtitle">Fórmula Única con Ácido Hialurónico</p>
-        <div class="product-bottom">
-          <div class="product-price">$118.405</div>
-          <button class="add-btn" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'serum-1', variantId: 47994789134510, title: 'Serum Facial Vitamina C', packTitle: 'Una Unidad', price: 118405, oldPrice: 130000, image: '{{ 'suerox2.webp' | asset_url }}' }, true);">Añadir +</button>
-        </div>
-      </article>
-
-      <article class="product-card" onclick="window.location.href='/products/inositol-en-polvo-con-biotina-acido-folico-y-vitamina-b12'" style="cursor: pointer;">
-        <div class="product-img-box">
-          <img src="{{ 'inositol_x_1_IA-removebg-preview.png' | asset_url }}" alt="Inositol" width="1080" height="1080" loading="lazy" decoding="async">
-        </div>
-        <h3 class="product-title">Inositol en Polvo Orebitol</h3>
-        <p class="product-subtitle">Con Biotina, Ácido Fólico y Vitamina B12</p>
-        <div class="product-bottom">
-          <div class="product-price">$94.900</div>
-          <button class="add-btn" type="button" onclick="event.stopPropagation(); WTVCart.addItem({ id: 'inositol-1', variantId: 47972060758190, title: 'Inositol en Polvo Orebitol', packTitle: 'Una unidad', price: 94900, oldPrice: 118000, image: '{{ 'inositol_x_1_IA-removebg-preview.png' | asset_url }}' }, true);">Añadir +</button>
-        </div>
-      </article>
     {% endif %}
   </div>
 </section>
@@ -122,28 +147,56 @@
     {
       "type": "text",
       "id": "heading",
-      "label": "Título",
+      "label": "Título de la Sección",
       "default": "LO MÁS VENDIDO"
     },
     {
       "type": "text",
       "id": "subheading",
-      "label": "Subtítulo",
-      "default": "Nuestras fórmulas favoritas para transformar tu salud diaria."
+      "label": "Subtítulo de la Sección",
+      "default": "Fórmulas seleccionadas por miles de colombianos para su bienestar diario."
     },
     {
       "type": "collection",
       "id": "collection",
-      "label": "Colección de productos"
+      "label": "Colección de Productos"
     },
     {
       "type": "range",
       "id": "products_to_show",
       "min": 2,
-      "max": 8,
+      "max": 12,
       "step": 1,
       "default": 4,
       "label": "Cantidad de productos a mostrar"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto del Botón",
+      "default": "Añadir +"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "header",
+      "content": "🛡️ Filtro de Productos y Pruebas"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_test_products",
+      "label": "Ocultar automáticamente productos de prueba ('prueba' / 'test')",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "excluded_products",
+      "label": "Ocultar productos específicos por nombre o handle",
+      "default": "prueba",
+      "info": "Escribe palabras clave o handles separados por coma para ocultarlos directamente desde el editor."
     }
   ],
   "presets": [

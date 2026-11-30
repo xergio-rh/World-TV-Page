@@ -1,0 +1,618 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-pricing-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-bundle-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_featured_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-bundle-card.featured { background: {{ section.settings.card_featured_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-bundle-select-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .ml-bundle-select-btn { color: {{ section.settings.btn_text_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 6. SECCIÓN PRINCIPAL DE OFERTAS Y PAQUETES (EL CORAZÓN DTC) -->
+<section class="ml-pricing-section ml-melena-section" id="ofertas" {{ section.shopify_attributes }}>
+  <div class="ml-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="ml-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="ml-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="ml-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="ml-bundles-grid">
+    
+    <!-- PAQUETE 1: LLEVA 1 -->
+    <div class="ml-bundle-card" onclick="openMelenaModal('{{ section.settings.p1_variant }}', 94900, '1 Frasco (450g)')">
+      {% if section.settings.p1_title != blank %}
+        <div class="ml-bundle-title">{{ section.settings.p1_title }}</div>
+      {% endif %}
+      {% if section.settings.p1_subtitle != blank %}
+        <div class="ml-bundle-subtitle">{{ section.settings.p1_subtitle }}</div>
+      {% endif %}
+      {% if section.settings.p1_image != blank %}
+        <img class="ml-bundle-img" src="{{ section.settings.p1_image | image_url: width: 300 }}" alt="{{ section.settings.p1_title }}" width="140" height="140" loading="lazy">
+      {% else %}
+        <img class="ml-bundle-img" src="{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}" alt="1 Frasco Melena de León" width="140" height="140" loading="lazy">
+      {% endif %}
+      <div class="ml-bundle-pricing">
+        {% if section.settings.p1_old_price != blank %}
+          <div class="ml-bundle-old-price">{{ section.settings.p1_old_price }}</div>
+        {% endif %}
+        <div class="ml-bundle-main-price">{{ section.settings.p1_price }} <small style="font-size:14px; color:var(--ml-gold);">COP</small></div>
+        {% if section.settings.p1_unit_text != blank %}
+          <div class="ml-bundle-per-unit">{{ section.settings.p1_unit_text }}</div>
+        {% endif %}
+        {% if section.settings.p1_save_tag != blank %}
+          <div class="ml-bundle-savings-pill">{{ section.settings.p1_save_tag }}</div>
+        {% endif %}
+      </div>
+      <ul class="ml-bundle-perks">
+        {% if section.settings.p1_perk1 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p1_perk1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p1_perk2 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p1_perk2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p1_perk3 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p1_perk3 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+      {% if section.settings.btn_text != blank %}
+        <button type="button" class="ml-bundle-select-btn">{{ section.settings.btn_text }}</button>
+      {% endif %}
+    </div>
+
+    <!-- PAQUETE 2: LLEVA 2 (MÁS VENDIDO) -->
+    <div class="ml-bundle-card featured" onclick="openMelenaModal('{{ section.settings.p2_variant }}', 179800, 'Paquete x 2 (Más Vendido - 900g)')">
+      <span class="ml-bundle-badge-top">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-1px; margin-right:4px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        {{ section.settings.p2_badge }}
+      </span>
+      {% if section.settings.p2_title != blank %}
+        <div class="ml-bundle-title">{{ section.settings.p2_title }}</div>
+      {% endif %}
+      {% if section.settings.p2_subtitle != blank %}
+        <div class="ml-bundle-subtitle">{{ section.settings.p2_subtitle }}</div>
+      {% endif %}
+      {% if section.settings.p2_image != blank %}
+        <img class="ml-bundle-img" src="{{ section.settings.p2_image | image_url: width: 300 }}" alt="{{ section.settings.p2_title }}" width="140" height="140" loading="lazy">
+      {% else %}
+        <img class="ml-bundle-img" src="{{ 'melenaX2.png' | asset_url }}" alt="2 Frascos Melena de León" width="140" height="140" loading="lazy">
+      {% endif %}
+      <div class="ml-bundle-pricing">
+        {% if section.settings.p2_old_price != blank %}
+          <div class="ml-bundle-old-price">{{ section.settings.p2_old_price }}</div>
+        {% endif %}
+        <div class="ml-bundle-main-price">{{ section.settings.p2_price }} <small style="font-size:14px; color:var(--ml-gold);">COP</small></div>
+        {% if section.settings.p2_unit_text != blank %}
+          <div class="ml-bundle-per-unit">{{ section.settings.p2_unit_text }}</div>
+        {% endif %}
+        {% if section.settings.p2_save_tag != blank %}
+          <div class="ml-bundle-savings-pill">{{ section.settings.p2_save_tag }}</div>
+        {% endif %}
+      </div>
+      <ul class="ml-bundle-perks">
+        {% if section.settings.p2_perk1 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p2_perk2 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p2_perk3 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk3 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p2_perk4 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk4 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+      {% if section.settings.btn_text != blank %}
+        <button type="button" class="ml-bundle-select-btn">{{ section.settings.btn_text }}</button>
+      {% endif %}
+    </div>
+
+    <!-- PAQUETE 3: LLEVA 3 (MÁXIMO AHORRO) -->
+    <div class="ml-bundle-card" onclick="openMelenaModal('{{ section.settings.p3_variant }}', 221250, 'Paquete x 3 (Mayor Ahorro - 1350g)')">
+      {% if section.settings.p3_badge != blank %}
+        <span class="ml-bundle-badge-top" style="background:#34D399; color:#062817;">
+          {{ section.settings.p3_badge }}
+        </span>
+      {% endif %}
+      {% if section.settings.p3_title != blank %}
+        <div class="ml-bundle-title">{{ section.settings.p3_title }}</div>
+      {% endif %}
+      {% if section.settings.p3_subtitle != blank %}
+        <div class="ml-bundle-subtitle">{{ section.settings.p3_subtitle }}</div>
+      {% endif %}
+      {% if section.settings.p3_image != blank %}
+        <img class="ml-bundle-img" src="{{ section.settings.p3_image | image_url: width: 300 }}" alt="{{ section.settings.p3_title }}" width="140" height="140" loading="lazy">
+      {% else %}
+        <img class="ml-bundle-img" src="{{ 'melenaX3.png' | asset_url }}" alt="3 Frascos Melena de León" width="140" height="140" loading="lazy">
+      {% endif %}
+      <div class="ml-bundle-pricing">
+        {% if section.settings.p3_old_price != blank %}
+          <div class="ml-bundle-old-price">{{ section.settings.p3_old_price }}</div>
+        {% endif %}
+        <div class="ml-bundle-main-price">{{ section.settings.p3_price }} <small style="font-size:14px; color:var(--ml-gold);">COP</small></div>
+        {% if section.settings.p3_unit_text != blank %}
+          <div class="ml-bundle-per-unit">{{ section.settings.p3_unit_text }}</div>
+        {% endif %}
+        {% if section.settings.p3_save_tag != blank %}
+          <div class="ml-bundle-savings-pill">{{ section.settings.p3_save_tag }}</div>
+        {% endif %}
+      </div>
+      <ul class="ml-bundle-perks">
+        {% if section.settings.p3_perk1 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p3_perk2 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p3_perk3 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk3 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p3_perk4 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk4 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+      {% if section.settings.btn_text != blank %}
+        <button type="button" class="ml-bundle-select-btn">{{ section.settings.btn_text }}</button>
+      {% endif %}
+    </div>
+
+  </div>
+
+  <!-- STACK DE REGALOS / BENEFICIOS INCLUIDOS -->
+  <div class="ml-gifts-stack">
+    <div class="ml-gifts-header">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><rect x="3" y="8" width="18" height="4" rx="1"></rect><path d="M12 8v13"></path><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"></path></svg>
+      {% if section.settings.gifts_header != blank %}
+        <span>{{ section.settings.gifts_header }}</span>
+      {% endif %}
+    </div>
+    <div class="ml-gifts-grid">
+      <div class="ml-gift-item">
+        {% if section.settings.g1_tag != blank %}
+          <div class="ml-gift-tag">{{ section.settings.g1_tag }}</div>
+        {% endif %}
+        {% if section.settings.g1_title != blank %}
+          <div class="ml-gift-title">{{ section.settings.g1_title }}</div>
+        {% endif %}
+        {% if section.settings.g1_desc != blank %}
+          <div class="ml-gift-desc">{{ section.settings.g1_desc }}</div>
+        {% endif %}
+      </div>
+      <div class="ml-gift-item">
+        {% if section.settings.g2_tag != blank %}
+          <div class="ml-gift-tag">{{ section.settings.g2_tag }}</div>
+        {% endif %}
+        {% if section.settings.g2_title != blank %}
+          <div class="ml-gift-title">{{ section.settings.g2_title }}</div>
+        {% endif %}
+        {% if section.settings.g2_desc != blank %}
+          <div class="ml-gift-desc">{{ section.settings.g2_desc }}</div>
+        {% endif %}
+      </div>
+      <div class="ml-gift-item">
+        {% if section.settings.g3_tag != blank %}
+          <div class="ml-gift-tag">{{ section.settings.g3_tag }}</div>
+        {% endif %}
+        {% if section.settings.g3_title != blank %}
+          <div class="ml-gift-title">{{ section.settings.g3_title }}</div>
+        {% endif %}
+        {% if section.settings.g3_desc != blank %}
+          <div class="ml-gift-desc">{{ section.settings.g3_desc }}</div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+</section>
+
+{% schema %}
+{
+  "name": "6. Paquetes y Ofertas",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "PROMOCIONES EXCLUSIVAS DE HOY"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Mientras más llevas, menos pagas por frasco"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Explicativo",
+      "default": "Elige el tratamiento ideal para tu mente. Envío 100% gratis a toda Colombia y pagas solo cuando el repartidor te entregue en casa."
+    },
+    {
+      "type": "header",
+      "content": "📦 Paquete 1 (1 Frasco)"
+    },
+    {
+      "type": "text",
+      "id": "p1_variant",
+      "label": "ID Variante Shopify (P1)",
+      "default": "46764428198062"
+    },
+    {
+      "type": "text",
+      "id": "p1_title",
+      "label": "Título",
+      "default": "Lleva 1 Frasco"
+    },
+    {
+      "type": "text",
+      "id": "p1_subtitle",
+      "label": "Subtítulo",
+      "default": "Tratamiento inicial de 30 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p1_image",
+      "label": "Imagen Paquete 1"
+    },
+    {
+      "type": "text",
+      "id": "p1_price",
+      "label": "Precio Actual",
+      "default": "$94.900"
+    },
+    {
+      "type": "text",
+      "id": "p1_old_price",
+      "label": "Precio Tachado",
+      "default": "$127.500"
+    },
+    {
+      "type": "text",
+      "id": "p1_unit_text",
+      "label": "Texto Por Frasco",
+      "default": "$94.900 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p1_save_tag",
+      "label": "Tag Ahorro",
+      "default": "Ahorras $32.600"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk1",
+      "label": "Beneficio 1",
+      "default": "1 Frasco de 450g (30 porciones)"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk2",
+      "label": "Beneficio 2",
+      "default": "Envío Gratis a Toda Colombia"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk3",
+      "label": "Beneficio 3",
+      "default": "Pagas al recibir en casa"
+    },
+    {
+      "type": "header",
+      "content": "⭐ Paquete 2 (2 Frascos - Más Vendido)"
+    },
+    {
+      "type": "text",
+      "id": "p2_variant",
+      "label": "ID Variante Shopify (P2)",
+      "default": "46764428230830"
+    },
+    {
+      "type": "text",
+      "id": "p2_badge",
+      "label": "Badge Destacado",
+      "default": "MÁS VENDIDO · RECOMENDADO"
+    },
+    {
+      "type": "text",
+      "id": "p2_title",
+      "label": "Título",
+      "default": "Lleva 2 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p2_subtitle",
+      "label": "Subtítulo",
+      "default": "Tratamiento continuo de 60 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p2_image",
+      "label": "Imagen Paquete 2"
+    },
+    {
+      "type": "text",
+      "id": "p2_price",
+      "label": "Precio Actual",
+      "default": "$179.800"
+    },
+    {
+      "type": "text",
+      "id": "p2_old_price",
+      "label": "Precio Tachado",
+      "default": "$255.000"
+    },
+    {
+      "type": "text",
+      "id": "p2_unit_text",
+      "label": "Texto Por Frasco",
+      "default": "Solo $89.900 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p2_save_tag",
+      "label": "Tag Ahorro",
+      "default": "Ahorras $75.200 · El Más Popular"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk0",
+      "label": "Regalo Obsequio",
+      "default": "Obsequio: Espumador Eléctrico"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk1",
+      "label": "Beneficio 1",
+      "default": "2 Frascos de 450g (900g total)"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk2",
+      "label": "Beneficio 2",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk3",
+      "label": "Beneficio 3",
+      "default": "Pago Contraentrega en casa"
+    },
+    {
+      "type": "header",
+      "content": "🏆 Paquete 3 (3 Frascos - Mayor Ahorro)"
+    },
+    {
+      "type": "text",
+      "id": "p3_variant",
+      "label": "ID Variante Shopify (P3)",
+      "default": "46764428263598"
+    },
+    {
+      "type": "text",
+      "id": "p3_badge",
+      "label": "Badge Destacado",
+      "default": "MÁXIMO AHORRO"
+    },
+    {
+      "type": "text",
+      "id": "p3_title",
+      "label": "Título",
+      "default": "Lleva 3 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p3_subtitle",
+      "label": "Subtítulo",
+      "default": "Regeneración neurocognitiva de 90 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p3_image",
+      "label": "Imagen Paquete 3"
+    },
+    {
+      "type": "text",
+      "id": "p3_price",
+      "label": "Precio Actual",
+      "default": "$221.250"
+    },
+    {
+      "type": "text",
+      "id": "p3_old_price",
+      "label": "Precio Tachado",
+      "default": "$382.500"
+    },
+    {
+      "type": "text",
+      "id": "p3_unit_text",
+      "label": "Texto Por Frasco",
+      "default": "Solo $73.750 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p3_save_tag",
+      "label": "Tag Ahorro",
+      "default": "Ahorro masivo de $161.250"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk0",
+      "label": "Regalo Obsequio",
+      "default": "Kit Completo + Espumador + Cuchara"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk1",
+      "label": "Beneficio 1",
+      "default": "3 Frascos de 450g (1.350g total)"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk2",
+      "label": "Beneficio 2",
+      "default": "Precio más bajo por gramo"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk3",
+      "label": "Beneficio 3",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "header",
+      "content": "🎁 Stack de 3 Regalos / Beneficios"
+    },
+    {
+      "type": "text",
+      "id": "gifts_header",
+      "label": "Título Stack Regalos",
+      "default": "3 BENEFICIOS EXCLUSIVOS INCLUIDOS EN TU ORDEN HOY"
+    },
+    {
+      "type": "text",
+      "id": "g1_tag",
+      "label": "Regalo 1 Tag",
+      "default": "BENEFICIO #1"
+    },
+    {
+      "type": "text",
+      "id": "g1_title",
+      "label": "Regalo 1 Título",
+      "default": "ENVÍO NACIONAL GRATIS"
+    },
+    {
+      "type": "text",
+      "id": "g1_desc",
+      "label": "Regalo 1 Descripción",
+      "default": "Despacho asegurado con guía a cualquier ciudad o municipio de Colombia."
+    },
+    {
+      "type": "text",
+      "id": "g2_tag",
+      "label": "Regalo 2 Tag",
+      "default": "BENEFICIO #2"
+    },
+    {
+      "type": "text",
+      "id": "g2_title",
+      "label": "Regalo 2 Título",
+      "default": "GARANTÍA DE ORIGINALIDAD"
+    },
+    {
+      "type": "text",
+      "id": "g2_desc",
+      "label": "Regalo 2 Descripción",
+      "default": "Fórmula 100% oficial con sello de seguridad e INVIMA verificado."
+    },
+    {
+      "type": "text",
+      "id": "g3_tag",
+      "label": "Regalo 3 Tag",
+      "default": "BENEFICIO #3"
+    },
+    {
+      "type": "text",
+      "id": "g3_title",
+      "label": "Regalo 3 Título",
+      "default": "GUÍA DIGITAL NOOTRÓPICA"
+    },
+    {
+      "type": "text",
+      "id": "g3_desc",
+      "label": "Regalo 3 Descripción",
+      "default": "Protocolos de enfoque, hábitos de estudio y biohacking para multiplicar tus resultados."
+    },
+    {
+      "type": "header",
+      "content": "🔘 Botones y Colores (Opcional)"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto Botones de Paquete",
+      "default": "ELEGIR ESTE PAQUETE"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjeta Normal"
+    },
+    {
+      "type": "color",
+      "id": "card_featured_bg",
+      "label": "Color Fondo Tarjeta Destacada"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color Botón Paquete"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Color Texto Botón"
+    }
+  ],
+  "presets": [
+    {
+      "name": "6. Paquetes y Ofertas"
+    }
+  ]
+}
+{% endschema %}

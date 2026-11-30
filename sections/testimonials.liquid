@@ -1,25 +1,65 @@
 <!-- 9. TESTIMONIOS -->
-<section class="reviews-section">
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .reviews-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<section class="reviews-section" {{ section.shopify_attributes }}>
   <div class="section-header">
-    <h2>{{ section.settings.title | default: 'LO QUE DICEN NUESTROS CLIENTES' }}</h2>
-    <p>{{ section.settings.subtitle | default: 'Miles de colombianos transformando su día a día con World TV.' }}</p>
+    {% if section.settings.title != blank %}
+      <h2>{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.subtitle != blank %}
+      <p>{{ section.settings.subtitle }}</p>
+    {% endif %}
   </div>
+
   <div class="reviews-grid">
-    <div class="review-card">
-      <div class="review-stars"></div>
-      <p class="review-text">"La Melena de León me cambió las mañanas en la oficina. Cero brain fog y un enfoque brutal."</p>
-      <div class="review-author">Andrés R. <span>Bucaramanga • Compra Verificada <svg class="verified-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></span></div>
-    </div>
-    <div class="review-card">
-      <div class="review-stars"></div>
-      <p class="review-text">"Las gafas Relax Vision me quitaron el dolor de cabeza frente al computador. El diseño se ve súper elegante."</p>
-      <div class="review-author">Camila M. <span>Bogotá • Compra Verificada <svg class="verified-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></span></div>
-    </div>
-    <div class="review-card">
-      <div class="review-stars"></div>
-      <p class="review-text">"El cloruro de magnesio sabe delicioso y se nota la calidad. Lo mejor es que pude pagar contraentrega."</p>
-      <div class="review-author">Esteban P. <span>Medellín • Compra Verificada <svg class="verified-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></span></div>
-    </div>
+    {% if section.settings.r1_author != blank or section.settings.r1_text != blank %}
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        {% if section.settings.r1_text != blank %}
+          <p class="review-text">"{{ section.settings.r1_text }}"</p>
+        {% endif %}
+        <div class="review-author">
+          {{ section.settings.r1_author }}
+          {% if section.settings.r1_city != blank %}
+            <span>{{ section.settings.r1_city }} • Compra Verificada <svg class="verified-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></span>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+
+    {% if section.settings.r2_author != blank or section.settings.r2_text != blank %}
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        {% if section.settings.r2_text != blank %}
+          <p class="review-text">"{{ section.settings.r2_text }}"</p>
+        {% endif %}
+        <div class="review-author">
+          {{ section.settings.r2_author }}
+          {% if section.settings.r2_city != blank %}
+            <span>{{ section.settings.r2_city }} • Compra Verificada <svg class="verified-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></span>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+
+    {% if section.settings.r3_author != blank or section.settings.r3_text != blank %}
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        {% if section.settings.r3_text != blank %}
+          <p class="review-text">"{{ section.settings.r3_text }}"</p>
+        {% endif %}
+        <div class="review-author">
+          {{ section.settings.r3_author }}
+          {% if section.settings.r3_city != blank %}
+            <span>{{ section.settings.r3_city }} • Compra Verificada <svg class="verified-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></span>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
   </div>
 </section>
 
@@ -38,6 +78,77 @@
       "id": "subtitle",
       "label": "Subtítulo",
       "default": "Miles de colombianos transformando su día a día con World TV."
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "header",
+      "content": "Testimonio 1"
+    },
+    {
+      "type": "text",
+      "id": "r1_author",
+      "label": "Autor 1",
+      "default": "Andrés R."
+    },
+    {
+      "type": "text",
+      "id": "r1_city",
+      "label": "Ciudad 1",
+      "default": "Bucaramanga"
+    },
+    {
+      "type": "textarea",
+      "id": "r1_text",
+      "label": "Texto Testimonio 1",
+      "default": "La Melena de León me cambió las mañanas en la oficina. Cero brain fog y un enfoque brutal."
+    },
+    {
+      "type": "header",
+      "content": "Testimonio 2"
+    },
+    {
+      "type": "text",
+      "id": "r2_author",
+      "label": "Autor 2",
+      "default": "Camila M."
+    },
+    {
+      "type": "text",
+      "id": "r2_city",
+      "label": "Ciudad 2",
+      "default": "Bogotá"
+    },
+    {
+      "type": "textarea",
+      "id": "r2_text",
+      "label": "Texto Testimonio 2",
+      "default": "Las gafas Relax Vision me quitaron el dolor de cabeza frente al computador. El diseño se ve súper elegante."
+    },
+    {
+      "type": "header",
+      "content": "Testimonio 3"
+    },
+    {
+      "type": "text",
+      "id": "r3_author",
+      "label": "Autor 3",
+      "default": "Esteban P."
+    },
+    {
+      "type": "text",
+      "id": "r3_city",
+      "label": "Ciudad 3",
+      "default": "Medellín"
+    },
+    {
+      "type": "textarea",
+      "id": "r3_text",
+      "label": "Texto Testimonio 3",
+      "default": "El cloruro de magnesio sabe delicioso y se nota la calidad. Lo mejor es que pude pagar contraentrega."
     }
   ],
   "presets": [
@@ -47,4 +158,3 @@
   ]
 }
 {% endschema %}
-

@@ -1266,28 +1266,31 @@ button:active {
 
 .wtv-cart-toast {
   position: fixed;
-  bottom: 24px;
-  right: 24px;
+  top: 22px;
+  left: 50%;
+  right: auto;
+  bottom: auto;
   background: #1A1A1A;
   color: #FFFFFF;
-  padding: 12px 18px;
-  border-radius: 8px;
+  padding: 12px 20px;
+  border-radius: 50px;
   font-size: 13px;
   font-weight: 700;
   display: flex;
   align-items: center;
   gap: 10px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
-  z-index: 2000;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  z-index: 2500;
   opacity: 0;
-  transform: translateY(16px);
+  transform: translate(-50%, -18px);
   pointer-events: none;
   transition: opacity 0.25s ease, transform 0.25s ease;
+  max-width: calc(100vw - 32px);
 }
 
 .wtv-cart-toast.show {
   opacity: 1;
-  transform: translateY(0);
+  transform: translate(-50%, 0);
 }
 
 /* ==========================================================================
@@ -2375,7 +2378,7 @@ img {
 /* E. Reglas Específicas para Teléfonos Móviles (<= 768px) */
 @media (max-width: 768px) {
   body {
-    padding-top: 104px !important;
+    padding-top: 118px !important;
     overflow-x: hidden;
   }
 
@@ -3112,9 +3115,12 @@ html {
   }
 
   .wtv-cart-toast {
-    left: 14px;
-    right: 14px;
-    bottom: calc(14px + env(safe-area-inset-bottom));
+    top: 16px;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    width: max-content;
+    max-width: calc(100vw - 28px);
   }
 
   img {
@@ -3143,9 +3149,9 @@ html {
   flex-shrink: 0;
 }
 
-/* H. Confianza: 3 sellos */
+/* H. Confianza: 3 o 4 sellos auto-ajustables en 1 sola fila */
 .trust-section {
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 }
 
 @media (max-width: 768px) {
@@ -3181,54 +3187,56 @@ html {
   animation-play-state: paused;
 }
 
-/* J. Aparición creativa al hacer scroll (animaciones, no transiciones, para no chocar con los hover) */
+/* J. Aparición creativa al hacer scroll (SIN filter:blur para máxima nitidez) */
 :root {
-  --fx-dist: 56px;
+  --fx-dist: 36px;
 }
 
 @keyframes fxRise {
-  from { opacity: 0; transform: translateY(40px); filter: blur(6px); }
-  to { opacity: 1; transform: none; filter: blur(0); }
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
 }
 
 @keyframes fxLeft {
-  from { opacity: 0; transform: translateX(calc(var(--fx-dist) * -1)); filter: blur(4px); }
-  to { opacity: 1; transform: none; filter: blur(0); }
+  from { opacity: 0; transform: translateX(calc(var(--fx-dist) * -1)); }
+  to { opacity: 1; transform: none; }
 }
 
 @keyframes fxRight {
-  from { opacity: 0; transform: translateX(var(--fx-dist)); filter: blur(4px); }
-  to { opacity: 1; transform: none; filter: blur(0); }
+  from { opacity: 0; transform: translateX(var(--fx-dist)); }
+  to { opacity: 1; transform: none; }
 }
 
 @keyframes fxZoom {
-  from { opacity: 0; transform: scale(0.86); filter: blur(6px); }
-  to { opacity: 1; transform: none; filter: blur(0); }
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: none; }
 }
 
 @keyframes fxPop {
-  0% { opacity: 0; transform: scale(0.78) translateY(22px); }
-  60% { opacity: 1; transform: scale(1.04) translateY(-3px); }
+  0% { opacity: 0; transform: scale(0.88) translateY(14px); }
+  60% { opacity: 1; transform: scale(1.02) translateY(-2px); }
   100% { opacity: 1; transform: none; }
 }
 
 @keyframes fxFlip {
-  from { opacity: 0; transform: perspective(900px) rotateX(20deg) translateY(34px); }
+  from { opacity: 0; transform: perspective(900px) rotateX(12deg) translateY(20px); }
   to { opacity: 1; transform: none; }
 }
 
 .reveal-item {
   opacity: 1;
   transform: none;
+  filter: none !important;
 }
 
 .js-ready .reveal-item:not(.revealed) {
-  opacity: 0;
+  opacity: 1;
 }
 
 .reveal-item.revealed {
   opacity: 1;
-  animation: var(--fx, fxRise) 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  filter: none !important;
+  animation: var(--fx, fxRise) 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
   animation-delay: var(--reveal-delay, 0s);
 }
 
@@ -3386,8 +3394,9 @@ html {
   }
   
   /* Cuando la barra sticky esté activa en móvil, elevar el botón de WhatsApp para no taparlo */
-  body.has-sticky-bar .wtv-whatsapp-float {
-    bottom: calc(76px + env(safe-area-inset-bottom));
+  body.has-sticky-bar .wtv-whatsapp-float,
+  body.template-product .wtv-whatsapp-float {
+    bottom: calc(128px + env(safe-area-inset-bottom)) !important;
   }
 
   .stock-dispatch-badge {
@@ -3411,41 +3420,48 @@ html {
 }
 
 
-/* Optimización de nitidez y encuadre del banner de Nutrición y Belleza */
+/* Optimización de nitidez y encuadre del banner de Nutrición, Belleza y Salud Visual */
 @media (min-width: 769px) {
   .nutricion-hero-banner {
     position: relative;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.38), rgba(0, 0, 0, 0.38)), var(--nutricion-bg-pc, url('banner_nutricion.jpeg')) !important;
-    background-position: center 38% !important;
+    background-image: linear-gradient(to top, rgba(10, 14, 24, 0.86) 0%, rgba(10, 14, 24, 0.35) 42%, rgba(10, 14, 24, 0.05) 100%), var(--nutricion-bg-pc, url('banner_nutricion.jpeg')) !important;
+    background-position: center 35% !important;
     background-repeat: no-repeat !important;
     background-size: cover !important;
     image-rendering: -webkit-optimize-contrast;
-    image-rendering: crisp-edges;
-    min-height: 400px !important;
+    min-height: 420px !important;
     display: flex !important;
-    align-items: center !important;
+    align-items: flex-end !important;
     justify-content: center !important;
     text-align: center !important;
-    padding: 40px 20px !important;
+    padding: 40px 24px 28px !important;
   }
 
-  .nutricion-hero-content {
-    max-width: 800px !important;
+  .nutricion-hero-content,
+  .beauty-hero-content {
+    max-width: 920px !important;
     text-align: center !important;
     margin: 0 auto !important;
-    padding: 0 !important;
-    background: none !important;
+    padding: 12px 24px !important;
+    background: rgba(10, 14, 24, 0.42) !important;
+    backdrop-filter: blur(4px) !important;
+    -webkit-backdrop-filter: blur(4px) !important;
+    border-radius: 14px !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
   }
 
-  .nutricion-hero-content h1 {
-    font-size: 38px !important;
-    line-height: 1.15 !important;
+  .nutricion-hero-content h1,
+  .beauty-hero-content h1 {
+    font-size: 34px !important;
+    line-height: 1.2 !important;
     color: #FFFFFF !important;
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7) !important;
-    margin-bottom: 14px !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75) !important;
+    margin-bottom: 4px !important;
   }
 
-  .nutricion-hero-content h1 span {
+  .nutricion-hero-content h1 span,
+  .beauty-hero-content h1 span,
+  .vision-hero-content h1 span {
     color: #FFE387 !important;
     border-bottom: 3px solid #FFB703 !important;
     padding-bottom: 2px !important;
@@ -3453,11 +3469,17 @@ html {
   }
 
   .beauty-hero-banner {
-    background-position: center 38% !important;
+    background-image: linear-gradient(to top, rgba(10, 14, 24, 0.86) 0%, rgba(10, 14, 24, 0.35) 42%, rgba(10, 14, 24, 0.05) 100%), var(--beauty-bg-pc, url('banner_belleza_pc.png')) !important;
+    background-position: center 35% !important;
     background-repeat: no-repeat !important;
+    background-size: cover !important;
     image-rendering: -webkit-optimize-contrast;
-    image-rendering: crisp-edges;
-    min-height: 400px !important;
+    min-height: 420px !important;
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: center !important;
+    text-align: center !important;
+    padding: 40px 24px 28px !important;
   }
 }
 

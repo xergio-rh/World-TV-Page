@@ -1,0 +1,37 @@
+<!-- 12. BARRA FLOTANTE MÓVIL (STICKY BAR) -->
+<div class="sf-sticky-bottom-bar" id="sfStickyBar" {{ section.shopify_attributes }}>
+  <div class="sf-sticky-content">
+    <div class="sf-sticky-info">
+      {% if section.settings.sticky_label != blank %}
+        <span class="sf-sticky-label">{{ section.settings.sticky_label }}</span>
+      {% endif %}
+      <span class="sf-sticky-price" id="sfStickyPrice">$118.405 COP</span>
+    </div>
+    <button type="button" class="sf-sticky-btn" onclick="openSerumModal('47994789134510', 118405, '1 Frasco (30 ml)')">
+      {% if section.settings.btn_text != blank %}
+        <span>{{ section.settings.btn_text }}</span>
+      {% endif %}
+    </button>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "12. Barra Flotante Móvil",
+  "settings": [
+    {
+      "type": "text",
+      "id": "sticky_label",
+      "label": "Etiqueta Precio",
+      "default": "Precio Promocional"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto Botón Sticky",
+      "default": "PEDIR CONTRAENTREGA"
+    }
+  ]
+}
+{% endschema %}
+

@@ -1,0 +1,167 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-cod-steps-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-step-card { background-color: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .res-step-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 7. CÓMO FUNCIONA EL PAGO CONTRAENTREGA -->
+<section class="res-cod-steps-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="res-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="res-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="res-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="res-steps-grid">
+    {% if section.settings.step1_title != blank %}
+    <div class="res-step-card">
+      <div class="res-step-number">1</div>
+      {% if section.settings.step1_title != blank %}
+        <h3 class="res-step-title">{{ section.settings.step1_title }}</h3>
+      {% endif %}
+      {% if section.settings.step1_desc != blank %}
+        <p class="res-step-desc">{{ section.settings.step1_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+
+    {% if section.settings.step2_title != blank %}
+    <div class="res-step-card">
+      <div class="res-step-number">2</div>
+      {% if section.settings.step2_title != blank %}
+        <h3 class="res-step-title">{{ section.settings.step2_title }}</h3>
+      {% endif %}
+      {% if section.settings.step2_desc != blank %}
+        <p class="res-step-desc">{{ section.settings.step2_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+
+    {% if section.settings.step3_title != blank %}
+    <div class="res-step-card">
+      <div class="res-step-number">3</div>
+      {% if section.settings.step3_title != blank %}
+        <h3 class="res-step-title">{{ section.settings.step3_title }}</h3>
+      {% endif %}
+      {% if section.settings.step3_desc != blank %}
+        <p class="res-step-desc">{{ section.settings.step3_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "7. Pasos Contraentrega",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta",
+      "default": "MÁXIMA SEGURIDAD Y CONFIANZA"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Comprar es fácil, rápido y 100% seguro"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "No necesitas tarjetas de crédito ni pagar por adelantado. Recibe en tu casa u oficina y paga en efectivo."
+    },
+    {
+      "type": "header",
+      "content": "📋 Paso 1"
+    },
+    {
+      "type": "text",
+      "id": "step1_title",
+      "label": "Título Paso 1",
+      "default": "Pides en 30 Segundos"
+    },
+    {
+      "type": "textarea",
+      "id": "step1_desc",
+      "label": "Descripción Paso 1",
+      "default": "Diligencias el formulario con tu dirección de entrega y número de WhatsApp. Cero adelantos."
+    },
+    {
+      "type": "header",
+      "content": "🚚 Paso 2"
+    },
+    {
+      "type": "text",
+      "id": "step2_title",
+      "label": "Título Paso 2",
+      "default": "Despacho Inmediato"
+    },
+    {
+      "type": "textarea",
+      "id": "step2_desc",
+      "label": "Descripción Paso 2",
+      "default": "Tu pedido sale en 24-48 horas con guía de rastreo oficial (Servientrega, Coordinadora, Interrapidísimo o Envía)."
+    },
+    {
+      "type": "header",
+      "content": "💵 Paso 3"
+    },
+    {
+      "type": "text",
+      "id": "step3_title",
+      "label": "Título Paso 3",
+      "default": "Pagas al Recibir"
+    },
+    {
+      "type": "textarea",
+      "id": "step3_desc",
+      "label": "Descripción Paso 3",
+      "default": "El repartidor llega a tu puerta, revisas tu paquete y cancelas el valor en efectivo. Tranquilidad absoluta."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    }
+  ],
+  "presets": [
+    {
+      "name": "7. Pasos Contraentrega"
+    }
+  ]
+}
+{% endschema %}
+

@@ -1,0 +1,178 @@
+<!-- 10. TESTIMONIOS Y RESEÑAS VERIFICADAS -->
+<section class="sf-reviews-section sf-serum-section" {{ section.shopify_attributes }}>
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="sf-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="sf-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="sf-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="sf-reviews-grid">
+      {% if section.settings.r1_author != blank or section.settings.r1_text != blank %}
+        <div class="sf-review-card">
+          <div class="sf-review-author">
+            <div class="sf-review-avatar">{{ section.settings.r1_initials | default: 'LG' }}</div>
+            <div class="sf-review-meta">
+              {% if section.settings.r1_author != blank %}
+                <strong>{{ section.settings.r1_author }}</strong>
+              {% endif %}
+              {% if section.settings.r1_city != blank %}
+                <span>{{ section.settings.r1_city }} · Compradora Verificada</span>
+              {% endif %}
+            </div>
+          </div>
+          <div class="sf-stars">★★★★★</div>
+          {% if section.settings.r1_text != blank %}
+            <p class="sf-review-text">"{{ section.settings.r1_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.r2_author != blank or section.settings.r2_text != blank %}
+        <div class="sf-review-card">
+          <div class="sf-review-author">
+            <div class="sf-review-avatar">{{ section.settings.r2_initials | default: 'CR' }}</div>
+            <div class="sf-review-meta">
+              {% if section.settings.r2_author != blank %}
+                <strong>{{ section.settings.r2_author }}</strong>
+              {% endif %}
+              {% if section.settings.r2_city != blank %}
+                <span>{{ section.settings.r2_city }} · Compradora Verificada</span>
+              {% endif %}
+            </div>
+          </div>
+          <div class="sf-stars">★★★★★</div>
+          {% if section.settings.r2_text != blank %}
+            <p class="sf-review-text">"{{ section.settings.r2_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.r3_author != blank or section.settings.r3_text != blank %}
+        <div class="sf-review-card">
+          <div class="sf-review-author">
+            <div class="sf-review-avatar">{{ section.settings.r3_initials | default: 'AM' }}</div>
+            <div class="sf-review-meta">
+              {% if section.settings.r3_author != blank %}
+                <strong>{{ section.settings.r3_author }}</strong>
+              {% endif %}
+              {% if section.settings.r3_city != blank %}
+                <span>{{ section.settings.r3_city }} · Compradora Verificada</span>
+              {% endif %}
+            </div>
+          </div>
+          <div class="sf-stars">★★★★★</div>
+          {% if section.settings.r3_text != blank %}
+            <p class="sf-review-text">"{{ section.settings.r3_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "10. Reseñas y Testimonios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "EXPERIENCIAS REALES"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Lo que dicen quienes ya iluminaron su piel"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Lead Sección",
+      "default": "Más de 14.200 mujeres y hombres en Colombia han transformado la textura y el brillo de su cutis con nuestra fórmula."
+    },
+    {
+      "type": "text",
+      "id": "r1_initials",
+      "label": "Iniciales Autor 1",
+      "default": "LG"
+    },
+    {
+      "type": "text",
+      "id": "r1_author",
+      "label": "Nombre Autor 1",
+      "default": "Lorena Gutiérrez"
+    },
+    {
+      "type": "text",
+      "id": "r1_city",
+      "label": "Ciudad Autor 1",
+      "default": "Bogotá D.C."
+    },
+    {
+      "type": "textarea",
+      "id": "r1_text",
+      "label": "Testimonio 1",
+      "default": "Tenía manchitas por el sol y después de 3 semanas con el sérum mi piel se ve con un brillo saludable que hace años no tenía. No deja sensación grasosa para nada, es una seda. ¡Súper recomendado!"
+    },
+    {
+      "type": "text",
+      "id": "r2_initials",
+      "label": "Iniciales Autor 2",
+      "default": "CR"
+    },
+    {
+      "type": "text",
+      "id": "r2_author",
+      "label": "Nombre Autor 2",
+      "default": "Carolina Restrepo"
+    },
+    {
+      "type": "text",
+      "id": "r2_city",
+      "label": "Ciudad Autor 2",
+      "default": "Medellín"
+    },
+    {
+      "type": "textarea",
+      "id": "r2_text",
+      "label": "Testimonio 2",
+      "default": "El mejor sérum con vitamina C que he probado en Colombia. Tengo piel mixta y la mayoría me sacaban brotes o me dejaban la cara brillante, pero este se absorbe en segundos y el maquillaje queda impecable encima."
+    },
+    {
+      "type": "text",
+      "id": "r3_initials",
+      "label": "Iniciales Autor 3",
+      "default": "AM"
+    },
+    {
+      "type": "text",
+      "id": "r3_author",
+      "label": "Nombre Autor 3",
+      "default": "Andrea Morales"
+    },
+    {
+      "type": "text",
+      "id": "r3_city",
+      "label": "Ciudad Autor 3",
+      "default": "Cali"
+    },
+    {
+      "type": "textarea",
+      "id": "r3_text",
+      "label": "Testimonio 3",
+      "default": "Compré la promo de 2 frascos y ha sido la mejor inversión para mi rostro. Las líneas finas alrededor de los ojos se han difuminado y el pago contraentrega fue facilísimo, llegó en 48 horas exactas."
+    }
+  ]
+}
+{% endschema %}

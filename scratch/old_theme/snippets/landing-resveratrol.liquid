@@ -1,0 +1,1181 @@
+{{ 'landing-resveratrol.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  {% if section.settings.nav_bg != blank %}
+    #shopify-section-{{ section.id }} .res-landing-nav { background-color: {{ section.settings.nav_bg }} !important; }
+  {% endif %}
+  {% if section.settings.ticker_bg != blank %}
+    #shopify-section-{{ section.id }} .res-marquee-strip { background: {{ section.settings.ticker_bg }} !important; }
+  {% endif %}
+  {% if section.settings.ticker_text_color != blank %}
+    #shopify-section-{{ section.id }} .res-marquee-strip { color: {{ section.settings.ticker_text_color }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .res-nav-cta-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_color != blank %}
+    #shopify-section-{{ section.id }} .res-nav-cta-btn { color: {{ section.settings.btn_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 1. BARRA SUPERIOR DE ANUNCIO CON TICKER CONTINUO -->
+<div class="res-marquee-strip res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-marquee-track">
+    <div class="res-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+      <span>{{ section.settings.ticker_1 | default: 'DESPACHO PRIORITARIO HOY EN 24-48H' }}</span>
+    </div>
+    <div class="res-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>{{ section.settings.ticker_2 | default: 'REGISTRO SANITARIO INVIMA OFICIAL' }}</span>
+    </div>
+    <div class="res-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      <span>{{ section.settings.ticker_3 | default: 'ENVÍO 100% GRATIS A TODA COLOMBIA' }}</span>
+    </div>
+    <div class="res-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      <span>{{ section.settings.ticker_4 | default: 'PAGAS AL RECIBIR EN EFECTIVO EN CASA' }}</span>
+    </div>
+
+    <!-- Duplicado para loop infinito fluido -->
+    <div class="res-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+      <span>{{ section.settings.ticker_1 | default: 'DESPACHO PRIORITARIO HOY EN 24-48H' }}</span>
+    </div>
+    <div class="res-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>{{ section.settings.ticker_2 | default: 'REGISTRO SANITARIO INVIMA OFICIAL' }}</span>
+    </div>
+    <div class="res-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      <span>{{ section.settings.ticker_3 | default: 'ENVÍO 100% GRATIS A TODA COLOMBIA' }}</span>
+    </div>
+    <div class="res-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      <span>{{ section.settings.ticker_4 | default: 'PAGAS AL RECIBIR EN EFECTIVO EN CASA' }}</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVEGACIÓN PRINCIPAL LANDING -->
+<nav class="res-landing-nav res-resveratrol-section" {{ section.shopify_attributes }}>
+  <a href="/" class="res-nav-logo" aria-label="World TV Colombia">
+    {% if section.settings.logo != blank %}
+      <img src="{{ section.settings.logo | image_url: width: 300 }}" alt="{{ shop.name }}" width="150" height="42" loading="eager">
+    {% else %}
+      <img src="{{ 'logo-white-text.png' | asset_url }}" alt="World TV Colombia" width="150" height="42" loading="eager">
+    {% endif %}
+  </a>
+
+  <div class="res-nav-trust-pill">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C77DFF" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+    <span>{{ section.settings.trust_badge | default: 'Antioxidante Celular Verificado' }}</span>
+  </div>
+
+  <button type="button" class="res-nav-cta-btn" onclick="openResveratrolModal('46782983700654', 101500, '1 Frasco (500 ml)')">
+    <span>{{ section.settings.cta_text | default: 'PEDIR CONTRAENTREGA' }}</span>
+  </button>
+</nav>
+
+{%- style -%}
+  {% if section.settings.hero_bg != blank %}
+    #shopify-section-{{ section.id }} .res-hero-section { background-color: {{ section.settings.hero_bg }} !important; }
+  {% endif %}
+  {% if section.settings.headline_color != blank %}
+    #shopify-section-{{ section.id }} .res-hero-headline { color: {{ section.settings.headline_color }} !important; }
+  {% endif %}
+  {% if section.settings.accent_gold_color != blank %}
+    #shopify-section-{{ section.id }} .res-hero-headline span.res-accent-gold { color: {{ section.settings.accent_gold_color }} !important; }
+  {% endif %}
+  {% if section.settings.headline_size != blank %}
+    #shopify-section-{{ section.id }} .res-hero-headline { font-size: {{ section.settings.headline_size }}px !important; }
+  {% endif %}
+  {% if section.settings.subheadline_size != blank %}
+    #shopify-section-{{ section.id }} .res-hero-subheadline { font-size: {{ section.settings.subheadline_size }}px !important; }
+  {% endif %}
+  {% if section.settings.subheadline_color != blank %}
+    #shopify-section-{{ section.id }} .res-hero-subheadline { color: {{ section.settings.subheadline_color }} !important; }
+  {% endif %}
+  {% if section.settings.price_color != blank %}
+    #shopify-section-{{ section.id }} .res-price-current { color: {{ section.settings.price_color }} !important; }
+  {% endif %}
+  {% if section.settings.hero_img_max_width != blank %}
+    #shopify-section-{{ section.id }} .res-main-product-img { max-width: {{ section.settings.hero_img_max_width }}px !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .res-btn-cta-master { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .res-btn-cta-master { color: {{ section.settings.btn_text_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 2. HERO PRINCIPAL DE ALTA CONVERSIÓN -->
+<section class="res-hero-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-hero-grid">
+    
+    <!-- COLUMNA VISUAL DEL PRODUCTO -->
+    <div class="res-hero-visual">
+      <div class="res-visual-glow"></div>
+      
+      <div class="res-badge-floating top-left">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C77DFF" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+        <span>{{ section.settings.hero_badge_left | default: 'Fórmula Líquida · 500 ml' }}</span>
+      </div>
+
+      {% if section.settings.hero_image != blank %}
+        <img id="resHeroImg" class="res-main-product-img" src="{{ section.settings.hero_image | image_url: width: 900 }}" alt="{{ section.settings.hero_image.alt | default: 'Resveratrol 500 ml Fórmula Única' }}" width="823" height="823" loading="eager">
+      {% else %}
+        <img id="resHeroImg" class="res-main-product-img" src="{{ 'resveratrol_x1.png' | asset_url }}" alt="Resveratrol 500 ml Fórmula Única" width="823" height="823" loading="eager">
+      {% endif %}
+
+      <div class="res-badge-floating bottom-right">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>{{ section.settings.hero_badge_right | default: 'Pagas Solo al Recibir' }}</span>
+      </div>
+    </div>
+
+    <!-- COLUMNA COPY PERSUASIVO -->
+    <div class="res-hero-copy">
+      <div class="res-rating-proof">
+        <div class="res-stars-svg-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        <span class="res-rating-text">{{ section.settings.hero_rating_text | default: '4.9/5 · Más de 8.400 clientes satisfechos' }}</span>
+        <span class="res-verified-pill">{{ section.settings.hero_verified_tag | default: 'Verificado' }}</span>
+      </div>
+
+      <h1 class="res-hero-headline">
+        {{ section.settings.hero_headline | default: 'Rejuvenece tus células y <span class="res-accent-gold">frena la oxidación diaria</span>' }}
+      </h1>
+
+      <p class="res-hero-subheadline">
+        {{ section.settings.hero_subheadline | default: 'Elixir antioxidante líquido con <strong>Resveratrol puro, Colágeno y Biotina</strong>. Sabor uva y ciruela, 0% azúcar añadida.' }}
+      </p>
+
+      <!-- CAJA DE OFERTA DE LANZAMIENTO (PRECIO BASE: 1 UNIDAD $101.500) -->
+      <div class="res-offer-launch-box">
+        <div class="res-price-row">
+          <span class="res-price-current">{{ section.settings.hero_price | default: '$101.500' }} <small>COP</small></span>
+          <span class="res-price-old">{{ section.settings.hero_old_price | default: '$125.000' }}</span>
+          <span class="res-discount-tag">{{ section.settings.hero_discount_tag | default: 'AHORRA $23.500 · 1 FRASCO' }}</span>
+        </div>
+
+        <div class="res-offer-meta-row">
+          <span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            {{ section.settings.hero_meta_shipping | default: 'Envío Gratis a Colombia' }}
+          </span>
+          <span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            {{ section.settings.hero_meta_cod | default: 'Pagas al Recibir en Casa' }}
+          </span>
+        </div>
+
+        <button type="button" class="res-btn-cta-master" onclick="openResveratrolModal('{{ section.settings.default_variant_id | default: '46782983700654' }}', 101500, '1 Frasco (500 ml)')">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          <span>{{ section.settings.hero_cta_text | default: 'PEDIR AHORA · PAGO CONTRAENTREGA' }}</span>
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-trust-bar-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-trust-badge-card { background-color: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .res-trust-badge-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .res-trust-badge-info strong { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.desc_color != blank %}
+    #shopify-section-{{ section.id }} .res-trust-badge-info span { color: {{ section.settings.desc_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 3. BARRA DE CONFIANZA Y CERTIFICACIONES -->
+<section class="res-trust-bar-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-trust-bar-grid">
+    <div class="res-trust-badge-card">
+      <div class="res-trust-badge-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+      </div>
+      <div class="res-trust-badge-info">
+        <strong>{{ section.settings.trust1_title | default: 'Potente Antioxidante' }}</strong>
+        <span>{{ section.settings.trust1_desc | default: 'Polifenoles puros de uvas y ciruelas' }}</span>
+      </div>
+    </div>
+
+    <div class="res-trust-badge-card">
+      <div class="res-trust-badge-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+      </div>
+      <div class="res-trust-badge-info">
+        <strong>{{ section.settings.trust2_title | default: 'Registro Sanitario INVIMA' }}</strong>
+        <span>{{ section.settings.trust2_desc | default: 'Calidad y respaldo legal en Colombia' }}</span>
+      </div>
+    </div>
+
+    <div class="res-trust-badge-card">
+      <div class="res-trust-badge-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      </div>
+      <div class="res-trust-badge-info">
+        <strong>{{ section.settings.trust3_title | default: 'Envío Gratis Nacional' }}</strong>
+        <span>{{ section.settings.trust3_desc | default: 'Entrega prioritaria 24-48 horas' }}</span>
+      </div>
+    </div>
+
+    <div class="res-trust-badge-card">
+      <div class="res-trust-badge-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      </div>
+      <div class="res-trust-badge-info">
+        <strong>{{ section.settings.trust4_title | default: 'Pago Contraentrega' }}</strong>
+        <span>{{ section.settings.trust4_desc | default: 'Pagas en efectivo al recibir en casa' }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-benefits-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .res-section-title { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.lead_color != blank %}
+    #shopify-section-{{ section.id }} .res-section-lead { color: {{ section.settings.lead_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 4. BENEFICIOS Y CIENCIA ANTIOXIDANTE -->
+<section class="res-benefits-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    <span class="res-section-tag">{{ section.settings.tag | default: 'CIENCIA CELULAR & LONGEVIDAD' }}</span>
+    <h2 class="res-section-title">{{ section.settings.title | default: '¿Por qué el Resveratrol Líquido revoluciona tu bienestar?' }}</h2>
+    <p class="res-section-lead">
+      {{ section.settings.lead | default: 'Con el paso de los años y el estrés diario, los radicales libres oxidan las células de tu piel, vasos sanguíneos y órganos. Nuestra fórmula líquida de Resveratrol neutraliza la oxidación celular y estimula la síntesis de colágeno natural.' }}
+    </p>
+  </div>
+
+  <div class="res-benefits-grid">
+    <!-- Card 1: Oxidación celular -->
+    <div class="res-benefit-card">
+      <div class="res-benefit-icon" style="background: rgba(239, 68, 68, 0.14); border: 1px solid #EF4444;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+      </div>
+      <h3 class="res-benefit-title">{{ section.settings.card1_title | default: 'Estrés Oxidativo y Envejecimiento' }}</h3>
+      <p class="res-benefit-desc">{{ section.settings.card1_desc | default: 'La contaminación, la mala alimentación y el estrés generan radicales libres que dañan las células, acelerando arrugas, manchas y fatiga celular constante.' }}</p>
+    </div>
+
+    <!-- Card 2: Resveratrol Líquido (Featured) -->
+    <div class="res-benefit-card featured">
+      <div class="res-benefit-icon" style="background: rgba(199, 125, 255, 0.2); border: 1px solid var(--res-violet-bright);">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C77DFF" stroke-width="2.4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+      </div>
+      <h3 class="res-benefit-title" style="color: var(--res-gold);">{{ section.settings.card2_title | default: 'Resveratrol Líquido + Colágeno & Biotina' }}</h3>
+      <p class="res-benefit-desc">{{ section.settings.card2_desc | default: 'Biodisponibilidad líquida de máxima absorción. Neutraliza radicales libres, protege el sistema cardiovascular, hidrata profundamente la piel y fortalece cabello y uñas desde la raíz.' }}</p>
+    </div>
+
+    <!-- Card 3: Cápsulas genéricas -->
+    <div class="res-benefit-card">
+      <div class="res-benefit-icon" style="background: rgba(168, 152, 188, 0.14); border: 1px solid #a898bc;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a898bc" stroke-width="2.2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+      </div>
+      <h3 class="res-benefit-title">{{ section.settings.card3_title | default: 'Cápsulas y Pastillas Secas' }}</h3>
+      <p class="res-benefit-desc">{{ section.settings.card3_desc | default: 'Baja asimilación gástrica (menos del 15% activo retenido), rellenos sintéticos de almidón y lenta acción que diluye los beneficios del antioxidante.' }}</p>
+    </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-ingredients-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-ingredient-card { background-color: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .res-ingredient-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 5. ACTIVOS E INGREDIENTES EN PERFECTA SINERGIA -->
+<section class="res-ingredients-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    <span class="res-section-tag">{{ section.settings.tag | default: 'COMPOSICIÓN FUNCIONAL PREMIUM' }}</span>
+    <h2 class="res-section-title">{{ section.settings.title | default: '5 Activos en perfecta sinergia celular' }}</h2>
+    <p class="res-section-lead">{{ section.settings.lead | default: 'Cada porción de Resveratrol 500 ml combina fitonutrientes y polifenoles bioactivos para proteger tu salud desde el interior.' }}</p>
+  </div>
+
+  <div class="res-ingredients-grid">
+    <!-- Ingrediente 1 -->
+    <div class="res-ingredient-card">
+      <div class="res-ingredient-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+      </div>
+      <h4 class="res-ingredient-name">{{ section.settings.ing1_title | default: 'Resveratrol Puro' }}</h4>
+      <span class="res-ingredient-spec">{{ section.settings.ing1_spec | default: 'Polifenol de Longevidad' }}</span>
+      <p class="res-ingredient-desc">{{ section.settings.ing1_desc | default: 'Extraído de uvas rojas y ciruelas. Neutraliza radicales libres, protege el endotelio vascular y activa defensas celulares.' }}</p>
+    </div>
+
+    <!-- Ingrediente 2 -->
+    <div class="res-ingredient-card">
+      <div class="res-ingredient-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C77DFF" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      </div>
+      <h4 class="res-ingredient-name">{{ section.settings.ing2_title | default: 'Colágeno Hidrolizado' }}</h4>
+      <span class="res-ingredient-spec">{{ section.settings.ing2_spec | default: 'Firmeza & Elasticidad' }}</span>
+      <p class="res-ingredient-desc">{{ section.settings.ing2_desc | default: 'Péptidos bioactivos que nutren la dermis, reduciendo la flacidez y fortaleciendo cartílagos y tejidos conectivos.' }}</p>
+    </div>
+
+    <!-- Ingrediente 3 -->
+    <div class="res-ingredient-card">
+      <div class="res-ingredient-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+      </div>
+      <h4 class="res-ingredient-name">{{ section.settings.ing3_title | default: 'Biotina (Vitamina H)' }}</h4>
+      <span class="res-ingredient-spec">{{ section.settings.ing3_spec | default: 'Cabello, Piel y Uñas' }}</span>
+      <p class="res-ingredient-desc">{{ section.settings.ing3_desc | default: 'Vitamina esencial que estimula la queratina natural, frenando la caída capilar y aportando brillo y resistencia.' }}</p>
+    </div>
+
+    <!-- Ingrediente 4 -->
+    <div class="res-ingredient-card">
+      <div class="res-ingredient-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2.2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path></svg>
+      </div>
+      <h4 class="res-ingredient-name">{{ section.settings.ing4_title | default: 'Fibra Prebiótica' }}</h4>
+      <span class="res-ingredient-spec">{{ section.settings.ing4_spec | default: 'Equilibrio Digestivo' }}</span>
+      <p class="res-ingredient-desc">{{ section.settings.ing4_desc | default: 'Nutre la microbiota intestinal y optimiza al 100% la asimilación y biodisponibilidad de los polifenoles y vitaminas.' }}</p>
+    </div>
+
+    <!-- Ingrediente 5 -->
+    <div class="res-ingredient-card">
+      <div class="res-ingredient-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E0218A" stroke-width="2.2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+      </div>
+      <h4 class="res-ingredient-name">{{ section.settings.ing5_title | default: 'Uvas Rojas & Ciruelas' }}</h4>
+      <span class="res-ingredient-spec">{{ section.settings.ing5_spec | default: 'Sabor Frutal 0% Azúcar' }}</span>
+      <p class="res-ingredient-desc">{{ section.settings.ing5_desc | default: 'Extractos naturales de frutas ricas en antocianinas que brindan un sabor dulce y refrescante sin azúcar añadida.' }}</p>
+    </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-pricing-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-bundle-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_featured_bg != blank %}
+    #shopify-section-{{ section.id }} .res-bundle-card.featured { background: {{ section.settings.card_featured_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .res-bundle-select-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .res-bundle-select-btn { color: {{ section.settings.btn_text_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 6. SECCIÓN DE PAQUETES Y OFERTAS EXCLUSIVAS -->
+<section class="res-pricing-section res-resveratrol-section" id="ofertas" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    <span class="res-section-tag">{{ section.settings.tag | default: 'PROMOCIONES EXCLUSIVAS DE HOY' }}</span>
+    <h2 class="res-section-title">{{ section.settings.title | default: 'Mientras más llevas, menos pagas por frasco' }}</h2>
+    <p class="res-section-lead">{{ section.settings.lead | default: 'Elige tu tratamiento de juventud y vitalidad celular. Envío 100% gratis a toda Colombia y pagas solo cuando el repartidor te entregue en casa.' }}</p>
+  </div>
+
+  <div class="res-bundles-grid">
+    
+    <!-- PAQUETE 1: LLEVA 1 FRASCO -->
+    <div class="res-bundle-card" onclick="openResveratrolModal('{{ section.settings.p1_variant | default: '46782983700654' }}', 101500, '1 Frasco (500 ml)')">
+      <div class="res-bundle-title">{{ section.settings.p1_title | default: 'Lleva 1 Frasco' }}</div>
+      <div class="res-bundle-subtitle">{{ section.settings.p1_subtitle | default: 'Tratamiento inicial de 25-30 días' }}</div>
+      {% if section.settings.p1_image != blank %}
+        <img class="res-bundle-img" src="{{ section.settings.p1_image | image_url: width: 350 }}" alt="{{ section.settings.p1_title }}" width="150" height="150" loading="lazy">
+      {% else %}
+        <img class="res-bundle-img" src="{{ 'resveratrol_x1.png' | asset_url }}" alt="1 Frasco Resveratrol" width="150" height="150" loading="lazy">
+      {% endif %}
+      <div class="res-bundle-pricing">
+        <div class="res-bundle-old-price">{{ section.settings.p1_old_price | default: '$125.000' }}</div>
+        <div class="res-bundle-main-price">{{ section.settings.p1_price | default: '$101.500' }} <small style="font-size:14px; color:var(--res-gold);">COP</small></div>
+        <div class="res-bundle-per-unit">{{ section.settings.p1_unit_text | default: '$101.500 por frasco' }}</div>
+        <div class="res-bundle-savings-pill">{{ section.settings.p1_save_tag | default: 'Ahorras $23.500' }}</div>
+      </div>
+      <ul class="res-bundle-perks">
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>{{ section.settings.p1_perk1 | default: '1 Frasco de 500 ml' }}</span>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>{{ section.settings.p1_perk2 | default: 'Envío Gratis a Toda Colombia' }}</span>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>{{ section.settings.p1_perk3 | default: 'Pagas al recibir en casa' }}</span>
+        </li>
+      </ul>
+      <button type="button" class="res-bundle-select-btn">{{ section.settings.btn_text | default: 'ELEGIR ESTE PAQUETE' }}</button>
+    </div>
+
+    <!-- PAQUETE 2: LLEVA 2 FRASCOS (MÁS VENDIDO) -->
+    <div class="res-bundle-card featured" onclick="openResveratrolModal('{{ section.settings.p2_variant | default: '46782983733422' }}', 144900, 'Paquete x 2 (Más Vendido - 1.000 ml)')">
+      <span class="res-bundle-badge-top">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-1px; margin-right:4px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        {{ section.settings.p2_badge | default: 'MÁS VENDIDO · RECOMENDADO' }}
+      </span>
+      <div class="res-bundle-title">{{ section.settings.p2_title | default: 'Lleva 2 Frascos' }}</div>
+      <div class="res-bundle-subtitle">{{ section.settings.p2_subtitle | default: 'Tratamiento continuo de 60 días' }}</div>
+      {% if section.settings.p2_image != blank %}
+        <img class="res-bundle-img" src="{{ section.settings.p2_image | image_url: width: 350 }}" alt="{{ section.settings.p2_title }}" width="150" height="150" loading="lazy">
+      {% else %}
+        <img class="res-bundle-img" src="{{ 'resveratrol_x2_official.png' | asset_url }}" alt="2 Frascos Resveratrol" width="150" height="150" loading="lazy">
+      {% endif %}
+      <div class="res-bundle-pricing">
+        <div class="res-bundle-old-price">{{ section.settings.p2_old_price | default: '$203.000' }}</div>
+        <div class="res-bundle-main-price">{{ section.settings.p2_price | default: '$144.900' }} <small style="font-size:14px; color:var(--res-gold);">COP</small></div>
+        <div class="res-bundle-per-unit">{{ section.settings.p2_unit_text | default: 'Solo $72.450 por frasco' }}</div>
+        <div class="res-bundle-savings-pill">{{ section.settings.p2_save_tag | default: 'Ahorras $58.100 · El Más Popular' }}</div>
+      </div>
+      <ul class="res-bundle-perks">
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <strong style="color:var(--res-gold);">{{ section.settings.p2_perk0 | default: 'Tratamiento Completo 1.000 ml' }}</strong>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>{{ section.settings.p2_perk1 | default: '2 Frascos de 500 ml' }}</span>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>{{ section.settings.p2_perk2 | default: 'Envío Prioritario 100% Gratis' }}</span>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>{{ section.settings.p2_perk3 | default: 'Pago Contraentrega en casa' }}</span>
+        </li>
+      </ul>
+      <button type="button" class="res-bundle-select-btn">{{ section.settings.btn_text | default: 'ELEGIR ESTE PAQUETE' }}</button>
+    </div>
+
+    <!-- PAQUETE 3: LLEVA 3 FRASCOS (MÁXIMO AHORRO) -->
+    <div class="res-bundle-card" onclick="openResveratrolModal('{{ section.settings.p3_variant | default: '46782983766190' }}', 194900, 'Paquete x 3 (Mayor Ahorro - 1.500 ml)')">
+      <span class="res-bundle-badge-top" style="background:#34D399; color:#0A1D13;">
+        {{ section.settings.p3_badge | default: 'MÁXIMO AHORRO' }}
+      </span>
+      <div class="res-bundle-title">{{ section.settings.p3_title | default: 'Lleva 3 Frascos' }}</div>
+      <div class="res-bundle-subtitle">{{ section.settings.p3_subtitle | default: 'Renovación antioxidante de 90 días' }}</div>
+      {% if section.settings.p3_image != blank %}
+        <img class="res-bundle-img" src="{{ section.settings.p3_image | image_url: width: 350 }}" alt="{{ section.settings.p3_title }}" width="150" height="150" loading="lazy">
+      {% else %}
+        <img class="res-bundle-img" src="{{ 'resveratrol_x3.png' | asset_url }}" alt="3 Frascos Resveratrol" width="150" height="150" loading="lazy">
+      {% endif %}
+      <div class="res-bundle-pricing">
+        <div class="res-bundle-old-price">{{ section.settings.p3_old_price | default: '$304.500' }}</div>
+        <div class="res-bundle-main-price">{{ section.settings.p3_price | default: '$194.900' }} <small style="font-size:14px; color:var(--res-gold);">COP</small></div>
+        <div class="res-bundle-per-unit">{{ section.settings.p3_unit_text | default: 'Solo $64.966 por frasco' }}</div>
+        <div class="res-bundle-savings-pill">{{ section.settings.p3_save_tag | default: 'Ahorro masivo de $109.600' }}</div>
+      </div>
+      <ul class="res-bundle-perks">
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>{{ section.settings.p3_perk1 | default: '3 Frascos de 500 ml (1.500 ml total)' }}</span>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>{{ section.settings.p3_perk2 | default: 'Envío Prioritario 100% Gratis' }}</span>
+        </li>
+        <li>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>{{ section.settings.p3_perk3 | default: 'Pago Contraentrega en casa' }}</span>
+        </li>
+      </ul>
+      <button type="button" class="res-bundle-select-btn">{{ section.settings.btn_text | default: 'ELEGIR ESTE PAQUETE' }}</button>
+    </div>
+
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-cod-steps-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-step-card { background-color: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .res-step-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 7. CÓMO FUNCIONA EL PAGO CONTRAENTREGA -->
+<section class="res-cod-steps-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    <span class="res-section-tag">{{ section.settings.tag | default: 'MÁXIMA SEGURIDAD Y CONFIANZA' }}</span>
+    <h2 class="res-section-title">{{ section.settings.title | default: 'Comprar es fácil, rápido y 100% seguro' }}</h2>
+    <p class="res-section-lead">{{ section.settings.lead | default: 'No necesitas tarjetas de crédito ni pagar por adelantado. Recibe en tu casa u oficina y paga en efectivo.' }}</p>
+  </div>
+
+  <div class="res-steps-grid">
+    <div class="res-step-card">
+      <div class="res-step-number">1</div>
+      <h3 class="res-step-title">{{ section.settings.step1_title | default: 'Pides en 30 Segundos' }}</h3>
+      <p class="res-step-desc">{{ section.settings.step1_desc | default: 'Diligencias el formulario con tu dirección de entrega y número de WhatsApp. Cero adelantos.' }}</p>
+    </div>
+
+    <div class="res-step-card">
+      <div class="res-step-number">2</div>
+      <h3 class="res-step-title">{{ section.settings.step2_title | default: 'Despacho Inmediato' }}</h3>
+      <p class="res-step-desc">{{ section.settings.step2_desc | default: 'Tu pedido sale en 24-48 horas con guía de rastreo oficial (Servientrega, Coordinadora, Interrapidísimo o Envía).' }}</p>
+    </div>
+
+    <div class="res-step-card">
+      <div class="res-step-number">3</div>
+      <h3 class="res-step-title">{{ section.settings.step3_title | default: 'Pagas al Recibir' }}</h3>
+      <p class="res-step-desc">{{ section.settings.step3_desc | default: 'El repartidor llega a tu puerta, revisas tu paquete y cancelas el valor en efectivo. Tranquilidad absoluta.' }}</p>
+    </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-order-form-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.form_bg != blank %}
+    #shopify-section-{{ section.id }} .res-order-card { background: {{ section.settings.form_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .res-modal-submit-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 8. FORMULARIO DIRECTO INTEGRADO EN PÁGINA -->
+<section class="res-order-form-section res-resveratrol-section" id="pedido-directo" {{ section.shopify_attributes }}>
+  <div class="res-order-card">
+    <div class="res-section-header" style="margin-bottom: 20px;">
+      <span class="res-section-tag">{{ section.settings.tag | default: 'PEDIDO RÁPIDO SIN TARJETAS' }}</span>
+      <h2 class="res-section-title" style="font-size: 24px;">{{ section.settings.title | default: 'Diligencia tus datos de entrega' }}</h2>
+      <p class="res-section-lead" style="font-size: 13px;">{{ section.settings.lead | default: 'Envío prioritario gratis a toda Colombia. Pagas en efectivo al recibir.' }}</p>
+    </div>
+
+    <!-- Selector de Paquetes en el formulario directo -->
+    <div class="res-modal-packages" id="resInlinePackages">
+      <label class="res-modal-pkg-item active" onclick="selectResveratrolInlinePkg('46782983700654', 101500, '1 Frasco (500 ml)', this)">
+        <div style="display: flex; align-items: center;">
+          <input type="radio" name="res_inline_pack" value="46782983700654" checked>
+          <div class="res-modal-pkg-info">
+            <strong style="color:var(--res-gold);">1 Frasco (500 ml) · TRATAMIENTO 30 DÍAS</strong>
+            <span>Fórmula Líquida Antioxidante · Envío Gratis</span>
+          </div>
+        </div>
+        <div class="res-modal-pkg-price">$101.500</div>
+      </label>
+
+      <label class="res-modal-pkg-item" onclick="selectResveratrolInlinePkg('46782983733422', 144900, 'Paquete x 2 (Más Vendido)', this)">
+        <div style="display: flex; align-items: center;">
+          <input type="radio" name="res_inline_pack" value="46782983733422">
+          <div class="res-modal-pkg-info">
+            <strong>2 Frascos (1.000 ml) · MÁS POPULAR</strong>
+            <span>Tratamiento 60 días · Ahorras $58.100</span>
+          </div>
+        </div>
+        <div class="res-modal-pkg-price">$144.900</div>
+      </label>
+
+      <label class="res-modal-pkg-item" onclick="selectResveratrolInlinePkg('46782983766190', 194900, 'Paquete x 3 (Mayor Ahorro)', this)">
+        <div style="display: flex; align-items: center;">
+          <input type="radio" name="res_inline_pack" value="46782983766190">
+          <div class="res-modal-pkg-info">
+            <strong>3 Frascos (1.500 ml) · MÁXIMO AHORRO</strong>
+            <span>Tratamiento 90 días · Ahorras $109.600</span>
+          </div>
+        </div>
+        <div class="res-modal-pkg-price">$194.900</div>
+      </label>
+    </div>
+
+    <form id="resInlineOrderForm" onsubmit="submitResveratrolInlineOrder(event)">
+      <div class="res-form-group">
+        <label for="resInlineNombre">Nombre Completo *</label>
+        <input type="text" id="resInlineNombre" required placeholder="Ej: Carolina Morales">
+      </div>
+
+      <div class="res-form-row-2">
+        <div class="res-form-group">
+          <label for="resInlineCelular">Celular / WhatsApp *</label>
+          <input type="tel" id="resInlineCelular" required placeholder="Ej: 310 123 4567">
+        </div>
+        <div class="res-form-group">
+          <label for="resInlineDepto">Departamento *</label>
+          <select id="resInlineDepto" required onchange="updateResveratrolCities(this.value, 'resInlineCiudad')">
+            <option value="">Seleccionar...</option>
+            <option value="Antioquia">Antioquia</option>
+            <option value="Bogotá D.C.">Bogotá D.C.</option>
+            <option value="Valle del Cauca">Valle del Cauca</option>
+            <option value="Cundinamarca">Cundinamarca</option>
+            <option value="Atlántico">Atlántico</option>
+            <option value="Santander">Santander</option>
+            <option value="Bolívar">Bolívar</option>
+            <option value="Boyacá">Boyacá</option>
+            <option value="Caldas">Caldas</option>
+            <option value="Cauca">Cauca</option>
+            <option value="Cesar">Cesar</option>
+            <option value="Córdoba">Córdoba</option>
+            <option value="Huila">Huila</option>
+            <option value="Magdalena">Magdalena</option>
+            <option value="Meta">Meta</option>
+            <option value="Nariño">Nariño</option>
+            <option value="Norte de Santander">Norte de Santander</option>
+            <option value="Quindío">Quindío</option>
+            <option value="Risaralda">Risaralda</option>
+            <option value="Sucre">Sucre</option>
+            <option value="Tolima">Tolima</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="res-form-row-2">
+        <div class="res-form-group">
+          <label for="resInlineCiudad">Ciudad / Municipio *</label>
+          <input type="text" id="resInlineCiudad" required placeholder="Ej: Medellín / Bogotá">
+        </div>
+        <div class="res-form-group">
+          <label for="resInlineDireccion">Dirección Completa *</label>
+          <input type="text" id="resInlineDireccion" required placeholder="Ej: Cra 43A # 18 Sur-35 Apto 502">
+        </div>
+      </div>
+
+      <div class="res-form-group">
+        <label for="resInlineBarrio">Barrio o Indicaciones</label>
+        <input type="text" id="resInlineBarrio" placeholder="Ej: El Poblado, frente al parque">
+      </div>
+
+      <button type="submit" id="resInlineConfirmBtn" class="res-modal-submit-btn">
+        <span>CONFIRMAR PEDIDO CONTRAENTREGA · $101.500 COP</span>
+      </button>
+
+      <button type="button" onclick="sendResveratrolToWhatsApp()" style="width: 100%; background: #25D366; color: #FFFFFF; font-weight: 800; font-size: 13.5px; padding: 11px; border-radius: 9px; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 8px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <span>Pedir por WhatsApp Directo</span>
+      </button>
+
+      <p style="text-align: center; font-size: 11px; color: var(--res-lavender-dim); margin-top: 10px;">
+        🔒 Tus datos están protegidos. No cobramos nada por adelantado.
+      </p>
+    </form>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-reviews-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-review-card { background-color: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 9. TESTIMONIOS Y RESEÑAS VERIFICADAS -->
+<section class="res-reviews-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    <span class="res-section-tag">{{ section.settings.tag | default: 'EXPERIENCIAS REALES' }}</span>
+    <h2 class="res-section-title">{{ section.settings.title | default: 'Lo que dicen quienes ya lo toman a diario' }}</h2>
+    <p class="res-section-lead">{{ section.settings.lead | default: 'Más de 8.400 personas en Colombia protegen sus células y revitalizan su piel con Resveratrol Líquido.' }}</p>
+  </div>
+
+  <div class="res-reviews-grid">
+    <!-- Testimonio 1 -->
+    <div class="res-review-card">
+      <div class="res-review-header">
+        <div>
+          <div class="res-review-author">{{ section.settings.r1_author | default: 'Claudia Elena Restrepo' }}</div>
+          <div class="res-review-location">{{ section.settings.r1_city | default: 'Medellín, Antioquia' }}</div>
+        </div>
+        <span class="res-verified-pill">Compra Verificada</span>
+      </div>
+      <div class="res-stars-svg-row">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+      </div>
+      <p class="res-review-comment">{{ section.settings.r1_comment | default: '"Llevo 3 semanas tomándolo en ayunas. El sabor a uva y ciruela es delicioso y lo mejor es que mi piel se siente mucho más hidratada y luminosa. Hasta la caída del cabello se frenó gracias a la biotina."' }}</p>
+    </div>
+
+    <!-- Testimonio 2 -->
+    <div class="res-review-card">
+      <div class="res-review-header">
+        <div>
+          <div class="res-review-author">{{ section.settings.r2_author | default: 'Fernando Gómez V.' }}</div>
+          <div class="res-review-location">{{ section.settings.r2_city | default: 'Bogotá D.C.' }}</div>
+        </div>
+        <span class="res-verified-pill">Compra Verificada</span>
+      </div>
+      <div class="res-stars-svg-row">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+      </div>
+      <p class="res-review-comment">{{ section.settings.r2_comment | default: '"Tenía problemas de pesadez y cansancio en las tardes. Me encanta que sea líquido porque se absorbe de inmediato y no me cae pesado al estómago. El paquete de 2 me llegó en 48 horas."' }}</p>
+    </div>
+
+    <!-- Testimonio 3 -->
+    <div class="res-review-card">
+      <div class="res-review-header">
+        <div>
+          <div class="res-review-author">{{ section.settings.r3_author | default: 'María Alejandra Durán' }}</div>
+          <div class="res-review-location">{{ section.settings.r3_city | default: 'Cali, Valle del Cauca' }}</div>
+        </div>
+        <span class="res-verified-pill">Compra Verificada</span>
+      </div>
+      <div class="res-stars-svg-row">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+      </div>
+      <p class="res-review-comment">{{ section.settings.r3_comment | default: '"Excelente atención y el pago contraentrega me dio total confianza. Tenía manchas solares y líneas de expresión que han mejorado notablemente. Ya voy por mi segundo frasco."' }}</p>
+    </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-faq-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-faq-item { background-color: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 10. PREGUNTAS FRECUENTES (FAQ ACORDEÓN) -->
+<section class="res-faq-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    <span class="res-section-tag">{{ section.settings.tag | default: 'RESOLVEMOS TUS DUDAS' }}</span>
+    <h2 class="res-section-title">{{ section.settings.title | default: 'Preguntas Frecuentes' }}</h2>
+    <p class="res-section-lead">{{ section.settings.lead | default: 'Todo lo que necesitas saber antes de ordenar tu Resveratrol Líquido.' }}</p>
+  </div>
+
+  <div class="res-faq-list">
+    <!-- Pregunta 1 -->
+    <div class="res-faq-item active">
+      <div class="res-faq-question" onclick="toggleResveratrolFaq(this)">
+        <span>{{ section.settings.faq1_q | default: '¿Cómo se debe tomar el Resveratrol Líquido?' }}</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+      <div class="res-faq-answer">
+        {{ section.settings.faq1_a | default: 'Toma una copa dosificadora (15 ml a 20 ml) una vez al día, preferiblemente en la mañana en ayunas o antes del almuerzo. Puedes consumirlo directamente o diluirlo en medio vaso de agua. Al ser líquido, su absorción y biodisponibilidad celular es inmediata.' }}
+      </div>
+    </div>
+
+    <!-- Pregunta 2 -->
+    <div class="res-faq-item">
+      <div class="res-faq-question" onclick="toggleResveratrolFaq(this)">
+        <span>{{ section.settings.faq2_q | default: '¿Tiene azúcar añadida o puede engordar?' }}</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+      <div class="res-faq-answer">
+        {{ section.settings.faq2_a | default: 'No tiene azúcar añadida. Su exquisito sabor proviene de extractos naturales de uvas rojas y ciruelas. Es completamente seguro para personas que cuidan sus calorías o niveles de glucosa.' }}
+      </div>
+    </div>
+
+    <!-- Pregunta 3 -->
+    <div class="res-faq-item">
+      <div class="res-faq-question" onclick="toggleResveratrolFaq(this)">
+        <span>{{ section.settings.faq3_q | default: '¿En cuánto tiempo comienzo a notar resultados?' }}</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+      <div class="res-faq-answer">
+        {{ section.settings.faq3_a | default: 'Desde la primera semana sentirás mayor vitalidad y ligereza. Entre la tercera y cuarta semana notarás mejoras visibles en la elasticidad, hidratación y luminosidad de tu piel, así como mayor fortaleza en uñas y cabello gracias al colágeno hidrolizado y la biotina.' }}
+      </div>
+    </div>
+
+    <!-- Pregunta 4 -->
+    <div class="res-faq-item">
+      <div class="res-faq-question" onclick="toggleResveratrolFaq(this)">
+        <span>{{ section.settings.faq4_q | default: '¿Cuenta con Registro Sanitario INVIMA?' }}</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+      <div class="res-faq-answer">
+        {{ section.settings.faq4_a | default: 'Sí, 100% legal y certificado en Colombia con Registro Sanitario INVIMA vigente. Es elaborado bajo estrictas normas de Buenas Prácticas de Manufactura (BPM).' }}
+      </div>
+    </div>
+
+    <!-- Pregunta 5 -->
+    <div class="res-faq-item">
+      <div class="res-faq-question" onclick="toggleResveratrolFaq(this)">
+        <span>{{ section.settings.faq5_q | default: '¿Cómo funciona el envío y el pago contraentrega?' }}</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+      <div class="res-faq-answer">
+        {{ section.settings.faq5_a | default: 'El envío es 100% GRATIS a cualquier ciudad o municipio de Colombia con cobertura. Despachamos en 24-48 horas con empresas oficiales (Servientrega, Coordinadora, Interrapidísimo o Envía). Pagas en efectivo directamente al repartidor cuando recibas tu paquete.' }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function toggleResveratrolFaq(btn) {
+    var item = btn.closest('.res-faq-item');
+    if (!item) return;
+    item.classList.toggle('active');
+  }
+</script>
+
+{%- style -%}
+  {% if section.settings.footer_bg != blank %}
+    #shopify-section-{{ section.id }} .res-footer { background-color: {{ section.settings.footer_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 11. FOOTER INSTITUCIONAL Y GARANTÍAS -->
+{% render 'landing-unified-footer' %}
+
+<!-- MODAL DE PEDIDO CONTRAENTREGA DIRECTO -->
+<div class="res-modal-overlay res-resveratrol-section" id="resOrderModalOverlay" onclick="closeResveratrolModalOnBg(event)">
+  <div class="res-modal-card">
+    <button type="button" class="res-modal-close-btn" onclick="closeResveratrolModal()" aria-label="Cerrar modal">&times;</button>
+    
+    <div class="res-modal-header">
+      <h3>Completa tu Pedido Contra Entrega</h3>
+      <p>
+        <span>🚚 Envío Gratis a Colombia</span> &bull; <span>💵 Pagas al recibir en tu puerta</span>
+      </p>
+    </div>
+
+    <!-- Selector de Paquete dentro del Modal (Default: 1 Frasco $101.500) -->
+    <div class="res-modal-packages">
+      <label class="res-modal-pkg-item active" onclick="selectResveratrolModalPkg('46782983700654', 101500, '1 Frasco (500 ml)', this)">
+        <div style="display: flex; align-items: center;">
+          <input type="radio" name="res_modal_pack" value="46782983700654" checked>
+          <div class="res-modal-pkg-info">
+            <strong style="color:var(--res-gold);">1 Frasco (500 ml) · TRATAMIENTO 30 DÍAS</strong>
+            <span>Fórmula Líquida Antioxidante · Envío Gratis</span>
+          </div>
+        </div>
+        <div class="res-modal-pkg-price">$101.500</div>
+      </label>
+
+      <label class="res-modal-pkg-item" onclick="selectResveratrolModalPkg('46782983733422', 144900, 'Paquete x 2 (Más Vendido)', this)">
+        <div style="display: flex; align-items: center;">
+          <input type="radio" name="res_modal_pack" value="46782983733422">
+          <div class="res-modal-pkg-info">
+            <strong>2 Frascos (1.000 ml) · MÁS POPULAR</strong>
+            <span>Tratamiento 60 días · Ahorras $58.100</span>
+          </div>
+        </div>
+        <div class="res-modal-pkg-price">$144.900</div>
+      </label>
+
+      <label class="res-modal-pkg-item" onclick="selectResveratrolModalPkg('46782983766190', 194900, 'Paquete x 3 (Mayor Ahorro)', this)">
+        <div style="display: flex; align-items: center;">
+          <input type="radio" name="res_modal_pack" value="46782983766190">
+          <div class="res-modal-pkg-info">
+            <strong>3 Frascos (1.500 ml) · MÁXIMO AHORRO</strong>
+            <span>Tratamiento 90 días · Ahorras $109.600</span>
+          </div>
+        </div>
+        <div class="res-modal-pkg-price">$194.900</div>
+      </label>
+    </div>
+
+    <!-- Campos de Envío -->
+    <form id="resModalOrderForm" onsubmit="submitResveratrolOrder(event)">
+      <div class="res-form-group">
+        <label for="resModalNombre">Nombre Completo *</label>
+        <input type="text" id="resModalNombre" required placeholder="Ej: Carolina Morales">
+      </div>
+
+      <div class="res-form-row-2">
+        <div class="res-form-group">
+          <label for="resModalCelular">Celular / WhatsApp *</label>
+          <input type="tel" id="resModalCelular" required placeholder="Ej: 310 123 4567">
+        </div>
+        <div class="res-form-group">
+          <label for="resModalDepto">Departamento *</label>
+          <select id="resModalDepto" required onchange="updateResveratrolCities(this.value, 'resModalCiudad')">
+            <option value="">Seleccionar...</option>
+            <option value="Antioquia">Antioquia</option>
+            <option value="Bogotá D.C.">Bogotá D.C.</option>
+            <option value="Valle del Cauca">Valle del Cauca</option>
+            <option value="Cundinamarca">Cundinamarca</option>
+            <option value="Atlántico">Atlántico</option>
+            <option value="Santander">Santander</option>
+            <option value="Bolívar">Bolívar</option>
+            <option value="Boyacá">Boyacá</option>
+            <option value="Caldas">Caldas</option>
+            <option value="Cauca">Cauca</option>
+            <option value="Cesar">Cesar</option>
+            <option value="Córdoba">Córdoba</option>
+            <option value="Huila">Huila</option>
+            <option value="Magdalena">Magdalena</option>
+            <option value="Meta">Meta</option>
+            <option value="Nariño">Nariño</option>
+            <option value="Norte de Santander">Norte de Santander</option>
+            <option value="Quindío">Quindío</option>
+            <option value="Risaralda">Risaralda</option>
+            <option value="Sucre">Sucre</option>
+            <option value="Tolima">Tolima</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="res-form-row-2">
+        <div class="res-form-group">
+          <label for="resModalCiudad">Ciudad / Municipio *</label>
+          <input type="text" id="resModalCiudad" required placeholder="Ej: Medellín / Bogotá">
+        </div>
+        <div class="res-form-group">
+          <label for="resModalDireccion">Dirección Completa *</label>
+          <input type="text" id="resModalDireccion" required placeholder="Ej: Cra 43A # 18 Sur-35 Apto 502">
+        </div>
+      </div>
+
+      <div class="res-form-group">
+        <label for="resModalBarrio">Barrio o Indicaciones</label>
+        <input type="text" id="resModalBarrio" placeholder="Ej: El Poblado, frente al parque">
+      </div>
+
+      <button type="submit" id="resConfirmBtn" class="res-modal-submit-btn">
+        <span>CONFIRMAR PEDIDO CONTRAENTREGA · $101.500 COP</span>
+      </button>
+
+      <button type="button" onclick="sendResveratrolToWhatsApp()" style="width: 100%; background: #25D366; color: #FFFFFF; font-weight: 800; font-size: 13.5px; padding: 11px; border-radius: 9px; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 8px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <span>Pedir por WhatsApp Directo</span>
+      </button>
+
+      <p style="text-align: center; font-size: 11px; color: var(--res-lavender-dim); margin-top: 10px;">
+        🔒 Tus datos están protegidos. No cobramos nada por adelantado.
+      </p>
+    </form>
+  </div>
+</div>
+
+<script>
+  var resActiveVariant = '46782983700654';
+  var resActivePrice = 101500;
+  var resActivePackName = '1 Frasco (500 ml)';
+
+  function openResveratrolModal(variantId, price, packName) {
+    if (variantId) resActiveVariant = variantId;
+    if (price) resActivePrice = price;
+    if (packName) resActivePackName = packName;
+
+    var radios = document.querySelectorAll('input[name="res_modal_pack"]');
+    radios.forEach(function(r) {
+      if (r.value === resActiveVariant) {
+        r.checked = true;
+        if (r.closest('.res-modal-pkg-item')) r.closest('.res-modal-pkg-item').classList.add('active');
+      } else {
+        r.checked = false;
+        if (r.closest('.res-modal-pkg-item')) r.closest('.res-modal-pkg-item').classList.remove('active');
+      }
+    });
+
+    var confirmBtn = document.getElementById('resConfirmBtn');
+    if (confirmBtn) {
+      confirmBtn.innerHTML = '<span>CONFIRMAR PEDIDO CONTRAENTREGA · $' + Number(resActivePrice).toLocaleString('es-CO') + ' COP</span>';
+    }
+
+    var overlay = document.getElementById('resOrderModalOverlay');
+    if (overlay) overlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeResveratrolModal() {
+    var overlay = document.getElementById('resOrderModalOverlay');
+    if (overlay) overlay.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  function closeResveratrolModalOnBg(e) {
+    if (e.target && e.target.id === 'resOrderModalOverlay') {
+      closeResveratrolModal();
+    }
+  }
+
+  function selectResveratrolModalPkg(variantId, price, packName, labelEl) {
+    resActiveVariant = variantId;
+    resActivePrice = price;
+    resActivePackName = packName;
+
+    document.querySelectorAll('.res-modal-pkg-item').forEach(function(item) {
+      item.classList.remove('active');
+    });
+    if (labelEl) labelEl.classList.add('active');
+
+    var confirmBtn = document.getElementById('resConfirmBtn');
+    if (confirmBtn) {
+      confirmBtn.innerHTML = '<span>CONFIRMAR PEDIDO CONTRAENTREGA · $' + Number(price).toLocaleString('es-CO') + ' COP</span>';
+    }
+
+    var stickyPrice = document.getElementById('resStickyPriceText');
+    if (stickyPrice) {
+      stickyPrice.textContent = '$' + Number(price).toLocaleString('es-CO') + ' COP';
+    }
+  }
+
+  function selectResveratrolInlinePkg(variantId, price, packName, labelEl) {
+    resActiveVariant = variantId;
+    resActivePrice = price;
+    resActivePackName = packName;
+
+    var items = document.querySelectorAll('#resInlinePackages .res-modal-pkg-item');
+    items.forEach(function(item) { item.classList.remove('active'); });
+    if (labelEl) labelEl.classList.add('active');
+
+    var confirmBtn = document.getElementById('resInlineConfirmBtn');
+    if (confirmBtn) {
+      confirmBtn.innerHTML = '<span>CONFIRMAR PEDIDO CONTRAENTREGA · $' + Number(price).toLocaleString('es-CO') + ' COP</span>';
+    }
+
+    var stickyPrice = document.getElementById('resStickyPriceText');
+    if (stickyPrice) {
+      stickyPrice.textContent = '$' + Number(price).toLocaleString('es-CO') + ' COP';
+    }
+  }
+
+  function updateResveratrolCities(depto, targetSelectId) {
+    var select = document.getElementById(targetSelectId);
+    if (!select) return;
+    select.placeholder = "Ciudad / Municipio (" + depto + ")";
+  }
+
+  function submitResveratrolOrder(e) {
+    e.preventDefault();
+    var nombre = document.getElementById('resModalNombre').value.trim();
+    var celular = document.getElementById('resModalCelular').value.trim();
+    var depto = document.getElementById('resModalDepto').value;
+    var ciudad = document.getElementById('resModalCiudad').value.trim();
+    var direccion = document.getElementById('resModalDireccion').value.trim();
+    var barrio = document.getElementById('resModalBarrio').value.trim();
+
+    if (!nombre || !celular || !depto || !ciudad || !direccion) {
+      alert('Por favor completa todos los campos obligatorios (*)');
+      return;
+    }
+
+    var orderData = {
+      producto: 'Resveratrol 500 ml – Fórmula Única',
+      paquete: resActivePackName,
+      precio: resActivePrice,
+      variantId: resActiveVariant,
+      cliente: { nombre: nombre, celular: celular, departamento: depto, ciudad: ciudad, direccion: direccion, barrio: barrio },
+      fecha: new Date().toISOString()
+    };
+    try {
+      localStorage.setItem('wtv_last_resveratrol_order', JSON.stringify(orderData));
+    } catch(err) {}
+
+    // Conexión oficial a Shopify Checkout con datos de envío pre-cargados
+    var checkoutUrl = '/cart/' + encodeURIComponent(resActiveVariant) + ':1?note=' + encodeURIComponent('Pedido Contraentrega - Resveratrol: ' + resActivePackName + ' | Cliente: ' + nombre + ' - Tel: ' + celular + ' - Dir: ' + direccion + (barrio ? ' (' + barrio + ')' : '') + ', ' + ciudad + ', ' + depto);
+    
+    if (celular) checkoutUrl += '&checkout[shipping_address][phone]=' + encodeURIComponent(celular);
+    if (nombre) checkoutUrl += '&checkout[shipping_address][first_name]=' + encodeURIComponent(nombre);
+    if (direccion) checkoutUrl += '&checkout[shipping_address][address1]=' + encodeURIComponent(direccion);
+    if (ciudad) checkoutUrl += '&checkout[shipping_address][city]=' + encodeURIComponent(ciudad);
+    if (depto) checkoutUrl += '&checkout[shipping_address][province]=' + encodeURIComponent(depto);
+
+    window.location.href = checkoutUrl;
+  }
+
+  function submitResveratrolInlineOrder(e) {
+    e.preventDefault();
+    var nombre = document.getElementById('resInlineNombre').value.trim();
+    var celular = document.getElementById('resInlineCelular').value.trim();
+    var depto = document.getElementById('resInlineDepto').value;
+    var ciudad = document.getElementById('resInlineCiudad').value.trim();
+    var direccion = document.getElementById('resInlineDireccion').value.trim();
+    var barrio = document.getElementById('resInlineBarrio').value.trim();
+
+    if (!nombre || !celular || !depto || !ciudad || !direccion) {
+      alert('Por favor completa todos los campos obligatorios (*)');
+      return;
+    }
+
+    var checkoutUrl = '/cart/' + encodeURIComponent(resActiveVariant) + ':1?note=' + encodeURIComponent('Pedido Contraentrega - Resveratrol: ' + resActivePackName + ' | Cliente: ' + nombre + ' - Tel: ' + celular + ' - Dir: ' + direccion + (barrio ? ' (' + barrio + ')' : '') + ', ' + ciudad + ', ' + depto);
+    
+    if (celular) checkoutUrl += '&checkout[shipping_address][phone]=' + encodeURIComponent(celular);
+    if (nombre) checkoutUrl += '&checkout[shipping_address][first_name]=' + encodeURIComponent(nombre);
+    if (direccion) checkoutUrl += '&checkout[shipping_address][address1]=' + encodeURIComponent(direccion);
+    if (ciudad) checkoutUrl += '&checkout[shipping_address][city]=' + encodeURIComponent(ciudad);
+    if (depto) checkoutUrl += '&checkout[shipping_address][province]=' + encodeURIComponent(depto);
+
+    window.location.href = checkoutUrl;
+  }
+
+  function sendResveratrolToWhatsApp() {
+    var msg = "¡Hola World TV! 👋 Quiero pedir *Resveratrol 500 ml* con pago contraentrega. ¿Tienen disponibilidad para envío hoy mismo?";
+    window.open("https://wa.me/573170662156?text=" + encodeURIComponent(msg), '_blank');
+  }
+
+  // Sticky Bar Scroll Listener
+  (function() {
+    function initResSticky() {
+      var bar = document.getElementById('resStickyBar');
+      if (!bar) return;
+      function onScroll() {
+        if (window.scrollY > 420) {
+          bar.classList.add('is-visible');
+        } else {
+          bar.classList.remove('is-visible');
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initResSticky);
+    } else {
+      initResSticky();
+    }
+  })();
+</script>
+
+{%- style -%}
+  {% if section.settings.bar_bg != blank %}
+    #shopify-section-{{ section.id }} .res-sticky-bar { background: {{ section.settings.bar_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .res-sticky-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .res-sticky-btn { color: {{ section.settings.btn_text_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 12. BARRA FLOTANTE MÓVIL (STICKY BUY BAR) -->
+<div class="res-sticky-bar res-resveratrol-section" id="resStickyBar" {{ section.shopify_attributes }}>
+  <div class="res-sticky-content">
+    <div class="res-sticky-info">
+      <span class="res-sticky-label">Paquete Seleccionado:</span>
+      <strong id="resStickyPriceText">{{ section.settings.price | default: '$169.900 COP' }}</strong>
+    </div>
+    <button type="button" class="res-sticky-btn" onclick="openResveratrolModal(resActiveVariant || '46782983733422', 169900, '2 Frascos (Recomendado)')">
+      <span>PEDIR CONTRAENTREGA</span>
+    </button>
+  </div>
+</div>

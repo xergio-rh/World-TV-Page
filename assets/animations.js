@@ -14,15 +14,9 @@ document.addEventListener('DOMContentLoaded', () => {
     '.review-card',
     '.vision-container > div',
     '.outlet-banner',
-    '.filters-container',
-    '.product-gallery-card',
-    '.product-info-card',
     '.divider-banner',
     '.section-title-center',
-    '.ingredient-card',
-    '.usage-card-wrapper',
-    '.badge-item',
-    '.footer-col'
+    '.ingredient-card'
   ];
 
   const elementsToReveal = document.querySelectorAll(revealSelectors.join(', '));

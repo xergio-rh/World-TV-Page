@@ -2,11 +2,15 @@
   "sections": {
     "main": {
       "type": "main-cart",
-      "settings": {}
+      "settings": {
+        "title": "TU CARRITO DE COMPRAS",
+        "checkout_btn_label": "FINALIZAR COMPRA",
+        "empty_msg": "Tu carrito está vacío actualmente.",
+        "empty_btn_label": "EXPLORAR PRODUCTOS"
+      }
     }
   },
   "order": [
     "main"
   ]
 }
-

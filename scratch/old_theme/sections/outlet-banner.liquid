@@ -1,0 +1,136 @@
+<!-- 8. BANNER OUTLET MOLDEADORAS ROTATIVO -->
+<section class="outlet-section" {{ section.shopify_attributes }}>
+  {% assign s1_pc = section.settings.slide1_desktop_img | image_url: width: 1920 %}
+  {% assign s1_mob = section.settings.slide1_mobile_img | image_url: width: 800 %}
+  {% if section.settings.slide1_desktop_img == blank %}{% assign s1_pc = 'banner_outlet_slide_1.png' | asset_url %}{% endif %}
+  {% if section.settings.slide1_mobile_img == blank %}{% assign s1_mob = 'banner_outlet_slide_1_mobile.png' | asset_url %}{% endif %}
+
+  {% assign s2_pc = section.settings.slide2_desktop_img | image_url: width: 1920 %}
+  {% assign s2_mob = section.settings.slide2_mobile_img | image_url: width: 800 %}
+  {% if section.settings.slide2_desktop_img == blank %}{% assign s2_pc = 'banner_outlet_slide_2.png' | asset_url %}{% endif %}
+  {% if section.settings.slide2_mobile_img == blank %}{% assign s2_mob = 'banner_outlet_slide_2_mobile.png' | asset_url %}{% endif %}
+
+  <div class="outlet-banner" id="outletBannerSlider" data-autoplay="true" data-interval="5000">
+    <div class="outlet-slides-track">
+      <!-- SLIDE 1 -->
+      <div class="outlet-slide active" data-slide-index="0">
+        <div class="outlet-slide-bg"
+             data-desktop-bg="{{ s1_pc }}"
+             data-mobile-bg="{{ s1_mob }}"
+             style="background-image: url('{{ s1_pc }}');">
+        </div>
+      </div>
+      <!-- SLIDE 2 -->
+      <div class="outlet-slide" data-slide-index="1">
+        <div class="outlet-slide-bg"
+             data-desktop-bg="{{ s2_pc }}"
+             data-mobile-bg="{{ s2_mob }}"
+             style="background-image: url('{{ s2_pc }}');">
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTENIDO SUPERPUESTO (TITULO Y BOTÓN) -->
+    <div class="outlet-content-overlay">
+      <div class="outlet-content-inner">
+        {% if section.settings.title != blank %}
+          <h2 class="outlet-title">{{ section.settings.title }}</h2>
+        {% endif %}
+        {% if section.settings.subtitle != blank %}
+          <p style="color: #FFF; font-size: 15px; margin-bottom: 16px;">{{ section.settings.subtitle }}</p>
+        {% endif %}
+        {% if section.settings.button_text != blank %}
+          <a href="{{ section.settings.button_link | default: '/collections/outlet-prendas-moldeadoras-y-termicas' }}" class="outlet-btn">
+            <span>{{ section.settings.button_text }}</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- INDICADORES (DOTS) EN DESKTOP -->
+    <div class="outlet-dots" aria-label="Navegación de diapositivas">
+      <button type="button" class="outlet-dot active" data-slide="0" aria-label="Ir a diapositiva 1"></button>
+      <button type="button" class="outlet-dot" data-slide="1" aria-label="Ir a diapositiva 2"></button>
+    </div>
+
+    <!-- FLECHAS DE NAVEGACIÓN LATERALES (SOLO MÓVIL) -->
+    <button type="button" class="outlet-arrow outlet-arrow-prev" aria-label="Ver imagen anterior">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+    <button type="button" class="outlet-arrow outlet-arrow-next" aria-label="Ver imagen siguiente">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Banner Outlet Rotativo",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "OUTLET"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtítulo Opcional",
+      "default": "Prendas moldeadoras y térmicas con descuento exclusivo"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Texto del botón",
+      "default": "Ver prendas"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Enlace del botón"
+    },
+    {
+      "type": "header",
+      "content": "Diapositiva 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "slide1_desktop_img",
+      "label": "Imagen Computador Slide 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "slide1_mobile_img",
+      "label": "Imagen Celular Slide 1"
+    },
+    {
+      "type": "header",
+      "content": "Diapositiva 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "slide2_desktop_img",
+      "label": "Imagen Computador Slide 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "slide2_mobile_img",
+      "label": "Imagen Celular Slide 2"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Banner Outlet Rotativo"
+    }
+  ]
+}
+{% endschema %}

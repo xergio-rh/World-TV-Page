@@ -1,0 +1,950 @@
+<!-- ==========================================================================
+     SNIPPET: LANDING PAGE SÉRUM FACIAL VITAMINA C (WORLD TV COLOMBIA)
+     Architecture: Blue Line Clean Mobile-First Standard
+     Route: /serum | /pages/serum | #serum
+     ========================================================================== -->
+
+<!-- 1. BARRA SUPERIOR DE ANUNCIO CON TICKER CONTINUO -->
+<div class="sf-marquee-strip sf-serum-section">
+  <div class="sf-marquee-track">
+    <div class="sf-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+      <span>DESPACHO PRIORITARIO HOY EN 24-48H</span>
+    </div>
+    <div class="sf-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>REGISTRO SANITARIO INVIMA OFICIAL</span>
+    </div>
+    <div class="sf-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      <span>ENVÍO INCLUIDO A TODA COLOMBIA</span>
+    </div>
+    <div class="sf-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      <span>PAGAS AL RECIBIR EN EFECTIVO EN CASA</span>
+    </div>
+
+    <!-- Duplicado loop -->
+    <div class="sf-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+      <span>DESPACHO PRIORITARIO HOY EN 24-48H</span>
+    </div>
+    <div class="sf-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>REGISTRO SANITARIO INVIMA OFICIAL</span>
+    </div>
+    <div class="sf-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      <span>ENVÍO INCLUIDO A TODA COLOMBIA</span>
+    </div>
+    <div class="sf-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      <span>PAGAS AL RECIBIR EN EFECTIVO EN CASA</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVEGACIÓN PRINCIPAL LANDING -->
+<nav class="sf-landing-nav sf-serum-section">
+  <div class="sf-nav-container">
+    <a href="/serum" class="sf-nav-logo" aria-label="World TV Colombia">
+      <img src="{{ 'logo-white-text.png' | asset_url }}" alt="World TV Colombia" width="150" height="42" loading="eager">
+    </a>
+
+    <div class="sf-nav-trust-pill">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>Fórmula Dermo-Activa Vitamina C</span>
+    </div>
+
+    <button type="button" class="sf-nav-cta-btn" onclick="openSerumModal('47994789134510', 118405, '1 Frasco (30 ml)')">
+      <span>PEDIR CONTRAENTREGA</span>
+    </button>
+  </div>
+</nav>
+
+<!-- 2. HERO PRINCIPAL DE ALTA CONVERSIÓN -->
+<section class="sf-hero-section sf-serum-section">
+  <div class="sf-hero-grid">
+    
+    <!-- COLUMNA VISUAL DEL PRODUCTO -->
+    <div class="sf-hero-visual">
+      <div class="sf-visual-glow"></div>
+      
+      <div class="sf-badge-floating top-left">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+        <span>Fórmula Dermo-Activa · 30ml</span>
+      </div>
+
+      <img id="sfHeroImg" class="sf-main-product-img" src="{{ 'serum_x2.png' | asset_url }}" alt="Sérum Facial Vitamina C World TV" width="823" height="823" loading="eager">
+
+      <div class="sf-badge-floating bottom-right">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>Pagas Solo al Recibir</span>
+      </div>
+    </div>
+
+    <!-- COLUMNA COPY PERSUASIVO -->
+    <div class="sf-hero-copy">
+      
+      <!-- SOCIAL PROOF RATING -->
+      <div class="sf-rating-pill">
+        <div class="sf-stars">★★★★★</div>
+        <span class="sf-rating-text">4.9/5 · Más de 14.200 pieles renovadas</span>
+        <span class="sf-tag-verified">VERIFICADO</span>
+      </div>
+
+      <!-- TITULAR DE IMPACTO -->
+      <h1 class="sf-hero-headline">
+        Recupera la luminosidad de tu piel, aclara manchas y 
+        <span class="gold">atenúa líneas de expresión</span>
+      </h1>
+
+      <!-- SUBTÍTULO DESCRIPTIVO -->
+      <p class="sf-hero-subheadline">
+        Concentrado facial de alta pureza con Vitamina C estabilizada, Ácido Hialurónico, Vitamina E y Extractos Botánicos. Absorción ultraligera no grasa con efecto antioxidante y tensor inmediato.
+      </p>
+
+      <!-- CAJA DE OFERTA Y PRECIO -->
+      <div class="sf-hero-price-box">
+        <div class="sf-price-row">
+          <span class="sf-price-current">$118.405 <small>COP</small></span>
+          <span class="sf-price-old">$130.000</span>
+          <span class="sf-discount-tag">AHORRA $11.595 · 1 FRASCO</span>
+        </div>
+        <div class="sf-micro-trust">
+          <span>✓ Envío Incluido a Colombia</span>
+          <span>✓ Pagas al recibir en casa</span>
+        </div>
+      </div>
+
+      <!-- BOTÓN MAESTRO DE ACCIÓN -->
+      <button type="button" class="sf-btn-cta-master" onclick="openSerumModal('47994789134510', 118405, '1 Frasco (30 ml)')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        <span>PEDIR AHORA · PAGO CONTRAENTREGA</span>
+      </button>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 3. CREDENCIALES DE CONFIANZA Y CERTIFICACIONES -->
+<section class="sf-credentials-section sf-serum-section">
+  <div class="sf-credentials-grid">
+    
+    <div class="sf-credential-card">
+      <div class="sf-credential-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      </div>
+      <div class="sf-credential-text">
+        <strong>Registro Sanitario INVIMA</strong>
+        <span>Fórmula 100% legal y avalada en Colombia</span>
+      </div>
+    </div>
+
+    <div class="sf-credential-card">
+      <div class="sf-credential-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+      </div>
+      <div class="sf-credential-text">
+        <strong>Testeado Dermatológicamente</strong>
+        <span>Apto para todo tipo de piel incluso sensibles</span>
+      </div>
+    </div>
+
+    <div class="sf-credential-card">
+      <div class="sf-credential-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+      </div>
+      <div class="sf-credential-text">
+        <strong>Base Dermo-Ligera</strong>
+        <span>Rápida absorción, sin sensación grasosa</span>
+      </div>
+    </div>
+
+    <div class="sf-credential-card">
+      <div class="sf-credential-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      </div>
+      <div class="sf-credential-text">
+        <strong>Pago Contraentrega</strong>
+        <span>Pagas en efectivo en la puerta de tu casa</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 4. BENEFICIOS CLÍNICOS Y COSMÉTICOS -->
+<section class="sf-benefits-section sf-serum-section">
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      <span class="sf-section-badge">RESULTADOS VISIBLES DESDE LAS PRIMERAS SEMANAS</span>
+      <h2 class="sf-section-title">Transformación integral para la juventud de tu rostro</h2>
+      <p class="sf-section-lead">Una fórmula cosmecéutica de alta penetración que combate los 4 signos principales del envejecimiento cutáneo sin irritar tu piel.</p>
+    </div>
+
+    <div class="sf-benefits-grid">
+      
+      <div class="sf-benefit-card">
+        <div class="sf-benefit-header">
+          <div class="sf-benefit-badge-num">1</div>
+          <h3 class="sf-benefit-title">Luminosidad y Resplandor Radiante</h3>
+        </div>
+        <p class="sf-benefit-desc">Elimina el aspecto de piel cansada y opaca. La Vitamina C neutraliza los radicales libres del ambiente, devolviendo una luz natural y saludable a tu cutis.</p>
+      </div>
+
+      <div class="sf-benefit-card">
+        <div class="sf-benefit-header">
+          <div class="sf-benefit-badge-num">2</div>
+          <h3 class="sf-benefit-title">Despigmentación y Tono Uniforme</h3>
+        </div>
+        <p class="sf-benefit-desc">Inhibe la sobreproducción de melanina para atenuar visiblemente manchas solares, manchas hormonales (melasma) e hiperpigmentación post-acné.</p>
+      </div>
+
+      <div class="sf-benefit-card">
+        <div class="sf-benefit-header">
+          <div class="sf-benefit-badge-num">3</div>
+          <h3 class="sf-benefit-title">Hidratación Profunda con Ácido Hialurónico</h3>
+        </div>
+        <p class="sf-benefit-desc">Atrae hasta 1.000 veces su peso en agua a las capas dérmicas, rellenando micro-arrugas y manteniendo el rostro jugoso y suave durante todo el día.</p>
+      </div>
+
+      <div class="sf-benefit-card">
+        <div class="sf-benefit-header">
+          <div class="sf-benefit-badge-num">4</div>
+          <h3 class="sf-benefit-title">Efecto Tensor y Estímulo de Colágeno</h3>
+        </div>
+        <p class="sf-benefit-desc">Reactiva los fibroblastos dérmicos para sintetizar nuevo colágeno natural, restaurando la firmeza, elasticidad y definición del óvalo facial.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 5. INGREDIENTES ACTIVOS DE ALTA PUREZA -->
+<section class="sf-ingredients-section sf-serum-section">
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      <span class="sf-section-badge">SINERGIA COSMECÉUTICA AVANZADA</span>
+      <h2 class="sf-section-title">5 Activos Clave en Perfecta Armonía Dérmica</h2>
+      <p class="sf-section-lead">Cada gota reúne concentraciones óptimas de ingredientes clínicamente comprobados para penetrar las capas profundas de tu piel sin causar descamación ni rojeces.</p>
+    </div>
+
+    <div class="sf-ingredients-grid">
+      
+      <!-- INGREDIENTE 1: VITAMINA C -->
+      <div class="sf-ingredient-card">
+        <img class="sf-ingredient-img" src="{{ 'serum_ing_vitaminac.png' | asset_url }}" alt="Vitamina C Estabilizada" width="80" height="80" loading="lazy">
+        <h4 class="sf-ingredient-name">Vitamina C Pura</h4>
+        <span class="sf-ingredient-role">Iluminador & Antioxidante</span>
+        <p class="sf-ingredient-desc">Forma estabilizada de máxima biodisponibilidad que neutraliza el daño solar y despigmenta manchas.</p>
+      </div>
+
+      <!-- INGREDIENTE 2: ÁCIDO HIALURÓNICO -->
+      <div class="sf-ingredient-card">
+        <img class="sf-ingredient-img" src="{{ 'serum_ing_hialuronico.png' | asset_url }}" alt="Ácido Hialurónico" width="80" height="80" loading="lazy">
+        <h4 class="sf-ingredient-name">Ácido Hialurónico</h4>
+        <span class="sf-ingredient-role">Hidratación Multicapa</span>
+        <p class="sf-ingredient-desc">Moléculas de bajo y alto peso que retienen agua y restauran la elasticidad cutánea.</p>
+      </div>
+
+      <!-- INGREDIENTE 3: VITAMINA E -->
+      <div class="sf-ingredient-card">
+        <img class="sf-ingredient-img" src="{{ 'serum_ing_vitaminae.png' | asset_url }}" alt="Vitamina E" width="80" height="80" loading="lazy">
+        <h4 class="sf-ingredient-name">Vitamina E Pura</h4>
+        <span class="sf-ingredient-role">Escudo Dérmico</span>
+        <p class="sf-ingredient-desc">Potencia la acción de la Vitamina C y refuerza la barrera lipídica contra la polución urbana.</p>
+      </div>
+
+      <!-- INGREDIENTE 4: EXTRACTOS BOTÁNICOS -->
+      <div class="sf-ingredient-card">
+        <img class="sf-ingredient-img" src="{{ 'serum_ing_botanico.png' | asset_url }}" alt="Extractos Botánicos" width="80" height="80" loading="lazy">
+        <h4 class="sf-ingredient-name">Extractos Botánicos</h4>
+        <span class="sf-ingredient-role">Calmante & Descongestivo</span>
+        <p class="sf-ingredient-desc">Fitocomplejos vegetales que calman rojeces, suavizan la textura y reducen poros dilatados.</p>
+      </div>
+
+      <!-- INGREDIENTE 5: BASE DERMO-LIGERA -->
+      <div class="sf-ingredient-card">
+        <img class="sf-ingredient-img" src="{{ 'serum_ing_dermoligera.png' | asset_url }}" alt="Base Dermo-Ligera" width="80" height="80" loading="lazy">
+        <h4 class="sf-ingredient-name">Base Dermo-Ligera</h4>
+        <span class="sf-ingredient-role">Tacto Seda No Graso</span>
+        <p class="sf-ingredient-desc">Vehículo de rápida absorción que no obstruye poros ni deja brillos grasos residuales.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 6. MODO DE USO Y RUTINA DIARIA -->
+<section class="sf-usage-section sf-serum-section">
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      <span class="sf-section-badge">RUTINA DERMOCÉUTICA SIMPLE</span>
+      <h2 class="sf-section-title">Solo 60 segundos al día para transformar tu piel</h2>
+      <p class="sf-section-lead">Incorpora el sérum fácilmente en tu cuidado diario. Textura sedosa que se absorbe de inmediato sin dejar residuos grasos.</p>
+    </div>
+
+    <div class="sf-usage-banner">
+      
+      <div class="sf-usage-visual">
+        <img src="{{ 'uso_serum.png' | asset_url }}" alt="Modo de Uso Sérum Facial" width="480" height="360" loading="lazy">
+      </div>
+
+      <div class="sf-usage-steps">
+        
+        <div class="sf-usage-step-item">
+          <div class="sf-usage-step-num">1</div>
+          <div class="sf-usage-step-text">
+            <strong>Paso 1: Limpieza Facial</strong>
+            <p>Lava tu rostro con agua tibia y tu limpiador habitual. Seca suavemente a toquecitos con una toalla limpia dejando la piel receptiva.</p>
+          </div>
+        </div>
+
+        <div class="sf-usage-step-item">
+          <div class="sf-usage-step-num">2</div>
+          <div class="sf-usage-step-text">
+            <strong>Paso 2: Dosificación Precisa</strong>
+            <p>Deposita de 3 a 4 gotas en la yema de tus dedos o directamente sobre frente, mejillas y mentón, evitando el contacto del gotero con la piel.</p>
+          </div>
+        </div>
+
+        <div class="sf-usage-step-item">
+          <div class="sf-usage-step-num">3</div>
+          <div class="sf-usage-step-text">
+            <strong>Paso 3: Masaje Ascendente</strong>
+            <p>Extiende con movimientos suaves ascendentes y circulares desde el centro hacia afuera y en el cuello. En el día, sella siempre con tu protector solar favorito.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 7. TABLA DE PAQUETES Y PRECIOS PROMOCIONALES -->
+<section class="sf-pricing-section sf-serum-section" id="ofertas">
+  <div class="sf-section-container">
+    <div class="sf-section-header">
+      <span class="sf-section-badge">PROMOCIONES EXCLUSIVAS DE HOY</span>
+      <h2 class="sf-section-title">Elige tu tratamiento de luminosidad facial</h2>
+      <p class="sf-section-lead">Envío prioritario incluido a toda Colombia. Pagas en efectivo únicamente cuando el repartidor te entregue en tus manos.</p>
+    </div>
+
+    <div class="sf-bundles-grid">
+      
+      <!-- PAQUETE 1: 1 FRASCO -->
+      <div class="sf-bundle-card" onclick="openSerumModal('47994789134510', 118405, '1 Frasco (20 ml)')">
+        <div class="sf-bundle-top">
+          <h3>Lleva 1 Frasco</h3>
+          <p class="sf-bundle-subtitle">Tratamiento inicial de 30 días</p>
+        </div>
+        <img class="sf-bundle-img" src="{{ 'serum_x1.png' | asset_url }}" alt="1 Frasco Sérum Facial Vitamina C" width="175" height="160" loading="eager">
+        <div class="sf-bundle-pricing">
+          <span class="sf-b-old">$130.000</span>
+          <div class="sf-b-current">$118.405 <small>COP</small></div>
+          <span class="sf-b-tag green">AHORRAS $11.595</span>
+        </div>
+        <ul class="sf-bundle-perks">
+          <li>✓ 1 Frasco Sérum Facial con Gotero (20 ml)</li>
+          <li>✓ Envío Incluido a Toda Colombia</li>
+          <li>✓ Pagas al recibir en efectivo en casa</li>
+        </ul>
+        <button type="button" class="sf-bundle-btn secondary">ELEGIR ESTE PAQUETE</button>
+      </div>
+
+      <!-- PAQUETE 2: 2 FRASCOS (MÁS VENDIDO / RECOMENDADO) -->
+      <div class="sf-bundle-card featured" onclick="openSerumModal('47994789101742', 199900, 'Dúo Luminosidad (2 Frascos)')">
+        <div class="sf-bundle-ribbon">★ MÁS VENDIDO · RECOMENDADO</div>
+        <div class="sf-bundle-top">
+          <h3>Lleva 2 Frascos</h3>
+          <p class="sf-bundle-subtitle">Dúo Luminosidad Continua (60 días)</p>
+        </div>
+        <img class="sf-bundle-img" src="{{ 'serum_x2.png' | asset_url }}" alt="2 Frascos Sérum Facial Vitamina C" width="175" height="160" loading="eager">
+        <div class="sf-bundle-pricing">
+          <span class="sf-b-old">$260.000</span>
+          <div class="sf-b-current">$199.900 <small>COP</small></div>
+          <span class="sf-b-unit">Solo $99.950 por frasco</span>
+          <span class="sf-b-tag gold">AHORRAS $60.100 · EL MÁS POPULAR</span>
+        </div>
+        <ul class="sf-bundle-perks">
+          <li>⭐ Tratamiento Dermo-Intensivo 40 ml</li>
+          <li>✓ 2 Frascos Sérum Facial Vitamina C</li>
+          <li>✓ Envío Prioritario 100% Gratis</li>
+          <li>✓ Pago Contraentrega en casa</li>
+        </ul>
+        <button type="button" class="sf-bundle-btn primary">ELEGIR ESTE PAQUETE</button>
+      </div>
+
+      <!-- PAQUETE 3: 3 FRASCOS (MÁXIMO AHORRO) -->
+      <div class="sf-bundle-card" onclick="openSerumModal('47994789068974', 269900, 'Tratamiento Completo (3 Frascos)')">
+        <div class="sf-bundle-ribbon" style="background: linear-gradient(135deg, #10B981, #059669); color: #FFF;">MÁXIMO AHORRO</div>
+        <div class="sf-bundle-top">
+          <h3>Lleva 3 Frascos</h3>
+          <p class="sf-bundle-subtitle">Tratamiento Clínico Completo (90 días)</p>
+        </div>
+        <img class="sf-bundle-img" src="{{ 'serum_x3.png' | asset_url }}" alt="3 Frascos Sérum Facial Vitamina C" width="175" height="160" loading="eager">
+        <div class="sf-bundle-pricing">
+          <span class="sf-b-old">$390.000</span>
+          <div class="sf-b-current">$269.900 <small>COP</small></div>
+          <span class="sf-b-unit">Solo $89.966 por frasco</span>
+          <span class="sf-b-tag green">AHORRAS $120.100</span>
+        </div>
+        <ul class="sf-bundle-perks">
+          <li>💎 Máxima Despigmentación & Antiedad</li>
+          <li>✓ 3 Frascos Sérum Facial Vitamina C (60 ml)</li>
+          <li>✓ Envío Prioritario 100% Gratis</li>
+          <li>✓ Pago Contraentrega en casa</li>
+        </ul>
+        <button type="button" class="sf-bundle-btn secondary">ELEGIR ESTE PAQUETE</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 8. PASOS DE PAGO CONTRAENTREGA -->
+<section class="sf-cod-steps-section sf-serum-section">
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      <span class="sf-section-badge">PROCESO 100% SEGURO</span>
+      <h2 class="sf-section-title">¿Cómo funciona el Pago Contraentrega?</h2>
+      <p class="sf-section-lead">Comprar en World TV es transparente, rápido y sin riesgos: no necesitas tarjetas de crédito ni transferencias previas.</p>
+    </div>
+
+    <div class="sf-cod-grid">
+      
+      <div class="sf-cod-step-card">
+        <div class="sf-cod-icon-wrap">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+        </div>
+        <h4>1. Eliges tu Paquete</h4>
+        <p>Diligencias el formulario con tu dirección de entrega y seleccionas la cantidad deseada.</p>
+      </div>
+
+      <div class="sf-cod-step-card">
+        <div class="sf-cod-icon-wrap">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        </div>
+        <h4>2. Despacho Prioritario</h4>
+        <p>Procesamos tu orden y coordinamos la entrega exprés por Servientrega, Envía o Inter Rapidísimo en 24-48 horas.</p>
+      </div>
+
+      <div class="sf-cod-step-card">
+        <div class="sf-cod-icon-wrap">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+        </div>
+        <h4>3. Pagas en Casa</h4>
+        <p>Recibes tu producto sellado en la puerta de tu hogar u oficina y le pagas en efectivo al transportador.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 9. FORMULARIO DIRECTO INLINE EN LA PÁGINA -->
+<section class="sf-order-form-section sf-serum-section" id="pedido-directo">
+  <div class="sf-section-container small">
+    <div class="sf-section-header">
+      <span class="sf-section-badge">PEDIDO RÁPIDO SIN TARJETAS</span>
+      <h2 class="sf-section-title">Diligencia tus datos de entrega</h2>
+      <p class="sf-section-lead">Envío prioritario incluido a toda Colombia. Pagas en efectivo al recibir.</p>
+    </div>
+
+    <form class="sf-order-card" id="sfInlineOrderForm" onsubmit="submitSerumInlineOrder(event)">
+      
+      <!-- Selector de Paquete Integrado -->
+      <div class="sf-form-packages-block">
+        <label class="sf-form-label">Selecciona tu Paquete:</label>
+        <div class="sf-modal-packages" id="sfInlinePackages">
+          
+          <label class="sf-modal-pkg-item" onclick="selectSerumInlinePkg('47994789134510', 118405, '1 Frasco (30 ml)', this)">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <input type="radio" name="sf_inline_pack" value="47994789134510">
+              <div class="sf-modal-pkg-info">
+                <strong>1 Frasco (30 ml) · Tratamiento 30-45 días</strong>
+                <span>Envío Incluido a Colombia</span>
+              </div>
+            </div>
+            <div class="sf-modal-pkg-price">$118.405</div>
+          </label>
+
+          <label class="sf-modal-pkg-item active" onclick="selectSerumInlinePkg('47994789101742', 199900, 'Dúo Luminosidad (2 Frascos)', this)">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <input type="radio" name="sf_inline_pack" value="47994789101742" checked>
+              <div class="sf-modal-pkg-info">
+                <strong>2 Frascos (60 ml) · MÁS POPULAR / DÚO LUMINOSIDAD</strong>
+                <span>Tratamiento 75 días · Ahorras $60.100</span>
+              </div>
+            </div>
+            <div class="sf-modal-pkg-price">$199.900</div>
+          </label>
+
+          <label class="sf-modal-pkg-item" onclick="selectSerumInlinePkg('47994789068974', 269900, 'Tratamiento Completo (3 Frascos)', this)">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <input type="radio" name="sf_inline_pack" value="47994789068974">
+              <div class="sf-modal-pkg-info">
+                <strong>3 Frascos (90 ml) · MÁXIMO AHORRO</strong>
+                <span>Tratamiento 120 días · Ahorras $120.100</span>
+              </div>
+            </div>
+            <div class="sf-modal-pkg-price">$269.900</div>
+          </label>
+
+        </div>
+      </div>
+
+      <!-- Campos de datos de contacto y entrega -->
+      <div class="sf-form-grid">
+        <div class="sf-form-group">
+          <label class="sf-form-label">Nombre y Apellidos *</label>
+          <input type="text" id="sf_inline_name" class="sf-input" required placeholder="Ej. Valentina Gómez">
+        </div>
+        <div class="sf-form-group">
+          <label class="sf-form-label">Teléfono Móvil (WhatsApp) *</label>
+          <input type="tel" id="sf_inline_phone" class="sf-input" required placeholder="Ej. 312 345 6789">
+        </div>
+        <div class="sf-form-group">
+          <label class="sf-form-label">Departamento *</label>
+          <input type="text" id="sf_inline_dept" class="sf-input" required placeholder="Ej. Cundinamarca, Antioquia...">
+        </div>
+        <div class="sf-form-group">
+          <label class="sf-form-label">Ciudad o Municipio *</label>
+          <input type="text" id="sf_inline_city" class="sf-input" required placeholder="Ej. Bogotá, Medellín, Cali...">
+        </div>
+        <div class="sf-form-group full">
+          <label class="sf-form-label">Dirección Exacta de Entrega *</label>
+          <input type="text" id="sf_inline_address" class="sf-input" required placeholder="Calle, Carrera, Número, Barrio, Apto/Casa">
+        </div>
+        <div class="sf-form-group full">
+          <label class="sf-form-label">Instrucciones o Referencias de Entrega (Opcional)</label>
+          <input type="text" id="sf_inline_notes" class="sf-input" placeholder="Ej. Dejar en portería o tocar timbre 201">
+        </div>
+      </div>
+
+      <button type="submit" class="sf-btn-submit-order">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        <span>CONFIRMAR MI PEDIDO CONTRAENTREGA</span>
+      </button>
+
+      <div style="text-align: center; margin-top: 14px; font-size: 11px; color: #A8A29E; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>Tus datos están protegidos. Despacho seguro garantizado por World TV Colombia.</span>
+      </div>
+
+    </form>
+  </div>
+</section>
+
+<!-- 10. TESTIMONIOS Y RESEÑAS VERIFICADAS -->
+<section class="sf-reviews-section sf-serum-section">
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      <span class="sf-section-badge">EXPERIENCIAS REALES</span>
+      <h2 class="sf-section-title">Lo que dicen quienes ya iluminaron su piel</h2>
+      <p class="sf-section-lead">Más de 14.200 mujeres y hombres en Colombia han transformado la textura y el brillo de su cutis con nuestra fórmula.</p>
+    </div>
+
+    <div class="sf-reviews-grid">
+      
+      <div class="sf-review-card">
+        <div class="sf-review-author">
+          <div class="sf-review-avatar">LG</div>
+          <div class="sf-review-meta">
+            <strong>Lorena Gutiérrez</strong>
+            <span>Bogotá D.C. · Compradora Verificada</span>
+          </div>
+        </div>
+        <div class="sf-stars">★★★★★</div>
+        <p class="sf-review-text">"Tenía manchitas por el sol y después de 3 semanas con el sérum mi piel se ve con un brillo saludable que hace años no tenía. No deja sensación grasosa para nada, es una seda. ¡Súper recomendado!"</p>
+      </div>
+
+      <div class="sf-review-card">
+        <div class="sf-review-author">
+          <div class="sf-review-avatar">CR</div>
+          <div class="sf-review-meta">
+            <strong>Carolina Restrepo</strong>
+            <span>Medellín · Compradora Verificada</span>
+          </div>
+        </div>
+        <div class="sf-stars">★★★★★</div>
+        <p class="sf-review-text">"El mejor sérum con vitamina C que he probado en Colombia. Tengo piel mixta y la mayoría me sacaban brotes o me dejaban la cara brillante, pero este se absorbe en segundos y el maquillaje queda impecable encima."</p>
+      </div>
+
+      <div class="sf-review-card">
+        <div class="sf-review-author">
+          <div class="sf-review-avatar">AM</div>
+          <div class="sf-review-meta">
+            <strong>Andrea Morales</strong>
+            <span>Cali · Compradora Verificada</span>
+          </div>
+        </div>
+        <div class="sf-stars">★★★★★</div>
+        <p class="sf-review-text">"Compré la promo de 2 frascos y ha sido la mejor inversión para mi rostro. Las líneas finas alrededor de los ojos se han difuminado y el pago contraentrega fue facilísimo, llegó en 48 horas exactas."</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 11. PREGUNTAS FRECUENTES (FAQ) -->
+<section class="sf-faq-section sf-serum-section">
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      <span class="sf-section-badge">RESOLVEMOS TUS DUDAS</span>
+      <h2 class="sf-section-title">Preguntas Frecuentes</h2>
+      <p class="sf-section-lead">Todo lo que necesitas saber antes de iniciar tu tratamiento de renovación dérmica.</p>
+    </div>
+
+    <div class="sf-faq-list">
+      
+      <div class="sf-faq-item">
+        <button type="button" class="sf-faq-question" onclick="toggleSerumFaq(this)">
+          <span>¿En cuánto tiempo se empiezan a notar los resultados?</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="sf-faq-answer">
+          <p>Desde la primera aplicación notarás la piel más hidratada, suave y con un resplandor inmediato gracias al ácido hialurónico y su base dermo-ligera. Los cambios en manchas, tono uniforme y firmeza suelen ser muy visibles a partir de la segunda y tercera semana de uso diario continuo.</p>
+        </div>
+      </div>
+
+      <div class="sf-faq-item">
+        <button type="button" class="sf-faq-question" onclick="toggleSerumFaq(this)">
+          <span>¿Es apto para pieles grasas o con tendencia a acné?</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="sf-faq-answer">
+          <p>¡Totalmente! Su formulación fue desarrollada sobre una base ultraligera 100% libre de aceites comedogénicos. Se absorbe en menos de 30 segundos sin obstruir poros ni generar brotes, siendo ideal para pieles mixtas, grasas, normales o secas.</p>
+        </div>
+      </div>
+
+      <div class="sf-faq-item">
+        <button type="button" class="sf-faq-question" onclick="toggleSerumFaq(this)">
+          <span>¿Se puede usar tanto de día como de noche?</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="sf-faq-answer">
+          <p>Sí, de hecho es lo recomendado para acelerar los resultados. En la mañana protege contra los radicales libres y la polución del día (recuerda sellar siempre con protector solar FPS 50+), y en la noche estimula la reparación celular y la regeneración de colágeno mientras descansas.</p>
+        </div>
+      </div>
+
+      <div class="sf-faq-item">
+        <button type="button" class="sf-faq-question" onclick="toggleSerumFaq(this)">
+          <span>¿Tiene registro sanitario oficial en Colombia?</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="sf-faq-answer">
+          <p>Sí, cuenta con Registro Sanitario Notificación Sanitaria Obligatoria expedida por el INVIMA en Colombia, fabricado bajo estrictas normas de Buenas Prácticas de Manufactura (BPM) cosmecéutica.</p>
+        </div>
+      </div>
+
+      <div class="sf-faq-item">
+        <button type="button" class="sf-faq-question" onclick="toggleSerumFaq(this)">
+          <span>¿Cómo se realiza el pago contraentrega?</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="sf-faq-answer">
+          <p>Diligencias tu formulario aquí en la página, despachamos tu pedido por transportadora oficial (Servientrega, Envía o Inter Rapidísimo) y cuando el mensajero llegue a tu casa u oficina, le pagas el valor exacto en efectivo. ¡Cero riesgo para ti!</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+{% render 'landing-unified-footer' %}
+
+<!-- 12. BARRA FLOTANTE MÓVIL (STICKY BAR INTELIGENTE) -->
+<div class="sf-sticky-bottom-bar" id="sfStickyBar">
+  <div class="sf-sticky-content">
+    <div class="sf-sticky-info">
+      <span class="sf-sticky-label">Paquete Seleccionado:</span>
+      <span class="sf-sticky-price" id="sfStickyPrice">$199.900 COP</span>
+    </div>
+    <button type="button" class="sf-sticky-btn" onclick="openSerumModal(sfActivePackId, sfActivePrice, sfActivePackName)">
+      <span>PEDIR CONTRAENTREGA</span>
+    </button>
+  </div>
+</div>
+
+<!-- MODAL DE COMPRA RÁPIDA -->
+<div class="sf-modal-overlay" id="sfModal" onclick="if(event.target === this) closeSerumModal();">
+  <div class="sf-modal-card">
+    <button type="button" class="sf-modal-close" onclick="closeSerumModal();" aria-label="Cerrar">&times;</button>
+    
+    <div style="text-align: center; margin-bottom: 20px;">
+      <span class="sf-section-badge" style="margin-bottom: 6px;">COMPRA RÁPIDA CONTRAENTREGA</span>
+      <h3 style="font-size: 20px; font-weight: 900; color: #FFFFFF; margin: 0 0 4px;">Pide tu Sérum Facial Vitamina C</h3>
+      <p style="font-size: 12px; color: #A8A29E; margin: 0;">Pagas en efectivo en la puerta de tu casa al recibir.</p>
+    </div>
+
+    <!-- Selector de Paquete en Modal -->
+    <div class="sf-form-packages-block">
+      <label class="sf-form-label">Paquete Elegido:</label>
+      <div class="sf-modal-packages" id="sfModalPackages">
+        
+        <label class="sf-modal-pkg-item" onclick="selectSerumModalPkg('47994789134510', 118405, '1 Frasco (30 ml)', this)">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <input type="radio" name="sf_modal_pack" value="47994789134510">
+            <div class="sf-modal-pkg-info">
+              <strong>1 Frasco (30 ml)</strong>
+              <span>Tratamiento 30-45 días</span>
+            </div>
+          </div>
+          <div class="sf-modal-pkg-price">$118.405</div>
+        </label>
+
+        <label class="sf-modal-pkg-item active" onclick="selectSerumModalPkg('47994789101742', 199900, 'Dúo Luminosidad (2 Frascos)', this)">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <input type="radio" name="sf_modal_pack" value="47994789101742" checked>
+            <div class="sf-modal-pkg-info">
+              <strong>2 Frascos (60 ml) · MÁS POPULAR</strong>
+              <span>Tratamiento 75 días · Ahorras $60.100</span>
+            </div>
+          </div>
+          <div class="sf-modal-pkg-price">$199.900</div>
+        </label>
+
+        <label class="sf-modal-pkg-item" onclick="selectSerumModalPkg('47994789068974', 269900, 'Tratamiento Completo (3 Frascos)', this)">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <input type="radio" name="sf_modal_pack" value="47994789068974">
+            <div class="sf-modal-pkg-info">
+              <strong>3 Frascos (90 ml) · MÁXIMO AHORRO</strong>
+              <span>Tratamiento 120 días · Ahorras $120.100</span>
+            </div>
+          </div>
+          <div class="sf-modal-pkg-price">$269.900</div>
+        </label>
+
+      </div>
+    </div>
+
+    <!-- Formulario en Modal -->
+    <form id="sfModalOrderForm" onsubmit="submitSerumModalOrder(event)">
+      <div class="sf-form-grid">
+        <div class="sf-form-group full">
+          <label class="sf-form-label">Nombre y Apellidos *</label>
+          <input type="text" id="sfModalNombre" class="sf-input" required placeholder="Ej. Valentina Gómez">
+        </div>
+        <div class="sf-form-group full">
+          <label class="sf-form-label">Teléfono Móvil (WhatsApp) *</label>
+          <input type="tel" id="sfModalCelular" class="sf-input" required placeholder="Ej. 312 345 6789">
+        </div>
+        <div class="sf-form-group">
+          <label class="sf-form-label">Departamento *</label>
+          <input type="text" id="sfModalDepto" class="sf-input" required placeholder="Ej. Cundinamarca">
+        </div>
+        <div class="sf-form-group">
+          <label class="sf-form-label">Ciudad / Municipio *</label>
+          <input type="text" id="sfModalCiudad" class="sf-input" required placeholder="Ej. Bogotá">
+        </div>
+        <div class="sf-form-group full">
+          <label class="sf-form-label">Dirección Completa de Entrega *</label>
+          <input type="text" id="sfModalDireccion" class="sf-input" required placeholder="Calle, Carrera, Número, Barrio, Apto/Casa">
+        </div>
+        <div class="sf-form-group full">
+          <label class="sf-form-label">Instrucciones Adicionales (Opcional)</label>
+          <input type="text" id="sfModalNotas" class="sf-input" placeholder="Ej. Dejar en portería o tocar timbre">
+        </div>
+      </div>
+
+      <button type="submit" class="sf-btn-submit-order">
+        <span>CONFIRMAR MI PEDIDO CONTRAENTREGA</span>
+      </button>
+
+      <div style="text-align: center; margin-top: 12px; font-size: 11px; color: #A8A29E;">
+        🔒 Despacho prioritario con Envía / Servientrega · Pago al recibir en efectivo.
+      </div>
+    </form>
+
+  </div>
+</div>
+
+<!-- ==========================================================================
+     SCRIPTS DE CONTROL: SÉRUM FACIAL VITAMINA C
+     ========================================================================== -->
+<script>
+  var sfActivePackId = '47994789101742';
+  var sfActivePrice = 199900;
+  var sfActivePackName = 'Dúo Luminosidad (2 Frascos)';
+
+  function toggleSerumFaq(btn) {
+    var item = btn.closest('.sf-faq-item');
+    if (!item) return;
+    item.classList.toggle('active');
+  }
+
+  function openSerumModal(variantId, price, packName) {
+    if (variantId) sfActivePackId = String(variantId);
+    if (price) sfActivePrice = Number(price);
+    if (packName) sfActivePackName = packName;
+
+    syncSerumPackUI();
+    var modal = document.getElementById('sfModal');
+    if (modal) modal.classList.add('active');
+  }
+
+  function closeSerumModal() {
+    var modal = document.getElementById('sfModal');
+    if (modal) modal.classList.remove('active');
+  }
+
+  function selectSerumModalPkg(variantId, price, name, el) {
+    sfActivePackId = String(variantId);
+    sfActivePrice = Number(price);
+    sfActivePackName = name;
+    syncSerumPackUI();
+  }
+
+  function selectSerumInlinePkg(variantId, price, name, el) {
+    sfActivePackId = String(variantId);
+    sfActivePrice = Number(price);
+    sfActivePackName = name;
+    syncSerumPackUI();
+  }
+
+  function syncSerumPackUI() {
+    var formattedPrice = '$' + Number(sfActivePrice).toLocaleString('es-CO') + ' COP';
+
+    // Modal sync
+    var modalItems = document.querySelectorAll('#sfModalPackages .sf-modal-pkg-item');
+    modalItems.forEach(function(item) {
+      var radio = item.querySelector('input');
+      if (radio && radio.value === String(sfActivePackId)) {
+        item.classList.add('active');
+        radio.checked = true;
+      } else {
+        item.classList.remove('active');
+      }
+    });
+
+    // Inline sync
+    var inlineItems = document.querySelectorAll('#sfInlinePackages .sf-modal-pkg-item');
+    inlineItems.forEach(function(item) {
+      var radio = item.querySelector('input');
+      if (radio && radio.value === String(sfActivePackId)) {
+        item.classList.add('active');
+        radio.checked = true;
+      } else {
+        item.classList.remove('active');
+      }
+    });
+
+    // Sticky Bar sync
+    var stickyPrice = document.getElementById('sfStickyPrice');
+    if (stickyPrice) stickyPrice.textContent = formattedPrice;
+
+    // Hero image sync matching selected kit
+    var heroImg = document.getElementById('sfHeroImg');
+    if (heroImg) {
+      if (String(sfActivePackId) === '47994789134510') {
+        heroImg.src = "{{ 'serum_x1.png' | asset_url }}";
+      } else if (String(sfActivePackId) === '47994789068974') {
+        heroImg.src = "{{ 'serum_x3.png' | asset_url }}";
+      } else {
+        heroImg.src = "{{ 'serum_x2.png' | asset_url }}";
+      }
+    }
+  }
+
+  function submitSerumInlineOrder(e) {
+    e.preventDefault();
+    var nombre = document.getElementById('sf_inline_name').value.trim();
+    var tel = document.getElementById('sf_inline_phone').value.trim();
+    var depto = document.getElementById('sf_inline_dept').value.trim();
+    var ciudad = document.getElementById('sf_inline_city').value.trim();
+    var dir = document.getElementById('sf_inline_address').value.trim();
+    var notas = document.getElementById('sf_inline_notes') ? document.getElementById('sf_inline_notes').value.trim() : '';
+
+    sendSerumOrder({
+      nombre: nombre,
+      tel: tel,
+      depto: depto,
+      ciudad: ciudad,
+      dir: dir,
+      notas: notas,
+      pack: sfActivePackName,
+      price: sfActivePrice,
+      variantId: sfActivePackId
+    });
+  }
+
+  function submitSerumModalOrder(e) {
+    e.preventDefault();
+    var nombre = document.getElementById('sfModalNombre').value.trim();
+    var tel = document.getElementById('sfModalCelular').value.trim();
+    var depto = document.getElementById('sfModalDepto').value.trim();
+    var ciudad = document.getElementById('sfModalCiudad').value.trim();
+    var dir = document.getElementById('sfModalDireccion').value.trim();
+    var notas = document.getElementById('sfModalNotas') ? document.getElementById('sfModalNotas').value.trim() : '';
+
+    sendSerumOrder({
+      nombre: nombre,
+      tel: tel,
+      depto: depto,
+      ciudad: ciudad,
+      dir: dir,
+      notas: notas,
+      pack: sfActivePackName,
+      price: sfActivePrice,
+      variantId: sfActivePackId
+    });
+  }
+
+  function sendSerumOrder(data) {
+    var msg = "✨ *¡HOLA WORLD TV! Deseo realizar mi pedido Contraentrega de SÉRUM FACIAL VITAMINA C:*\n\n" +
+              "📦 *Paquete:* " + data.pack + " ($" + Number(data.price).toLocaleString('es-CO') + " COP)\n" +
+              "👤 *Nombre:* " + data.nombre + "\n" +
+              "📱 *WhatsApp:* " + data.tel + "\n" +
+              "📍 *Dirección:* " + data.dir + "\n" +
+              "🏙️ *Ciudad / Depto:* " + data.ciudad + ", " + data.depto + "\n";
+    if (data.notas) {
+      msg += "💬 *Notas de entrega:* " + data.notas + "\n";
+    }
+    msg += "\n🚚 *Envío Prioritario 100% Gratis · Pago al Recibir en Efectivo.*";
+
+    var waUrl = "https://wa.me/573170662156?text=" + encodeURIComponent(msg);
+    window.open(waUrl, "_blank");
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    syncSerumPackUI();
+  });
+
+  // Sticky Bar Scroll Listener
+  (function() {
+    function initSfSticky() {
+      var bar = document.getElementById('sfStickyBar');
+      if (!bar) return;
+      function onScroll() {
+        if (window.scrollY > 420) {
+          bar.classList.add('is-visible');
+        } else {
+          bar.classList.remove('is-visible');
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initSfSticky);
+    } else {
+      initSfSticky();
+    }
+  })();
+</script>
+

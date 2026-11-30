@@ -1,0 +1,162 @@
+<!-- 11. FAQ -->
+<section class="cnx-section" style="background: #08140E; border-top: 1px solid var(--cnx-border); border-bottom: 1px solid var(--cnx-border);" {{ section.shopify_attributes }}>
+  <div class="cnx-section-header">
+    {% if section.settings.badge_text != blank %}
+      <span class="cnx-section-badge">{{ section.settings.badge_text }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cnx-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead_text != blank %}
+      <p class="cnx-section-lead">
+        {{ section.settings.lead_text }}
+      </p>
+    {% endif %}
+  </div>
+
+  <div class="cnx-faq-grid">
+    {% if section.settings.q1 != blank and section.settings.a1 != blank %}
+      <div class="cnx-faq-item active">
+        <button type="button" class="cnx-faq-q" onclick="toggleCannabixFaq(this)">
+          <span>{{ section.settings.q1 }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="cnx-faq-a">
+          <p>{{ section.settings.a1 }}</p>
+        </div>
+      </div>
+    {% endif %}
+
+    {% if section.settings.q2 != blank and section.settings.a2 != blank %}
+      <div class="cnx-faq-item">
+        <button type="button" class="cnx-faq-q" onclick="toggleCannabixFaq(this)">
+          <span>{{ section.settings.q2 }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="cnx-faq-a">
+          <p>{{ section.settings.a2 }}</p>
+        </div>
+      </div>
+    {% endif %}
+
+    {% if section.settings.q3 != blank and section.settings.a3 != blank %}
+      <div class="cnx-faq-item">
+        <button type="button" class="cnx-faq-q" onclick="toggleCannabixFaq(this)">
+          <span>{{ section.settings.q3 }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="cnx-faq-a">
+          <p>{{ section.settings.a3 }}</p>
+        </div>
+      </div>
+    {% endif %}
+
+    {% if section.settings.q4 != blank and section.settings.a4 != blank %}
+      <div class="cnx-faq-item">
+        <button type="button" class="cnx-faq-q" onclick="toggleCannabixFaq(this)">
+          <span>{{ section.settings.q4 }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="cnx-faq-a">
+          <p>{{ section.settings.a4 }}</p>
+        </div>
+      </div>
+    {% endif %}
+
+    {% if section.settings.q5 != blank and section.settings.a5 != blank %}
+      <div class="cnx-faq-item">
+        <button type="button" class="cnx-faq-q" onclick="toggleCannabixFaq(this)">
+          <span>{{ section.settings.q5 }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="cnx-faq-a">
+          <p>{{ section.settings.a5 }}</p>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cannabix - FAQ",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Etiqueta Superior",
+      "default": "RESOLVEMOS TUS DUDAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "Preguntas Frecuentes sobre Cannabix Crema"
+    },
+    {
+      "type": "textarea",
+      "id": "lead_text",
+      "label": "Descripción Introductoria",
+      "default": "Todo lo que necesitas saber antes de iniciar tu tratamiento de alivio tópico."
+    },
+    {
+      "type": "text",
+      "id": "q1",
+      "label": "Pregunta 1",
+      "default": "¿Contiene THC o produce efectos psicoactivos?"
+    },
+    {
+      "type": "textarea",
+      "id": "a1",
+      "label": "Respuesta 1",
+      "default": "Absolutamente NO. Cannabix está formulada exclusivamente con Cannabidiol (CBD) purificado libre de THC (0.0%). Es un producto cosmecéutico tópico totalmente seguro, 100% legal en Colombia y autorizado por el INVIMA. No altera los sentidos ni ingresa al torrente sanguíneo de forma sistémica."
+    },
+    {
+      "type": "text",
+      "id": "q2",
+      "label": "Pregunta 2",
+      "default": "¿En cuánto tiempo se empieza a sentir el efecto?"
+    },
+    {
+      "type": "textarea",
+      "id": "a2",
+      "label": "Respuesta 2",
+      "default": "Gracias a su base dermocosmética de penetración rápida con extracto de vainilla y árnica, se percibe una agradable sensación reconfortante entre los primeros 5 y 15 minutos tras el masaje circular. Con el uso diario continuo, la acción desinflamatoria se acumula logrando bienestar sostenido."
+    },
+    {
+      "type": "text",
+      "id": "q3",
+      "label": "Pregunta 3",
+      "default": "¿Deja la piel pegajosa o mancha la ropa?"
+    },
+    {
+      "type": "textarea",
+      "id": "a3",
+      "label": "Respuesta 3",
+      "default": "No. Su textura es ligera y emoliente, desarrollada para absorberse por completo en 2 a 3 minutos sin dejar película grasa, pegajosa ni brillo oleoso. Puedes vestirte inmediatamente después de la aplicación sin temor a manchar tus prendas."
+    },
+    {
+      "type": "text",
+      "id": "q4",
+      "label": "Pregunta 4",
+      "default": "¿Cómo funciona el pago contraentrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "a4",
+      "label": "Respuesta 4",
+      "default": "Diligencias el formulario con tu dirección y teléfono. Despachamos tu pedido por Servientrega, Coordinadora o Envía. Cuando el mensajero llegue a tu casa o trabajo, le pagas el valor exacto en efectivo. El envío es 100% GRATIS a nivel nacional."
+    },
+    {
+      "type": "text",
+      "id": "q5",
+      "label": "Pregunta 5"
+    },
+    {
+      "type": "textarea",
+      "id": "a5",
+      "label": "Respuesta 5"
+    }
+  ]
+}
+{% endschema %}

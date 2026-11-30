@@ -1,0 +1,156 @@
+<!-- 4. BENEFICIOS AMALAKI -->
+<section class="ama-benefits-section ama-amalaki-section" id="beneficios" {{ section.shopify_attributes }}>
+  <div class="ama-section-container">
+    <div class="ama-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ama-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ama-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ama-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ama-benefits-grid">
+      {% if section.settings.b1_title != blank %}
+        <div class="ama-benefit-card">
+          <div class="ama-b-icon rose">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F43F5E" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </div>
+          <h3>{{ section.settings.b1_title }}</h3>
+          {% if section.settings.b1_desc != blank %}
+            <p>{{ section.settings.b1_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b2_title != blank %}
+        <div class="ama-benefit-card">
+          <div class="ama-b-icon amber">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <h3>{{ section.settings.b2_title }}</h3>
+          {% if section.settings.b2_desc != blank %}
+            <p>{{ section.settings.b2_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b3_title != blank %}
+        <div class="ama-benefit-card">
+          <div class="ama-b-icon emerald">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3>{{ section.settings.b3_title }}</h3>
+          {% if section.settings.b3_desc != blank %}
+            <p>{{ section.settings.b3_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b4_title != blank %}
+        <div class="ama-benefit-card">
+          <div class="ama-b-icon purple">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#A855F7" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+          </div>
+          <h3>{{ section.settings.b4_title }}</h3>
+          {% if section.settings.b4_desc != blank %}
+            <p>{{ section.settings.b4_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "4. Beneficios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "PODER ANTIOXIDANTE MILENARIO"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Los 4 Efectos Rejuvenecedores del Amalaki"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Considerada la fruta sagrada de la medicina ayurvédica, el Amalaki concentra hasta 20 veces más vitamina C natural que la naranja."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 1"
+    },
+    {
+      "type": "text",
+      "id": "b1_title",
+      "label": "Título Beneficio 1",
+      "default": "Piel Firme, Elástica y Luminosa"
+    },
+    {
+      "type": "textarea",
+      "id": "b1_desc",
+      "label": "Descripción Beneficio 1",
+      "default": "El colágeno hidrolizado junto a los polifenoles del amalaki estimulan los fibroblastos dérmicos, atenuando líneas de expresión y sequedad."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 2"
+    },
+    {
+      "type": "text",
+      "id": "b2_title",
+      "label": "Título Beneficio 2",
+      "default": "Sistema Inmune y Defensas Blindadas"
+    },
+    {
+      "type": "textarea",
+      "id": "b2_desc",
+      "label": "Descripción Beneficio 2",
+      "default": "Su altísima concentración de bioflavonoides y vitamina C biodisponible combate radicales libres, resfriados frecuentes y fatiga crónica."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 3"
+    },
+    {
+      "type": "text",
+      "id": "b3_title",
+      "label": "Título Beneficio 3",
+      "default": "Cabello Fuerte y Uñas Resistentes"
+    },
+    {
+      "type": "textarea",
+      "id": "b3_desc",
+      "label": "Descripción Beneficio 3",
+      "default": "Nutre el folículo piloso desde la raíz, frenando la caída prematura y devolviendo brillo y grosor al cabello y dureza a las uñas."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 4"
+    },
+    {
+      "type": "text",
+      "id": "b4_title",
+      "label": "Título Beneficio 4",
+      "default": "Salud Cardiovascular y Digestiva"
+    },
+    {
+      "type": "textarea",
+      "id": "b4_desc",
+      "label": "Descripción Beneficio 4",
+      "default": "Protege las paredes arteriales, apoya el metabolismo de los lípidos y promueve un tránsito digestivo ligero y desinflamatorio."
+    }
+  ]
+}
+{% endschema %}

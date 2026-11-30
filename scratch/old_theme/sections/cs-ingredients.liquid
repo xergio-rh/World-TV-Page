@@ -1,0 +1,286 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-ing-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .cs-ing-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .cs-ing-card h4 { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.desc_color != blank %}
+    #shopify-section-{{ section.id }} .cs-ing-card p { color: {{ section.settings.desc_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 7. DESGLOSE DE LOS 5 ACTIVOS PODEROSOS (FRANJA BLANCA) -->
+<section class="cs-franja-white cs-ingredients-section" {{ section.shopify_attributes }}>
+  <div class="cs-section">
+    <div class="cs-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="cs-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cs-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="cs-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="cs-ingredients-grid">
+
+    {% if section.settings.ing1_title != blank %}
+    <div class="cs-ing-card">
+      {% if section.settings.ing1_image != blank %}
+        <img class="cs-ing-img" src="{{ section.settings.ing1_image | image_url: width: 200 }}" alt="{{ section.settings.ing1_title }}" width="68" height="68" loading="lazy">
+      {% else %}
+        <img class="cs-ing-img" src="{{ 'cloruro.png' | asset_url }}" alt="Cloruro de Magnesio" width="68" height="68" loading="lazy">
+      {% endif %}
+      {% if section.settings.ing1_title != blank %}
+        <h4>{{ section.settings.ing1_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing1_desc != blank %}
+        <p>{{ section.settings.ing1_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+
+    {% if section.settings.ing2_title != blank %}
+    <div class="cs-ing-card">
+      {% if section.settings.ing2_image != blank %}
+        <img class="cs-ing-img" src="{{ section.settings.ing2_image | image_url: width: 200 }}" alt="{{ section.settings.ing2_title }}" width="68" height="68" loading="lazy">
+      {% else %}
+        <img class="cs-ing-img" src="{{ 'colageno.png' | asset_url }}" alt="Colágeno Hidrolizado" width="68" height="68" loading="lazy">
+      {% endif %}
+      {% if section.settings.ing2_title != blank %}
+        <h4>{{ section.settings.ing2_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing2_desc != blank %}
+        <p>{{ section.settings.ing2_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+
+    {% if section.settings.ing3_title != blank %}
+    <div class="cs-ing-card">
+      {% if section.settings.ing3_image != blank %}
+        <img class="cs-ing-img" src="{{ section.settings.ing3_image | image_url: width: 200 }}" alt="{{ section.settings.ing3_title }}" width="68" height="68" loading="lazy">
+      {% else %}
+        <img class="cs-ing-img" src="{{ 'complejoB.png' | asset_url }}" alt="Complejo B" width="68" height="68" loading="lazy">
+      {% endif %}
+      {% if section.settings.ing3_title != blank %}
+        <h4>{{ section.settings.ing3_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing3_desc != blank %}
+        <p>{{ section.settings.ing3_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+
+    {% if section.settings.ing4_title != blank %}
+    <div class="cs-ing-card">
+      {% if section.settings.ing4_image != blank %}
+        <img class="cs-ing-img" src="{{ section.settings.ing4_image | image_url: width: 200 }}" alt="{{ section.settings.ing4_title }}" width="68" height="68" loading="lazy">
+      {% else %}
+        <img class="cs-ing-img" src="{{ 'extractodete.png' | asset_url }}" alt="Extracto de Té" width="68" height="68" loading="lazy">
+      {% endif %}
+      {% if section.settings.ing4_title != blank %}
+        <h4>{{ section.settings.ing4_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing4_desc != blank %}
+        <p>{{ section.settings.ing4_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+
+    {% if section.settings.ing5_title != blank %}
+    <div class="cs-ing-card">
+      {% if section.settings.ing5_image != blank %}
+        <img class="cs-ing-img" src="{{ section.settings.ing5_image | image_url: width: 200 }}" alt="{{ section.settings.ing5_title }}" width="68" height="68" loading="lazy">
+      {% else %}
+        <img class="cs-ing-img" src="{{ 'uba.png' | asset_url }}" alt="Sabor a Uva" width="68" height="68" loading="lazy">
+      {% endif %}
+      {% if section.settings.ing5_title != blank %}
+        <h4>{{ section.settings.ing5_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing5_desc != blank %}
+        <p>{{ section.settings.ing5_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+  </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "6. Activos e Ingredientes",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "COMPOSICIÓN DE ÉLITE"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Lo que contiene cada cucharada de Colasteel"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Una sinergia de nutrientes diseñada por expertos para restaurar tus tejidos de adentro hacia afuera."
+    },
+    {
+      "type": "header",
+      "content": "🌿 Activo 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "ing1_image",
+      "label": "Imagen Activo 1"
+    },
+    {
+      "type": "text",
+      "id": "ing1_title",
+      "label": "Nombre",
+      "default": "Cloruro de Magnesio"
+    },
+    {
+      "type": "textarea",
+      "id": "ing1_desc",
+      "label": "Beneficio",
+      "default": "Mineral esencial que fija el calcio en los huesos, relaja los músculos y alivia espasmos."
+    },
+    {
+      "type": "header",
+      "content": "🌿 Activo 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "ing2_image",
+      "label": "Imagen Activo 2"
+    },
+    {
+      "type": "text",
+      "id": "ing2_title",
+      "label": "Nombre",
+      "default": "Colágeno Hidrolizado"
+    },
+    {
+      "type": "textarea",
+      "id": "ing2_desc",
+      "label": "Beneficio",
+      "default": "Regenera los cartílagos desgastados, aporta firmeza y elasticidad a tendones y ligamentos."
+    },
+    {
+      "type": "header",
+      "content": "🌿 Activo 3"
+    },
+    {
+      "type": "image_picker",
+      "id": "ing3_image",
+      "label": "Imagen Activo 3"
+    },
+    {
+      "type": "text",
+      "id": "ing3_title",
+      "label": "Nombre",
+      "default": "Complejo B"
+    },
+    {
+      "type": "textarea",
+      "id": "ing3_desc",
+      "label": "Beneficio",
+      "default": "Vitamina B1, B2, B6 y B12 para desinflamar terminaciones nerviosas y energizar el cuerpo."
+    },
+    {
+      "type": "header",
+      "content": "🌿 Activo 4"
+    },
+    {
+      "type": "image_picker",
+      "id": "ing4_image",
+      "label": "Imagen Activo 4"
+    },
+    {
+      "type": "text",
+      "id": "ing4_title",
+      "label": "Nombre",
+      "default": "Extracto de Té"
+    },
+    {
+      "type": "textarea",
+      "id": "ing4_desc",
+      "label": "Beneficio",
+      "default": "Poderoso antioxidante natural que combate el envejecimiento celular y la inflamación articular."
+    },
+    {
+      "type": "header",
+      "content": "🍇 Activo 5"
+    },
+    {
+      "type": "image_picker",
+      "id": "ing5_image",
+      "label": "Imagen Activo 5"
+    },
+    {
+      "type": "text",
+      "id": "ing5_title",
+      "label": "Nombre",
+      "default": "Delicioso Sabor a Uva"
+    },
+    {
+      "type": "textarea",
+      "id": "ing5_desc",
+      "label": "Beneficio",
+      "default": "Agradable y refrescante. Cero sabor a medicina o polvos arenosos."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Color Títulos Activos"
+    },
+    {
+      "type": "color",
+      "id": "desc_color",
+      "label": "Color Descripciones"
+    }
+  ],
+  "presets": [
+    {
+      "name": "6. Activos e Ingredientes"
+    }
+  ]
+}
+{% endschema %}

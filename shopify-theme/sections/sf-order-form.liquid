@@ -1,0 +1,126 @@
+<!-- 9. FORMULARIO DIRECTO INLINE EN LA PÁGINA -->
+<section class="sf-order-form-section sf-serum-section" id="pedido-directo" {{ section.shopify_attributes }}>
+  <div class="sf-section-container small">
+    <div class="sf-section-header">
+      {% if section.settings.tag != blank %}
+        <span class="sf-section-badge">{{ section.settings.tag }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="sf-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="sf-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <form class="sf-order-card" id="sfInlineOrderForm" onsubmit="submitSerumInlineOrder(event)">
+      
+      <!-- Selector de Paquete Integrado -->
+      <div class="sf-form-packages-block">
+        <label class="sf-form-label">Selecciona tu Paquete:</label>
+        <div class="sf-modal-packages" id="sfInlinePackages">
+          
+          <label class="sf-modal-pkg-item" onclick="selectSerumInlinePkg('47994789134510', 118405, '1 Frasco (30 ml)', this)">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <input type="radio" name="sf_inline_pack" value="47994789134510">
+              <div class="sf-modal-pkg-info">
+                <strong>1 Frasco (30 ml) · Tratamiento 30-45 días</strong>
+                <span>Envío Incluido a Colombia</span>
+              </div>
+            </div>
+            <div class="sf-modal-pkg-price">$118.405</div>
+          </label>
+
+          <label class="sf-modal-pkg-item active" onclick="selectSerumInlinePkg('47994789101742', 199900, 'Dúo Luminosidad (2 Frascos)', this)">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <input type="radio" name="sf_inline_pack" value="47994789101742" checked>
+              <div class="sf-modal-pkg-info">
+                <strong>2 Frascos (60 ml) · MÁS POPULAR / DÚO LUMINOSIDAD</strong>
+                <span>Tratamiento 75 días · Ahorras $60.100</span>
+              </div>
+            </div>
+            <div class="sf-modal-pkg-price">$199.900</div>
+          </label>
+
+          <label class="sf-modal-pkg-item" onclick="selectSerumInlinePkg('47994789068974', 269900, 'Tratamiento Completo (3 Frascos)', this)">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <input type="radio" name="sf_inline_pack" value="47994789068974">
+              <div class="sf-modal-pkg-info">
+                <strong>3 Frascos (90 ml) · MÁXIMO AHORRO</strong>
+                <span>Tratamiento 120 días · Ahorras $120.100</span>
+              </div>
+            </div>
+            <div class="sf-modal-pkg-price">$269.900</div>
+          </label>
+
+        </div>
+      </div>
+
+      <!-- Campos de datos de contacto y entrega -->
+      <div class="sf-form-grid">
+        <div class="sf-form-group">
+          <label class="sf-form-label">Nombre y Apellidos *</label>
+          <input type="text" id="sf_inline_name" class="sf-input" required placeholder="Ej. Valentina Gómez">
+        </div>
+        <div class="sf-form-group">
+          <label class="sf-form-label">Teléfono Móvil (WhatsApp) *</label>
+          <input type="tel" id="sf_inline_phone" class="sf-input" required placeholder="Ej. 312 345 6789">
+        </div>
+        <div class="sf-form-group">
+          <label class="sf-form-label">Departamento *</label>
+          <input type="text" id="sf_inline_dept" class="sf-input" required placeholder="Ej. Cundinamarca, Antioquia...">
+        </div>
+        <div class="sf-form-group">
+          <label class="sf-form-label">Ciudad o Municipio *</label>
+          <input type="text" id="sf_inline_city" class="sf-input" required placeholder="Ej. Bogotá, Medellín, Cali...">
+        </div>
+        <div class="sf-form-group full">
+          <label class="sf-form-label">Dirección Exacta de Entrega *</label>
+          <input type="text" id="sf_inline_address" class="sf-input" required placeholder="Calle, Carrera, Número, Barrio, Apto/Casa">
+        </div>
+        <div class="sf-form-group full">
+          <label class="sf-form-label">Instrucciones o Referencias de Entrega (Opcional)</label>
+          <input type="text" id="sf_inline_notes" class="sf-input" placeholder="Ej. Dejar en portería o tocar timbre 201">
+        </div>
+      </div>
+
+      <button type="submit" class="sf-btn-submit-order">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        <span>CONFIRMAR MI PEDIDO CONTRAENTREGA</span>
+      </button>
+
+      <div style="text-align: center; margin-top: 14px; font-size: 11px; color: #A8A29E; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>Tus datos están protegidos. Despacho seguro garantizado por World TV Colombia.</span>
+      </div>
+
+    </form>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "9. Formulario Directo",
+  "settings": [
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta Sección",
+      "default": "PEDIDO RÁPIDO SIN TARJETAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Formulario",
+      "default": "Diligencia tus datos de entrega"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Envío prioritario incluido a toda Colombia. Pagas en efectivo al recibir."
+    }
+  ]
+}
+{% endschema %}
+

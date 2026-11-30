@@ -1,0 +1,268 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-light { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-step-card, #shopify-section-{{ section.id }} .cs-timeline-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .cs-step-card, #shopify-section-{{ section.id }} .cs-timeline-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 8. MODO DE USO Y LÍNEA DE TIEMPO (FRANJA CLARA CON MÓDULOS BLANCOS) -->
+<section class="cs-franja-light cs-routine-section" {{ section.shopify_attributes }}>
+  <div class="cs-section">
+    <div class="cs-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="cs-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cs-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+  </div>
+
+  <div class="cs-routine-steps-grid">
+
+    {% if section.settings.step1_title != blank %}
+    <div class="cs-step-card">
+      <div class="cs-step-num">1</div>
+      {% if section.settings.step1_title != blank %}
+        <h4>{{ section.settings.step1_title }}</h4>
+      {% endif %}
+      {% if section.settings.step1_desc != blank %}
+        <p>{{ section.settings.step1_desc }}</p>
+      {% endif %}
+    </div>
+    {% endif %}
+    {% if section.settings.step2_title != blank %}
+    <div class="cs-step-card">
+      <div class="cs-step-num">2</div>
+      {% if section.settings.step2_title != blank %}
+        <h4>{{ section.settings.step2_title }}</h4>
+      {% endif %}
+      {% if section.settings.step2_desc != blank %}
+        <p>{{ section.settings.step2_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+    {% if section.settings.step3_title != blank %}
+    <div class="cs-step-card">
+      <div class="cs-step-num">3</div>
+      {% if section.settings.step3_title != blank %}
+        <h4>{{ section.settings.step3_title }}</h4>
+      {% endif %}
+      {% if section.settings.step3_desc != blank %}
+        <p>{{ section.settings.step3_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+  </div>
+
+  <!-- Línea de tiempo de resultados -->
+  <div class="cs-timeline-grid">
+
+    {% if section.settings.time1_title != blank %}
+    <div class="cs-timeline-card">
+      {% if section.settings.time1_pill != blank %}
+        <span class="cs-time-pill">{{ section.settings.time1_pill }}</span>
+      {% endif %}
+      {% if section.settings.time1_title != blank %}
+        <h4>{{ section.settings.time1_title }}</h4>
+      {% endif %}
+      {% if section.settings.time1_desc != blank %}
+        <p>{{ section.settings.time1_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+    {% if section.settings.time2_title != blank %}
+    <div class="cs-timeline-card">
+      {% if section.settings.time2_pill != blank %}
+        <span class="cs-time-pill">{{ section.settings.time2_pill }}</span>
+      {% endif %}
+      {% if section.settings.time2_title != blank %}
+        <h4>{{ section.settings.time2_title }}</h4>
+      {% endif %}
+      {% if section.settings.time2_desc != blank %}
+        <p>{{ section.settings.time2_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+    {% if section.settings.time3_title != blank %}
+    <div class="cs-timeline-card">
+      {% if section.settings.time3_pill != blank %}
+        <span class="cs-time-pill">{{ section.settings.time3_pill }}</span>
+      {% endif %}
+      {% if section.settings.time3_title != blank %}
+        <h4>{{ section.settings.time3_title }}</h4>
+      {% endif %}
+      {% if section.settings.time3_desc != blank %}
+        <p>{{ section.settings.time3_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+  </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "7. Rutina y Resultados",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "FÁCIL Y PRÁCTICO"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Tu rutina diaria en 3 pasos"
+    },
+    {
+      "type": "header",
+      "content": "🔢 Paso 1"
+    },
+    {
+      "type": "text",
+      "id": "step1_title",
+      "label": "Título",
+      "default": "Mide tu dosis"
+    },
+    {
+      "type": "textarea",
+      "id": "step1_desc",
+      "label": "Instrucción",
+      "default": "Toma 1 copa dosificadora o cucharada sopera (15 ml) preferiblemente en las mañanas."
+    },
+    {
+      "type": "header",
+      "content": "🔢 Paso 2"
+    },
+    {
+      "type": "text",
+      "id": "step2_title",
+      "label": "Título",
+      "default": "Tómalo con gusto"
+    },
+    {
+      "type": "textarea",
+      "id": "step2_desc",
+      "label": "Instrucción",
+      "default": "Tómalo directamente o mézclalo en medio vaso de agua, jugo natural o infusión."
+    },
+    {
+      "type": "header",
+      "content": "🔢 Paso 3"
+    },
+    {
+      "type": "text",
+      "id": "step3_title",
+      "label": "Título",
+      "default": "Mantén la constancia"
+    },
+    {
+      "type": "textarea",
+      "id": "step3_desc",
+      "label": "Instrucción",
+      "default": "El tratamiento continuo de 60 a 90 días permite la regeneración sostenida del cartílago."
+    },
+    {
+      "type": "header",
+      "content": "⏳ Cronología - Semana 1"
+    },
+    {
+      "type": "text",
+      "id": "time1_pill",
+      "label": "Badge Tiempo",
+      "default": "SEMANA 1"
+    },
+    {
+      "type": "text",
+      "id": "time1_title",
+      "label": "Título",
+      "default": "Primeros Alivios"
+    },
+    {
+      "type": "textarea",
+      "id": "time1_desc",
+      "label": "Resultado",
+      "default": "Disminuyen los calambres nocturnos, la pesadez muscular y te despiertas con menos rigidez en cuello y rodillas."
+    },
+    {
+      "type": "header",
+      "content": "⏳ Cronología - Mes 1"
+    },
+    {
+      "type": "text",
+      "id": "time2_pill",
+      "label": "Badge Tiempo",
+      "default": "MES 1"
+    },
+    {
+      "type": "text",
+      "id": "time2_title",
+      "label": "Título",
+      "default": "Mayor Flexibilidad"
+    },
+    {
+      "type": "textarea",
+      "id": "time2_desc",
+      "label": "Resultado",
+      "default": "Subir escaleras y caminar distancias largas ya no es una tortura. Tus articulaciones se sienten lubricadas y livianas."
+    },
+    {
+      "type": "header",
+      "content": "⏳ Cronología - Mes 3"
+    },
+    {
+      "type": "text",
+      "id": "time3_pill",
+      "label": "Badge Tiempo",
+      "default": "MES 3 (RECOMENDADO)"
+    },
+    {
+      "type": "text",
+      "id": "time3_title",
+      "label": "Título",
+      "default": "Regeneración Completa"
+    },
+    {
+      "type": "textarea",
+      "id": "time3_desc",
+      "label": "Resultado",
+      "default": "Recuperas la confianza total en tu movilidad. Haces tus paseos y actividades favoritas sin temor al dolor."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    }
+  ],
+  "presets": [
+    {
+      "name": "7. Rutina y Resultados"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,149 @@
+<!-- 10. PREGUNTAS FRECUENTES -->
+<section class="ama-faq-section ama-amalaki-section" id="faq" {{ section.shopify_attributes }}>
+  <div class="ama-section-container small">
+    <div class="ama-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ama-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ama-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ama-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ama-faq-list">
+      {% if section.settings.faq1_q != blank %}
+      <details class="ama-faq-item">
+        <summary>{{ section.settings.faq1_q }}</summary>
+        <div class="ama-faq-answer">
+          <p>{{ section.settings.faq1_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq2_q != blank %}
+      <details class="ama-faq-item">
+        <summary>{{ section.settings.faq2_q }}</summary>
+        <div class="ama-faq-answer">
+          <p>{{ section.settings.faq2_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq3_q != blank %}
+      <details class="ama-faq-item">
+        <summary>{{ section.settings.faq3_q }}</summary>
+        <div class="ama-faq-answer">
+          <p>{{ section.settings.faq3_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq4_q != blank %}
+      <details class="ama-faq-item">
+        <summary>{{ section.settings.faq4_q }}</summary>
+        <div class="ama-faq-answer">
+          <p>{{ section.settings.faq4_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq5_q != blank %}
+      <details class="ama-faq-item">
+        <summary>{{ section.settings.faq5_q }}</summary>
+        <div class="ama-faq-answer">
+          <p>{{ section.settings.faq5_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "10. Preguntas Frecuentes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "RESOLVEMOS TUS DUDAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Preguntas Frecuentes sobre Amalaki"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Todo lo que necesitas saber antes de iniciar tu tratamiento."
+    },
+    {
+      "type": "text",
+      "id": "faq1_q",
+      "label": "Pregunta 1",
+      "default": "¿Cómo se debe tomar Amalaki y cuánto dura cada frasco?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq1_a",
+      "label": "Respuesta 1",
+      "default": "Toma 1 copa dosificadora (15 ml a 20 ml) una vez al día, preferiblemente en la mañana en ayunas o antes del almuerzo. Puedes consumirlo directamente o diluirlo en medio vaso de agua. Cada frasco rinde aproximadamente de 25 a 30 días de tratamiento continuo."
+    },
+    {
+      "type": "text",
+      "id": "faq2_q",
+      "label": "Pregunta 2",
+      "default": "¿Tiene Registro Sanitario Oficial INVIMA?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq2_a",
+      "label": "Respuesta 2",
+      "default": "Sí, cuenta con Registro Sanitario Vigente expedido por el INVIMA en Colombia, certificando que es un producto apto para consumo humano con altos estándares de calidad, seguridad y buenas prácticas de manufactura."
+    },
+    {
+      "type": "text",
+      "id": "faq3_q",
+      "label": "Pregunta 3",
+      "default": "¿En cuánto tiempo se comienzan a notar los resultados?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq3_a",
+      "label": "Respuesta 3",
+      "default": "El aumento de energía vital, la ligereza digestiva y la sensación de bienestar general se perciben desde la primera semana. Los beneficios antioxidantes en luminosidad de la piel, vitalidad capilar y fortalecimiento inmune se consolidan entre los 20 y 30 días de consumo constante."
+    },
+    {
+      "type": "text",
+      "id": "faq4_q",
+      "label": "Pregunta 4",
+      "default": "¿Tiene azúcares añadidos o calorías vacías?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq4_a",
+      "label": "Respuesta 4",
+      "default": "No. Amalaki está formulado libre de azúcar refinada añadida, con un perfil nutricional limpio apto para quienes cuidan su glucosa, peso y salud metabólica diaria."
+    },
+    {
+      "type": "text",
+      "id": "faq5_q",
+      "label": "Pregunta 5",
+      "default": "¿Cómo es el proceso de entrega y pago en casa?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq5_a",
+      "label": "Respuesta 5",
+      "default": "Diligencias el formulario con tus datos. Nosotros despachamos inmediatamente por transportadora oficial (Envía, Coordinadora o Servientrega). En un plazo de 24 a 48 horas en ciudades principales recibes tu producto y le pagas en efectivo al repartidor."
+    }
+  ]
+}
+{% endschema %}

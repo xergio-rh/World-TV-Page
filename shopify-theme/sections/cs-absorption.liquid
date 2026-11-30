@@ -1,0 +1,266 @@
+{%- style -%}
+/* DEFAULT WHITE FRANJA STYLES */
+
+  #shopify-section-{{ section.id }} { background-color: #FFFFFF !important; }
+  #shopify-section-{{ section.id }} .cs-franja-white,
+  #shopify-section-{{ section.id }} .cs-absorption-section { background-color: #FFFFFF !important; color: #0F172A !important; }
+  #shopify-section-{{ section.id }} .cs-section-title { color: #0F172A !important; }
+  #shopify-section-{{ section.id }} .cs-section-lead { color: #475569 !important; }
+  #shopify-section-{{ section.id }} .cs-card-mechanism { background: #FFFFFF !important; border: 1px solid #E2E8F0 !important; box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06) !important; color: #0F172A !important; }
+  #shopify-section-{{ section.id }} .cs-card-mechanism h3 { color: #0F172A !important; }
+  #shopify-section-{{ section.id }} .cs-card-mechanism p { color: #475569 !important; }
+  #shopify-section-{{ section.id }} .cs-card-mechanism.featured { background: linear-gradient(180deg, #F0F9FF 0%, #FFFFFF 100%) !important; border: 2px solid #0284C7 !important; }
+
+/* END DEFAULT WHITE FRANJA STYLES */
+
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-card-mechanism { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_featured_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-card-mechanism.featured { background: {{ section.settings.card_featured_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .cs-card-mechanism { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-title { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.lead_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-lead { color: {{ section.settings.lead_color }} !important; }
+  {% endif %}
+
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white,
+    #shopify-section-{{ section.id }} .cs-franja-light,
+    #shopify-section-{{ section.id }} section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white,
+    #shopify-section-{{ section.id }} .cs-franja-light,
+    #shopify-section-{{ section.id }} section { background-color: {{ section.settings.wtv_bg }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-title,
+    #shopify-section-{{ section.id }} .cs-hero-title,
+    #shopify-section-{{ section.id }} h1,
+    #shopify-section-{{ section.id }} h2 { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_heading != blank %}
+    #shopify-section-{{ section.id }} .cs-section-title,
+    #shopify-section-{{ section.id }} .cs-hero-title,
+    #shopify-section-{{ section.id }} h1,
+    #shopify-section-{{ section.id }} h2,
+    #shopify-section-{{ section.id }} h3 { color: {{ section.settings.wtv_heading }} !important; }
+  {% endif %}
+  {% if section.settings.lead_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-lead,
+    #shopify-section-{{ section.id }} p { color: {{ section.settings.lead_color }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_text != blank %}
+    #shopify-section-{{ section.id }} .cs-section-lead,
+    #shopify-section-{{ section.id }} p,
+    #shopify-section-{{ section.id }} li,
+    #shopify-section-{{ section.id }} span { color: {{ section.settings.wtv_text }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 5. POR QUÉ COLASTEEL: EL SECRETO DE LA ABSORCIÓN LÍQUIDA (FRANJA BLANCA) -->
+<section class="cs-franja-white cs-absorption-section" {{ section.shopify_attributes }}>
+  <div class="cs-section">
+    <div class="cs-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="cs-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cs-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="cs-section-lead">
+        {{ section.settings.lead }}
+      </p>
+    {% endif %}
+  </div>
+
+  <div class="cs-absorption-grid">
+    {%- for block in section.blocks -%}
+{%- if block.type == 'item_card' -%}
+{% if block.settings.title != blank %}
+      <div class="cs-card-mechanism" {{ block.shopify_attributes }} {% if block.settings.wtv_bg != blank or block.settings.wtv_color != blank %}style="{% if block.settings.wtv_bg != blank %}background:{{ block.settings.wtv_bg }} !important;{% endif %}{% if block.settings.wtv_color != blank %}color:{{ block.settings.wtv_color }} !important;{% endif %}"{% endif %}>
+        <div class="cs-mech-icon-box pill">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+        </div>
+        <h3>{{ block.settings.title }}</h3>
+        {% if block.settings.desc != blank %}
+          <p>{{ block.settings.desc }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+{%- endif -%}
+{%- endfor -%}
+
+    
+
+    
+  </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "4. Absorción y Ventaja",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "EL SECRETO DE LA ABSORCIÓN"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "¿Por qué Colasteel es superior a cualquier colágeno o pastilla?"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Explicativo",
+      "default": "La mayoría de suplementos en pastillas o polvos pierden hasta un 70% de efectividad en el estómago. Colasteel es una bebida líquida iónica que el organismo asimila de forma instantánea."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas Normales"
+    },
+    {
+      "type": "color",
+      "id": "card_featured_bg",
+      "label": "Color Fondo Tarjeta Destacada"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Color Título Principal"
+    },
+    {
+      "type": "color",
+      "id": "lead_color",
+      "label": "Color Texto Lead"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "4. Absorción y Ventaja"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item_card",
+      "name": "Cuadro",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Título",
+          "default": "Cápsulas y Pastillas"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Descripción",
+          "default": "Tardan horas en degradarse, provocan pesadez gástrica y el cuerpo solo absorbe un 25% de los nutrientes antes de desecharlos."
+        },
+        {
+          "type": "color",
+          "id": "wtv_bg",
+          "label": "Color de fondo de este cuadro"
+        },
+        {
+          "type": "color",
+          "id": "wtv_color",
+          "label": "Color de texto de este cuadro"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}
+{% endschema %}

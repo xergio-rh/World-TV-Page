@@ -1,0 +1,230 @@
+{
+  "sections": {
+    "header": {
+      "type": "ml-header",
+      "settings": {
+        "show_marquee": true,
+        "marquee_1": "ENVÍO GRATIS A TODA COLOMBIA",
+        "marquee_2": "PAGAS AL RECIBIR EN LA PUERTA DE TU CASA",
+        "marquee_3": "ENFOQUE LÁSER Y ENERGÍA LIMPIA SIN TAQUICARDIA",
+        "marquee_4": "REGISTRO SANITARIO INVIMA OFICIAL",
+        "marquee_5": "DESPACHO PRIORITARIO HOY EN 24-48H",
+        "logo_height": 52,
+        "nav_trust_text": "Fórmula Adaptógena Verificada",
+        "nav_cta_text": "PEDIR CONTRAENTREGA"
+      }
+    },
+    "hero": {
+      "type": "ml-hero",
+      "settings": {
+        "hero_img_max_width": 400,
+        "hero_badge_left": "Fórmula Adaptógena · 450g",
+        "hero_badge_right": "Pagas Solo al Recibir",
+        "hero_rating_text": "4.9/5 · Más de 9.850 clientes satisfechos",
+        "hero_verified_tag": "Verificado",
+        "hero_headline": "Enfoque y claridad mental <span class=\"ml-accent-gold\">sin taquicardia ni bajones</span>",
+        "headline_size": 34,
+        "hero_subheadline": "Fórmula adaptógena con <strong>Melena de León, Ganoderma, Shiitake y Complejo B</strong>. Delicioso sabor a capuchino, 0% azúcar añadida.",
+        "subheadline_size": 15,
+        "default_variant_id": "46764428198062",
+        "hero_price": "$94.900",
+        "hero_old_price": "$127.500",
+        "hero_discount_tag": "AHORRA $32.600 · 1 FRASCO",
+        "hero_meta_shipping": "Envío Gratis a Colombia",
+        "hero_meta_cod": "Pagas al Recibir en Casa",
+        "hero_cta_text": "PEDIR AHORA · PAGO CONTRAENTREGA"
+      }
+    },
+    "credentials": {
+      "type": "ml-credentials",
+      "settings": {
+        "trust1_title": "100% Cuerpos Fructíferos",
+        "trust1_desc": "Fórmula Adaptógena Pura",
+        "trust2_title": "Registro Sanitario INVIMA",
+        "trust2_desc": "Calidad y respaldo oficial",
+        "trust3_title": "Envío Gratis Nacional",
+        "trust3_desc": "Despacho prioritario 24-48h",
+        "trust4_title": "Pago Contraentrega",
+        "trust4_desc": "Pagas en efectivo al recibir"
+      }
+    },
+    "benefits": {
+      "type": "ml-benefits",
+      "settings": {
+        "tag": "CIENCIA NOOTRÓPICA Y FACTOR NGF",
+        "title": "¿Por qué Melena de León Cappuccino revoluciona tu mente?",
+        "lead": "A diferencia del café convencional que sobreestimula el sistema nervioso y te deja agotado a las 3 PM, nuestra fórmula de Melena de León pura estimula el Factor de Crecimiento Nervioso (NGF) para un rendimiento cognitivo supremo.",
+        "card1_title": "Café Normal & Energizantes",
+        "card1_desc": "Picos de ansiedad, taquicardia y aceleración cardíaca seguidos de un bajón de energía severo que te obliga a tomar más café.",
+        "card2_title": "Melena de León Cappuccino",
+        "card2_desc": "Estimulación directa de síntesis NGF (Factor de Crecimiento Neuronal). Claridad mental profunda, enfoque inquebrantable de 6+ horas, memoria ágil y energía serena sin nervios.",
+        "card3_title": "Cápsulas y Pastillas Genéricas",
+        "card3_desc": "Suelen contener micelio cultivado en avena con bajísima concentración activa de hericenonas y lenta absorción gástrica."
+      }
+    },
+    "ingredients": {
+      "type": "ml-ingredients",
+      "settings": {
+        "tag": "COMPOSICIÓN FUNCIONAL DE ÉLITE",
+        "title": "Lo que contiene cada porción de Melena de León",
+        "lead": "Hongos adaptógenos de espectro completo y especias milenarias en una sinergia calibrada para tu máximo potencial mental.",
+        "ing1_title": "Melena de León (Hericium)",
+        "ing1_spec": "Hongo Funcional Puro",
+        "ing1_desc": "Cuerpos fructíferos puros ricos en hericenonas y erinacinas que cruzan la barrera hematoencefálica y estimulan el NGF.",
+        "ing2_title": "Ganoderma Lucidum (Reishi)",
+        "ing2_spec": "Hongo de la Longevidad",
+        "ing2_desc": "Adaptógeno que regula el cortisol, previene el estrés oxidativo y garantiza una mente calmada pero 100% activa.",
+        "ing3_title": "Hongo Shiitake",
+        "ing3_spec": "Bio-Inmunomodulador",
+        "ing3_desc": "Aporta lentinano y beta-glucanos que optimizan la oxigenación celular y la microcirculación cerebral diaria.",
+        "ing4_title": "Canela de Ceilán & Café",
+        "ing4_spec": "Sabor Cappuccino Gourmet",
+        "ing4_desc": "Canela pura que apoya la sensibilidad a la glucosa y café arábica con microdosis para un sabor a capuchino exquisito."
+      }
+    },
+    "pricing": {
+      "type": "ml-pricing",
+      "settings": {
+        "tag": "PROMOCIONES EXCLUSIVAS DE HOY",
+        "title": "Mientras más llevas, menos pagas por frasco",
+        "lead": "Elige el tratamiento ideal para tu mente. Envío 100% gratis a toda Colombia y pagas solo cuando el repartidor te entregue en casa.",
+        "p1_variant": "46764428198062",
+        "p1_title": "Lleva 1 Frasco",
+        "p1_subtitle": "Tratamiento inicial de 30 días",
+        "p1_price": "$94.900",
+        "p1_old_price": "$127.500",
+        "p1_unit_text": "$94.900 por frasco",
+        "p1_save_tag": "Ahorras $32.600",
+        "p1_perk1": "1 Frasco de 450g (30 porciones)",
+        "p1_perk2": "Envío Gratis a Toda Colombia",
+        "p1_perk3": "Pagas al recibir en casa",
+        "p2_variant": "46764428230830",
+        "p2_badge": "MÁS VENDIDO · RECOMENDADO",
+        "p2_title": "Lleva 2 Frascos",
+        "p2_subtitle": "Tratamiento continuo de 60 días",
+        "p2_price": "$179.800",
+        "p2_old_price": "$255.000",
+        "p2_unit_text": "Solo $89.900 por frasco",
+        "p2_save_tag": "Ahorras $75.200 · El Más Popular",
+        "p2_perk0": "Obsequio: Espumador Eléctrico",
+        "p2_perk1": "2 Frascos de 450g (900g total)",
+        "p2_perk2": "Envío Prioritario 100% Gratis",
+        "p2_perk3": "Pago Contraentrega en casa",
+        "p3_variant": "46764428263598",
+        "p3_badge": "MÁXIMO AHORRO",
+        "p3_title": "Lleva 3 Frascos",
+        "p3_subtitle": "Regeneración neurocognitiva de 90 días",
+        "p3_price": "$221.250",
+        "p3_old_price": "$382.500",
+        "p3_unit_text": "Solo $73.750 por frasco",
+        "p3_save_tag": "Ahorro masivo de $161.250",
+        "p3_perk0": "Kit Completo + Espumador + Cuchara",
+        "p3_perk1": "3 Frascos de 450g (1.350g total)",
+        "p3_perk2": "Precio más bajo por gramo",
+        "p3_perk3": "Envío Prioritario 100% Gratis",
+        "gifts_header": "3 BENEFICIOS EXCLUSIVOS INCLUIDOS EN TU ORDEN HOY",
+        "g1_tag": "BENEFICIO #1",
+        "g1_title": "ENVÍO NACIONAL GRATIS",
+        "g1_desc": "Despacho asegurado con guía a cualquier ciudad o municipio de Colombia.",
+        "g2_tag": "BENEFICIO #2",
+        "g2_title": "GARANTÍA DE ORIGINALIDAD",
+        "g2_desc": "Fórmula 100% oficial con sello de seguridad e INVIMA verificado.",
+        "g3_tag": "BENEFICIO #3",
+        "g3_title": "GUÍA DIGITAL NOOTRÓPICA",
+        "g3_desc": "Protocolos de enfoque, hábitos de estudio y biohacking para multiplicar tus resultados.",
+        "btn_text": "ELEGIR ESTE PAQUETE"
+      }
+    },
+    "cod_steps": {
+      "type": "ml-cod-steps",
+      "settings": {
+        "tag": "PROCESO 100% SEGURO",
+        "title": "¿Cómo funciona tu pedido contra entrega?",
+        "lead": "Comprar en World TV es rápido, transparente y sin riesgos. No necesitas tarjetas de crédito ni adelantar dinero.",
+        "step1_title": "Pides en 30 Segundos",
+        "step1_desc": "Completa tu nombre, dirección y teléfono en el formulario sin ingresar números de tarjeta.",
+        "step2_title": "Despacho Rápido 24-48h",
+        "step2_desc": "Empacamos tu producto con sello de seguridad y te enviamos la guía de rastreo oficial por WhatsApp.",
+        "step3_title": "Pagas al Recibir en Casa",
+        "step3_desc": "El mensajero llega a tu puerta. Revisas el paquete y pagas en efectivo o transferencia."
+      }
+    },
+    "order_form": {
+      "type": "ml-order-form",
+      "settings": {
+        "form_badge": "FORMULARIO OFICIAL CONTRAENTREGA",
+        "form_title": "Pide Hoy y Paga al Recibir en Casa",
+        "form_subtitle": "Diligencia tus datos para despacho prioritario hoy en 24-48 horas. Sin pagos por adelantado.",
+        "security_notice": "Tus datos están protegidos. No cobramos nada por adelantado."
+      }
+    },
+    "reviews": {
+      "type": "ml-reviews",
+      "settings": {
+        "tag": "OPINIONES REALES VERIFICADAS",
+        "title": "Lo que dicen quienes ya despertaron su claridad mental",
+        "lead": "Profesionales, estudiantes y emprendedores en Colombia comparten sus resultados reales con Melena de León Cappuccino.",
+        "r1_title": "“Enfoque brutal para programar sin nervios”",
+        "r1_author": "Andrés Felipe Mejía (34 años)",
+        "r1_city": "Medellín, Antioquia",
+        "r1_text": "“Llevo 3 semanas tomándolo en las mañanas en lugar de mi segundo café. La niebla mental desapareció por completo y puedo programar 4 horas seguidas con un enfoque que no sentía hace años. El sabor a capuchino es delicioso.”",
+        "r2_title": "“Recuperé mi agilidad mental y memoria”",
+        "r2_author": "Dra. Claudia Santamaría (42 años)",
+        "r2_city": "Bogotá D.C.",
+        "r2_text": "“Tenía problemas para recordar nombres en mis audiencias y me sentía saturada a las 3 PM. Melena de León me da una claridad serena increíble sin acelerar mi corazón. Ya pedí el paquete de 3 frascos.”",
+        "r3_title": "“Llegó en 2 días y pagué contra entrega”",
+        "r3_author": "Santiago Restrepo (29 años)",
+        "r3_city": "Cali, Valle del Cauca",
+        "r3_text": "“Excelente servicio. El repartidor llegó puntual y le pagué en efectivo al recibir el paquete sellado. El espumador de regalo funciona de maravilla y la textura espumosa queda igual que en una cafetería gourmet.”"
+      }
+    },
+    "faq": {
+      "type": "ml-faq",
+      "settings": {
+        "tag": "RESOLVEMOS TUS DUDAS",
+        "title": "Preguntas Frecuentes",
+        "lead": "Todo lo que necesitas saber antes de ordenar tu Melena de León Cappuccino.",
+        "faq1_q": "¿Cómo se prepara y cómo se toma?",
+        "faq1_a": "Disuelve 1 cucharada (aprox. 15g) en 150ml - 200ml de agua caliente o tu leche vegetal preferida (almendras, avena o coco). Usa el espumador eléctrico incluido en los paquetes de 2 y 3 frascos durante 10 segundos para lograr una textura cremosa de cappuccino italiano gourmet.",
+        "faq2_q": "¿Tiene azúcar añadida o rompe el ayuno?",
+        "faq2_a": "Es 100% libre de azúcares refinados añadidos y bajo en carbohidratos, compatible con protocolos keto y ayuno intermitente sin generar picos de glucosa ni de insulina.",
+        "faq3_q": "¿Me va a dar taquicardia o nervios como el café normal?",
+        "faq3_a": "No. A diferencia del café estándar, la combinación de Melena de León con Ganoderma Lucidum actúa como un regulador adaptogénico. Proporciona claridad mental y energía sostenida y serena durante más de 6 horas sin temblores ni caída de energía a media tarde.",
+        "faq4_q": "¿Tiene Registro Sanitario INVIMA oficial?",
+        "faq4_a": "Sí, Melena de León Cappuccino cuenta con Registro Sanitario INVIMA en Colombia, fabricado bajo rigurosas Buenas Prácticas de Manufactura (BPM) con extractos estandarizados de la más alta pureza.",
+        "faq5_q": "¿Cómo funciona el Pago Contraentrega y cuánto tarda?",
+        "faq5_a": "Solo diligencias tus datos de envío en esta página. El despacho es prioritario y tarda de 24 a 48 horas en Bogotá, Medellín, Cali, Barranquilla, Bucaramanga y principales municipios. Le pagas en efectivo o transferencia al repartidor cuando llegue a tu casa."
+      }
+    },
+    "sticky_bar": {
+      "type": "ml-sticky-bar",
+      "settings": {
+        "price": "$94.900 COP",
+        "subtext": "1 Frasco (450g) · Envío Gratis",
+        "btn_text": "PEDIR AHORA"
+      }
+    },
+    "footer": {
+      "type": "landing-footer",
+      "settings": {
+        "footer_text": "World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y entrega contraentrega en todo el país.",
+        "copyright_text": "© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.",
+        "bg_color": "#0A0A0F"
+      }
+    }
+  },
+  "order": [
+    "header",
+    "hero",
+    "credentials",
+    "benefits",
+    "ingredients",
+    "pricing",
+    "cod_steps",
+    "order_form",
+    "reviews",
+    "faq",
+    "footer",
+    "sticky_bar"
+  ]
+}

@@ -1,0 +1,226 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-light { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.bad_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-compare-box.bad { background: {{ section.settings.bad_bg }} !important; }
+  {% endif %}
+  {% if section.settings.good_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-compare-box.good { background: {{ section.settings.good_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 6. AGITACIÓN DEL DOLOR: ¿TE PASA ESTO? (FRANJA CLARA CON MÓDULOS BLANCOS) -->
+<section class="cs-franja-light cs-comparison-section" {{ section.shopify_attributes }}>
+  <div class="cs-section">
+    <div class="cs-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="cs-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cs-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="cs-section-lead">
+        {{ section.settings.lead }}
+      </p>
+    {% endif %}
+  </div>
+
+  <div class="cs-agitation-container">
+    <!-- SIN COLASTEEL -->
+    <div class="cs-compare-box bad">
+      <div class="cs-compare-header">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+        {% if section.settings.bad_title != blank %}
+          <h3>{{ section.settings.bad_title }}</h3>
+        {% endif %}
+      </div>
+      <ul class="cs-compare-list">
+        {% if section.settings.bad_point_1 != blank %}
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            <span>{{ section.settings.bad_point_1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.bad_point_2 != blank %}
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            <span>{{ section.settings.bad_point_2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.bad_point_3 != blank %}
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            <span>{{ section.settings.bad_point_3 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.bad_point_4 != blank %}
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            <span>{{ section.settings.bad_point_4 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+    </div>
+
+    <!-- CON COLASTEEL -->
+    <div class="cs-compare-box good">
+      <div class="cs-compare-header">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+        {% if section.settings.good_title != blank %}
+          <h3>{{ section.settings.good_title }}</h3>
+        {% endif %}
+      </div>
+      <ul class="cs-compare-list">
+        {% if section.settings.good_point_1 != blank %}
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.good_point_1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.good_point_2 != blank %}
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.good_point_2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.good_point_3 != blank %}
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.good_point_3 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.good_point_4 != blank %}
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.good_point_4 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+    </div>
+  </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "5. Dolor vs Solución",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "COMPARA TU REALIDAD"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "No te acostumbres a vivir con molestias articulares"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Subtítulo",
+      "default": "El dolor al levantarse de la cama o al subir escaleras no es vejez inevitable: es falta de magnesio y colágeno biodisponible en tus cartílagos."
+    },
+    {
+      "type": "header",
+      "content": "❌ Caja Negativa (Sin Colasteel)"
+    },
+    {
+      "type": "text",
+      "id": "bad_title",
+      "label": "Título Caja Roja",
+      "default": "Sin Colasteel"
+    },
+    {
+      "type": "text",
+      "id": "bad_point_1",
+      "label": "Punto 1",
+      "default": "Rodillas rígidas y crujidos al levantarte por la mañana."
+    },
+    {
+      "type": "text",
+      "id": "bad_point_2",
+      "label": "Punto 2",
+      "default": "Dolor punzante al subir escaleras, agacharte o cargar bolsas."
+    },
+    {
+      "type": "text",
+      "id": "bad_point_3",
+      "label": "Punto 3",
+      "default": "Cansancio muscular continuo y calambres nocturnos que interrumpen tu sueño."
+    },
+    {
+      "type": "text",
+      "id": "bad_point_4",
+      "label": "Punto 4",
+      "default": "Dependencia de analgésicos temporales que irritan tu estómago."
+    },
+    {
+      "type": "header",
+      "content": "✅ Caja Positiva (Con Colasteel)"
+    },
+    {
+      "type": "text",
+      "id": "good_title",
+      "label": "Título Caja Verde",
+      "default": "Con Colasteel Líquido"
+    },
+    {
+      "type": "text",
+      "id": "good_point_1",
+      "label": "Punto 1",
+      "default": "Te levantas ligero, sin rigidez y listo para tu rutina diaria."
+    },
+    {
+      "type": "text",
+      "id": "good_point_2",
+      "label": "Punto 2",
+      "default": "Articulaciones lubricadas: subes y bajas escaleras con total confianza."
+    },
+    {
+      "type": "text",
+      "id": "good_point_3",
+      "label": "Punto 3",
+      "default": "Músculos descansados, cero calambres y sueño profundo reparador."
+    },
+    {
+      "type": "text",
+      "id": "good_point_4",
+      "label": "Punto 4",
+      "default": "Nutrición natural profunda sin químicos ni efectos secundarios."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "bad_bg",
+      "label": "Color Fondo Caja Negativa"
+    },
+    {
+      "type": "color",
+      "id": "good_bg",
+      "label": "Color Fondo Caja Positiva"
+    }
+  ],
+  "presets": [
+    {
+      "name": "5. Dolor vs Solución"
+    }
+  ]
+}
+{% endschema %}

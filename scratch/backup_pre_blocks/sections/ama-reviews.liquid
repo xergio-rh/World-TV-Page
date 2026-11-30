@@ -1,0 +1,191 @@
+<!-- 9. OPINIONES DE CLIENTES REALES AMALAKI -->
+<section class="ama-reviews-section ama-amalaki-section" id="testimonios" {{ section.shopify_attributes }}>
+  <div class="ama-section-container">
+    <div class="ama-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ama-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ama-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ama-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ama-reviews-grid">
+      {% if section.settings.r1_author != blank %}
+        <div class="ama-review-card">
+          <div class="ama-rev-top">
+            {% if section.settings.r1_initials != blank %}
+              <div class="ama-rev-avatar">{{ section.settings.r1_initials }}</div>
+            {% endif %}
+            <div>
+              <h4>{{ section.settings.r1_author }}</h4>
+              {% if section.settings.r1_city != blank %}
+                <span class="ama-rev-city">{{ section.settings.r1_city }}</span>
+              {% endif %}
+            </div>
+            <span class="ama-verified-badge">✓ Verificado</span>
+          </div>
+          <div class="ama-rev-stars">★★★★★</div>
+          {% if section.settings.r1_text != blank %}
+            <p class="ama-rev-text">"{{ section.settings.r1_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.r2_author != blank %}
+        <div class="ama-review-card">
+          <div class="ama-rev-top">
+            {% if section.settings.r2_initials != blank %}
+              <div class="ama-rev-avatar">{{ section.settings.r2_initials }}</div>
+            {% endif %}
+            <div>
+              <h4>{{ section.settings.r2_author }}</h4>
+              {% if section.settings.r2_city != blank %}
+                <span class="ama-rev-city">{{ section.settings.r2_city }}</span>
+              {% endif %}
+            </div>
+            <span class="ama-verified-badge">✓ Verificado</span>
+          </div>
+          <div class="ama-rev-stars">★★★★★</div>
+          {% if section.settings.r2_text != blank %}
+            <p class="ama-rev-text">"{{ section.settings.r2_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.r3_author != blank %}
+        <div class="ama-review-card">
+          <div class="ama-rev-top">
+            {% if section.settings.r3_initials != blank %}
+              <div class="ama-rev-avatar">{{ section.settings.r3_initials }}</div>
+            {% endif %}
+            <div>
+              <h4>{{ section.settings.r3_author }}</h4>
+              {% if section.settings.r3_city != blank %}
+                <span class="ama-rev-city">{{ section.settings.r3_city }}</span>
+              {% endif %}
+            </div>
+            <span class="ama-verified-badge">✓ Verificado</span>
+          </div>
+          <div class="ama-rev-stars">★★★★★</div>
+          {% if section.settings.r3_text != blank %}
+            <p class="ama-rev-text">"{{ section.settings.r3_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "9. Reseñas de Clientes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "RESULTADOS COMPROBADOS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Testimonios de Quienes Ya Viven con Mayor Energía y Juventud"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Más de 11.200 clientes satisfechos en toda Colombia."
+    },
+    {
+      "type": "header",
+      "content": "Reseña 1"
+    },
+    {
+      "type": "text",
+      "id": "r1_initials",
+      "label": "Iniciales Reseña 1",
+      "default": "MC"
+    },
+    {
+      "type": "text",
+      "id": "r1_author",
+      "label": "Nombre Autor 1",
+      "default": "Martha Cecilia Rincón"
+    },
+    {
+      "type": "text",
+      "id": "r1_city",
+      "label": "Ciudad Autor 1",
+      "default": "Bucaramanga, Santander"
+    },
+    {
+      "type": "textarea",
+      "id": "r1_text",
+      "label": "Testimonio 1",
+      "default": "A mis 48 años sentía la piel muy opaca y las uñas quebradizas. Con el Amalaki en solo 3 semanas el cambio en mi rostro fue evidente, la gente me pregunta qué me hice. Tiene un sabor delicioso a frutos rojos."
+    },
+    {
+      "type": "header",
+      "content": "Reseña 2"
+    },
+    {
+      "type": "text",
+      "id": "r2_initials",
+      "label": "Iniciales Reseña 2",
+      "default": "GL"
+    },
+    {
+      "type": "text",
+      "id": "r2_author",
+      "label": "Nombre Autor 2",
+      "default": "Gloria Lucía Benítez"
+    },
+    {
+      "type": "text",
+      "id": "r2_city",
+      "label": "Ciudad Autor 2",
+      "default": "Pereira, Risaralda"
+    },
+    {
+      "type": "textarea",
+      "id": "r2_text",
+      "label": "Testimonio 2",
+      "default": "Me encantó que me ayudó muchísimo con la digestión además de darme muchísima energía en las mañanas. El pedido me llegó en 2 días y pagué contraentrega sin problemas."
+    },
+    {
+      "type": "header",
+      "content": "Reseña 3"
+    },
+    {
+      "type": "text",
+      "id": "r3_initials",
+      "label": "Iniciales Reseña 3",
+      "default": "ER"
+    },
+    {
+      "type": "text",
+      "id": "r3_author",
+      "label": "Nombre Autor 3",
+      "default": "Esperanza Restrepo"
+    },
+    {
+      "type": "text",
+      "id": "r3_city",
+      "label": "Ciudad Autor 3",
+      "default": "Medellín, Antioquia"
+    },
+    {
+      "type": "textarea",
+      "id": "r3_text",
+      "label": "Testimonio 3",
+      "default": "Llevo 2 meses tomándolo a diario y mis articulaciones ya no me duelen al subir escaleras. Además el colágeno me fortaleció el cabello muchísimo."
+    }
+  ]
+}
+{% endschema %}

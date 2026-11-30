@@ -1,0 +1,250 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-ingredients-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-ingredient-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .ml-ingredient-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .ml-ingredient-name { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.desc_color != blank %}
+    #shopify-section-{{ section.id }} .ml-ingredient-desc { color: {{ section.settings.desc_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 5. COMPOSICIÓN DE ÉLITE: INGREDIENTES ACTIVOS -->
+<section class="ml-ingredients-section ml-melena-section" {{ section.shopify_attributes }}>
+  <div class="ml-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="ml-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="ml-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="ml-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="ml-ingredients-grid">
+    <!-- Ingrediente 1 -->
+    <div class="ml-ingredient-card">
+      <div class="ml-ingredient-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F2CA50" stroke-width="2.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+      </div>
+      {% if section.settings.ing1_title != blank %}
+        <h4 class="ml-ingredient-name">{{ section.settings.ing1_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing1_spec != blank %}
+        <span class="ml-ingredient-spec">{{ section.settings.ing1_spec }}</span>
+      {% endif %}
+      {% if section.settings.ing1_desc != blank %}
+        <p class="ml-ingredient-desc">{{ section.settings.ing1_desc }}</p>
+      {% endif %}
+    </div>
+
+    <!-- Ingrediente 2 -->
+    <div class="ml-ingredient-card">
+      <div class="ml-ingredient-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      </div>
+      {% if section.settings.ing2_title != blank %}
+        <h4 class="ml-ingredient-name">{{ section.settings.ing2_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing2_spec != blank %}
+        <span class="ml-ingredient-spec">{{ section.settings.ing2_spec }}</span>
+      {% endif %}
+      {% if section.settings.ing2_desc != blank %}
+        <p class="ml-ingredient-desc">{{ section.settings.ing2_desc }}</p>
+      {% endif %}
+    </div>
+
+    <!-- Ingrediente 3 -->
+    <div class="ml-ingredient-card">
+      <div class="ml-ingredient-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFB693" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+      </div>
+      {% if section.settings.ing3_title != blank %}
+        <h4 class="ml-ingredient-name">{{ section.settings.ing3_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing3_spec != blank %}
+        <span class="ml-ingredient-spec">{{ section.settings.ing3_spec }}</span>
+      {% endif %}
+      {% if section.settings.ing3_desc != blank %}
+        <p class="ml-ingredient-desc">{{ section.settings.ing3_desc }}</p>
+      {% endif %}
+    </div>
+
+    <!-- Ingrediente 4 -->
+    <div class="ml-ingredient-card">
+      <div class="ml-ingredient-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F2CA50" stroke-width="2.2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+      </div>
+      {% if section.settings.ing4_title != blank %}
+        <h4 class="ml-ingredient-name">{{ section.settings.ing4_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing4_spec != blank %}
+        <span class="ml-ingredient-spec">{{ section.settings.ing4_spec }}</span>
+      {% endif %}
+      {% if section.settings.ing4_desc != blank %}
+        <p class="ml-ingredient-desc">{{ section.settings.ing4_desc }}</p>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "5. Activos e Ingredientes",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "COMPOSICIÓN FUNCIONAL DE ÉLITE"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Lo que contiene cada porción de Melena de León"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Hongos adaptógenos de espectro completo y especias milenarias en una sinergia calibrada para tu máximo potencial mental."
+    },
+    {
+      "type": "header",
+      "content": "🦁 Ingrediente 1 - Melena de León"
+    },
+    {
+      "type": "text",
+      "id": "ing1_title",
+      "label": "Nombre",
+      "default": "Melena de León (Hericium)"
+    },
+    {
+      "type": "text",
+      "id": "ing1_spec",
+      "label": "Subtítulo / Estandarización",
+      "default": "Hongo Funcional Puro"
+    },
+    {
+      "type": "textarea",
+      "id": "ing1_desc",
+      "label": "Beneficio",
+      "default": "Cuerpos fructíferos puros ricos en hericenonas y erinacinas que cruzan la barrera hematoencefálica y estimulan el NGF."
+    },
+    {
+      "type": "header",
+      "content": "🍄 Ingrediente 2 - Reishi"
+    },
+    {
+      "type": "text",
+      "id": "ing2_title",
+      "label": "Nombre",
+      "default": "Ganoderma Lucidum (Reishi)"
+    },
+    {
+      "type": "text",
+      "id": "ing2_spec",
+      "label": "Subtítulo",
+      "default": "Hongo de la Longevidad"
+    },
+    {
+      "type": "textarea",
+      "id": "ing2_desc",
+      "label": "Beneficio",
+      "default": "Adaptógeno que regula el cortisol, previene el estrés oxidativo y garantiza una mente calmada pero 100% activa."
+    },
+    {
+      "type": "header",
+      "content": "🌿 Ingrediente 3 - Shiitake"
+    },
+    {
+      "type": "text",
+      "id": "ing3_title",
+      "label": "Nombre",
+      "default": "Hongo Shiitake"
+    },
+    {
+      "type": "text",
+      "id": "ing3_spec",
+      "label": "Subtítulo",
+      "default": "Bio-Inmunomodulador"
+    },
+    {
+      "type": "textarea",
+      "id": "ing3_desc",
+      "label": "Beneficio",
+      "default": "Aporta lentinano y beta-glucanos que optimizan la oxigenación celular y la microcirculación cerebral diaria."
+    },
+    {
+      "type": "header",
+      "content": "☕ Ingrediente 4 - Canela y Café Cappuccino"
+    },
+    {
+      "type": "text",
+      "id": "ing4_title",
+      "label": "Nombre",
+      "default": "Canela de Ceilán & Café"
+    },
+    {
+      "type": "text",
+      "id": "ing4_spec",
+      "label": "Subtítulo",
+      "default": "Sabor Cappuccino Gourmet"
+    },
+    {
+      "type": "textarea",
+      "id": "ing4_desc",
+      "label": "Beneficio",
+      "default": "Canela pura que apoya la sensibilidad a la glucosa y café arábica con microdosis para un sabor a capuchino exquisito."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Color Títulos"
+    },
+    {
+      "type": "color",
+      "id": "desc_color",
+      "label": "Color Descripciones"
+    }
+  ],
+  "presets": [
+    {
+      "name": "5. Activos e Ingredientes"
+    }
+  ]
+}
+{% endschema %}

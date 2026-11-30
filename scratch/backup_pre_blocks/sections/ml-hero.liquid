@@ -1,0 +1,308 @@
+{%- style -%}
+  {% if section.settings.hero_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-hero-section { background-color: {{ section.settings.hero_bg }} !important; }
+  {% endif %}
+  {% if section.settings.headline_color != blank %}
+    #shopify-section-{{ section.id }} .ml-hero-headline { color: {{ section.settings.headline_color }} !important; }
+  {% endif %}
+  {% if section.settings.accent_gold_color != blank %}
+    #shopify-section-{{ section.id }} .ml-hero-headline span.ml-accent-gold { color: {{ section.settings.accent_gold_color }} !important; }
+  {% endif %}
+  {% if section.settings.headline_size != blank %}
+    #shopify-section-{{ section.id }} .ml-hero-headline { font-size: {{ section.settings.headline_size }}px !important; }
+  {% endif %}
+  {% if section.settings.subheadline_size != blank %}
+    #shopify-section-{{ section.id }} .ml-hero-subheadline { font-size: {{ section.settings.subheadline_size }}px !important; }
+  {% endif %}
+  {% if section.settings.subheadline_color != blank %}
+    #shopify-section-{{ section.id }} .ml-hero-subheadline { color: {{ section.settings.subheadline_color }} !important; }
+  {% endif %}
+  {% if section.settings.price_color != blank %}
+    #shopify-section-{{ section.id }} .ml-price-current { color: {{ section.settings.price_color }} !important; }
+  {% endif %}
+  {% if section.settings.hero_img_max_width != blank %}
+    #shopify-section-{{ section.id }} .ml-main-product-img { max-width: {{ section.settings.hero_img_max_width }}px !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-btn-cta-master { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .ml-btn-cta-master { color: {{ section.settings.btn_text_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 2. HERO SECTION (IMPACTO DIRECTO ABOVE THE FOLD) -->
+<section class="ml-hero-section ml-melena-section" {{ section.shopify_attributes }}>
+  <div class="ml-hero-grid">
+    
+    <!-- COLUMNA PRODUCTO 3D + BADGES FLOTANTES -->
+    <div class="ml-hero-visual">
+      <div class="ml-visual-glow"></div>
+      
+      {% if section.settings.hero_badge_left != blank %}
+        <div class="ml-badge-floating top-left">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#F5C542" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <span>{{ section.settings.hero_badge_left }}</span>
+        </div>
+      {% endif %}
+
+      {% if section.settings.hero_image != blank %}
+        <img id="mlHeroImg" class="ml-main-product-img" src="{{ section.settings.hero_image | image_url: width: 900 }}" alt="{{ section.settings.hero_image.alt | default: 'Melena de León en Polvo' }}" width="823" height="823" loading="eager">
+      {% else %}
+        <img id="mlHeroImg" class="ml-main-product-img" src="{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}" alt="Melena de León en Polvo" width="823" height="823" loading="eager">
+      {% endif %}
+
+      {% if section.settings.hero_badge_right != blank %}
+        <div class="ml-badge-floating bottom-right">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#4ADE80" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <span>{{ section.settings.hero_badge_right }}</span>
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- COLUMNA COPY PERSUASIVO -->
+    <div class="ml-hero-copy">
+      <div class="ml-rating-proof">
+        <div class="ml-stars-svg-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F5C542"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F5C542"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F5C542"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F5C542"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F5C542"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.hero_rating_text != blank %}
+          <span class="ml-rating-text">{{ section.settings.hero_rating_text }}</span>
+        {% endif %}
+        {% if section.settings.hero_verified_tag != blank %}
+          <span class="ml-verified-pill">{{ section.settings.hero_verified_tag }}</span>
+        {% endif %}
+      </div>
+
+      {% if section.settings.hero_headline != blank %}
+        <h1 class="ml-hero-headline">
+          {{ section.settings.hero_headline }}
+        </h1>
+      {% endif %}
+
+      {% if section.settings.hero_subheadline != blank %}
+        <p class="ml-hero-subheadline">
+          {{ section.settings.hero_subheadline }}
+        </p>
+      {% endif %}
+
+      <!-- CAJA DE OFERTA DE LANZAMIENTO (PRECIO BASE: 1 UNIDAD) -->
+      <div class="ml-offer-launch-box">
+        <div class="ml-price-row">
+          <span class="ml-price-current">{{ section.settings.hero_price }} <small>COP</small></span>
+          {% if section.settings.hero_old_price != blank %}
+            <span class="ml-price-old">{{ section.settings.hero_old_price }}</span>
+          {% endif %}
+          {% if section.settings.hero_discount_tag != blank %}
+            <span class="ml-discount-tag">{{ section.settings.hero_discount_tag }}</span>
+          {% endif %}
+        </div>
+
+        <div class="ml-offer-meta-row">
+          <span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#4ADE80" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            {{ section.settings.hero_meta_shipping }}
+          </span>
+          <span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#4ADE80" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            {{ section.settings.hero_meta_cod }}
+          </span>
+        </div>
+
+        <button type="button" class="ml-btn-cta-master" onclick="openMelenaModal('{{ section.settings.default_variant_id }}', 94900, '1 Frasco (450g)')">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          {% if section.settings.hero_cta_text != blank %}
+            <span>{{ section.settings.hero_cta_text }}</span>
+          {% endif %}
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "2. Hero Principal",
+  "settings": [
+    {
+      "type": "header",
+      "content": "🖼️ Imagen y Badges"
+    },
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Imagen Principal del Producto"
+    },
+    {
+      "type": "range",
+      "id": "hero_img_max_width",
+      "min": 250,
+      "max": 500,
+      "step": 10,
+      "unit": "px",
+      "label": "Ancho Máximo Imagen PC",
+      "default": 400
+    },
+    {
+      "type": "text",
+      "id": "hero_badge_left",
+      "label": "Badge Flotante Superior",
+      "default": "Fórmula Adaptógena · 450g"
+    },
+    {
+      "type": "text",
+      "id": "hero_badge_right",
+      "label": "Badge Flotante Inferior",
+      "default": "Pagas Solo al Recibir"
+    },
+    {
+      "type": "header",
+      "content": "⭐ Calificación"
+    },
+    {
+      "type": "text",
+      "id": "hero_rating_text",
+      "label": "Texto Calificación",
+      "default": "4.9/5 · Más de 9.850 clientes satisfechos"
+    },
+    {
+      "type": "text",
+      "id": "hero_verified_tag",
+      "label": "Pill Verificado",
+      "default": "Verificado"
+    },
+    {
+      "type": "header",
+      "content": "✍️ Textos y Titulares"
+    },
+    {
+      "type": "html",
+      "id": "hero_headline",
+      "label": "Titular Principal",
+      "default": "Enfoque y claridad mental <span class=\"ml-accent-gold\">sin taquicardia ni bajones</span>"
+    },
+    {
+      "type": "range",
+      "id": "headline_size",
+      "min": 22,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño Titular (PC)",
+      "default": 34
+    },
+    {
+      "type": "color",
+      "id": "headline_color",
+      "label": "Color Titular Principal"
+    },
+    {
+      "type": "color",
+      "id": "accent_gold_color",
+      "label": "Color Resaltado"
+    },
+    {
+      "type": "html",
+      "id": "hero_subheadline",
+      "label": "Subtítulo Persuasivo",
+      "default": "Fórmula adaptógena con <strong>Melena de León, Ganoderma, Shiitake y Complejo B</strong>. Delicioso sabor a capuchino, 0% azúcar añadida."
+    },
+    {
+      "type": "range",
+      "id": "subheadline_size",
+      "min": 13,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño Subtítulo (PC)",
+      "default": 15
+    },
+    {
+      "type": "color",
+      "id": "subheadline_color",
+      "label": "Color Subtítulo"
+    },
+    {
+      "type": "header",
+      "content": "💰 Precio Base (1 Unidad) y Botón"
+    },
+    {
+      "type": "text",
+      "id": "default_variant_id",
+      "label": "ID Variante 1 Unidad (Shopify)",
+      "default": "46764428198062"
+    },
+    {
+      "type": "text",
+      "id": "hero_price",
+      "label": "Precio 1 Unidad",
+      "default": "$94.900"
+    },
+    {
+      "type": "color",
+      "id": "price_color",
+      "label": "Color Precio"
+    },
+    {
+      "type": "text",
+      "id": "hero_old_price",
+      "label": "Precio Tachado 1 Unidad",
+      "default": "$127.500"
+    },
+    {
+      "type": "text",
+      "id": "hero_discount_tag",
+      "label": "Badge Descuento",
+      "default": "AHORRA $32.600 · 1 FRASCO"
+    },
+    {
+      "type": "text",
+      "id": "hero_meta_shipping",
+      "label": "Texto Envío Gratis",
+      "default": "Envío Gratis a Colombia"
+    },
+    {
+      "type": "text",
+      "id": "hero_meta_cod",
+      "label": "Texto Pago Contraentrega",
+      "default": "Pagas al Recibir en Casa"
+    },
+    {
+      "type": "text",
+      "id": "hero_cta_text",
+      "label": "Texto Botón Principal",
+      "default": "PEDIR AHORA · PAGO CONTRAENTREGA"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color Fondo Botón"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Color Texto Botón"
+    },
+    {
+      "type": "header",
+      "content": "🎨 Fondo de Sección"
+    },
+    {
+      "type": "color",
+      "id": "hero_bg",
+      "label": "Fondo Sección Hero"
+    }
+  ],
+  "presets": [
+    {
+      "name": "2. Hero Principal"
+    }
+  ]
+}
+{% endschema %}

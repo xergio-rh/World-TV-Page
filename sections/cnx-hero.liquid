@@ -1,0 +1,245 @@
+<!-- 2. HERO PRINCIPAL DE ALTA CONVERSIÓN -->
+<section class="cnx-hero-section" {{ section.shopify_attributes }}>
+  <div class="cnx-hero-grid">
+    
+    <!-- COLUMNA VISUAL DEL PRODUCTO -->
+    <div class="cnx-hero-visual">
+      <div class="cnx-visual-glow"></div>
+      
+      <div class="cnx-visual-img-container">
+        {% if section.settings.badge_left != blank %}
+          <div class="cnx-badge-floating top-left">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+            <span>{{ section.settings.badge_left }}</span>
+          </div>
+        {% endif %}
+
+        {% if section.settings.hero_image != blank %}
+          <img id="cnxHeroImg" class="cnx-main-product-img" src="{{ section.settings.hero_image | image_url: width: 900 }}" alt="{{ section.settings.hero_image.alt | default: 'Cannabix Crema Tópica World TV' }}" width="600" height="600" loading="eager">
+        {% else %}
+          <img id="cnxHeroImg" class="cnx-main-product-img" src="{{ 'cannabix_x2.png' | asset_url }}" alt="Cannabix Crema Tópica World TV" width="600" height="600" loading="eager">
+        {% endif %}
+
+        {% if section.settings.badge_right != blank %}
+          <div class="cnx-badge-floating bottom-right">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span>{{ section.settings.badge_right }}</span>
+          </div>
+        {% endif %}
+      </div>
+
+      <!-- SELECTOR RÁPIDO DE KITS EN EL HERO -->
+      <div class="cnx-hero-pack-switcher">
+        <button type="button" class="cnx-switcher-btn" data-pack-id="47994652721326" data-price="77231" data-old-price="85000" data-save="9%" data-name="1 Crema (100g)" onclick="setCannabixHeroPack(this)">
+          <strong>1 Unidad</strong>
+          <span>100g Individual</span>
+        </button>
+        <button type="button" class="cnx-switcher-btn active" data-pack-id="47994652688558" data-price="134900" data-old-price="170000" data-save="21%" data-name="Dúo Alivio (2 Cremas - 200g)" onclick="setCannabixHeroPack(this)">
+          <span class="cnx-switcher-tag">MÁS POPULAR</span>
+          <strong>2 Unidades</strong>
+          <span>Dúo Alivio</span>
+        </button>
+        <button type="button" class="cnx-switcher-btn" data-pack-id="47994652655790" data-price="179900" data-old-price="255000" data-save="29%" data-name="Tratamiento Pro (3 Cremas - 300g)" onclick="setCannabixHeroPack(this)">
+          <span class="cnx-switcher-tag" style="background:#059669;">MÁX AHORRO</span>
+          <strong>3 Unidades</strong>
+          <span>Tratamiento Pro</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- COLUMNA COPY PERSUASIVO -->
+    <div class="cnx-hero-copy">
+      
+      <!-- SOCIAL PROOF RATING -->
+      {% if section.settings.rating_text != blank or section.settings.verified_tag != blank %}
+        <div class="cnx-rating-pill">
+          <div class="cnx-stars">★★★★★</div>
+          {% if section.settings.rating_text != blank %}
+            <span class="cnx-rating-text">{{ section.settings.rating_text }}</span>
+          {% endif %}
+          {% if section.settings.verified_tag != blank %}
+            <span class="cnx-tag-verified">{{ section.settings.verified_tag }}</span>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- TITULAR DE IMPACTO -->
+      {% if section.settings.headline != blank %}
+        <h1 class="cnx-hero-headline">
+          {{ section.settings.headline }}
+        </h1>
+      {% endif %}
+
+      {% if section.settings.subhead != blank %}
+        <p class="cnx-hero-subhead">
+          {{ section.settings.subhead }}
+        </p>
+      {% endif %}
+
+      <!-- CAJA DE PRECIOS DINÁMICA -->
+      {% if section.settings.hero_price != blank %}
+        <div class="cnx-hero-price-box">
+          <div class="cnx-price-row">
+            <span class="cnx-price-current" id="cnxHeroPrice">{{ section.settings.hero_price }}</span>
+            {% if section.settings.hero_old_price != blank %}
+              <span class="cnx-price-old" id="cnxHeroOldPrice">{{ section.settings.hero_old_price }}</span>
+            {% endif %}
+            {% if section.settings.hero_save_tag != blank %}
+              <span class="cnx-price-save-badge" id="cnxHeroSaveTag">{{ section.settings.hero_save_tag }}</span>
+            {% endif %}
+          </div>
+
+          {% if section.settings.shipping_note != blank %}
+            <div class="cnx-price-shipping-note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.shipping_note }}</span>
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- BOTÓN MAESTRO DE ACCIÓN -->
+      <button type="button" class="cnx-btn-cta-master" onclick="openCannabixModal(cnxActivePackId, cnxActivePrice, cnxActivePackName)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        {% if section.settings.btn_text != blank %}
+          <span>{{ section.settings.btn_text }}</span>
+        {% endif %}
+      </button>
+
+      <!-- TRUST HIGHLIGHTS -->
+      {% if section.settings.trust_1 != blank or section.settings.trust_2 != blank or section.settings.trust_3 != blank or section.settings.trust_4 != blank %}
+        <div class="cnx-trust-grid">
+          {% if section.settings.trust_1 != blank %}
+            <div class="cnx-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              <span>{{ section.settings.trust_1 }}</span>
+            </div>
+          {% endif %}
+          {% if section.settings.trust_2 != blank %}
+            <div class="cnx-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.trust_2 }}</span>
+            </div>
+          {% endif %}
+          {% if section.settings.trust_3 != blank %}
+            <div class="cnx-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+              <span>{{ section.settings.trust_3 }}</span>
+            </div>
+          {% endif %}
+          {% if section.settings.trust_4 != blank %}
+            <div class="cnx-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              <span>{{ section.settings.trust_4 }}</span>
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cannabix - Hero",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Imagen del Producto"
+    },
+    {
+      "type": "text",
+      "id": "rating_text",
+      "label": "Texto Valoración",
+      "default": "4.9/5 · Más de 18.400 clientes aliviados"
+    },
+    {
+      "type": "text",
+      "id": "verified_tag",
+      "label": "Etiqueta Verificado",
+      "default": "VERIFICADO"
+    },
+    {
+      "type": "text",
+      "id": "headline",
+      "label": "Titular Principal (HTML permitido)",
+      "default": "Alivio inmediato y bienestar muscular profundo con <span class=\"highlight\">Cannabix Crema</span>"
+    },
+    {
+      "type": "textarea",
+      "id": "subhead",
+      "label": "Subtítulo Descriptivo",
+      "default": "Fórmula botánica tópica avanzada que combina el poder relajante del Cannabidiol (CBD), extracto puro de Árnica Montana, Cloruro de Magnesio y Colágeno Hidrolizado con un reconfortante toque de Vainilla."
+    },
+    {
+      "type": "text",
+      "id": "badge_left",
+      "label": "Insignia Flotante Izquierda",
+      "default": "Efecto Calmante Rápido"
+    },
+    {
+      "type": "text",
+      "id": "badge_right",
+      "label": "Insignia Flotante Derecha",
+      "default": "Pagas Solo al Recibir"
+    },
+    {
+      "type": "text",
+      "id": "hero_price",
+      "label": "Precio Destacado",
+      "default": "$134.900 COP"
+    },
+    {
+      "type": "text",
+      "id": "hero_old_price",
+      "label": "Precio Anterior Destacado",
+      "default": "$170.000 COP"
+    },
+    {
+      "type": "text",
+      "id": "hero_save_tag",
+      "label": "Tag Ahorro Hero",
+      "default": "AHORRAS 21%"
+    },
+    {
+      "type": "text",
+      "id": "shipping_note",
+      "label": "Nota de Envío",
+      "default": "Envío Incluido a toda Colombia + Pago Contraentrega"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto Botón Principal",
+      "default": "PEDIR AHORA · PAGO CONTRAENTREGA"
+    },
+    {
+      "type": "text",
+      "id": "trust_1",
+      "label": "Confianza 1",
+      "default": "Registro Sanitario INVIMA"
+    },
+    {
+      "type": "text",
+      "id": "trust_2",
+      "label": "Confianza 2",
+      "default": "Pagas al recibir en casa"
+    },
+    {
+      "type": "text",
+      "id": "trust_3",
+      "label": "Confianza 3",
+      "default": "Absorción ultra rápida"
+    },
+    {
+      "type": "text",
+      "id": "trust_4",
+      "label": "Confianza 4",
+      "default": "No deja sensación grasosa"
+    }
+  ]
+}
+{% endschema %}

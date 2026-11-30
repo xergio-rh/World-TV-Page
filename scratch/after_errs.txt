@@ -1,0 +1,92 @@
+91 issues; 128 sections
+sections/cs-table.liquid: section.settings.row1_col1 not in schema
+sections/cs-table.liquid: section.settings.row1_col2 not in schema
+sections/cs-table.liquid: section.settings.row1_col3 not in schema
+sections/cs-table.liquid: section.settings.row2_col1 not in schema
+sections/cs-table.liquid: section.settings.row2_col2 not in schema
+sections/cs-table.liquid: section.settings.row2_col3 not in schema
+sections/cs-table.liquid: section.settings.row3_col1 not in schema
+sections/cs-table.liquid: section.settings.row3_col2 not in schema
+sections/cs-table.liquid: section.settings.row3_col3 not in schema
+sections/cs-table.liquid: section.settings.row4_col1 not in schema
+sections/cs-table.liquid: section.settings.row4_col2 not in schema
+sections/cs-table.liquid: section.settings.row4_col3 not in schema
+sections/cs-table.liquid: section.settings.row5_col1 not in schema
+sections/cs-table.liquid: section.settings.row5_col2 not in schema
+sections/cs-table.liquid: section.settings.row5_col3 not in schema
+sections/cs-table.liquid: section.settings.row6_col1 not in schema
+sections/cs-table.liquid: section.settings.row6_col2 not in schema
+sections/cs-table.liquid: section.settings.row6_col3 not in schema
+sections/header.liquid: section.settings.announcement_icon not in schema
+sections/ml-pricing.liquid: section.settings.p2_perk4 not in schema
+sections/ml-pricing.liquid: section.settings.p3_perk4 not in schema
+sections/res-credentials.liquid: section.settings.bg_color not in schema
+sections/res-faq.liquid: section.settings.a_color not in schema
+sections/res-faq.liquid: section.settings.badge not in schema
+sections/res-faq.liquid: section.settings.bg_color not in schema
+sections/res-faq.liquid: section.settings.card_border not in schema
+sections/res-faq.liquid: section.settings.q_color not in schema
+sections/res-pricing.liquid: section.settings.p1_perk1 not in schema
+sections/res-pricing.liquid: section.settings.p1_perk2 not in schema
+sections/res-pricing.liquid: section.settings.p1_perk3 not in schema
+sections/res-pricing.liquid: section.settings.p2_perk1 not in schema
+sections/res-pricing.liquid: section.settings.p2_perk2 not in schema
+sections/res-pricing.liquid: section.settings.p2_perk3 not in schema
+sections/res-pricing.liquid: section.settings.p2_perk4 not in schema
+sections/res-pricing.liquid: section.settings.p3_perk1 not in schema
+sections/res-pricing.liquid: section.settings.p3_perk2 not in schema
+sections/res-pricing.liquid: section.settings.p3_perk3 not in schema
+sections/res-pricing.liquid: section.settings.p3_perk4 not in schema
+sections/res-reviews.liquid: section.settings.author_color not in schema
+sections/res-reviews.liquid: section.settings.badge not in schema
+sections/res-reviews.liquid: section.settings.bg_color not in schema
+sections/res-reviews.liquid: section.settings.card_border not in schema
+sections/res-reviews.liquid: section.settings.comment_color not in schema
+sections/wtv-custom-cards.liquid: no max_blocks
+sections/wtv-image-banner.liquid: section.settings.align not in schema
+sections/wtv-image-banner.liquid: section.settings.text_align not in schema
+sections/wtv-rich-text.liquid: section.settings.btn_radius not in schema
+templates/collection.belleza.json:main: stale setting banner_highlight
+templates/collection.belleza.json:main: stale setting banner_title
+templates/collection.nutricion.json:main: stale setting banner_highlight
+templates/collection.nutricion.json:main: stale setting banner_title
+templates/collection.outlet.json:main: stale setting banner_highlight
+templates/collection.outlet.json:main: stale setting banner_title
+templates/collection.vision.json:main: stale setting banner_highlight
+templates/collection.vision.json:main: stale setting banner_title
+templates/page.amalaki.json:hero: stale setting accent_color
+templates/page.amalaki.json:hero: stale setting headline_color
+templates/page.inositol.json:hero: stale setting default_variant_id
+templates/page.inositol.json:hero: stale setting headline_size
+templates/page.inositol.json:hero: stale setting hero_badge_left
+templates/page.inositol.json:hero: stale setting hero_badge_right
+templates/page.inositol.json:hero: stale setting hero_cta_text
+templates/page.inositol.json:hero: stale setting hero_discount_tag
+templates/page.inositol.json:hero: stale setting hero_headline
+templates/page.inositol.json:hero: stale setting hero_img_max_width
+templates/page.inositol.json:hero: stale setting hero_meta_cod
+templates/page.inositol.json:hero: stale setting hero_meta_shipping
+templates/page.inositol.json:hero: stale setting hero_old_price
+templates/page.inositol.json:hero: stale setting hero_price
+templates/page.inositol.json:hero: stale setting hero_rating_text
+templates/page.inositol.json:hero: stale setting hero_subheadline
+templates/page.inositol.json:hero: stale setting hero_verified_tag
+templates/page.inositol.json:hero: stale setting subheadline_size
+templates/page.landing-amalaki.json:hero: stale setting accent_color
+templates/page.landing-amalaki.json:hero: stale setting headline_color
+templates/page.landing-inositol.json:hero: stale setting default_variant_id
+templates/page.landing-inositol.json:hero: stale setting headline_size
+templates/page.landing-inositol.json:hero: stale setting hero_badge_left
+templates/page.landing-inositol.json:hero: stale setting hero_badge_right
+templates/page.landing-inositol.json:hero: stale setting hero_cta_text
+templates/page.landing-inositol.json:hero: stale setting hero_discount_tag
+templates/page.landing-inositol.json:hero: stale setting hero_headline
+templates/page.landing-inositol.json:hero: stale setting hero_img_max_width
+templates/page.landing-inositol.json:hero: stale setting hero_meta_cod
+templates/page.landing-inositol.json:hero: stale setting hero_meta_shipping
+templates/page.landing-inositol.json:hero: stale setting hero_old_price
+templates/page.landing-inositol.json:hero: stale setting hero_price
+templates/page.landing-inositol.json:hero: stale setting hero_rating_text
+templates/page.landing-inositol.json:hero: stale setting hero_subheadline
+templates/page.landing-inositol.json:hero: stale setting hero_verified_tag
+templates/page.landing-inositol.json:hero: stale setting subheadline_size

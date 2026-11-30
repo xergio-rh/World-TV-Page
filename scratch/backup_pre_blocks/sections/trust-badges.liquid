@@ -1,0 +1,196 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .trust-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .trust-card { background-color: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .trust-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- TRUST BADGES -->
+<section class="trust-section" {{ section.shopify_attributes }}>
+  {% if section.settings.b1_title != blank %}
+    <div class="trust-card">
+      <div class="trust-icon">
+        {% if section.settings.b1_icon != blank %}
+          <img src="{{ section.settings.b1_icon | image_url: width: 60 }}" alt="{{ section.settings.b1_title }}" width="24" height="24" loading="lazy">
+        {% else %}
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M5 18H3c-.6 0-1-.4-1-1V9c0-.6.4-1 1-1h2m14 10h2c.6 0 1-.4 1-1v-4c0-.5-.2-1-.5-1.4l-3-4c-.3-.4-.8-.6-1.3-.6H15v6m-10 4h10m-10 0a2 2 0 1 0 4 0m6 0a2 2 0 1 0 4 0M7 8h8v6H7V8z"></path></svg>
+        {% endif %}
+      </div>
+      <div class="trust-text">
+        <h4>{{ section.settings.b1_title }}</h4>
+        {% if section.settings.b1_desc != blank %}
+          <p>{{ section.settings.b1_desc }}</p>
+        {% endif %}
+      </div>
+    </div>
+  {% endif %}
+
+  {% if section.settings.b2_title != blank %}
+    <div class="trust-card">
+      <div class="trust-icon">
+        {% if section.settings.b2_icon != blank %}
+          <img src="{{ section.settings.b2_icon | image_url: width: 60 }}" alt="{{ section.settings.b2_title }}" width="24" height="24" loading="lazy">
+        {% else %}
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        {% endif %}
+      </div>
+      <div class="trust-text">
+        <h4>{{ section.settings.b2_title }}</h4>
+        {% if section.settings.b2_desc != blank %}
+          <p>{{ section.settings.b2_desc }}</p>
+        {% endif %}
+      </div>
+    </div>
+  {% endif %}
+
+  {% if section.settings.b3_title != blank %}
+    <div class="trust-card">
+      <div class="trust-icon">
+        {% if section.settings.b3_icon != blank %}
+          <img src="{{ section.settings.b3_icon | image_url: width: 60 }}" alt="{{ section.settings.b3_title }}" width="24" height="24" loading="lazy">
+        {% else %}
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 22C6.5 22 2 17.5 2 12S6.5 2 12 2s10 4.5 10 10-4.5 10-10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+        {% endif %}
+      </div>
+      <div class="trust-text">
+        <h4>{{ section.settings.b3_title }}</h4>
+        {% if section.settings.b3_desc != blank %}
+          <p>{{ section.settings.b3_desc }}</p>
+        {% endif %}
+      </div>
+    </div>
+  {% endif %}
+
+  {% if section.settings.b4_title != blank %}
+    <div class="trust-card">
+      <div class="trust-icon">
+        {% if section.settings.b4_icon != blank %}
+          <img src="{{ section.settings.b4_icon | image_url: width: 60 }}" alt="{{ section.settings.b4_title }}" width="24" height="24" loading="lazy">
+        {% else %}
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        {% endif %}
+      </div>
+      <div class="trust-text">
+        <h4>{{ section.settings.b4_title }}</h4>
+        {% if section.settings.b4_desc != blank %}
+          <p>{{ section.settings.b4_desc }}</p>
+        {% endif %}
+      </div>
+    </div>
+  {% endif %}
+</section>
+
+{% schema %}
+{
+  "name": "Sellos de Confianza",
+  "settings": [
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    },
+    {
+      "type": "header",
+      "content": "Sello 1"
+    },
+    {
+      "type": "text",
+      "id": "b1_title",
+      "label": "Título Sello 1",
+      "default": "Envíos a Toda Colombia"
+    },
+    {
+      "type": "text",
+      "id": "b1_desc",
+      "label": "Descripción Sello 1",
+      "default": "Despachos rápidos y asegurados en 24-48h"
+    },
+    {
+      "type": "image_picker",
+      "id": "b1_icon",
+      "label": "Icono Personalizado Sello 1 (Opcional)"
+    },
+    {
+      "type": "header",
+      "content": "Sello 2"
+    },
+    {
+      "type": "text",
+      "id": "b2_title",
+      "label": "Título Sello 2",
+      "default": "Registro INVIMA"
+    },
+    {
+      "type": "text",
+      "id": "b2_desc",
+      "label": "Descripción Sello 2",
+      "default": "Garantía oficial y respaldo sanitario"
+    },
+    {
+      "type": "image_picker",
+      "id": "b2_icon",
+      "label": "Icono Personalizado Sello 2 (Opcional)"
+    },
+    {
+      "type": "header",
+      "content": "Sello 3"
+    },
+    {
+      "type": "text",
+      "id": "b3_title",
+      "label": "Título Sello 3",
+      "default": "100% Naturales"
+    },
+    {
+      "type": "text",
+      "id": "b3_desc",
+      "label": "Descripción Sello 3",
+      "default": "Ingredientes seleccionados para tu bienestar"
+    },
+    {
+      "type": "image_picker",
+      "id": "b3_icon",
+      "label": "Icono Personalizado Sello 3 (Opcional)"
+    },
+    {
+      "type": "header",
+      "content": "Sello 4 (Opcional)"
+    },
+    {
+      "type": "text",
+      "id": "b4_title",
+      "label": "Título Sello 4"
+    },
+    {
+      "type": "text",
+      "id": "b4_desc",
+      "label": "Descripción Sello 4"
+    },
+    {
+      "type": "image_picker",
+      "id": "b4_icon",
+      "label": "Icono Personalizado Sello 4 (Opcional)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Sellos de Confianza"
+    }
+  ]
+}
+{% endschema %}

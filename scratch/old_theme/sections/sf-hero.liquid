@@ -1,0 +1,216 @@
+{%- style -%}
+  {% if section.settings.hero_bg != blank %}
+    #shopify-section-{{ section.id }} .sf-hero-section { background-color: {{ section.settings.hero_bg }} !important; }
+  {% endif %}
+  {% if section.settings.price_color != blank %}
+    #shopify-section-{{ section.id }} .sf-price-current { color: {{ section.settings.price_color }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .sf-btn-cta-master { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 2. HERO PRINCIPAL DE ALTA CONVERSIÓN -->
+<section class="sf-hero-section sf-serum-section" {{ section.shopify_attributes }}>
+  <div class="sf-hero-grid">
+    
+    <!-- COLUMNA VISUAL DEL PRODUCTO -->
+    <div class="sf-hero-visual">
+      <div class="sf-visual-glow"></div>
+      
+      {% if section.settings.hero_badge_left != blank %}
+        <div class="sf-badge-floating top-left">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+          <span>{{ section.settings.hero_badge_left }}</span>
+        </div>
+      {% endif %}
+
+      {% if section.settings.hero_image != blank %}
+        <img id="sfHeroImg" class="sf-main-product-img" src="{{ section.settings.hero_image | image_url: width: 900 }}" alt="{{ section.settings.hero_image.alt | default: 'Sérum Facial Vitamina C World TV' }}" width="823" height="823" loading="eager">
+      {% else %}
+        <img id="sfHeroImg" class="sf-main-product-img" src="{{ 'serum_x2.png' | asset_url }}" alt="Sérum Facial Vitamina C World TV" width="823" height="823" loading="eager">
+      {% endif %}
+
+      {% if section.settings.hero_badge_right != blank %}
+        <div class="sf-badge-floating bottom-right">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <span>{{ section.settings.hero_badge_right }}</span>
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- COLUMNA COPY PERSUASIVO -->
+    <div class="sf-hero-copy">
+      
+      <!-- SOCIAL PROOF RATING -->
+      {% if section.settings.rating_text != blank or section.settings.verified_tag != blank %}
+        <div class="sf-rating-pill">
+          <div class="sf-stars">★★★★★</div>
+          {% if section.settings.rating_text != blank %}
+            <span class="sf-rating-text">{{ section.settings.rating_text }}</span>
+          {% endif %}
+          {% if section.settings.verified_tag != blank %}
+            <span class="sf-tag-verified">{{ section.settings.verified_tag }}</span>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- TITULAR DE IMPACTO -->
+      {% if section.settings.headline_part1 != blank %}
+        <h1 class="sf-hero-headline">
+          {{ section.settings.headline_part1 }}
+          {% if section.settings.headline_highlight != blank %}
+            <span class="gold">{{ section.settings.headline_highlight }}</span>
+          {% endif %}
+        </h1>
+      {% endif %}
+
+      <!-- SUBTÍTULO DESCRIPTIVO -->
+      {% if section.settings.subheadline != blank %}
+        <p class="sf-hero-subheadline">
+          {{ section.settings.subheadline }}
+        </p>
+      {% endif %}
+
+      <!-- CAJA DE OFERTA Y PRECIO -->
+      {% if section.settings.price_current != blank %}
+        <div class="sf-hero-price-box">
+          <div class="sf-price-row">
+            <span class="sf-price-current">{{ section.settings.price_current }} <small>COP</small></span>
+            {% if section.settings.price_old != blank %}
+              <span class="sf-price-old">{{ section.settings.price_old }}</span>
+            {% endif %}
+            {% if section.settings.discount_tag != blank %}
+              <span class="sf-discount-tag">{{ section.settings.discount_tag }}</span>
+            {% endif %}
+          </div>
+          {% if section.settings.micro_trust_1 != blank or section.settings.micro_trust_2 != blank %}
+            <div class="sf-micro-trust">
+              {% if section.settings.micro_trust_1 != blank %}<span>✓ {{ section.settings.micro_trust_1 }}</span>{% endif %}
+              {% if section.settings.micro_trust_2 != blank %}<span>✓ {{ section.settings.micro_trust_2 }}</span>{% endif %}
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- BOTÓN MAESTRO DE ACCIÓN -->
+      <button type="button" class="sf-btn-cta-master" onclick="openSerumModal('47994789134510', 118405, '1 Frasco (30 ml)')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        {% if section.settings.cta_text != blank %}
+          <span>{{ section.settings.cta_text }}</span>
+        {% endif %}
+      </button>
+
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "2. Hero Principal",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Imagen del Producto (Transparente)"
+    },
+    {
+      "type": "text",
+      "id": "hero_badge_left",
+      "label": "Badge Flotante Izquierdo",
+      "default": "Fórmula Dermo-Activa · 30ml"
+    },
+    {
+      "type": "text",
+      "id": "hero_badge_right",
+      "label": "Badge Flotante Derecho",
+      "default": "Pagas Solo al Recibir"
+    },
+    {
+      "type": "text",
+      "id": "rating_text",
+      "label": "Texto Rating",
+      "default": "4.9/5 · Más de 14.200 pieles renovadas"
+    },
+    {
+      "type": "text",
+      "id": "verified_tag",
+      "label": "Etiqueta Verificado",
+      "default": "VERIFICADO"
+    },
+    {
+      "type": "text",
+      "id": "headline_part1",
+      "label": "Titular Parte 1",
+      "default": "Recupera la luminosidad de tu piel, aclara manchas y "
+    },
+    {
+      "type": "text",
+      "id": "headline_highlight",
+      "label": "Titular Destacado (Dorado)",
+      "default": "atenúa líneas de expresión"
+    },
+    {
+      "type": "textarea",
+      "id": "subheadline",
+      "label": "Subtítulo Persuasivo",
+      "default": "Concentrado facial de alta pureza con Vitamina C estabilizada, Ácido Hialurónico, Vitamina E y Extractos Botánicos. Absorción ultraligera no grasa con efecto antioxidante y tensor inmediato."
+    },
+    {
+      "type": "text",
+      "id": "price_current",
+      "label": "Precio Actual",
+      "default": "$118.405"
+    },
+    {
+      "type": "text",
+      "id": "price_old",
+      "label": "Precio Anterior",
+      "default": "$130.000"
+    },
+    {
+      "type": "text",
+      "id": "discount_tag",
+      "label": "Etiqueta Descuento",
+      "default": "AHORRA $11.595 · 1 FRASCO"
+    },
+    {
+      "type": "text",
+      "id": "micro_trust_1",
+      "label": "Micro Confianza 1",
+      "default": "Envío Gratis a Colombia"
+    },
+    {
+      "type": "text",
+      "id": "micro_trust_2",
+      "label": "Micro Confianza 2",
+      "default": "Pagas al recibir en casa"
+    },
+    {
+      "type": "text",
+      "id": "cta_text",
+      "label": "Texto Botón Principal",
+      "default": "PEDIR AHORA · PAGO CONTRAENTREGA"
+    },
+    {
+      "type": "color",
+      "id": "hero_bg",
+      "label": "Fondo Sección Hero",
+      "default": "#110C06"
+    },
+    {
+      "type": "color",
+      "id": "price_color",
+      "label": "Color Precio",
+      "default": "#FBBF24"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Fondo Botón CTA",
+      "default": "#F59E0B"
+    }
+  ]
+}
+{% endschema %}

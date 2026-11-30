@@ -1,0 +1,228 @@
+{
+  "sections": {
+    "header": {
+      "type": "ino-header",
+      "settings": {
+        "ticker_1": "DESPACHO PRIORITARIO HOY EN 24-48H",
+        "ticker_2": "REGISTRO SANITARIO INVIMA OFICIAL",
+        "ticker_3": "ENVÍO 100% GRATIS A TODA COLOMBIA",
+        "ticker_4": "PAGAS AL RECIBIR EN EFECTIVO EN CASA",
+        "trust_badge": "Fórmula Hormonal Certificada",
+        "cta_text": "PEDIR CONTRAENTREGA"
+      }
+    },
+    "hero": {
+      "type": "ino-hero",
+      "settings": {
+        "hero_img_max_width": 380,
+        "hero_badge_left": "Fórmula en Polvo · 450g",
+        "hero_badge_right": "Pagas Solo al Recibir",
+        "hero_rating_text": "4.9/5 · Más de 6.700 mujeres satisfechas",
+        "hero_verified_tag": "Verificado",
+        "hero_headline": "Equilibra tus hormonas, calma la ansiedad y <span class=\"ino-accent-rose\">frena los antojos de azúcar</span>",
+        "hero_subheadline": "Fórmula micro-pulverizada con <strong>Inositol puro, Biotina, Ácido Fólico y Vitamina B12</strong>. Diseñado para regular tu ciclo, mejorar la sensibilidad a la insulina y devolverte la serenidad natural.",
+        "hero_price": "$94.900",
+        "hero_old_price": "$118.000",
+        "hero_discount_tag": "AHORRA $23.100 · 1 FRASCO",
+        "hero_meta_shipping": "Envío Gratis a Colombia",
+        "hero_meta_cod": "Pagas al Recibir en Casa",
+        "hero_cta_text": "PEDIR AHORA · PAGO CONTRAENTREGA",
+        "default_variant_id": "47972060758190",
+        "headline_size": 34,
+        "subheadline_size": 14,
+        "badge_left": "Fórmula Pura 450g",
+        "badge_right": "Pagas Solo al Recibir",
+        "rating_text": "4.9/5 · Más de 6.700 clientes satisfechos",
+        "verified_tag": "VERIFICADO",
+        "headline": "Regula tus hormonas, equilibra tu ciclo y <span class=\"ino-accent-purple\">activa tu metabolismo</span> de forma natural",
+        "subhead": "El suplemento funcional en polvo con Myo-Inositol puro, Biotina, Ácido Fólico y Vitamina B12. Especialmente diseñado para aliviar los síntomas de SOP, desinflamar el cuerpo y controlar los antojos.",
+        "price_current": "$94.900",
+        "price_old": "$118.000",
+        "save_badge": "-20% AHORRO",
+        "trust_note_1": "Envío 100% Gratis a Colombia",
+        "trust_note_2": "Pagas en Efectivo en Casa",
+        "btn_text": "PEDIR AHORA · PAGO CONTRAENTREGA",
+        "trust_item_1": "Registro Sanitario INVIMA",
+        "trust_item_2": "Fórmula 100% Funcional",
+        "trust_item_3": "Sin Azúcar Añadida"
+      }
+    },
+    "credentials": {
+      "type": "ino-credentials",
+      "settings": {
+        "trust1_title": "Equilibrio Hormonal & SOP",
+        "trust1_desc": "Regula tus ciclos y alivia el estrés ovárico",
+        "trust2_title": "Registro Sanitario INVIMA",
+        "trust2_desc": "Fórmula legal y avalada en Colombia",
+        "trust3_title": "Cero Antojos por Azúcar",
+        "trust3_desc": "Sensibilidad a la insulina y control de peso",
+        "trust4_title": "Pago Contraentrega",
+        "trust4_desc": "Pagas en efectivo al recibir en casa"
+      }
+    },
+    "benefits": {
+      "type": "ino-benefits",
+      "settings": {
+        "badge": "BIENESTAR METABÓLICO & HORMONAL",
+        "title": "¿Por qué el Inositol en Polvo transforma tu equilibrio diario?",
+        "lead": "El Inositol actúa como segundo mensajero celular indispensable para que tu cuerpo responda adecuadamente a la insulina y regule los neurotransmisores de la tranquilidad.",
+        "b1_title": "Equilibrio Hormonal & Ciclos Regulares",
+        "b1_desc": "El Myo-Inositol restablece la comunicación hormonal ovárica, ayudando a normalizar periodos irregulares y reducir cólicos severos.",
+        "b2_title": "Control de Glucosa y Antojos de Dulce",
+        "b2_desc": "Optimiza la sensibilidad a la insulina celular, frenando picos de ansiedad por carbohidratos y favoreciendo un metabolismo ágil.",
+        "b3_title": "Piel Sin Brotes & Cabello Más Fuerte",
+        "b3_desc": "La sinergia de Biotina con B12 frena la caída capilar provocada por el estrés androgénico y calma el acné inflamatorio en mejillas y mentón.",
+        "b4_title": "Energía Estable & Menor Hinchazón",
+        "b4_desc": "Desactiva la pesadez estomacal, combate la retención de líquidos matutina y despeja la niebla mental para un día lleno de serenidad."
+      }
+    },
+    "ingredients": {
+      "type": "ino-ingredients",
+      "settings": {
+        "badge": "COMPOSICIÓN DE GRADO NUTRICIONAL",
+        "title": "4 Activos que potencian tu metabolismo y vitalidad",
+        "lead": "Cada cucharada de Inositol World TV combina nutrientes sinérgicos libres de rellenos sintéticos o azúcares ocultos.",
+        "ing1_title": "Myo-Inositol Puro",
+        "ing1_badge": "Sensibilizador de Insulina & Ovulación",
+        "ing1_desc": "Mejora la respuesta a la glucosa en sangre, modula hormonas reproductivas y alivia los síntomas del Síndrome de Ovario Poliquístico (SOP).",
+        "ing2_title": "Biotina (Vitamina B7)",
+        "ing2_badge": "Fuerza Capilar & Piel Luminosa",
+        "ing2_desc": "Nutre los folículos pilosos desde la raíz para frenar la caída del cabello, fortalecer uñas quebradizas y devolver tersura al cutis.",
+        "ing3_title": "Ácido Fólico (Vitamina B9)",
+        "ing3_badge": "Regeneración Celular & Ciclo",
+        "ing3_desc": "Fundamental para la síntesis de ADN, la maduración ovocitaria y la regularidad del ciclo menstrual femenino.",
+        "ing4_title": "Vitamina B12",
+        "ing4_badge": "Energía Celular & Mente Serena",
+        "ing4_desc": "Combate el cansancio crónico, protege las fibras nerviosas y participa en la producción de neurotransmisores del buen humor."
+      }
+    },
+    "pricing": {
+      "type": "ino-pricing",
+      "settings": {
+        "badge": "PROMOCIONES EXCLUSIVAS DE HOY",
+        "title": "Mientras más llevas, menos pagas por frasco",
+        "lead": "Elige tu tratamiento de equilibrio hormonal y metabólico. Envío 100% gratis a toda Colombia y pagas solo cuando el repartidor te entregue en casa.",
+        "p1_variant": "47972060758190",
+        "p1_title": "Lleva 1 Frasco",
+        "p1_subtitle": "Tratamiento inicial de 30 días",
+        "p1_old_price": "$118.000",
+        "p1_price": "$94.900",
+        "p1_save_tag": "AHORRAS $23.100",
+        "p1_perk1": "1 Frasco de 450 gramos",
+        "p1_perk2": "Envío Gratis a Toda Colombia",
+        "p1_perk3": "Pagas al recibir en casa",
+        "p1_btn_text": "ELEGIR ESTE PAQUETE",
+        "p2_variant": "47972060790958",
+        "p2_ribbon": "★ MÁS VENDIDO · RECOMENDADO",
+        "p2_title": "Lleva 2 Frascos",
+        "p2_subtitle": "Tratamiento continuo de 60 días",
+        "p2_old_price": "$236.000",
+        "p2_price": "$164.900",
+        "p2_unit_text": "Solo $82.450 por frasco",
+        "p2_save_tag": "AHORRAS $71.100 · EL MÁS POPULAR",
+        "p2_perk1": "Tratamiento Completo 900 gramos",
+        "p2_perk2": "2 Frascos de 450 g",
+        "p2_perk3": "Envío Prioritario 100% Gratis",
+        "p2_perk4": "Pago Contraentrega en casa",
+        "p2_btn_text": "ELEGIR ESTE PAQUETE",
+        "p3_variant": "47972060823726",
+        "p3_ribbon": "MÁXIMO AHORRO",
+        "p3_title": "Lleva 3 Frascos",
+        "p3_subtitle": "Renovación metabólica de 90 días",
+        "p3_old_price": "$354.000",
+        "p3_price": "$214.900",
+        "p3_unit_text": "Solo $71.633 por frasco",
+        "p3_save_tag": "AHORRO MASIVO DE $139.100",
+        "p3_perk1": "3 Frascos de 450 g (1.350 g total)",
+        "p3_perk2": "Envío Prioritario 100% Gratis",
+        "p3_perk3": "Pago Contraentrega en casa",
+        "p3_btn_text": "ELEGIR ESTE PAQUETE"
+      }
+    },
+    "cod_steps": {
+      "type": "ino-cod-steps",
+      "settings": {
+        "badge": "MÁXIMA SEGURIDAD Y CONFIANZA",
+        "title": "Pide hoy en 3 pasos y paga cuando llegue a tu casa",
+        "lead": "Sin ingresar tarjetas de crédito ni transferencias anticipadas. Tu tranquilidad es nuestra prioridad.",
+        "step1_title": "Eliges tu Paquete",
+        "step1_desc": "Selecciona la cantidad de frascos que deseas y haz clic en pedir contraentrega.",
+        "step2_title": "Ingresas tus Datos de Envío",
+        "step2_desc": "Diligencias tu dirección, ciudad y celular en nuestro formulario rápido en 30 segundos.",
+        "step3_title": "Pagas en Efectivo al Recibir",
+        "step3_desc": "El transportador (Servientrega, Coordinadora o Envía) te entrega en tu puerta y le pagas en efectivo."
+      }
+    },
+    "order_form": {
+      "type": "ino-order-form",
+      "settings": {
+        "tag": "PEDIDO RÁPIDO SIN TARJETAS",
+        "title": "Diligencia tus datos de entrega",
+        "lead": "Envío prioritario gratis a toda Colombia. Pagas en efectivo al recibir."
+      }
+    },
+    "reviews": {
+      "type": "ino-reviews",
+      "settings": {
+        "badge": "RESULTADOS COMPROBADOS",
+        "title": "Lo que dicen quienes ya recuperaron su balance",
+        "lead": "Más de 6.700 mujeres en toda Colombia han transformado su ciclo, su piel y su serenidad.",
+        "r1_author": "Valentina M.",
+        "r1_city": "Medellín, Antioquia",
+        "r1_text": "Tengo SOP desde hace 4 años y mis periodos eran un caos. A las tres semanas de tomar este Inositol me bajó puntual y sin los dolores horribles de antes. Además se me quitaron las ganas desesperadas de comer dulce en las tardes.",
+        "r2_author": "Daniela R.",
+        "r2_city": "Bogotá D.C.",
+        "r2_text": "La combinación con Biotina y B12 hace una diferencia enorme. Se me caía el pelo a mechones por el desbalance hormonal y ahora se siente tupido y brillante. Me encanta que no sabe feo y se disuelve rapidísimo.",
+        "r3_author": "Lorena P.",
+        "r3_city": "Cali, Valle",
+        "r3_text": "Súper recomendado. Me llegó a Cali en dos días y pagué en efectivo en mi puerta sin problemas. Me siento con mucha más energía y la mente despejada, ya no tengo esa pesadez después de comer."
+      }
+    },
+    "faq": {
+      "type": "ino-faq",
+      "settings": {
+        "badge": "RESUELVE TUS DUDAS",
+        "title": "Preguntas Frecuentes sobre Inositol",
+        "lead": "Todo lo que necesitas saber antes de iniciar tu tratamiento.",
+        "q1": "¿Cómo se debe tomar el Inositol y en qué momento?",
+        "a1": "Disuelve 1 porción dosificada en un vaso con 200 ml de agua, jugo natural o infusión. Se recomienda tomarlo diariamente por la mañana con el desayuno o junto a una comida principal para maximizar la absorción y el control glucémico.",
+        "q2": "¿Sirve para el Síndrome de Ovario Poliquístico (SOP)?",
+        "a2": "Sí, el Myo-Inositol es uno de los suplementos naturales más recomendados a nivel mundial para el SOP, ya que actúa sobre la resistencia a la insulina, promueve la regularidad en la ovulación y ayuda a equilibrar los niveles de andrógenos que causan acné y caída del cabello.",
+        "q3": "¿Tiene azúcar añadida o engorda?",
+        "a3": "No contiene azúcar añadida ni calorías significativas. De hecho, al mejorar la respuesta insulínica de las células, ayuda a reducir los antojos descontrolados por carbohidratos refinados, facilitando el mantenimiento o pérdida de peso saludable.",
+        "q4": "¿Cómo funciona el envío y el pago contraentrega?",
+        "a4": "El envío es 100% gratuito a cualquier ciudad o municipio de Colombia. Diligencias tu pedido en la página, te lo despachamos por Coordinadora, Servientrega o Envía en 24 a 48 horas, y pagas en efectivo únicamente cuando lo recibas en la puerta de tu casa."
+      }
+    },
+    "sticky_bar": {
+      "type": "ino-sticky-bar",
+      "settings": {
+        "price": "$94.900 COP",
+        "subtext": "1 Frasco (450g) · Envío Gratis",
+        "btn_text": "PEDIR AHORA"
+      }
+    },
+    "footer": {
+      "type": "landing-footer",
+      "settings": {
+        "footer_text": "World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y entrega contraentrega en todo el país.",
+        "copyright_text": "© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.",
+        "bg_color": "#0A0A0F"
+      }
+    }
+  },
+  "order": [
+    "header",
+    "hero",
+    "credentials",
+    "benefits",
+    "ingredients",
+    "pricing",
+    "cod_steps",
+    "order_form",
+    "reviews",
+    "faq",
+    "footer",
+    "sticky_bar"
+  ]
+}

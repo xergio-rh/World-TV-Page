@@ -1,0 +1,194 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-cod-steps-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-cod-step-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .ml-cod-step-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .ml-cod-step-title { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.desc_color != blank %}
+    #shopify-section-{{ section.id }} .ml-cod-step-desc { color: {{ section.settings.desc_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 7. ¿CÓMO FUNCIONA EL PAGO CONTRAENTREGA? -->
+<section class="ml-cod-steps-section ml-melena-section" {{ section.shopify_attributes }}>
+  <div class="ml-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="ml-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="ml-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="ml-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="ml-cod-steps-grid">
+    <!-- Paso 1 -->
+    {% if section.settings.step1_title != blank %}
+    <div class="ml-cod-step-card">
+      <div class="ml-cod-step-num">1</div>
+      <div class="ml-cod-step-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F2CA50" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+      </div>
+      {% if section.settings.step1_title != blank %}
+        <h3 class="ml-cod-step-title">{{ section.settings.step1_title }}</h3>
+      {% endif %}
+      {% if section.settings.step1_desc != blank %}
+        <p class="ml-cod-step-desc">{{ section.settings.step1_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+
+    <!-- Paso 2 -->
+    {% if section.settings.step2_title != blank %}
+    <div class="ml-cod-step-card">
+      <div class="ml-cod-step-num">2</div>
+      <div class="ml-cod-step-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      </div>
+      {% if section.settings.step2_title != blank %}
+        <h3 class="ml-cod-step-title">{{ section.settings.step2_title }}</h3>
+      {% endif %}
+      {% if section.settings.step2_desc != blank %}
+        <p class="ml-cod-step-desc">{{ section.settings.step2_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+
+    <!-- Paso 3 -->
+    {% if section.settings.step3_title != blank %}
+    <div class="ml-cod-step-card">
+      <div class="ml-cod-step-num">3</div>
+      <div class="ml-cod-step-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F2CA50" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      </div>
+      {% if section.settings.step3_title != blank %}
+        <h3 class="ml-cod-step-title">{{ section.settings.step3_title }}</h3>
+      {% endif %}
+      {% if section.settings.step3_desc != blank %}
+        <p class="ml-cod-step-desc">{{ section.settings.step3_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "7. Pasos Contraentrega",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta",
+      "default": "PROCESO 100% SEGURO"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "¿Cómo funciona tu pedido contra entrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Comprar en World TV es rápido, transparente y sin riesgos. No necesitas tarjetas de crédito ni adelantar dinero."
+    },
+    {
+      "type": "header",
+      "content": "📝 Paso 1"
+    },
+    {
+      "type": "text",
+      "id": "step1_title",
+      "label": "Título Paso 1",
+      "default": "Pides en 30 Segundos"
+    },
+    {
+      "type": "textarea",
+      "id": "step1_desc",
+      "label": "Descripción Paso 1",
+      "default": "Completa tu nombre, dirección y teléfono en el formulario sin ingresar números de tarjeta."
+    },
+    {
+      "type": "header",
+      "content": "🚚 Paso 2"
+    },
+    {
+      "type": "text",
+      "id": "step2_title",
+      "label": "Título Paso 2",
+      "default": "Despacho Rápido 24-48h"
+    },
+    {
+      "type": "textarea",
+      "id": "step2_desc",
+      "label": "Descripción Paso 2",
+      "default": "Empacamos tu producto con sello de seguridad y te enviamos la guía de rastreo oficial por WhatsApp."
+    },
+    {
+      "type": "header",
+      "content": "💵 Paso 3"
+    },
+    {
+      "type": "text",
+      "id": "step3_title",
+      "label": "Título Paso 3",
+      "default": "Pagas al Recibir en Casa"
+    },
+    {
+      "type": "textarea",
+      "id": "step3_desc",
+      "label": "Descripción Paso 3",
+      "default": "El mensajero llega a tu puerta. Revisas el paquete y pagas en efectivo o transferencia."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Color Títulos"
+    },
+    {
+      "type": "color",
+      "id": "desc_color",
+      "label": "Color Descripciones"
+    }
+  ],
+  "presets": [
+    {
+      "name": "7. Pasos Contraentrega"
+    }
+  ]
+}
+{% endschema %}

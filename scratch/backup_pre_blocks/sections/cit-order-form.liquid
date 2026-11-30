@@ -1,0 +1,124 @@
+<!-- 8. FORMULARIO DIRECTO INLINE EN LA PÁGINA -->
+<section class="cit-order-form-section cit-magnesio-section" id="pedido-directo" {{ section.shopify_attributes }}>
+  <div class="cit-section-container small">
+    <div class="cit-section-header">
+      {% if section.settings.tag != blank %}
+        <span class="cit-section-badge">{{ section.settings.tag }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="cit-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="cit-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <form class="cit-order-card" id="citInlineOrderForm" onsubmit="submitCitratoInlineOrder(event)">
+      
+      <!-- Selector de Paquete Integrado -->
+      <div class="cit-form-packages-block">
+        <label class="cit-form-label">Selecciona tu Paquete:</label>
+        <div class="cit-modal-packages" id="citInlinePackages">
+          
+          <label class="cit-modal-pkg-item" onclick="selectCitratoInlinePkg('47991926554798', 84900, '1 Frasco (500 ml)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="cit_inline_pack" value="47991926554798">
+              <div class="cit-modal-pkg-info">
+                <strong>1 Frasco (500 ml) · Tratamiento 25 días</strong>
+                <span>Envío 100% Gratis a Colombia</span>
+              </div>
+            </div>
+            <div class="cit-modal-pkg-price">$84.900</div>
+          </label>
+
+          <label class="cit-modal-pkg-item active" onclick="selectCitratoInlinePkg('47991926522030', 144900, 'Paquete x 2 (Más Vendido)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="cit_inline_pack" value="47991926522030" checked>
+              <div class="cit-modal-pkg-info">
+                <strong>2 Frascos (1.000 ml) · MÁS POPULAR</strong>
+                <span>Tratamiento 50 días · Ahorras $75.100</span>
+              </div>
+            </div>
+            <div class="cit-modal-pkg-price">$144.900</div>
+          </label>
+
+          <label class="cit-modal-pkg-item" onclick="selectCitratoInlinePkg('47991926489262', 184900, 'Paquete x 3 (Mayor Ahorro)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="cit_inline_pack" value="47991926489262">
+              <div class="cit-modal-pkg-info">
+                <strong>3 Frascos (1.500 ml) · MÁXIMO AHORRO</strong>
+                <span>Tratamiento 75 días · Ahorras $145.100</span>
+              </div>
+            </div>
+            <div class="cit-modal-pkg-price">$184.900</div>
+          </label>
+
+        </div>
+      </div>
+
+      <!-- Campos de datos de contacto y entrega -->
+      <div class="cit-form-grid">
+        <div class="cit-form-group">
+          <label class="cit-form-label">Nombre y Apellidos *</label>
+          <input type="text" id="cit_inline_name" class="cit-input" required placeholder="Ej. Camila Morales">
+        </div>
+        <div class="cit-form-group">
+          <label class="cit-form-label">Teléfono Móvil (WhatsApp) *</label>
+          <input type="tel" id="cit_inline_phone" class="cit-input" required placeholder="Ej. 310 123 4567">
+        </div>
+        <div class="cit-form-group">
+          <label class="cit-form-label">Departamento *</label>
+          <input type="text" id="cit_inline_dept" class="cit-input" required placeholder="Ej. Antioquia">
+        </div>
+        <div class="cit-form-group">
+          <label class="cit-form-label">Ciudad / Municipio *</label>
+          <input type="text" id="cit_inline_city" class="cit-input" required placeholder="Ej. Medellín">
+        </div>
+        <div class="cit-form-group full">
+          <label class="cit-form-label">Dirección Completa de Entrega *</label>
+          <input type="text" id="cit_inline_address" class="cit-input" required placeholder="Ej. Calle 45 # 12 - 34, Apto 302, Barrio El Poblado">
+        </div>
+        <div class="cit-form-group full">
+          <label class="cit-form-label">Instrucciones Adicionales (Opcional)</label>
+          <input type="text" id="cit_inline_notes" class="cit-input" placeholder="Ej. Dejar en portería o timbre 201">
+        </div>
+      </div>
+
+      <button type="submit" class="cit-form-submit-btn">
+        <span>CONFIRMAR PEDIDO CONTRAENTREGA</span>
+      </button>
+
+      <div style="text-align: center; margin-top: 14px; font-size: 12px; color: #94A3B8; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>Tus datos están protegidos. Te confirmaremos por WhatsApp antes del despacho.</span>
+      </div>
+
+    </form>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "8. Formulario Pedido",
+  "settings": [
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Badge Formulario",
+      "default": "PEDIDO RÁPIDO SIN TARJETAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Formulario",
+      "default": "Diligencia tus datos de entrega"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Envío prioritario gratis a toda Colombia. Pagas en efectivo al recibir."
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,1033 @@
+{{ 'landing-colasteel.css' | asset_url | stylesheet_tag }}
+
+<div class="cs-landing-wrapper" id="landingColasteel">
+
+  <!-- 1. BARRA SUPERIOR MARQUEE DE URGENCIA Y BENEFICIOS -->
+  <div class="cs-marquee-strip">
+    <div class="cs-marquee-track">
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        <span>ENVÍO GRATIS A TODA COLOMBIA</span>
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.3"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+        <span>COMPRA 100% SEGURA Y PROTEGIDA</span>
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+        <span>FÓRMULA 100% LÍQUIDA DE RÁPIDA ABSORCIÓN</span>
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.3"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+        <span>REGISTRO SANITARIO INVIMA OFICIAL</span>
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.3"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        <span>DESPACHO INMEDIATO EN 24-48 HORAS</span>
+      </div>
+
+      <!-- Duplicado para loop continuo fluido -->
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        <span>ENVÍO GRATIS A TODA COLOMBIA</span>
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.3"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+        <span>COMPRA 100% SEGURA Y PROTEGIDA</span>
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+        <span>FÓRMULA 100% LÍQUIDA DE RÁPIDA ABSORCIÓN</span>
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.3"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+        <span>REGISTRO SANITARIO INVIMA OFICIAL</span>
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.3"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        <span>DESPACHO INMEDIATO EN 24-48 HORAS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. NAVEGACIÓN LIMPIA SIN PUNTOS DE FUGA -->
+  <nav class="cs-landing-nav">
+    <div class="cs-nav-logo">
+      <img src="{{ 'logo-white-text.png' | asset_url }}" alt="World TV Colombia" width="180" height="50" loading="eager">
+    </div>
+    <div class="cs-nav-trust-pill">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>Fórmula Original Verificada</span>
+    </div>
+    <a href="#ofertas" class="cs-nav-cta-btn" onclick="scrollToColasteelBundles(event)">
+      COMPRAR AHORA
+    </a>
+  </nav>
+
+  <!-- 3. HERO SECTION (IMPACTO DIRECTO ABOVE THE FOLD) -->
+  <section class="cs-hero-section">
+    <div class="cs-hero-grid">
+      
+      <!-- COLUMNA PRODUCTO 3D + BADGES FLOTANTES -->
+      <div class="cs-hero-visual">
+        <div class="cs-visual-glow"></div>
+        <div class="cs-badge-floating top-left">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.5"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+          <span>Fórmula Líquida 500 ml</span>
+        </div>
+        <img id="csHeroImg" class="cs-main-product-img" src="{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url }}" alt="Colasteel Cloruro de Magnesio" width="823" height="823" loading="eager">
+        <div class="cs-badge-floating bottom-right">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          <span>Garantía Oficial INVIMA</span>
+        </div>
+      </div>
+
+      <!-- COLUMNA COPY PERSUASIVO -->
+      <div class="cs-hero-copy">
+        <div class="cs-rating-proof">
+          <div class="cs-stars-svg-row">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <span class="cs-rating-text">4.9/5 · Más de 12.450 clientes satisfechos</span>
+          <span class="cs-verified-pill">Verificado</span>
+        </div>
+
+        <h1 class="cs-hero-headline">
+          Vuelve a moverte <span class="cs-accent-cyan">sin rigidez ni dolor</span> articular todos los días
+        </h1>
+
+        <p class="cs-hero-subheadline">
+          El único tratamiento líquido que combina <strong>Cloruro de Magnesio puro con Colágeno Hidrolizado, Complejo B y Extracto de Té</strong>. Diseñado para regenerar cartílagos, lubricar articulaciones y devolverte la flexibilidad natural.
+        </p>
+
+        <div class="cs-feature-pills-row">
+          <div class="cs-feature-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Absorción 5X más rápida</span>
+          </div>
+          <div class="cs-feature-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Delicioso sabor a Uva</span>
+          </div>
+          <div class="cs-feature-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Sin polvos ni pastillas</span>
+          </div>
+        </div>
+
+        <!-- CAJA DE PRECIO Y DESCUENTO -->
+        <div class="cs-offer-launch-box">
+          <span class="cs-launch-badge">OFERTA DE LANZAMIENTO</span>
+          <div class="cs-price-row">
+            <span class="cs-price-current">$101.031 <small>COP</small></span>
+            <span class="cs-price-old">$127.500</span>
+            <span class="cs-discount-tag">-21% AHORRO</span>
+          </div>
+          <div class="cs-offer-meta-row">
+            <span class="cs-meta-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+              <span>Envío 100% Gratis a Colombia</span>
+            </span>
+            <span class="cs-meta-divider">•</span>
+            <span class="cs-meta-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.3"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+              <span>Compra 100% Protegida</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- BOTÓN DE COMPRA MAESTRO -->
+        <button type="button" class="cs-btn-cta-master" onclick="openColasteelModal('46782984356014', 179800, 'Paquete x 2 (Más Vendido)')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M5 18H3c-.6 0-1-.4-1-1V9c0-.6.4-1 1-1h2m14 10h2c.6 0 1-.4 1-1v-4c0-.5-.2-1-.5-1.4l-3-4c-.3-.4-.8-.6-1.3-.6H15v6m-10 4h10m-10 0a2 2 0 1 0 4 0m6 0a2 2 0 1 0 4 0M7 8h8v6H7V8z"></path></svg>
+          <span>COMPRAR AHORA</span>
+        </button>
+        <p class="cs-cta-subtext">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3" style="vertical-align: -1px; margin-right: 4px;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          Solicitud protegida en 30 segundos. Despacho prioritario hoy mismo.
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BARRA DE CONFIANZA Y CERTIFICACIONES -->
+  <section class="cs-trust-bar-section">
+    <div class="cs-trust-bar-grid">
+      <div class="cs-trust-badge-card">
+        <div class="cs-trust-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        </div>
+        <div>
+          <strong>Envío Gratis Nacional</strong>
+          <span>Entrega en 24 a 48 horas</span>
+        </div>
+      </div>
+
+      <div class="cs-trust-badge-card">
+        <div class="cs-trust-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        </div>
+        <div>
+          <strong>Compra Segura</strong>
+          <span>Respaldo y garantía oficial</span>
+        </div>
+      </div>
+
+      <div class="cs-trust-badge-card">
+        <div class="cs-trust-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        </div>
+        <div>
+          <strong>Registro Sanitario INVIMA</strong>
+          <span>Calidad y respaldo oficial</span>
+        </div>
+      </div>
+
+      <div class="cs-trust-badge-card">
+        <div class="cs-trust-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+        </div>
+        <div>
+          <strong>Fórmula 100% Funcional</strong>
+          <span>Sin azúcar añadida</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. POR QUÉ COLASTEEL: EL SECRETO DE LA ABSORCIÓN LÍQUIDA (FRANJA BLANCA) -->
+  <section class="cs-franja-white cs-absorption-section">
+    <div class="cs-section">
+      <div class="cs-section-header">
+        <span class="cs-section-tag">EL SECRETO DE LA ABSORCIÓN</span>
+        <h2 class="cs-section-title">¿Por qué Colasteel es superior a cualquier colágeno o pastilla?</h2>
+        <p class="cs-section-lead">
+          La mayoría de suplementos en pastillas o polvos pierden hasta un 70% de efectividad en el estómago. Colasteel es una <strong>bebida líquida iónica</strong> que el organismo asimila de forma instantánea.
+        </p>
+      </div>
+
+      <div class="cs-absorption-grid">
+        <div class="cs-card-mechanism">
+          <div class="cs-mech-icon-box pill">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+          </div>
+          <h3>Cápsulas y Pastillas</h3>
+          <p>Tardan horas en degradarse, provocan pesadez gástrica y el cuerpo solo absorbe un 25% de los nutrientes antes de desecharlos.</p>
+        </div>
+
+        <div class="cs-card-mechanism featured">
+          <span class="cs-mech-badge-top">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-1px; margin-right:3px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            MÁXIMA BIODISPONIBILIDAD
+          </span>
+          <div class="cs-mech-icon-box liquid">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+          </div>
+          <h3>Colasteel Líquido</h3>
+          <p>Absorción celular inmediata del 98%. Los nutrientes llegan de forma directa a las articulaciones, cartílagos y músculos sin maltratar tu digestión.</p>
+        </div>
+
+        <div class="cs-card-mechanism">
+          <div class="cs-mech-icon-box powder">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2"><path d="M4.5 3h15"></path><path d="M6 3v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3"></path><path d="M6 14h12"></path></svg>
+          </div>
+          <h3>Colágenos en Polvo</h3>
+          <p>Suelen apelmazarse, tienen sabor desagradable a pescado o químicos, y resultan difíciles de mezclar en el día a día.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. AGITACIÓN DEL DOLOR: ¿TE PASA ESTO? (FRANJA CLARA CON MÓDULOS BLANCOS) -->
+  <section class="cs-franja-light cs-comparison-section">
+    <div class="cs-section">
+    <div class="cs-section-header">
+      <span class="cs-section-tag">COMPARA TU REALIDAD</span>
+      <h2 class="cs-section-title">No te acostumbres a vivir con molestias articulares</h2>
+      <p class="cs-section-lead">
+        El dolor al levantarse de la cama o al subir escaleras no es vejez inevitable: es falta de magnesio y colágeno biodisponible en tus cartílagos.
+      </p>
+    </div>
+
+    <div class="cs-agitation-container">
+      <!-- SIN COLASTEEL -->
+      <div class="cs-compare-box bad">
+        <div class="cs-compare-header">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+          <h3>Sin Colasteel</h3>
+        </div>
+        <ul class="cs-compare-list">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            <span>Rodillas rígidas y crujidos al levantarte por la mañana.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            <span>Dolor punzante al subir escaleras, agacharte o cargar bolsas.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            <span>Cansancio muscular continuo y calambres nocturnos que interrumpen tu sueño.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            <span>Dependencia de analgésicos temporales que irritan tu estómago.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- CON COLASTEEL -->
+      <div class="cs-compare-box good">
+        <div class="cs-compare-header">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          <h3>Con Colasteel Líquido</h3>
+        </div>
+        <ul class="cs-compare-list">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Te levantas ligero, sin rigidez y listo para tu rutina diaria.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Articulaciones lubricadas: subes y bajas escaleras con total confianza.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Músculos descansados, cero calambres y sueño profundo reparador.</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Nutrición natural profunda sin químicos ni efectos secundarios.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- 7. DESGLOSE DE LOS 5 ACTIVOS PODEROSOS (FRANJA BLANCA) -->
+  <section class="cs-franja-white cs-ingredients-section">
+    <div class="cs-section">
+    <div class="cs-section-header">
+      <span class="cs-section-tag">COMPOSICIÓN DE ÉLITE</span>
+      <h2 class="cs-section-title">Lo que contiene cada cucharada de Colasteel</h2>
+      <p class="cs-section-lead">Una sinergia de nutrientes diseñada por expertos para restaurar tus tejidos de adentro hacia afuera.</p>
+    </div>
+
+    <div class="cs-ingredients-grid">
+      <div class="cs-ing-card">
+        <img class="cs-ing-img" src="{{ 'cloruro.png' | asset_url }}" alt="Cloruro de Magnesio" width="68" height="68" loading="lazy">
+        <h4>Cloruro de Magnesio</h4>
+        <p>Mineral esencial que fija el calcio en los huesos, relaja los músculos y alivia espasmos.</p>
+      </div>
+
+      <div class="cs-ing-card">
+        <img class="cs-ing-img" src="{{ 'colageno.png' | asset_url }}" alt="Colágeno Hidrolizado" width="68" height="68" loading="lazy">
+        <h4>Colágeno Hidrolizado</h4>
+        <p>Regenera los cartílagos desgastados, aporta firmeza y elasticidad a tendones y ligamentos.</p>
+      </div>
+
+      <div class="cs-ing-card">
+        <img class="cs-ing-img" src="{{ 'complejoB.png' | asset_url }}" alt="Complejo B" width="68" height="68" loading="lazy">
+        <h4>Complejo B</h4>
+        <p>Vitamina B1, B2, B6 y B12 para desinflamar terminaciones nerviosas y energizar el cuerpo.</p>
+      </div>
+
+      <div class="cs-ing-card">
+        <img class="cs-ing-img" src="{{ 'extractodete.png' | asset_url }}" alt="Extracto de Té" width="68" height="68" loading="lazy">
+        <h4>Extracto de Té</h4>
+        <p>Poderoso antioxidante natural que combate el envejecimiento celular y la inflamación articular.</p>
+      </div>
+
+      <div class="cs-ing-card">
+        <img class="cs-ing-img" src="{{ 'uba.png' | asset_url }}" alt="Sabor a Uva" width="68" height="68" loading="lazy">
+        <h4>Delicioso Sabor a Uva</h4>
+        <p>Agradable y refrescante. Cero sabor a medicina o polvos arenosos.</p>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- 8. MODO DE USO Y LÍNEA DE TIEMPO (FRANJA CLARA CON MÓDULOS BLANCOS) -->
+  <section class="cs-franja-light cs-routine-section">
+    <div class="cs-section">
+    <div class="cs-section-header">
+      <span class="cs-section-tag">FÁCIL Y PRÁCTICO</span>
+      <h2 class="cs-section-title">Tu rutina diaria en 3 pasos</h2>
+    </div>
+
+    <div class="cs-routine-steps-grid">
+      <div class="cs-step-card">
+        <div class="cs-step-num">1</div>
+        <h4>Mide tu dosis</h4>
+        <p>Toma 1 copa dosificadora o cucharada sopera (15 ml) preferiblemente en las mañanas.</p>
+      </div>
+      <div class="cs-step-card">
+        <div class="cs-step-num">2</div>
+        <h4>Tómalo con gusto</h4>
+        <p>Tómalo directamente o mézclalo en medio vaso de agua, jugo natural o infusión.</p>
+      </div>
+      <div class="cs-step-card">
+        <div class="cs-step-num">3</div>
+        <h4>Mantén la constancia</h4>
+        <p>El tratamiento continuo de 60 a 90 días permite la regeneración sostenida del cartílago.</p>
+      </div>
+    </div>
+
+    <!-- Línea de tiempo de resultados -->
+    <div class="cs-timeline-grid">
+      <div class="cs-timeline-card">
+        <span class="cs-time-pill">SEMANA 1</span>
+        <h4>Primeros Alivios</h4>
+        <p>Disminuyen los calambres nocturnos, la pesadez muscular y te despiertas con menos rigidez en cuello y rodillas.</p>
+      </div>
+      <div class="cs-timeline-card">
+        <span class="cs-time-pill">MES 1</span>
+        <h4>Mayor Flexibilidad</h4>
+        <p>Subir escaleras y caminar distancias largas ya no es una tortura. Tus articulaciones se sienten lubricadas y livianas.</p>
+      </div>
+      <div class="cs-timeline-card">
+        <span class="cs-time-pill">MES 3 (RECOMENDADO)</span>
+        <h4>Regeneración Completa</h4>
+        <p>Recuperas la confianza total en tu movilidad. Haces tus paseos y actividades favoritas sin temor al dolor.</p>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- 9. SECCIÓN PRINCIPAL DE OFERTAS Y PAQUETES (EL BLOQUE DE CONVERSIÓN) -->
+  <section class="cs-pricing-section" id="ofertas">
+    <div class="cs-section-header">
+      <span class="cs-section-tag">PROMOCIONES EXCLUSIVAS DE HOY</span>
+      <h2 class="cs-section-title">Mientras más llevas, menos pagas por frasco</h2>
+      <p class="cs-section-lead">Elige el tratamiento ideal para ti con Envío 100% gratis a toda Colombia y garantía oficial en cada entrega.</p>
+    </div>
+
+    <div class="cs-bundles-grid">
+      
+      <!-- PAQUETE 1: LLEVA 1 -->
+      <div class="cs-bundle-card" onclick="openColasteelModal('46782984323246', 101031, '1 Frasco (Prueba 20 días)')">
+        <div class="cs-bundle-title">Lleva 1 Frasco</div>
+        <div class="cs-bundle-subtitle">Prueba inicial de 20 días</div>
+        <img class="cs-bundle-img" src="{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url }}" alt="1 Frasco Colasteel" width="140" height="140" loading="lazy">
+        <div class="cs-bundle-pricing">
+          <div class="cs-bundle-old-price">$127.500</div>
+          <div class="cs-bundle-main-price">$101.031 <small style="font-size:14px; color:var(--cs-cyan);">COP</small></div>
+          <div class="cs-bundle-per-unit">$101.031 por frasco</div>
+          <div class="cs-bundle-savings-pill">Ahorras $26.469</div>
+        </div>
+        <ul class="cs-bundle-perks">
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>1 Frasco de 500 ml</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Envío Gratis a Colombia</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Compra 100% Protegida</span>
+          </li>
+        </ul>
+        <button type="button" class="cs-bundle-select-btn">COMPRAR AHORA</button>
+      </div>
+
+      <!-- PAQUETE 2: LLEVA 2 (MÁS VENDIDO) -->
+      <div class="cs-bundle-card featured" onclick="openColasteelModal('46782984356014', 179800, 'Paquete x 2 (Más Vendido - 40 días)')">
+        <span class="cs-bundle-badge-top">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-1px; margin-right:4px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          MÁS VENDIDO · RECOMENDADO
+        </span>
+        <div class="cs-bundle-title">Lleva 2 Frascos</div>
+        <div class="cs-bundle-subtitle">Tratamiento efectivo de 40 días</div>
+        <img class="cs-bundle-img" src="{{ 'cloruroX2.png' | asset_url }}" alt="2 Frascos Colasteel" width="140" height="140" loading="lazy">
+        <div class="cs-bundle-pricing">
+          <div class="cs-bundle-old-price">$202.062</div>
+          <div class="cs-bundle-main-price">$179.800 <small style="font-size:14px; color:var(--cs-cyan);">COP</small></div>
+          <div class="cs-bundle-per-unit" style="color:var(--cs-gold); font-size:13.5px;">Solo $89.900 por frasco</div>
+          <div class="cs-bundle-savings-pill">Ahorras $22.262 extra</div>
+        </div>
+        <ul class="cs-bundle-perks">
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>2 Frascos de 500 ml (1000 ml total)</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Envío Prioritario 100% Gratis</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Compra 100% Protegida</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Tratamiento continuo ideal</span>
+          </li>
+        </ul>
+        <button type="button" class="cs-bundle-select-btn">COMPRAR AHORA</button>
+      </div>
+
+      <!-- PAQUETE 3: LLEVA 3 (TRATAMIENTO COMPLETO) -->
+      <div class="cs-bundle-card" onclick="openColasteelModal('46782984388782', 221250, 'Paquete x 3 (Mayor Ahorro - 60 días)')">
+        <span class="cs-bundle-badge-top" style="background:#2563EB; color:#fff;">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:-1px; margin-right:4px;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          MÁXIMO AHORRO
+        </span>
+        <div class="cs-bundle-title">Lleva 3 Frascos</div>
+        <div class="cs-bundle-subtitle">Regeneración total de 60 días</div>
+        <img class="cs-bundle-img" src="{{ 'CloruroX3.png' | asset_url }}" alt="3 Frascos Colasteel" width="140" height="140" loading="lazy">
+        <div class="cs-bundle-pricing">
+          <div class="cs-bundle-old-price">$303.093</div>
+          <div class="cs-bundle-main-price">$221.250 <small style="font-size:14px; color:var(--cs-cyan);">COP</small></div>
+          <div class="cs-bundle-per-unit" style="color:#34D399; font-size:13.5px;">Solo $73.750 por frasco</div>
+          <div class="cs-bundle-savings-pill" style="background:rgba(16,185,129,0.2); color:#34D399; border-color:rgba(16,185,129,0.4);">Ahorro masivo de $81.843</div>
+        </div>
+        <ul class="cs-bundle-perks">
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>3 Frascos de 500 ml (1500 ml total)</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Precio más bajo por frasco</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Envío Prioritario 100% Gratis</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Compra 100% Protegida</span>
+          </li>
+        </ul>
+        <button type="button" class="cs-bundle-select-btn">COMPRAR AHORA</button>
+      </div>
+
+    </div>
+
+    <!-- STACK DE 3 REGALOS POR COMPRA HOY -->
+    <div class="cs-gifts-stack-box">
+      <div class="cs-gifts-header">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.3"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>
+        <span>3 BENEFICIOS EXCLUSIVOS INCLUIDOS EN TU ORDEN HOY</span>
+      </div>
+      <div class="cs-gifts-grid">
+        <div class="cs-gift-item">
+          <div class="cs-gift-icon-wrap">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          </div>
+          <span class="cs-gift-tag">BENEFICIO #1</span>
+          <h5>ENVÍO NACIONAL GRATIS</h5>
+          <p>Despacho asegurado a cualquier ciudad o municipio de Colombia.</p>
+          <div class="cs-gift-val"><del>$20.000</del> GRATIS</div>
+        </div>
+
+        <div class="cs-gift-item">
+          <div class="cs-gift-icon-wrap">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          </div>
+          <span class="cs-gift-tag">BENEFICIO #2</span>
+          <h5>GARANTÍA DE SATISFACCIÓN</h5>
+          <p>Respaldamos tu producto con política oficial de tranquilidad.</p>
+          <div class="cs-gift-val"><del>$15.000</del> GRATIS</div>
+        </div>
+
+        <div class="cs-gift-item">
+          <div class="cs-gift-icon-wrap">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+          </div>
+          <span class="cs-gift-tag">BENEFICIO #3</span>
+          <h5>GUÍA DIGITAL DE SALUD ARTICULAR</h5>
+          <p>Ejercicios suaves y consejos nutricionales para regenerar cartílagos.</p>
+          <div class="cs-gift-val"><del>$25.000</del> GRATIS</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. TESTIMONIOS Y RESEÑAS VERIFICADAS (FRANJA BLANCA) -->
+  <section class="cs-franja-white cs-reviews-section">
+    <div class="cs-section">
+      <div class="cs-section-header">
+        <span class="cs-section-tag">OPINIONES REALES</span>
+        <h2 class="cs-section-title">Lo que dicen quienes ya recuperaron su movilidad</h2>
+      </div>
+
+      <div class="cs-reviews-grid">
+        <div class="cs-review-card">
+          <div class="cs-review-header">
+            <div class="cs-review-avatar">GF</div>
+            <div class="cs-review-author">
+              <strong>Gloria Fernández (58 años)</strong>
+              <span>Medellín, Antioquia</span>
+            </div>
+          </div>
+          <div class="cs-stars-svg-row">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <p>“Sufría mucho al bajar las escaleras de mi casa por el dolor en la rodilla derecha. Ya voy por mi segundo frasco de Colasteel y el cambio ha sido del cielo a la tierra. No deja mal sabor y es muy fácil de tomar.”</p>
+        </div>
+
+        <div class="cs-review-card">
+          <div class="cs-review-header">
+            <div class="cs-review-avatar">CM</div>
+            <div class="cs-review-author">
+              <strong>Carlos Mario Restrepo (64 años)</strong>
+              <span>Bogotá D.C.</span>
+            </div>
+          </div>
+          <div class="cs-stars-svg-row">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <p>“Había probado colágenos en polvo que no se disolvían y me daban gastritis. Colasteel me quitó los calambres de las noches desde la primera semana. El pedido me llegó en 2 días y con excelente atención.”</p>
+        </div>
+
+        <div class="cs-review-card">
+          <div class="cs-review-header">
+            <div class="cs-review-avatar">MT</div>
+            <div class="cs-review-author">
+              <strong>Martha Toro (51 años)</strong>
+              <span>Cali, Valle</span>
+            </div>
+          </div>
+          <div class="cs-stars-svg-row">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <p>“Excelente producto. Mis dedos amanecían rígidos y me costaba abrir las manos. Con la copita diaria de Colasteel siento mis articulaciones suaves y sin inflamación. Recomiendo pedir el paquete de 3.”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. TABLA COMPARATIVA DIRECTA (FRANJA CLARA CON MÓDULOS BLANCOS) -->
+  <section class="cs-franja-light cs-table-section">
+    <div class="cs-section">
+      <div class="cs-section-header">
+        <span class="cs-section-tag">LA DIFERENCIA CLAVE</span>
+        <h2 class="cs-section-title">¿Por qué Colasteel frente a otras opciones?</h2>
+      </div>
+
+      <div class="cs-table-wrap">
+        <table class="cs-compare-table">
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th class="col-colasteel">Colasteel Líquido</th>
+            <th>Cápsulas comunes</th>
+            <th>Polvos genéricos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Forma farmacéutica</strong></td>
+            <td class="col-colasteel">
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+                <span>Líquido biodisponible (500 ml)</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+                <span>Pastillas duras sólidas</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2"><path d="M4.5 3h15"></path><path d="M6 3v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3"></path><path d="M6 14h12"></path></svg>
+                <span>Polvo arenoso deshidratado</span>
+              </span>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Velocidad de absorción</strong></td>
+            <td class="col-colasteel">
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.3"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                <span>Menos de 5 minutos (98%)</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <span>2 a 4 horas (lenta)</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <span>Digestión pesada y variable</span>
+              </span>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Combinación de activos</strong></td>
+            <td class="col-colasteel">
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Cloruro + Colágeno + B + Té</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Solo 1 mineral aislado</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Frecuentemente sin magnesio</span>
+              </span>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Sabor</strong></td>
+            <td class="col-colasteel">
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Agradable uva natural</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Sin sabor / olor a químico</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Sabor arenoso a pescado</span>
+              </span>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Digestibilidad</strong></td>
+            <td class="col-colasteel">
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Cero acidez o pesadez</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Puede irritar la mucosa</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Causa pesadez o hinchazón</span>
+              </span>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Compra 100% Protegida y Segura</strong></td>
+            <td class="col-colasteel">
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Sí, a toda Colombia</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Rara vez disponible</span>
+              </span>
+            </td>
+            <td>
+              <span class="cs-table-cell-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Exigen tarjeta previa</span>
+              </span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    </div>
+  </section>
+
+  <!-- 12. PREGUNTAS FRECUENTES (FAQ) (FRANJA BLANCA) -->
+  <section class="cs-franja-white cs-faq-section">
+    <div class="cs-section">
+      <div class="cs-section-header">
+      <span class="cs-section-tag">RESOLVEMOS TUS DUDAS</span>
+      <h2 class="cs-section-title">Preguntas Frecuentes</h2>
+    </div>
+
+    <div class="cs-faq-list">
+      <div class="cs-faq-item active" onclick="toggleColasteelFaq(this)">
+        <div class="cs-faq-question">
+          <span>¿Cómo se debe tomar Colasteel?</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+        <div class="cs-faq-answer">
+          Se recomienda tomar una copa dosificadora o cucharada sopera (15 ml) todos los días, preferiblemente en la mañana. Puedes tomarlo directamente o diluirlo en agua, jugo o batido. Cada frasco rinde 33 tomas.
+        </div>
+      </div>
+
+      <div class="cs-faq-item" onclick="toggleColasteelFaq(this)">
+        <div class="cs-faq-question">
+          <span>¿En cuánto tiempo empiezo a sentir resultados?</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+        <div class="cs-faq-answer">
+          Muchos clientes reportan alivio en calambres y disminución de la rigidez en los primeros 7 a 10 días. Para regenerar cartílagos desgastados y lograr una flexibilidad profunda, recomendamos realizar el tratamiento continuo de 60 a 90 días (Paquete de 2 o 3 frascos).
+        </div>
+      </div>
+
+      <div class="cs-faq-item" onclick="toggleColasteelFaq(this)">
+        <div class="cs-faq-question">
+          <span>¿Tiene contraindicaciones o azúcar?</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+        <div class="cs-faq-answer">
+          Colasteel es un producto 0% azúcar añadida, ideal para personas que cuidan sus niveles de glucosa. Como todo suplemento, si tienes alguna condición renal severa o estás en embarazo, consulta a tu médico.
+        </div>
+      </div>
+
+      <div class="cs-faq-item" onclick="toggleColasteelFaq(this)">
+        <div class="cs-faq-question">
+          <span>¿Cómo funciona el envío y formas de pago?</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+        <div class="cs-faq-answer">
+          Despachamos tu paquete de forma prioritaria con transportadoras oficiales (Servientrega, Interrapidísimo o Coordinadora) con entrega en 24-48 horas hábiles y múltiples facilidades de pago seguro.
+        </div>
+      </div>
+
+      <div class="cs-faq-item" onclick="toggleColasteelFaq(this)">
+        <div class="cs-faq-question">
+          <span>¿Cuánto tarda en llegar mi pedido?</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+        <div class="cs-faq-answer">
+          Para ciudades principales como Bogotá, Medellín, Cali, Barranquilla y Bucaramanga, la entrega suele ser de 24 a 48 horas hábiles. Para otros municipios toma entre 2 y 4 días hábiles. Te enviaremos tu número de guía de seguimiento.
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- 14. FOOTER INSTITUCIONAL Y GARANTÍAS COLASTEEL -->
+  {% render 'landing-unified-footer' %}
+
+  <!-- 15. BARRA FLOTANTE MÓVIL Y ESCRITORIO (STICKY BUY BAR) -->
+  <div class="cs-sticky-bottom-bar" id="csStickyBar">
+    <div class="cs-sticky-content">
+      <div class="cs-sticky-info">
+        <span class="cs-sticky-label">1 Frasco (500 ml):</span>
+        <span class="cs-sticky-price" id="csStickyPriceText">$101.031 COP</span>
+      </div>
+      <button type="button" class="cs-sticky-btn" onclick="openColasteelModal('46782984323246', 101031, '1 Frasco (Prueba 20 días)')">
+        <span>COMPRAR AHORA</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- 16. MODAL DE PEDIDO RÁPIDO (1 CLIC) -->
+  <div class="cs-order-modal-overlay" id="csOrderModalOverlay" onclick="closeColasteelModalOnBg(event)">
+    <div class="cs-order-modal-card">
+      <button type="button" class="cs-modal-close-btn" onclick="closeColasteelModal()">&times;</button>
+      
+      <h3 class="cs-modal-title">Completa tu orden</h3>
+      <p class="cs-modal-subtitle">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.2" style="vertical-align:-2px;"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg> Envío Gratis a Colombia <span style="opacity:0.4; margin:0 4px;">•</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2" style="vertical-align:-2px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg> Compra 100% Protegida
+      </p>
+
+      <!-- Selector de Paquete dentro del Modal -->
+      <div class="cs-modal-pkgs">
+        <label class="cs-modal-pkg-item active" onclick="selectColasteelModalPkg('46782984323246', 101031, '1 Frasco (Prueba 20 días)', this)">
+          <input type="radio" name="cs_modal_pack" value="46782984323246" checked>
+          <div class="cs-modal-pkg-info">
+            <strong>1 Frasco Cloruro + Colágeno (500 ml)</strong>
+            <span>Tratamiento 20 días</span>
+          </div>
+          <div class="cs-modal-pkg-price">$101.031</div>
+        </label>
+
+        <label class="cs-modal-pkg-item" onclick="selectColasteelModalPkg('46782984356014', 179800, 'Paquete x 2 (Más Vendido)', this)">
+          <input type="radio" name="cs_modal_pack" value="46782984356014">
+          <div class="cs-modal-pkg-info">
+            <strong>Paquete x 2 Frascos <small style="color:var(--cs-gold); font-weight:800;">[MÁS VENDIDO]</small></strong>
+            <span>Tratamiento 40 días ($89.900 c/u)</span>
+          </div>
+          <div class="cs-modal-pkg-price">$179.800</div>
+        </label>
+
+        <label class="cs-modal-pkg-item" onclick="selectColasteelModalPkg('46782984388782', 221250, 'Paquete x 3 (Mayor Ahorro)', this)">
+          <input type="radio" name="cs_modal_pack" value="46782984388782">
+          <div class="cs-modal-pkg-info">
+            <strong>Paquete x 3 Frascos <small style="color:#34D399; font-weight:800;">[MÁXIMO AHORRO]</small></strong>
+            <span>Tratamiento 60 días ($73.750 c/u)</span>
+          </div>
+          <div class="cs-modal-pkg-price">$221.250</div>
+        </label>
+      </div>
+
+      <!-- Botón Principal: Redirección DIRECTA a Pasarela Oficial de Shopify -->
+      <button type="button" class="cs-btn-cta-master" id="csConfirmBtn" onclick="goToShopifyDirectCheckout()" style="width: 100%; padding: 15px 20px; font-size: 15px; font-weight: 800; border-radius: 999px; display: flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; background: linear-gradient(135deg, #10B981 0%, #059669 100%); color: #FFF; border: none; box-shadow: 0 4px 18px rgba(16, 185, 129, 0.45); transition: transform 0.2s, box-shadow 0.2s; margin-top: 10px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        <span id="csConfirmBtnLabel">CONTINUAR AL PAGO</span><span id="csConfirmBtnPrice"> - $101.031 COP</span>
+      </button>
+
+      <!-- Botón Alternativo de WhatsApp 1 Clic -->
+      <button type="button" onclick="sendColasteelToWhatsApp()" style="background:rgba(255,255,255,0.08); border:1px solid rgba(56,189,248,0.3); color:#38BDF8; width:100%; padding:11px; border-radius:12px; margin-top:10px; font-size:13.5px; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.19 8.19 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.24 8.24-1.44 0-2.85-.38-4.08-1.1l-.29-.17-3.04.8 1.05-2.95-.19-.31a8.19 8.19 0 0 1-1.25-4.33c0-4.54 3.7-8.24 8.24-8.24zm4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.74-.66-1.25-1.48-1.39-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29z"/>
+        </svg>
+        <span>Pedir o Asesoría por WhatsApp</span>
+      </button>
+    </div>
+  </div>
+
+</div>
+
+<!-- SCRIPT DE INTERACCIÓN Y CONEXIÓN REAL CON SHOPIFY -->
+<script>
+  window.csActiveVariant = '46782984323246';
+  window.csActivePrice = 101031;
+  window.csActivePackName = '1 Frasco (Prueba 20 días)';
+
+  window.goToShopifyDirectCheckout = function() {
+    try {
+      sessionStorage.setItem('wtv_checkout_source', window.location.pathname);
+    } catch (e) {}
+    window.location.href = '/cart/' + encodeURIComponent(window.csActiveVariant) + ':1';
+  };
+
+  window.scrollToColasteelBundles = function(e) {
+    if (e) e.preventDefault();
+    var el = document.getElementById('ofertas');
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  window.openColasteelModal = function(variantId, price, packName) {
+    if (variantId) window.csActiveVariant = variantId;
+    if (price) window.csActivePrice = price;
+    if (packName) window.csActivePackName = packName;
+
+    var radios = document.querySelectorAll('input[name="cs_modal_pack"]');
+    radios.forEach(function(r) {
+      if (r.value === window.csActiveVariant) {
+        r.checked = true;
+        if (r.closest('.cs-modal-pkg-item')) r.closest('.cs-modal-pkg-item').classList.add('active');
+      } else {
+        r.checked = false;
+        if (r.closest('.cs-modal-pkg-item')) r.closest('.cs-modal-pkg-item').classList.remove('active');
+      }
+    });
+
+    var priceEl = document.getElementById('csConfirmBtnPrice');
+    if (priceEl) {
+      priceEl.textContent = ' - $' + Number(window.csActivePrice).toLocaleString('es-CO') + ' COP';
+    }
+
+    var stickyPrice = document.getElementById('csStickyPriceText');
+    if (stickyPrice) {
+      stickyPrice.textContent = '$' + Number(window.csActivePrice).toLocaleString('es-CO') + ' COP';
+    }
+
+    var overlay = document.getElementById('csOrderModalOverlay');
+    if (overlay) overlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  };
+
+  window.closeColasteelModal = function() {
+    var overlay = document.getElementById('csOrderModalOverlay');
+    if (overlay) overlay.classList.remove('active');
+    document.body.style.overflow = '';
+  };
+
+  window.closeColasteelModalOnBg = function(e) {
+    if (e.target && e.target.id === 'csOrderModalOverlay') {
+      window.closeColasteelModal();
+    }
+  };
+
+  window.selectColasteelModalPkg = function(variantId, price, packName, labelEl) {
+    window.csActiveVariant = variantId;
+    window.csActivePrice = price;
+    window.csActivePackName = packName;
+
+    document.querySelectorAll('.cs-modal-pkg-item').forEach(function(item) {
+      item.classList.remove('active');
+    });
+    if (labelEl) labelEl.classList.add('active');
+
+    var priceEl = document.getElementById('csConfirmBtnPrice');
+    if (priceEl) {
+      priceEl.textContent = ' - $' + Number(price).toLocaleString('es-CO') + ' COP';
+    }
+
+    var stickyPrice = document.getElementById('csStickyPriceText');
+    if (stickyPrice) {
+      stickyPrice.textContent = '$' + Number(price).toLocaleString('es-CO') + ' COP';
+    }
+  };
+
+  window.toggleColasteelFaq = function(el) {
+    if (!el) return;
+    el.classList.toggle('active');
+  };
+
+  window.sendColasteelToWhatsApp = function() {
+    var msg = '¡Hola World TV! Deseo ordenar la promoción de Cloruro de Magnesio Líquido con Colágeno:\n\n' +
+              '• Paquete seleccionado: ' + window.csActivePackName + '\n' +
+              '• Total: $' + Number(window.csActivePrice).toLocaleString('es-CO') + ' COP\n' +
+              '• Envío: Gratis a toda Colombia\n\n' +
+              'Por favor me brindan asesoría para finalizar mi pedido. ¡Muchas gracias!';
+
+    window.open('https://wa.me/573170662156?text=' + encodeURIComponent(msg), '_blank');
+  };
+
+  // CONTROL DE STICKY BAR: Aparece suavemente al hacer scroll pasando el Hero
+  (function() {
+    function initCsSticky() {
+      var bars = document.querySelectorAll('#csStickyBar, .cs-sticky-bottom-bar');
+      if (!bars || !bars.length) return;
+
+      function onScroll() {
+        var shouldShow = window.scrollY > 350;
+        bars.forEach(function(bar) {
+          if (shouldShow) {
+            bar.classList.add('is-visible');
+          } else {
+            bar.classList.remove('is-visible');
+          }
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initCsSticky);
+    } else {
+      initCsSticky();
+    }
+  })();
+</script>
+

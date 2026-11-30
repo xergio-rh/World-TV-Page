@@ -1,0 +1,121 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-cod-steps-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 7. CÓMO FUNCIONA EL PAGO CONTRAENTREGA -->
+<section class="ino-cod-steps-section ino-inositol-section" {{ section.shopify_attributes }}>
+  <div class="ino-section-container">
+    <div class="ino-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ino-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ino-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ino-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ino-steps-grid">
+      {% if section.settings.step1_title != blank %}
+        <div class="ino-step-card">
+          <div class="ino-step-number">1</div>
+          <h4>{{ section.settings.step1_title }}</h4>
+          {% if section.settings.step1_desc != blank %}
+            <p>{{ section.settings.step1_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.step2_title != blank %}
+        <div class="ino-step-card">
+          <div class="ino-step-number">2</div>
+          <h4>{{ section.settings.step2_title }}</h4>
+          {% if section.settings.step2_desc != blank %}
+            <p>{{ section.settings.step2_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.step3_title != blank %}
+        <div class="ino-step-card">
+          <div class="ino-step-number">3</div>
+          <h4>{{ section.settings.step3_title }}</h4>
+          {% if section.settings.step3_desc != blank %}
+            <p>{{ section.settings.step3_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "7. Pasos Contraentrega",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Etiqueta",
+      "default": "MÁXIMA SEGURIDAD Y CONFIANZA"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Pide hoy en 3 pasos y paga cuando llegue a tu casa"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Subtítulo",
+      "default": "Sin ingresar tarjetas de crédito ni transferencias anticipadas. Tu tranquilidad es nuestra prioridad."
+    },
+    {
+      "type": "text",
+      "id": "step1_title",
+      "label": "Paso 1 - Título",
+      "default": "Eliges tu Paquete"
+    },
+    {
+      "type": "textarea",
+      "id": "step1_desc",
+      "label": "Paso 1 - Detalle",
+      "default": "Selecciona la cantidad de frascos que deseas y haz clic en pedir contraentrega."
+    },
+    {
+      "type": "text",
+      "id": "step2_title",
+      "label": "Paso 2 - Título",
+      "default": "Ingresas tus Datos de Envío"
+    },
+    {
+      "type": "textarea",
+      "id": "step2_desc",
+      "label": "Paso 2 - Detalle",
+      "default": "Diligencias tu dirección, ciudad y celular en nuestro formulario rápido en 30 segundos."
+    },
+    {
+      "type": "text",
+      "id": "step3_title",
+      "label": "Paso 3 - Título",
+      "default": "Pagas en Efectivo al Recibir"
+    },
+    {
+      "type": "textarea",
+      "id": "step3_desc",
+      "label": "Paso 3 - Detalle",
+      "default": "El transportador (Servientrega, Coordinadora o Envía) te entrega en tu puerta y le pagas en efectivo."
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    }
+  ]
+}
+{% endschema %}

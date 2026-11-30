@@ -1,0 +1,126 @@
+<!-- 8. PASOS DE PAGO CONTRAENTREGA -->
+<section class="sf-cod-steps-section sf-serum-section" {{ section.shopify_attributes }}>
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="sf-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="sf-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="sf-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="sf-cod-grid">
+      {% if section.settings.step1_title != blank %}
+      <div class="sf-cod-step-card">
+        <div class="sf-cod-icon-wrap">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+        </div>
+        {% if section.settings.step1_title != blank %}
+          <h4>{{ section.settings.step1_title }}</h4>
+        {% endif %}
+        {% if section.settings.step1_desc != blank %}
+          <p>{{ section.settings.step1_desc }}</p>
+        {% endif %}
+      </div>
+{% endif %}
+
+      {% if section.settings.step2_title != blank %}
+      <div class="sf-cod-step-card">
+        <div class="sf-cod-icon-wrap">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        </div>
+        {% if section.settings.step2_title != blank %}
+          <h4>{{ section.settings.step2_title }}</h4>
+        {% endif %}
+        {% if section.settings.step2_desc != blank %}
+          <p>{{ section.settings.step2_desc }}</p>
+        {% endif %}
+      </div>
+{% endif %}
+
+      {% if section.settings.step3_title != blank %}
+      <div class="sf-cod-step-card">
+        <div class="sf-cod-icon-wrap">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+        </div>
+        {% if section.settings.step3_title != blank %}
+          <h4>{{ section.settings.step3_title }}</h4>
+        {% endif %}
+        {% if section.settings.step3_desc != blank %}
+          <p>{{ section.settings.step3_desc }}</p>
+        {% endif %}
+      </div>
+{% endif %}
+
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "8. Pasos Contraentrega",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "PROCESO 100% SEGURO"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "¿Cómo funciona el Pago Contraentrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Lead Sección",
+      "default": "Comprar en World TV es transparente, rápido y sin riesgos: no necesitas tarjetas de crédito ni transferencias previas."
+    },
+    {
+      "type": "text",
+      "id": "step1_title",
+      "label": "Paso 1 - Título",
+      "default": "1. Eliges tu Paquete"
+    },
+    {
+      "type": "textarea",
+      "id": "step1_desc",
+      "label": "Paso 1 - Detalle",
+      "default": "Diligencias el formulario con tu dirección de entrega y seleccionas la cantidad deseada."
+    },
+    {
+      "type": "text",
+      "id": "step2_title",
+      "label": "Paso 2 - Título",
+      "default": "2. Despacho Prioritario"
+    },
+    {
+      "type": "textarea",
+      "id": "step2_desc",
+      "label": "Paso 2 - Detalle",
+      "default": "Procesamos tu orden y coordinamos la entrega exprés por Servientrega, Envía o Inter Rapidísimo en 24-48 horas."
+    },
+    {
+      "type": "text",
+      "id": "step3_title",
+      "label": "Paso 3 - Título",
+      "default": "3. Pagas en Casa"
+    },
+    {
+      "type": "textarea",
+      "id": "step3_desc",
+      "label": "Paso 3 - Detalle",
+      "default": "Recibes tu producto sellado en la puerta de tu hogar u oficina y le pagas en efectivo al transportador."
+    }
+  ]
+}
+{% endschema %}
+

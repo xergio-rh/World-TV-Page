@@ -1,0 +1,117 @@
+<!-- 9. FORMULARIO DIRECTO INLINE -->
+<section class="cnx-form-section" id="cnxOrderForm" {{ section.shopify_attributes }}>
+  <div class="cnx-form-container">
+    <div class="cnx-form-header">
+      <div class="cnx-section-badge" style="margin-bottom: 8px;">PEDIDO INMEDIATO</div>
+      <h2>Diligencia tus Datos de Entrega</h2>
+      <p>Recibirás tu pedido de Cannabix en 2 a 4 días hábiles con Envío 100% Gratis.</p>
+    </div>
+
+    <form id="cnxInlineOrderForm" onsubmit="submitCannabixInlineOrder(event)">
+      <div class="cnx-packages-block">
+        <label class="cnx-form-label">Selecciona tu Paquete:</label>
+
+        <label class="cnx-pkg-item" onclick="selectCannabixInlinePkg('47994652721326', 77231, '1 Crema (100g)', this)">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <input type="radio" name="cnx_inline_pack" value="47994652721326">
+            <div class="cnx-pkg-info">
+              <strong>1 Crema (100g)</strong>
+              <span>Prueba Individual · Envío Gratis</span>
+            </div>
+          </div>
+          <div class="cnx-pkg-price">$77.231 COP</div>
+        </label>
+
+        <label class="cnx-pkg-item active" onclick="selectCannabixInlinePkg('47994652688558', 134900, 'Dúo Alivio (2 Cremas - 200g)', this)">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <input type="radio" name="cnx_inline_pack" value="47994652688558" checked>
+            <div class="cnx-pkg-info">
+              <strong>2 Cremas (200g) · DÚO ALIVIO</strong>
+              <span>MÁS POPULAR · Ahorras $35.100 COP</span>
+            </div>
+          </div>
+          <div class="cnx-pkg-price">$134.900 COP</div>
+        </label>
+
+        <label class="cnx-pkg-item" onclick="selectCannabixInlinePkg('47994652655790', 179900, 'Tratamiento Pro (3 Cremas - 300g)', this)">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <input type="radio" name="cnx_inline_pack" value="47994652655790">
+            <div class="cnx-pkg-info">
+              <strong>3 Cremas (300g) · TRATAMIENTO PRO</strong>
+              <span>MAYOR AHORRO · Ahorras $75.100 COP</span>
+            </div>
+          </div>
+          <div class="cnx-pkg-price">$179.900 COP</div>
+        </label>
+      </div>
+
+      <div class="cnx-form-fields-grid">
+        <div class="cnx-form-group">
+          <label class="cnx-form-label">Nombre y Apellido *</label>
+          <input type="text" id="cnx_inline_name" class="cnx-input" required placeholder="Ej. Juan Pérez">
+        </div>
+
+        <div class="cnx-form-group">
+          <label class="cnx-form-label">Teléfono / WhatsApp *</label>
+          <input type="tel" id="cnx_inline_phone" class="cnx-input" required placeholder="Ej. 310 123 4567">
+        </div>
+
+        <div class="cnx-form-group">
+          <label class="cnx-form-label">Departamento *</label>
+          <input type="text" id="cnx_inline_dept" class="cnx-input" required placeholder="Ej. Cundinamarca, Antioquia...">
+        </div>
+
+        <div class="cnx-form-group">
+          <label class="cnx-form-label">Ciudad o Municipio *</label>
+          <input type="text" id="cnx_inline_city" class="cnx-input" required placeholder="Ej. Bogotá, Medellín, Cali...">
+        </div>
+
+        <div class="cnx-form-group full">
+          <label class="cnx-form-label">Dirección Exacta de Entrega *</label>
+          <input type="text" id="cnx_inline_address" class="cnx-input" required placeholder="Calle, Carrera, Número, Barrio, Apto/Casa">
+        </div>
+
+        <div class="cnx-form-group full">
+          <label class="cnx-form-label">Indicaciones para el Mensajero (Opcional)</label>
+          <input type="text" id="cnx_inline_notes" class="cnx-input" placeholder="Ej. Dejar en portería o timbre 202">
+        </div>
+      </div>
+
+      <button type="submit" class="cnx-btn-submit-order">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        <span>CONFIRMAR MI PEDIDO CONTRAENTREGA</span>
+      </button>
+
+      <div style="text-align: center; margin-top: 14px; font-size: 11.5px; color: #94A3B8; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>Tus datos están protegidos. Despacho seguro garantizado por World TV Colombia.</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cannabix - Formulario",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Etiqueta Superior",
+      "default": "PEDIDO INMEDIATO"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "Diligencia tus Datos para Despacho Express"
+    },
+    {
+      "type": "textarea",
+      "id": "lead_text",
+      "label": "Descripción",
+      "default": "Pagas en efectivo al recibir en tu puerta. Envío 100% GRATIS a cualquier ciudad o municipio de Colombia."
+    }
+  ]
+}
+{% endschema %}

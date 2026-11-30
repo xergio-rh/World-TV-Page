@@ -1,0 +1,122 @@
+<!-- 4. BENEFICIOS Y ALIVIO FOCALIZADO -->
+<section class="cnx-section" {{ section.shopify_attributes }}>
+  <div class="cnx-section-header">
+    {% if section.settings.badge_text != blank %}
+      <span class="cnx-section-badge">{{ section.settings.badge_text }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cnx-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead_text != blank %}
+      <p class="cnx-section-lead">
+        {{ section.settings.lead_text }}
+      </p>
+    {% endif %}
+  </div>
+
+  <div class="cnx-problem-grid">
+    {% if section.settings.card_1_title != blank or section.settings.card_1_text != blank %}
+      <div class="cnx-problem-card">
+        <div class="cnx-problem-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </div>
+        {% if section.settings.card_1_title != blank %}
+          <h3>{{ section.settings.card_1_title }}</h3>
+        {% endif %}
+        {% if section.settings.card_1_text != blank %}
+          <p>{{ section.settings.card_1_text }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.card_2_title != blank or section.settings.card_2_text != blank %}
+      <div class="cnx-problem-card">
+        <div class="cnx-problem-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </div>
+        {% if section.settings.card_2_title != blank %}
+          <h3>{{ section.settings.card_2_title }}</h3>
+        {% endif %}
+        {% if section.settings.card_2_text != blank %}
+          <p>{{ section.settings.card_2_text }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.card_3_title != blank or section.settings.card_3_text != blank %}
+      <div class="cnx-problem-card">
+        <div class="cnx-problem-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </div>
+        {% if section.settings.card_3_title != blank %}
+          <h3>{{ section.settings.card_3_title }}</h3>
+        {% endif %}
+        {% if section.settings.card_3_text != blank %}
+          <p>{{ section.settings.card_3_text }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cannabix - Beneficios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Etiqueta Superior",
+      "default": "ALIVIO FOCALIZADO & RECUPERACIÓN"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Principal",
+      "default": "Recupera tu bienestar y libertad de movimiento"
+    },
+    {
+      "type": "textarea",
+      "id": "lead_text",
+      "label": "Párrafo Introductorio",
+      "default": "Fórmula botánica con CBD, Árnica y Magnesio diseñada para absorberse profundamente en la zona afectada y generar un alivio reconfortante desde la primera aplicación."
+    },
+    {
+      "type": "text",
+      "id": "card_1_title",
+      "label": "Título Beneficio 1",
+      "default": "Alivio Inmediato en Cuello, Hombros y Espalda"
+    },
+    {
+      "type": "textarea",
+      "id": "card_1_text",
+      "label": "Texto Beneficio 1",
+      "default": "Libera la rigidez acumulada por malas posturas o jornadas intensas, devolviendo soltura, confort y descanso a tu musculatura."
+    },
+    {
+      "type": "text",
+      "id": "card_2_title",
+      "label": "Título Beneficio 2",
+      "default": "Mayor Flexibilidad en Rodillas y Articulaciones"
+    },
+    {
+      "type": "textarea",
+      "id": "card_2_text",
+      "label": "Texto Beneficio 2",
+      "default": "Calma la sensación de crujidos y pesadez articular, permitiéndote subir escaleras, caminar y moverte con total ligereza y confianza."
+    },
+    {
+      "type": "text",
+      "id": "card_3_title",
+      "label": "Título Beneficio 3",
+      "default": "Recuperación Muscular y Piernas Livianas"
+    },
+    {
+      "type": "textarea",
+      "id": "card_3_text",
+      "label": "Texto Beneficio 3",
+      "default": "Desactiva calambres nocturnos y la sobrecarga al final del día, ayudándote a conciliar un sueño reparador y despertar con energía renovada."
+    }
+  ]
+}
+{% endschema %}

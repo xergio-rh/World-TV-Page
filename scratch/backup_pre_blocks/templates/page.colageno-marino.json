@@ -1,0 +1,221 @@
+{
+  "sections": {
+    "header": {
+      "type": "cm-header",
+      "settings": {
+        "ticker_1": "DESPACHO PRIORITARIO HOY EN 24-48H",
+        "ticker_2": "REGISTRO SANITARIO INVIMA OFICIAL",
+        "ticker_3": "ENVÍO 100% GRATIS A TODA COLOMBIA",
+        "ticker_4": "PAGAS AL RECIBIR EN EFECTIVO EN CASA",
+        "trust_badge": "Fórmula Articular y Dérmica",
+        "cta_text": "PEDIR CONTRAENTREGA",
+        "nav_bg": "#081214",
+        "ticker_bg": "#050C0E",
+        "btn_bg": "#F59E0B"
+      }
+    },
+    "hero": {
+      "type": "cm-hero",
+      "settings": {
+        "hero_badge_left": "Fórmula Líquida · 500ml",
+        "hero_badge_right": "Pagas Solo al Recibir",
+        "rating_text": "4.9/5 · Más de 11.400 clientes satisfechos",
+        "verified_tag": "VERIFICADO",
+        "headline_part1": "Regenera tus articulaciones, rejuvenece tu piel y ",
+        "headline_accent": "muévete sin dolor ni rigidez",
+        "subheadline": "Bebida funcional líquida con péptidos puros de Colágeno Marino, Cúrcuma antiinflamatoria, Ajonjolí rico en calcio y Jengibre. Absorción celular inmediata para cartílagos, huesos, piel y músculos.",
+        "price_display": "$84.900",
+        "price_old": "$110.000",
+        "discount_pill": "AHORRA $25.100 · 1 FRASCO",
+        "btn_cta_text": "PEDIR AHORA · PAGO CONTRAENTREGA",
+        "hero_bg": "#081214",
+        "price_color": "#00E5FF",
+        "btn_bg": "#F59E0B",
+        "micro_trust_1": "Envío Gratis a Colombia",
+        "micro_trust_2": "Pagas al Recibir en Casa"
+      }
+    },
+    "credentials": {
+      "type": "cm-credentials",
+      "settings": {
+        "t1_title": "Registro Sanitario INVIMA",
+        "t1_sub": "Fórmula 100% legal y segura en Colombia",
+        "t2_title": "Péptidos Marinos Puros",
+        "t2_sub": "Mayor absorción que el colágeno bovino",
+        "t3_title": "Cúrcuma + Jengibre",
+        "t3_sub": "Poderoso antiinflamatorio articular",
+        "t4_title": "Pago Contraentrega",
+        "t4_sub": "Pagas al repartidor al recibir en casa"
+      }
+    },
+    "benefits": {
+      "type": "cm-benefits",
+      "settings": {
+        "badge": "BIENESTAR INTEGRAL ARTICULAR Y DÉRMICO",
+        "title": "¿Por qué el Colágeno Marino transforma tu movilidad y tu piel?",
+        "lead": "El colágeno marino tiene un peso molecular menor, lo que permite que tu cuerpo lo absorba hasta 1.5 veces más rápido que otras fuentes de colágeno.",
+        "b1_title": "Regeneración de Cartílagos y Meniscos",
+        "b1_desc": "Reconstruye la matriz extracelular articular, reduciendo la fricción hueso con hueso y eliminando crujidos y pesadez en rodillas y caderas.",
+        "b2_title": "Poder Antiinflamatorio con Cúrcuma & Jengibre",
+        "b2_desc": "Desinflama las articulaciones enrojecidas o adoloridas sin irritar el estómago ni requerir analgésicos químicos de uso crónico.",
+        "b3_title": "Flexibilidad Matutina y Movilidad Total",
+        "b3_desc": "Lubrica el líquido sinovial articular, permitiéndote levantarte de la cama o del sofá con soltura y agilidad desde las primeras semanas.",
+        "b4_title": "Firmeza en Piel, Uñas Fuertes y Cabello Sedoso",
+        "b4_desc": "Aporta los aminoácidos clave (glicina, prolina e hidroxiprolina) que frenan la flacidez, combaten la caída del cabello y endurecen uñas quebradizas."
+      }
+    },
+    "ingredients": {
+      "type": "cm-ingredients",
+      "settings": {
+        "badge": "FÓRMULA SINÉRGICA DE ORIGEN NATURAL",
+        "title": "Ingredientes de alta pureza diseñados para tu bienestar",
+        "lead": "Una combinación perfecta de péptidos marinos hidrolizados con superalimentos antiinflamatorios milenarios.",
+        "ing1_badge": "Péptidos Tipo I & II",
+        "ing1_title": "Colágeno Marino Hidrolizado",
+        "ing1_desc": "Extraído de fuentes marinas puras, con absorción 1.5 veces más rápida que el colágeno vacuno para regenerar cartílagos.",
+        "ing2_badge": "Curcumina & Gingerol",
+        "ing2_title": "Cúrcuma y Jengibre",
+        "ing2_desc": "El dúo antiinflamatorio natural más potente del mundo. Frena la hinchazón y alivia la rigidez en rodillas y codos.",
+        "ing3_badge": "Fijador Celular",
+        "ing3_title": "Cloruro de Magnesio",
+        "ing3_desc": "Mineral indispensable para fijar el calcio en los huesos y evitar contracturas y calambres musculares.",
+        "ing4_badge": "Vitamina H & Antioxidante",
+        "ing4_title": "Biotina & Vitamina C",
+        "ing4_desc": "Catalizadores esenciales que estimulan la síntesis de queratina, devolviendo brillo al cabello y fuerza a las uñas.",
+        "usage_badge": "RUTINA DIARIA FÁCIL",
+        "usage_title": "¿Cómo tomar el Colágeno Marino?",
+        "usage_1": "Toma 1 porción diaria (20g) con la cuchara medidora incluida.",
+        "usage_2": "En la mañana en ayunas o antes de acostarte para regeneración nocturna.",
+        "usage_3": "Disuelve en agua tibia, leche vegetal, café o tu jugo favorito.",
+        "usage_4": "Cada tarro rinde 35 porciones completas de tratamiento continuo."
+      }
+    },
+    "pricing": {
+      "type": "cm-pricing",
+      "settings": {
+        "badge": "PROMOCIONES EXCLUSIVAS DE HOY",
+        "title": "Mientras más llevas, menos pagas por frasco",
+        "lead": "Elige tu tratamiento de bienestar articular y celular. Envío 100% gratis a toda Colombia y pagas solo cuando el repartidor te entregue en casa.",
+        "btn_text": "ELEGIR ESTE PAQUETE",
+        "p1_variant": "46348421857518",
+        "p1_title": "Lleva 1 Frasco",
+        "p1_subtitle": "Tratamiento inicial de 30 días",
+        "p1_old_price": "$110.000",
+        "p1_price": "$84.900",
+        "p1_save_tag": "AHORRAS $25.100",
+        "p1_perk1": "1 Frasco de 700 gramos",
+        "p1_perk2": "Envío Gratis a Toda Colombia",
+        "p1_perk3": "Pagas al recibir en casa",
+        "p2_variant": "46348421890286",
+        "p2_badge_top": "★ MÁS VENDIDO · RECOMENDADO",
+        "p2_title": "Lleva 2 Frascos",
+        "p2_subtitle": "Tratamiento continuo de 60 días",
+        "p2_old_price": "$220.000",
+        "p2_price": "$144.900",
+        "p2_unit_text": "Solo $72.450 por frasco",
+        "p2_save_tag": "AHORRAS $75.100 · EL MÁS POPULAR",
+        "p2_perk1": "Tratamiento Completo 1.400 gramos",
+        "p2_perk2": "2 Frascos de 700 g",
+        "p2_perk3": "Envío Prioritario 100% Gratis",
+        "p2_perk4": "Pago Contraentrega en casa",
+        "p3_variant": "46348421923054",
+        "p3_badge_top": "MÁXIMO AHORRO",
+        "p3_title": "Lleva 3 Frascos",
+        "p3_subtitle": "Renovación articular de 90 días",
+        "p3_old_price": "$330.000",
+        "p3_price": "$184.900",
+        "p3_unit_text": "Solo $61.633 por frasco",
+        "p3_save_tag": "AHORRO MASIVO DE $145.100",
+        "p3_perk1": "3 Frascos de 700 g (2.100 g total)",
+        "p3_perk2": "Envío Prioritario 100% Gratis",
+        "p3_perk3": "Pago Contraentrega en casa"
+      }
+    },
+    "cod_steps": {
+      "type": "cm-cod-steps",
+      "settings": {
+        "badge": "CERO RIESGOS · 100% SEGURO",
+        "title": "¿Cómo funciona tu pedido contraentrega?",
+        "lead": "Comprar en World TV es seguro, rápido y sin adelantar dinero.",
+        "step1_title": "Pides en 30 Segundos",
+        "step1_desc": "Llenas el formulario con tus datos de entrega. No necesitas tarjeta de crédito ni transferencias bancarias.",
+        "step2_title": "Despacho Exprés Gratis",
+        "step2_desc": "Despachamos tu paquete con Envía, Coordinadora o Servientrega con guía de rastreo oficial en 24-48 horas.",
+        "step3_title": "Pagas al Recibir en Casa",
+        "step3_desc": "El mensajero llega a tu dirección, recibes tu Colágeno Marino original y pagas el valor exacto en efectivo."
+      }
+    },
+    "order_form": {
+      "type": "cm-order-form",
+      "settings": {
+        "tag": "PEDIDO RÁPIDO SIN TARJETAS",
+        "title": "Diligencia tus datos de entrega",
+        "lead": "Envío prioritario gratis a toda Colombia. Pagas en efectivo al recibir."
+      }
+    },
+    "reviews": {
+      "type": "cm-reviews",
+      "settings": {
+        "badge": "TESTIMONIOS REALES",
+        "title": "Lo que dicen quienes ya recuperaron su movilidad",
+        "lead": "Más de 11.400 personas en Colombia confían en nuestro Colágeno Marino para cuidar sus articulaciones y piel.",
+        "r1_initials": "SQ",
+        "r1_author": "Sandra Eugenia Quintero",
+        "r1_city": "Bucaramanga, Santander",
+        "r1_text": "A mis 52 años sentía crujidos en las manos y la piel muy seca. Con este colágeno marino y ajonjolí mis uñas dejaron de quebrarse y los dedos no se me inflaman en las mañanas. Producto 10 de 10.",
+        "r2_initials": "HV",
+        "r2_author": "Héctor Fabio Valencia",
+        "r2_city": "Manizales, Caldas",
+        "r2_text": "Excelente combinación de cúrcuma y colágeno. Sufría de bursitis en el hombro derecho y el dolor punzante disminuyó un 90% en 3 semanas. Muy satisfecho con la atención y la entrega.",
+        "r3_initials": "MY",
+        "r3_author": "Miryam Yaneth Cárdenas",
+        "r3_city": "Bogotá D.C.",
+        "r3_text": "Tengo desgaste en la rodilla izquierda y no podía subir escaleras. Este colágeno marino me devolvió la tranquilidad para caminar sin renguear. Lo recomiendo con los ojos cerrados."
+      }
+    },
+    "faq": {
+      "type": "cm-faq",
+      "settings": {
+        "badge": "RESOLVEMOS TUS DUDAS",
+        "title": "Preguntas Frecuentes sobre el Colágeno Marino",
+        "lead": "Todo lo que necesitas saber antes de iniciar tu tratamiento.",
+        "faq1_q": "¿Qué diferencia tiene el Colágeno Marino frente al colágeno bovino común?",
+        "faq1_a": "El colágeno marino de tipo I posee péptidos con un peso molecular mucho menor que el colágeno bovino o porcino. Esto se traduce en una biodisponibilidad y tasa de asimilación hasta 1.5 veces más rápida en articulaciones, cartílagos y dermis.",
+        "faq2_q": "¿Cómo y a qué hora se debe tomar?",
+        "faq2_a": "Toma una copa dosificadora (15 ml) al día, preferiblemente en la mañana en ayunas o antes de la primera comida. Puedes tomarlo directamente o diluido en medio vaso de agua o jugo natural.",
+        "faq3_q": "¿Tiene Registro Sanitario Oficial INVIMA?",
+        "faq3_a": "Sí, cuenta con Registro Sanitario Vigente expedido por el INVIMA en Colombia, certificando los más altos estándares de inocuidad y buenas prácticas de manufactura.",
+        "faq4_q": "¿En cuánto tiempo se sienten los resultados?",
+        "faq4_a": "La disminución del dolor articular y el alivio de la rigidez matutina se notan usualmente entre los primeros 10 y 15 días. La hidratación dérmica y el fortalecimiento de uñas y cabello se consolidan a partir de la tercera semana de uso diario.",
+        "faq5_q": "¿Cómo es la entrega y el pago contraentrega?",
+        "faq5_a": "Haces tu pedido en el formulario, te enviamos el producto con flete 100% gratuito por Servientrega, Envía o Coordinadora, y le pagas al repartidor en efectivo cuando lo recibas en tus manos."
+      }
+    },
+    "sticky_bar": {
+      "type": "cm-sticky-bar",
+      "settings": {}
+    },
+    "footer": {
+      "type": "landing-footer",
+      "settings": {
+        "footer_text": "World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y entrega contraentrega en todo el país.",
+        "copyright_text": "© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.",
+        "bg_color": "#0A0A0F"
+      }
+    }
+  },
+  "order": [
+    "header",
+    "hero",
+    "credentials",
+    "benefits",
+    "ingredients",
+    "pricing",
+    "cod_steps",
+    "order_form",
+    "reviews",
+    "faq",
+    "footer",
+    "sticky_bar"
+  ]
+}

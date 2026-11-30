@@ -1,0 +1,246 @@
+<!-- 5. INGREDIENTES ACTIVOS DE ALTA PUREZA -->
+<section class="sf-ingredients-section sf-serum-section" {{ section.shopify_attributes }}>
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="sf-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="sf-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="sf-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="sf-ingredients-grid">
+      {% if section.settings.ing_1_title != blank %}
+        <div class="sf-ingredient-card">
+          {% if section.settings.ing_1_img != blank %}
+            <img class="sf-ingredient-img" src="{{ section.settings.ing_1_img | image_url: width: 200 }}" alt="{{ section.settings.ing_1_title }}" width="80" height="80" loading="lazy">
+          {% else %}
+            <img class="sf-ingredient-img" src="{{ 'serum_ing_vitaminac.png' | asset_url }}" alt="Vitamina C Estabilizada" width="80" height="80" loading="lazy">
+          {% endif %}
+          <h4 class="sf-ingredient-name">{{ section.settings.ing_1_title }}</h4>
+          {% if section.settings.ing_1_role != blank %}
+            <span class="sf-ingredient-role">{{ section.settings.ing_1_role }}</span>
+          {% endif %}
+          {% if section.settings.ing_1_desc != blank %}
+            <p class="sf-ingredient-desc">{{ section.settings.ing_1_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.ing_2_title != blank %}
+        <div class="sf-ingredient-card">
+          {% if section.settings.ing_2_img != blank %}
+            <img class="sf-ingredient-img" src="{{ section.settings.ing_2_img | image_url: width: 200 }}" alt="{{ section.settings.ing_2_title }}" width="80" height="80" loading="lazy">
+          {% else %}
+            <img class="sf-ingredient-img" src="{{ 'serum_ing_hialuronico.png' | asset_url }}" alt="Ácido Hialurónico" width="80" height="80" loading="lazy">
+          {% endif %}
+          <h4 class="sf-ingredient-name">{{ section.settings.ing_2_title }}</h4>
+          {% if section.settings.ing_2_role != blank %}
+            <span class="sf-ingredient-role">{{ section.settings.ing_2_role }}</span>
+          {% endif %}
+          {% if section.settings.ing_2_desc != blank %}
+            <p class="sf-ingredient-desc">{{ section.settings.ing_2_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.ing_3_title != blank %}
+        <div class="sf-ingredient-card">
+          {% if section.settings.ing_3_img != blank %}
+            <img class="sf-ingredient-img" src="{{ section.settings.ing_3_img | image_url: width: 200 }}" alt="{{ section.settings.ing_3_title }}" width="80" height="80" loading="lazy">
+          {% else %}
+            <img class="sf-ingredient-img" src="{{ 'serum_ing_vitaminae.png' | asset_url }}" alt="Vitamina E" width="80" height="80" loading="lazy">
+          {% endif %}
+          <h4 class="sf-ingredient-name">{{ section.settings.ing_3_title }}</h4>
+          {% if section.settings.ing_3_role != blank %}
+            <span class="sf-ingredient-role">{{ section.settings.ing_3_role }}</span>
+          {% endif %}
+          {% if section.settings.ing_3_desc != blank %}
+            <p class="sf-ingredient-desc">{{ section.settings.ing_3_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.ing_4_title != blank %}
+        <div class="sf-ingredient-card">
+          {% if section.settings.ing_4_img != blank %}
+            <img class="sf-ingredient-img" src="{{ section.settings.ing_4_img | image_url: width: 200 }}" alt="{{ section.settings.ing_4_title }}" width="80" height="80" loading="lazy">
+          {% else %}
+            <img class="sf-ingredient-img" src="{{ 'serum_ing_botanico.png' | asset_url }}" alt="Extractos Botánicos" width="80" height="80" loading="lazy">
+          {% endif %}
+          <h4 class="sf-ingredient-name">{{ section.settings.ing_4_title }}</h4>
+          {% if section.settings.ing_4_role != blank %}
+            <span class="sf-ingredient-role">{{ section.settings.ing_4_role }}</span>
+          {% endif %}
+          {% if section.settings.ing_4_desc != blank %}
+            <p class="sf-ingredient-desc">{{ section.settings.ing_4_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.ing_5_title != blank %}
+        <div class="sf-ingredient-card">
+          {% if section.settings.ing_5_img != blank %}
+            <img class="sf-ingredient-img" src="{{ section.settings.ing_5_img | image_url: width: 200 }}" alt="{{ section.settings.ing_5_title }}" width="80" height="80" loading="lazy">
+          {% else %}
+            <img class="sf-ingredient-img" src="{{ 'serum_ing_dermoligera.png' | asset_url }}" alt="Base Dermo-Ligera" width="80" height="80" loading="lazy">
+          {% endif %}
+          <h4 class="sf-ingredient-name">{{ section.settings.ing_5_title }}</h4>
+          {% if section.settings.ing_5_role != blank %}
+            <span class="sf-ingredient-role">{{ section.settings.ing_5_role }}</span>
+          {% endif %}
+          {% if section.settings.ing_5_desc != blank %}
+            <p class="sf-ingredient-desc">{{ section.settings.ing_5_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "5. Ingredientes Clave",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "SINERGIA COSMECÉUTICA AVANZADA"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "5 Activos Clave en Perfecta Armonía Dérmica"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Lead Sección",
+      "default": "Cada gota reúne concentraciones óptimas de ingredientes clínicamente comprobados para penetrar las capas profundas de tu piel sin causar descamación ni rojeces."
+    },
+    {
+      "type": "image_picker",
+      "id": "ing_1_img",
+      "label": "Imagen Ingrediente 1"
+    },
+    {
+      "type": "text",
+      "id": "ing_1_title",
+      "label": "Título Ingrediente 1",
+      "default": "Vitamina C Pura"
+    },
+    {
+      "type": "text",
+      "id": "ing_1_role",
+      "label": "Rol Ingrediente 1",
+      "default": "Iluminador & Antioxidante"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_1_desc",
+      "label": "Detalle Ingrediente 1",
+      "default": "Forma estabilizada de máxima biodisponibilidad que neutraliza el daño solar y despigmenta manchas."
+    },
+    {
+      "type": "image_picker",
+      "id": "ing_2_img",
+      "label": "Imagen Ingrediente 2"
+    },
+    {
+      "type": "text",
+      "id": "ing_2_title",
+      "label": "Título Ingrediente 2",
+      "default": "Ácido Hialurónico"
+    },
+    {
+      "type": "text",
+      "id": "ing_2_role",
+      "label": "Rol Ingrediente 2",
+      "default": "Hidratación Multicapa"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_2_desc",
+      "label": "Detalle Ingrediente 2",
+      "default": "Moléculas de bajo y alto peso que retienen agua y restauran la elasticidad cutánea."
+    },
+    {
+      "type": "image_picker",
+      "id": "ing_3_img",
+      "label": "Imagen Ingrediente 3"
+    },
+    {
+      "type": "text",
+      "id": "ing_3_title",
+      "label": "Título Ingrediente 3",
+      "default": "Vitamina E Pura"
+    },
+    {
+      "type": "text",
+      "id": "ing_3_role",
+      "label": "Rol Ingrediente 3",
+      "default": "Escudo Dérmico"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_3_desc",
+      "label": "Detalle Ingrediente 3",
+      "default": "Potencia la acción de la Vitamina C y refuerza la barrera lipídica contra la polución urbana."
+    },
+    {
+      "type": "image_picker",
+      "id": "ing_4_img",
+      "label": "Imagen Ingrediente 4"
+    },
+    {
+      "type": "text",
+      "id": "ing_4_title",
+      "label": "Título Ingrediente 4",
+      "default": "Extractos Botánicos"
+    },
+    {
+      "type": "text",
+      "id": "ing_4_role",
+      "label": "Rol Ingrediente 4",
+      "default": "Calmante & Descongestivo"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_4_desc",
+      "label": "Detalle Ingrediente 4",
+      "default": "Fitocomplejos vegetales que calman rojeces, suavizan la textura y reducen poros dilatados."
+    },
+    {
+      "type": "image_picker",
+      "id": "ing_5_img",
+      "label": "Imagen Ingrediente 5"
+    },
+    {
+      "type": "text",
+      "id": "ing_5_title",
+      "label": "Título Ingrediente 5",
+      "default": "Base Dermo-Ligera"
+    },
+    {
+      "type": "text",
+      "id": "ing_5_role",
+      "label": "Rol Ingrediente 5",
+      "default": "Tacto Seda No Graso"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_5_desc",
+      "label": "Detalle Ingrediente 5",
+      "default": "Vehículo de rápida absorción que no obstruye poros ni deja brillos grasos residuales."
+    }
+  ]
+}
+{% endschema %}

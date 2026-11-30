@@ -1,0 +1,206 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-card-mechanism { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_featured_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-card-mechanism.featured { background: {{ section.settings.card_featured_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .cs-card-mechanism { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-title { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.lead_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-lead { color: {{ section.settings.lead_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 5. POR QUÉ COLASTEEL: EL SECRETO DE LA ABSORCIÓN LÍQUIDA (FRANJA BLANCA) -->
+<section class="cs-franja-white cs-absorption-section" {{ section.shopify_attributes }}>
+  <div class="cs-section">
+    <div class="cs-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="cs-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cs-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="cs-section-lead">
+        {{ section.settings.lead }}
+      </p>
+    {% endif %}
+  </div>
+
+  <div class="cs-absorption-grid">
+    {% if section.settings.card1_title != blank %}
+      <div class="cs-card-mechanism">
+        <div class="cs-mech-icon-box pill">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+        </div>
+        <h3>{{ section.settings.card1_title }}</h3>
+        {% if section.settings.card1_desc != blank %}
+          <p>{{ section.settings.card1_desc }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.card2_title != blank %}
+      <div class="cs-card-mechanism featured">
+        {% if section.settings.card2_badge != blank %}
+          <span class="cs-mech-badge-top">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-1px; margin-right:3px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            {{ section.settings.card2_badge }}
+          </span>
+        {% endif %}
+        <div class="cs-mech-icon-box liquid">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+        </div>
+        <h3>{{ section.settings.card2_title }}</h3>
+        {% if section.settings.card2_desc != blank %}
+          <p>{{ section.settings.card2_desc }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.card3_title != blank %}
+      <div class="cs-card-mechanism">
+        <div class="cs-mech-icon-box powder">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2"><path d="M4.5 3h15"></path><path d="M6 3v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3"></path><path d="M6 14h12"></path></svg>
+        </div>
+        <h3>{{ section.settings.card3_title }}</h3>
+        {% if section.settings.card3_desc != blank %}
+          <p>{{ section.settings.card3_desc }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "4. Absorción y Ventaja",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "EL SECRETO DE LA ABSORCIÓN"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "¿Por qué Colasteel es superior a cualquier colágeno o pastilla?"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Explicativo",
+      "default": "La mayoría de suplementos en pastillas o polvos pierden hasta un 70% de efectividad en el estómago. Colasteel es una bebida líquida iónica que el organismo asimila de forma instantánea."
+    },
+    {
+      "type": "header",
+      "content": "💊 Tarjeta 1 - Pastillas"
+    },
+    {
+      "type": "text",
+      "id": "card1_title",
+      "label": "Título",
+      "default": "Cápsulas y Pastillas"
+    },
+    {
+      "type": "textarea",
+      "id": "card1_desc",
+      "label": "Descripción",
+      "default": "Tardan horas en degradarse, provocan pesadez gástrica y el cuerpo solo absorbe un 25% de los nutrientes antes de desecharlos."
+    },
+    {
+      "type": "header",
+      "content": "💧 Tarjeta 2 - Colasteel Líquido (Destacada)"
+    },
+    {
+      "type": "text",
+      "id": "card2_badge",
+      "label": "Badge Destacado",
+      "default": "MÁXIMA BIODISPONIBILIDAD"
+    },
+    {
+      "type": "text",
+      "id": "card2_title",
+      "label": "Título",
+      "default": "Colasteel Líquido"
+    },
+    {
+      "type": "textarea",
+      "id": "card2_desc",
+      "label": "Descripción",
+      "default": "Absorción celular inmediata del 98%. Los nutrientes llegan de forma directa a las articulaciones, cartílagos y músculos sin maltratar tu digestión."
+    },
+    {
+      "type": "header",
+      "content": "🥄 Tarjeta 3 - Polvos"
+    },
+    {
+      "type": "text",
+      "id": "card3_title",
+      "label": "Título",
+      "default": "Colágenos en Polvo"
+    },
+    {
+      "type": "textarea",
+      "id": "card3_desc",
+      "label": "Descripción",
+      "default": "Suelen apelmazarse, tienen sabor desagradable a pescado o químicos, y resultan difíciles de mezclar en el día a día."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas Normales"
+    },
+    {
+      "type": "color",
+      "id": "card_featured_bg",
+      "label": "Color Fondo Tarjeta Destacada"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Color Título Principal"
+    },
+    {
+      "type": "color",
+      "id": "lead_color",
+      "label": "Color Texto Lead"
+    }
+  ],
+  "presets": [
+    {
+      "name": "4. Absorción y Ventaja"
+    }
+  ]
+}
+{% endschema %}

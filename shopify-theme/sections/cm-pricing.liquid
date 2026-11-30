@@ -1,0 +1,404 @@
+<!-- 6. TABLA DE PAQUETES Y PRECIOS COLAGENO MARINO -->
+<section class="cm-pricing-section cm-colageno-section" id="ofertas" {{ section.shopify_attributes }}>
+  <div class="cm-section-container">
+    <div class="cm-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="cm-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="cm-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="cm-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="cm-bundles-grid">
+      <!-- PAQUETE 1: 1 FRASCO -->
+      {% if section.settings.p1_title != blank %}
+        <div class="cm-bundle-card" onclick="openColagenoModal('{{ section.settings.p1_variant }}', 84900, '1 Frasco (700g)')">
+          <div class="cm-bundle-top">
+            <h3>{{ section.settings.p1_title }}</h3>
+            {% if section.settings.p1_subtitle != blank %}
+              <p class="cm-bundle-subtitle">{{ section.settings.p1_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.p1_image != blank %}
+            <img class="cm-bundle-img" src="{{ section.settings.p1_image | image_url: width: 300 }}" alt="{{ section.settings.p1_title }}" width="150" height="150" loading="lazy">
+          {% else %}
+            <img class="cm-bundle-img" src="{{ 'colageno_x1.png' | asset_url }}" alt="1 Frasco Colágeno Marino" width="150" height="150" loading="lazy">
+          {% endif %}
+          <div class="cm-bundle-pricing">
+            {% if section.settings.p1_old_price != blank %}
+              <span class="cm-b-old">{{ section.settings.p1_old_price }}</span>
+            {% endif %}
+            <div class="cm-b-current">{{ section.settings.p1_price }} <small>COP</small></div>
+            {% if section.settings.p1_save_tag != blank %}
+              <span class="cm-b-tag green">{{ section.settings.p1_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="cm-bundle-perks">
+            {% if section.settings.p1_perk1 != blank %}
+              <li>✓ {{ section.settings.p1_perk1 }}</li>
+            {% endif %}
+            {% if section.settings.p1_perk2 != blank %}
+              <li>✓ {{ section.settings.p1_perk2 }}</li>
+            {% endif %}
+            {% if section.settings.p1_perk3 != blank %}
+              <li>✓ {{ section.settings.p1_perk3 }}</li>
+            {% endif %}
+          </ul>
+          {% if section.settings.btn_text != blank %}
+            <button type="button" class="cm-bundle-btn secondary">{{ section.settings.btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- PAQUETE 2: 2 FRASCOS (MÁS VENDIDO / RECOMENDADO) -->
+      {% if section.settings.p2_title != blank %}
+        <div class="cm-bundle-card featured" onclick="openColagenoModal('{{ section.settings.p2_variant }}', 144900, 'Paquete x 2 (Más Vendido)')">
+          {% if section.settings.p2_badge_top != blank %}
+            <div class="cm-bundle-ribbon">{{ section.settings.p2_badge_top }}</div>
+          {% endif %}
+          <div class="cm-bundle-top">
+            <h3>{{ section.settings.p2_title }}</h3>
+            {% if section.settings.p2_subtitle != blank %}
+              <p class="cm-bundle-subtitle">{{ section.settings.p2_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.p2_image != blank %}
+            <img class="cm-bundle-img" src="{{ section.settings.p2_image | image_url: width: 300 }}" alt="{{ section.settings.p2_title }}" width="160" height="150" loading="lazy">
+          {% else %}
+            <img class="cm-bundle-img" src="{{ 'colageno_x2.png' | asset_url }}" alt="2 Frascos Colágeno Marino" width="160" height="150" loading="lazy">
+          {% endif %}
+          <div class="cm-bundle-pricing">
+            {% if section.settings.p2_old_price != blank %}
+              <span class="cm-b-old">{{ section.settings.p2_old_price }}</span>
+            {% endif %}
+            <div class="cm-b-current">{{ section.settings.p2_price }} <small>COP</small></div>
+            {% if section.settings.p2_unit_text != blank %}
+              <span class="cm-b-unit">{{ section.settings.p2_unit_text }}</span>
+            {% endif %}
+            {% if section.settings.p2_save_tag != blank %}
+              <span class="cm-b-tag gold">{{ section.settings.p2_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="cm-bundle-perks">
+            {% if section.settings.p2_perk1 != blank %}
+              <li>⭐ {{ section.settings.p2_perk1 }}</li>
+            {% endif %}
+            {% if section.settings.p2_perk2 != blank %}
+              <li>✓ {{ section.settings.p2_perk2 }}</li>
+            {% endif %}
+            {% if section.settings.p2_perk3 != blank %}
+              <li>✓ {{ section.settings.p2_perk3 }}</li>
+            {% endif %}
+            {% if section.settings.p2_perk4 != blank %}
+              <li>✓ {{ section.settings.p2_perk4 }}</li>
+            {% endif %}
+          </ul>
+          {% if section.settings.btn_text != blank %}
+            <button type="button" class="cm-bundle-btn primary">{{ section.settings.btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- PAQUETE 3: 3 FRASCOS (MÁXIMO AHORRO) -->
+      {% if section.settings.p3_title != blank %}
+        <div class="cm-bundle-card" onclick="openColagenoModal('{{ section.settings.p3_variant }}', 184900, 'Paquete x 3 (Mayor Ahorro)')">
+          {% if section.settings.p3_badge_top != blank %}
+            <div class="cm-bundle-badge-top">{{ section.settings.p3_badge_top }}</div>
+          {% endif %}
+          <div class="cm-bundle-top">
+            <h3>{{ section.settings.p3_title }}</h3>
+            {% if section.settings.p3_subtitle != blank %}
+              <p class="cm-bundle-subtitle">{{ section.settings.p3_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.p3_image != blank %}
+            <img class="cm-bundle-img" src="{{ section.settings.p3_image | image_url: width: 300 }}" alt="{{ section.settings.p3_title }}" width="170" height="150" loading="lazy">
+          {% else %}
+            <img class="cm-bundle-img" src="{{ 'colageno_x3.png' | asset_url }}" alt="3 Frascos Colágeno Marino" width="170" height="150" loading="lazy">
+          {% endif %}
+          <div class="cm-bundle-pricing">
+            {% if section.settings.p3_old_price != blank %}
+              <span class="cm-b-old">{{ section.settings.p3_old_price }}</span>
+            {% endif %}
+            <div class="cm-b-current">{{ section.settings.p3_price }} <small>COP</small></div>
+            {% if section.settings.p3_unit_text != blank %}
+              <span class="cm-b-unit">{{ section.settings.p3_unit_text }}</span>
+            {% endif %}
+            {% if section.settings.p3_save_tag != blank %}
+              <span class="cm-b-tag emerald">{{ section.settings.p3_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="cm-bundle-perks">
+            {% if section.settings.p3_perk1 != blank %}
+              <li>✓ {{ section.settings.p3_perk1 }}</li>
+            {% endif %}
+            {% if section.settings.p3_perk2 != blank %}
+              <li>✓ {{ section.settings.p3_perk2 }}</li>
+            {% endif %}
+            {% if section.settings.p3_perk3 != blank %}
+              <li>✓ {{ section.settings.p3_perk3 }}</li>
+            {% endif %}
+          </ul>
+          {% if section.settings.btn_text != blank %}
+            <button type="button" class="cm-bundle-btn secondary">{{ section.settings.btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "6. Paquetes y Precios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "PROMOCIONES EXCLUSIVAS DE HOY"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Elige tu Paquete de Colágeno Marino"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Envío incluido a toda Colombia con pago contraentrega en efectivo en la puerta de tu casa."
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto Botón General",
+      "default": "ELEGIR ESTE PAQUETE"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 1 (1 Frasco)"
+    },
+    {
+      "type": "text",
+      "id": "p1_variant",
+      "label": "ID Variante Shopify P1",
+      "default": "46348421857518"
+    },
+    {
+      "type": "text",
+      "id": "p1_title",
+      "label": "Título Paquete 1",
+      "default": "Lleva 1 Frasco"
+    },
+    {
+      "type": "text",
+      "id": "p1_subtitle",
+      "label": "Subtítulo Paquete 1",
+      "default": "Tratamiento inicial de 30 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p1_image",
+      "label": "Imagen Paquete 1"
+    },
+    {
+      "type": "text",
+      "id": "p1_old_price",
+      "label": "Precio Anterior P1",
+      "default": "$110.000"
+    },
+    {
+      "type": "text",
+      "id": "p1_price",
+      "label": "Precio Actual P1",
+      "default": "$84.900"
+    },
+    {
+      "type": "text",
+      "id": "p1_save_tag",
+      "label": "Tag Ahorro P1",
+      "default": "AHORRAS $25.100"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk1",
+      "label": "Beneficio 1 P1",
+      "default": "1 Frasco de 700 gramos"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk2",
+      "label": "Beneficio 2 P1",
+      "default": "Envío Incluido a Toda Colombia"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk3",
+      "label": "Beneficio 3 P1",
+      "default": "Pagas al recibir en casa"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 2 (2 Frascos - Recomendado)"
+    },
+    {
+      "type": "text",
+      "id": "p2_variant",
+      "label": "ID Variante Shopify P2",
+      "default": "46348421890286"
+    },
+    {
+      "type": "text",
+      "id": "p2_badge_top",
+      "label": "Badge Destacado P2",
+      "default": "★ MÁS VENDIDO · RECOMENDADO"
+    },
+    {
+      "type": "text",
+      "id": "p2_title",
+      "label": "Título Paquete 2",
+      "default": "Lleva 2 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p2_subtitle",
+      "label": "Subtítulo Paquete 2",
+      "default": "Tratamiento continuo de 60 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p2_image",
+      "label": "Imagen Paquete 2"
+    },
+    {
+      "type": "text",
+      "id": "p2_old_price",
+      "label": "Precio Anterior P2",
+      "default": "$220.000"
+    },
+    {
+      "type": "text",
+      "id": "p2_price",
+      "label": "Precio Actual P2",
+      "default": "$144.900"
+    },
+    {
+      "type": "text",
+      "id": "p2_unit_text",
+      "label": "Texto por Unidad P2",
+      "default": "Solo $72.450 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p2_save_tag",
+      "label": "Tag Ahorro P2",
+      "default": "AHORRAS $75.100 · EL MÁS POPULAR"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk1",
+      "label": "Beneficio 1 P2",
+      "default": "Tratamiento Completo 1.400 gramos"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk2",
+      "label": "Beneficio 2 P2",
+      "default": "2 Frascos de 700 g"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk3",
+      "label": "Beneficio 3 P2",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk4",
+      "label": "Beneficio 4 P2",
+      "default": "Pago Contraentrega en casa"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 3 (3 Frascos - Mayor Ahorro)"
+    },
+    {
+      "type": "text",
+      "id": "p3_variant",
+      "label": "ID Variante Shopify P3",
+      "default": "46348421923054"
+    },
+    {
+      "type": "text",
+      "id": "p3_badge_top",
+      "label": "Badge Destacado P3",
+      "default": "MÁXIMO AHORRO"
+    },
+    {
+      "type": "text",
+      "id": "p3_title",
+      "label": "Título Paquete 3",
+      "default": "Lleva 3 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p3_subtitle",
+      "label": "Subtítulo Paquete 3",
+      "default": "Renovación articular de 90 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p3_image",
+      "label": "Imagen Paquete 3"
+    },
+    {
+      "type": "text",
+      "id": "p3_old_price",
+      "label": "Precio Anterior P3",
+      "default": "$330.000"
+    },
+    {
+      "type": "text",
+      "id": "p3_price",
+      "label": "Precio Actual P3",
+      "default": "$184.900"
+    },
+    {
+      "type": "text",
+      "id": "p3_unit_text",
+      "label": "Texto por Unidad P3",
+      "default": "Solo $61.633 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p3_save_tag",
+      "label": "Tag Ahorro P3",
+      "default": "AHORRO MASIVO DE $145.100"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk1",
+      "label": "Beneficio 1 P3",
+      "default": "3 Frascos de 700 g (2.100 g total)"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk2",
+      "label": "Beneficio 2 P3",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk3",
+      "label": "Beneficio 3 P3",
+      "default": "Pago Contraentrega en casa"
+    }
+  ]
+}
+{% endschema %}

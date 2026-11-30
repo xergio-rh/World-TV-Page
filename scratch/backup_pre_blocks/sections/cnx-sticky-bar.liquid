@@ -1,0 +1,36 @@
+<!-- 13. STICKY BAR -->
+<div class="cnx-sticky-bottom-bar" id="cnxStickyBar" {{ section.shopify_attributes }}>
+  <div class="cnx-sticky-content">
+    <div class="cnx-sticky-info">
+      {% if section.settings.label_text != blank %}
+        <span class="cnx-sticky-label">{{ section.settings.label_text }}</span>
+      {% endif %}
+      <span class="cnx-sticky-price" id="cnxStickyPrice">34.900 COP</span>
+    </div>
+    <button type="button" class="cnx-sticky-btn" onclick="openCannabixModal(cnxActivePackId, cnxActivePrice, cnxActivePackName)">
+      {% if section.settings.btn_text != blank %}
+        <span>{{ section.settings.btn_text }}</span>
+      {% endif %}
+    </button>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Cannabix - Sticky Bar",
+  "settings": [
+    {
+      "type": "text",
+      "id": "label_text",
+      "label": "Etiqueta de Precio",
+      "default": "Paquete Seleccionado:"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto del Botón",
+      "default": "PEDIR CONTRAENTREGA"
+    }
+  ]
+}
+{% endschema %}

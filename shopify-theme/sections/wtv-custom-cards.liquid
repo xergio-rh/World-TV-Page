@@ -1,0 +1,402 @@
+{%- style -%}
+  #shopify-section-{{ section.id }} .wtv-cards-sec {
+    background-color: {{ section.settings.sec_bg | default: '#FFFFFF' }};
+    padding: {{ section.settings.padding_y | default: 50 }}px 20px;
+  }
+  #shopify-section-{{ section.id }} .wtv-cards-header {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 32px;
+  }
+  #shopify-section-{{ section.id }} .wtv-cards-header h2 {
+    color: {{ section.settings.heading_color | default: '#1A1A1A' }};
+    font-size: {{ section.settings.heading_size | default: 32 }}px;
+    margin-bottom: 8px;
+  }
+  #shopify-section-{{ section.id }} .wtv-cards-header p {
+    color: {{ section.settings.text_color | default: '#666666' }};
+    font-size: 15px;
+  }
+  #shopify-section-{{ section.id }} .wtv-cards-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat({{ section.settings.columns_desktop | default: 3 }}, 1fr);
+    gap: 20px;
+  }
+  @media (max-width: 768px) {
+    #shopify-section-{{ section.id }} .wtv-cards-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  #shopify-section-{{ section.id }} .wtv-custom-card {
+    background-color: {{ section.settings.card_bg | default: '#F7F5F0' }};
+    border-radius: {{ section.settings.card_radius | default: 14 }}px;
+    padding: {{ section.settings.card_padding | default: 20 }}px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+  #shopify-section-{{ section.id }} .wtv-custom-card img {
+    width: 100%;
+    height: {{ section.settings.img_height | default: 220 }}px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  #shopify-section-{{ section.id }} .wtv-custom-card h3 {
+    color: {{ section.settings.card_title_color | default: '#1A1A1A' }};
+    font-size: {{ section.settings.card_title_size | default: 20 }}px;
+    margin: 0;
+  }
+  #shopify-section-{{ section.id }} .wtv-custom-card p {
+    color: {{ section.settings.text_color | default: '#555555' }};
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+    flex: 1;
+  }
+  #shopify-section-{{ section.id }} .wtv-custom-card a {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: {{ section.settings.btn_bg | default: '#D90429' }};
+    color: {{ section.settings.btn_text_color | default: '#FFFFFF' }};
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none;
+  }
+{%- endstyle -%}
+
+<section class="wtv-cards-sec" {{ section.shopify_attributes }}>
+  {% if section.settings.heading != blank or section.settings.subheading != blank %}
+    <div class="wtv-cards-header">
+      {% if section.settings.heading != blank %}
+        <h2>{{ section.settings.heading }}</h2>
+      {% endif %}
+      {% if section.settings.subheading != blank %}
+        <p>{{ section.settings.subheading }}</p>
+      {% endif %}
+    </div>
+  {% endif %}
+
+  <div class="wtv-cards-grid">
+    {% for block in section.blocks %}
+      {% if block.type == 'product' %}
+        {% assign c_prod = block.settings.product %}
+        <div class="wtv-custom-card" {{ block.shopify_attributes }} {% if c_prod != blank %}onclick="window.location.href='{{ c_prod.url }}'" style="cursor:pointer;"{% endif %}>
+          {% if block.settings.image != blank %}
+            <img src="{{ block.settings.image | image_url: width: 800 }}" alt="{{ c_prod.title | escape }}" loading="lazy">
+          {% elsif c_prod != blank and c_prod.featured_image %}
+            <img src="{{ c_prod.featured_image | image_url: width: 800 }}" alt="{{ c_prod.title | escape }}" loading="lazy">
+          {% endif %}
+          <h3>{{ block.settings.title | default: c_prod.title | default: 'Selecciona un producto' }}</h3>
+          <p>{{ block.settings.text | default: c_prod.type | default: 'Producto World TV' }}</p>
+          {% if c_prod != blank %}
+            {% assign f_var = c_prod.selected_or_first_available_variant %}
+            {% assign p_cop = f_var.price | divided_by: 100 %}
+            {% if f_var.taxable %}{% assign p_cop = p_cop | times: 119 | divided_by: 100 %}{% endif %}
+            <strong style="font-size:17px; color:var(--brand-dark);">{{ p_cop | times: 100 | money }}</strong>
+            <a href="{{ c_prod.url }}" onclick="event.stopPropagation(); WTVCart.addItem({ id: '{{ c_prod.handle }}-{{ f_var.id }}', variantId: {{ f_var.id }}, title: {{ c_prod.title | json | escape }}, packTitle: {{ f_var.title | json | escape }}, price: {{ p_cop }}, oldPrice: 0, image: '{{ c_prod.featured_image | image_url: width: 300 }}' }, true); return false;">
+              {{ block.settings.btn_label | default: 'Añadir +' }}
+            </a>
+          {% endif %}
+        </div>
+      {% else %}
+        <div class="wtv-custom-card" {{ block.shopify_attributes }}>
+          {% if block.settings.image != blank %}
+            <img src="{{ block.settings.image | image_url: width: 800 }}" alt="{{ block.settings.title | escape }}" loading="lazy">
+          {% endif %}
+          {% if block.settings.title != blank %}
+            <h3>{{ block.settings.title }}</h3>
+          {% endif %}
+          {% if block.settings.text != blank %}
+            <p>{{ block.settings.text }}</p>
+          {% endif %}
+          {% if block.settings.btn_label != blank %}
+            <a href="{{ block.settings.btn_url | default: '#' }}">{{ block.settings.btn_label }}</a>
+          {% endif %}
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "WTV · Cuadros Libres",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Título de la sección",
+      "default": "Categorías Destacadas"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Tamaño del título principal",
+      "min": 20,
+      "max": 52,
+      "step": 2,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subtítulo",
+      "default": "Explora nuestras líneas de bienestar y salud."
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "label": "Cuadros por fila (PC)",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "range",
+      "id": "img_height",
+      "label": "Altura de las imágenes",
+      "min": 120,
+      "max": 380,
+      "step": 10,
+      "unit": "px",
+      "default": 220
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores y Cuadros"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Fondo de la sección",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Fondo de los cuadros",
+      "default": "#F7F5F0"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Color del título principal",
+      "default": "#1A1A1A"
+    },
+    {
+      "type": "color",
+      "id": "card_title_color",
+      "label": "Color título de cada cuadro",
+      "default": "#1A1A1A"
+    },
+    {
+      "type": "range",
+      "id": "card_title_size",
+      "label": "Tamaño título de cada cuadro",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Color del texto",
+      "default": "#555555"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color de botones",
+      "default": "#D90429"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Color texto botones",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "range",
+      "id": "card_radius",
+      "label": "Redondez de cuadros",
+      "min": 0,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "card_padding",
+      "label": "Espaciado interno de cuadros",
+      "min": 10,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_y",
+      "label": "Espaciado vertical de sección",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 50
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Cuadro / Tarjeta",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Imagen"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Título del cuadro",
+          "default": "Título de tarjeta"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Descripción",
+          "default": "Describe aquí el beneficio o producto."
+        },
+        {
+          "type": "text",
+          "id": "btn_label",
+          "label": "Texto del botón",
+          "default": "Ver más"
+        },
+        {
+          "type": "url",
+          "id": "btn_url",
+          "label": "Enlace del botón"
+        }
+      ]
+    },
+    {
+      "type": "product",
+      "name": "Producto Manual",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Seleccionar producto"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Imagen personalizada (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Título personalizado (opcional)"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Descripción personalizada (opcional)"
+        },
+        {
+          "type": "text",
+          "id": "btn_label",
+          "label": "Texto botón",
+          "default": "Añadir +"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "WTV · Cuadros Libres",
+      "blocks": [
+        {
+          "type": "card"
+        },
+        {
+          "type": "card"
+        },
+        {
+          "type": "card"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}
+{% endschema %}
+

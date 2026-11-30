@@ -2,37 +2,231 @@
   {
     "name": "theme_info",
     "theme_name": "World TV Colombia",
-    "theme_version": "2.0.0",
+    "theme_version": "2.1.0",
     "theme_author": "World TV",
     "theme_documentation_url": "https://www.worldtv.com.co",
     "theme_support_url": "https://www.worldtv.com.co"
   },
   {
-    "name": "Colores de Marca",
+    "name": "Colores Globales",
     "settings": [
       {
         "type": "color",
         "id": "brand_red",
-        "label": "Rojo Principal",
+        "label": "Color Principal (Rojo / Botones)",
         "default": "#D90429"
       },
       {
         "type": "color",
         "id": "brand_burgundy",
-        "label": "Vino / Burgundy",
+        "label": "Color Secundario (Vino / Acentos)",
         "default": "#9E2A2B"
       },
       {
         "type": "color",
         "id": "brand_dark",
-        "label": "Texto / Fondo Oscuro",
+        "label": "Color de Títulos y Textos Oscuros",
         "default": "#1A1A1A"
       },
       {
         "type": "color",
+        "id": "text_muted",
+        "label": "Color de Textos Secundarios",
+        "default": "#666666"
+      },
+      {
+        "type": "color",
+        "id": "bg_page",
+        "label": "Fondo General de la Web",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "color",
         "id": "bg_cream",
-        "label": "Fondo Crema Suave",
+        "label": "Fondo Crema Suave (Secciones)",
         "default": "#F7F5F0"
+      },
+      {
+        "type": "color",
+        "id": "card_bg",
+        "label": "Fondo de Cuadros / Tarjetas",
+        "default": "#FFFFFF"
+      }
+    ]
+  },
+  {
+    "name": "Tipografía y Fuentes",
+    "settings": [
+      {
+        "type": "font_picker",
+        "id": "type_header_font",
+        "label": "Fuente de Títulos",
+        "default": "arsenal_n4"
+      },
+      {
+        "type": "range",
+        "id": "heading_scale",
+        "label": "Tamaño Global de Títulos (%)",
+        "min": 80,
+        "max": 150,
+        "step": 5,
+        "unit": "%",
+        "default": 100
+      },
+      {
+        "type": "font_picker",
+        "id": "type_body_font",
+        "label": "Fuente de Textos y Botones",
+        "default": "assistant_n4"
+      },
+      {
+        "type": "range",
+        "id": "body_scale",
+        "label": "Tamaño Global de Textos (%)",
+        "min": 80,
+        "max": 140,
+        "step": 5,
+        "unit": "%",
+        "default": 100
+      }
+    ]
+  },
+  {
+    "name": "Estilo de Cuadros y Botones",
+    "settings": [
+      {
+        "type": "range",
+        "id": "card_radius",
+        "label": "Redondez de Cuadros / Tarjetas",
+        "min": 0,
+        "max": 30,
+        "step": 2,
+        "unit": "px",
+        "default": 12
+      },
+      {
+        "type": "range",
+        "id": "btn_radius",
+        "label": "Redondez de Botones",
+        "min": 0,
+        "max": 30,
+        "step": 2,
+        "unit": "px",
+        "default": 8
+      }
+    ]
+  },
+  {
+    "name": "Carrito y Checkout",
+    "settings": [
+      {
+        "type": "text",
+        "id": "cart_title",
+        "label": "Título del carrito lateral",
+        "default": "TU CARRITO"
+      },
+      {
+        "type": "text",
+        "id": "cart_upsell_heading",
+        "label": "Título productos recomendados",
+        "default": "Complementa tu rutina:"
+      },
+      {
+        "type": "product",
+        "id": "cart_upsell_1",
+        "label": "Producto recomendado 1 (opcional)"
+      },
+      {
+        "type": "product",
+        "id": "cart_upsell_2",
+        "label": "Producto recomendado 2 (opcional)"
+      },
+      {
+        "type": "text",
+        "id": "cart_shipping_label",
+        "label": "Etiqueta de envío",
+        "default": "Envío a toda Colombia"
+      },
+      {
+        "type": "text",
+        "id": "cart_shipping_value",
+        "label": "Texto valor de envío",
+        "default": "Gratis"
+      },
+      {
+        "type": "text",
+        "id": "cart_btn_online_label",
+        "label": "Texto botón Compra Online",
+        "default": "COMPRAR AHORA"
+      },
+      {
+        "type": "text",
+        "id": "cart_btn_cod_label",
+        "label": "Texto botón Contraentrega",
+        "default": "PAGO CONTRAENTREGA"
+      },
+      {
+        "type": "color",
+        "id": "cart_drawer_bg",
+        "label": "Fondo del carrito lateral"
+      },
+      {
+        "type": "color",
+        "id": "cart_btn_online_bg",
+        "label": "Color botón Comprar Ahora"
+      },
+      {
+        "type": "color",
+        "id": "cart_btn_cod_bg",
+        "label": "Color botón Contraentrega"
+      },
+      {
+        "type": "text",
+        "id": "checkout_modal_title",
+        "label": "Título Ventana Pantalla de Pago",
+        "default": "FINALIZAR PEDIDO — ELIGE CÓMO PAGAR"
+      },
+      {
+        "type": "text",
+        "id": "checkout_cod_tab_title",
+        "label": "Pestaña Pago Contraentrega - Título",
+        "default": "Pago Contraentrega"
+      },
+      {
+        "type": "text",
+        "id": "checkout_cod_tab_desc",
+        "label": "Pestaña Pago Contraentrega - Subtítulo",
+        "default": "Solo tus datos • Pagas al recibir en casa"
+      },
+      {
+        "type": "text",
+        "id": "checkout_online_tab_title",
+        "label": "Pestaña Pago Online - Título",
+        "default": "Pagar Ahora al Instante"
+      },
+      {
+        "type": "text",
+        "id": "checkout_online_tab_desc",
+        "label": "Pestaña Pago Online - Subtítulo",
+        "default": "Tarjeta Crédito/Débito, PSE, Nequi"
+      },
+      {
+        "type": "text",
+        "id": "checkout_btn_cod_text",
+        "label": "Texto Botón Confirmar Contraentrega",
+        "default": "CONFIRMAR PEDIDO CONTRAENTREGA"
+      },
+      {
+        "type": "text",
+        "id": "checkout_btn_online_text",
+        "label": "Texto Botón Pago Online",
+        "default": "CONTINUAR AL PAGO SEGURO"
+      },
+      {
+        "type": "text",
+        "id": "checkout_guarantee_text",
+        "label": "Texto Garantía y Seguridad",
+        "default": "Despachos asegurados con Servientrega, Coordinadora, Interrapidísimo o Envía."
       }
     ]
   },
@@ -60,4 +254,3 @@
     ]
   }
 ]
-

@@ -1,0 +1,150 @@
+<!-- 4. BENEFICIOS CLÍNICOS Y COSMÉTICOS -->
+<section class="sf-benefits-section sf-serum-section" {{ section.shopify_attributes }}>
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="sf-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="sf-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="sf-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="sf-benefits-grid">
+      {% if section.settings.b1_title != blank or section.settings.b1_desc != blank %}
+        <div class="sf-benefit-card">
+          <div class="sf-benefit-header">
+            <div class="sf-benefit-badge-num">1</div>
+            {% if section.settings.b1_title != blank %}
+              <h3 class="sf-benefit-title">{{ section.settings.b1_title }}</h3>
+            {% endif %}
+          </div>
+          {% if section.settings.b1_desc != blank %}
+            <p class="sf-benefit-desc">{{ section.settings.b1_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b2_title != blank or section.settings.b2_desc != blank %}
+        <div class="sf-benefit-card">
+          <div class="sf-benefit-header">
+            <div class="sf-benefit-badge-num">2</div>
+            {% if section.settings.b2_title != blank %}
+              <h3 class="sf-benefit-title">{{ section.settings.b2_title }}</h3>
+            {% endif %}
+          </div>
+          {% if section.settings.b2_desc != blank %}
+            <p class="sf-benefit-desc">{{ section.settings.b2_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b3_title != blank or section.settings.b3_desc != blank %}
+        <div class="sf-benefit-card">
+          <div class="sf-benefit-header">
+            <div class="sf-benefit-badge-num">3</div>
+            {% if section.settings.b3_title != blank %}
+              <h3 class="sf-benefit-title">{{ section.settings.b3_title }}</h3>
+            {% endif %}
+          </div>
+          {% if section.settings.b3_desc != blank %}
+            <p class="sf-benefit-desc">{{ section.settings.b3_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b4_title != blank or section.settings.b4_desc != blank %}
+        <div class="sf-benefit-card">
+          <div class="sf-benefit-header">
+            <div class="sf-benefit-badge-num">4</div>
+            {% if section.settings.b4_title != blank %}
+              <h3 class="sf-benefit-title">{{ section.settings.b4_title }}</h3>
+            {% endif %}
+          </div>
+          {% if section.settings.b4_desc != blank %}
+            <p class="sf-benefit-desc">{{ section.settings.b4_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "4. Beneficios Clínicos",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "RESULTADOS VISIBLES DESDE LAS PRIMERAS SEMANAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Transformación integral para la juventud de tu rostro"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Una fórmula cosmecéutica de alta penetración que combate los 4 signos principales del envejecimiento cutáneo sin irritar tu piel."
+    },
+    {
+      "type": "text",
+      "id": "b1_title",
+      "label": "Beneficio 1 - Título",
+      "default": "Luminosidad y Resplandor Radiante"
+    },
+    {
+      "type": "textarea",
+      "id": "b1_desc",
+      "label": "Beneficio 1 - Detalle",
+      "default": "Elimina el aspecto de piel cansada y opaca. La Vitamina C neutraliza los radicales libres del ambiente, devolviendo una luz natural y saludable a tu cutis."
+    },
+    {
+      "type": "text",
+      "id": "b2_title",
+      "label": "Beneficio 2 - Título",
+      "default": "Despigmentación y Tono Uniforme"
+    },
+    {
+      "type": "textarea",
+      "id": "b2_desc",
+      "label": "Beneficio 2 - Detalle",
+      "default": "Inhibe la sobreproducción de melanina para atenuar visiblemente manchas solares, manchas hormonales (melasma) e hiperpigmentación post-acné."
+    },
+    {
+      "type": "text",
+      "id": "b3_title",
+      "label": "Beneficio 3 - Título",
+      "default": "Hidratación Profunda con Ácido Hialurónico"
+    },
+    {
+      "type": "textarea",
+      "id": "b3_desc",
+      "label": "Beneficio 3 - Detalle",
+      "default": "Atrae hasta 1.000 veces su peso en agua a las capas dérmicas, rellenando micro-arrugas y manteniendo el rostro jugoso y suave durante todo el día."
+    },
+    {
+      "type": "text",
+      "id": "b4_title",
+      "label": "Beneficio 4 - Título",
+      "default": "Efecto Tensor y Estímulo de Colágeno"
+    },
+    {
+      "type": "textarea",
+      "id": "b4_desc",
+      "label": "Beneficio 4 - Detalle",
+      "default": "Reactiva los fibroblastos dérmicos para sintetizar nuevo colágeno natural, restaurando la firmeza, elasticidad y definición del óvalo facial."
+    }
+  ]
+}
+{% endschema %}

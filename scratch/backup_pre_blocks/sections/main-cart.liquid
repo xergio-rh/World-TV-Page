@@ -1,0 +1,72 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .bestsellers-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<section class="bestsellers-section" style="padding: 60px 24px; max-width: 960px; margin: 0 auto;" {{ section.shopify_attributes }}>
+  <div class="section-header">
+    <h1>{{ section.settings.title | default: 'TU CARRITO DE COMPRAS' }}</h1>
+  </div>
+  {% if cart.item_count > 0 %}
+    <form action="{{ routes.cart_url }}" method="post" novalidate>
+      <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 30px;">
+        {% for item in cart.items %}
+          <div class="cart-item" style="background: #fff; padding: 18px; border-radius: 16px; border: 1px solid var(--border-soft);">
+            <img src="{{ item.image | image_url: width: 160 }}" alt="{{ item.title | escape }}" class="cart-item-img" width="160" height="160" loading="lazy" decoding="async">
+            <div class="cart-item-info">
+              <h4>{{ item.product.title }}</h4>
+              <div class="cart-item-price">{{ item.final_line_price | money }}</div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <div style="text-align: right;">
+        <p style="font-size: 18px; font-weight: 800; margin-bottom: 16px;">Total: {{ cart.total_price | money }}</p>
+        <button type="submit" name="checkout" class="btn-primary">{{ section.settings.checkout_btn_label | default: 'FINALIZAR COMPRA' }}</button>
+      </div>
+    </form>
+  {% else %}
+    <div style="text-align: center; padding: 40px 0;">
+      <p style="margin-bottom: 20px; color: var(--text-muted);">{{ section.settings.empty_msg | default: 'Tu carrito está vacío actualmente.' }}</p>
+      <a href="{{ routes.all_products_collection_url }}" class="btn-primary">{{ section.settings.empty_btn_label | default: 'EXPLORAR PRODUCTOS' }}</a>
+    </div>
+  {% endif %}
+</section>
+
+{% schema %}
+{
+  "name": "Carrito Principal",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de la Página de Carrito",
+      "default": "TU CARRITO DE COMPRAS"
+    },
+    {
+      "type": "text",
+      "id": "checkout_btn_label",
+      "label": "Texto Botón Finalizar Compra",
+      "default": "FINALIZAR COMPRA"
+    },
+    {
+      "type": "text",
+      "id": "empty_msg",
+      "label": "Mensaje de Carrito Vacío",
+      "default": "Tu carrito está vacío actualmente."
+    },
+    {
+      "type": "text",
+      "id": "empty_btn_label",
+      "label": "Texto Botón Ver Productos",
+      "default": "EXPLORAR PRODUCTOS"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    }
+  ]
+}
+{% endschema %}

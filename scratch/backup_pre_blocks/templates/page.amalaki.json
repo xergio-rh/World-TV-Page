@@ -1,0 +1,225 @@
+{
+  "sections": {
+    "header": {
+      "type": "ama-header",
+      "settings": {
+        "ticker_1": "DESPACHO PRIORITARIO HOY EN 24-48H",
+        "ticker_2": "REGISTRO SANITARIO INVIMA OFICIAL",
+        "ticker_3": "ENVÍO 100% GRATIS A TODA COLOMBIA",
+        "ticker_4": "PAGAS AL RECIBIR EN EFECTIVO EN CASA",
+        "ticker_bg": "#160508",
+        "ticker_text_color": "#E53935",
+        "trust_badge": "Sabor Frutos Rojos · Fórmula Certificada",
+        "cta_text": "PEDIR CONTRAENTREGA",
+        "nav_bg": "#12070A",
+        "btn_bg": "#F59E0B",
+        "btn_color": "#12070A"
+      }
+    },
+    "hero": {
+      "type": "ama-hero",
+      "settings": {
+        "hero_badge_left": "Sabor Frutos Rojos · 500g",
+        "hero_badge_right": "Pagas Solo al Recibir",
+        "rating_text": "4.9/5 · Más de 10.200 clientes satisfechos",
+        "verified_tag": "VERIFICADO",
+        "headline_part1": "Frena la oxidación celular, renueva tu energía y ",
+        "headline_accent": "dale vida a tu piel y cabello",
+        "subheadline": "Concentrado funcional con extractos botánicos y Sabor Frutos Rojos de Phyllanthus emblica (Amalaki), Colágeno Hidrolizado, Té Verde, Biotina y Vitaminas B. Máxima absorción celular y protección antioxidante diaria sin azúcares añadidos.",
+        "price_display": "$74.900",
+        "price_old": "$95.000",
+        "discount_pill": "AHORRA $20.100 · 1 FRASCO",
+        "btn_cta_text": "PEDIR AHORA · PAGO CONTRAENTREGA",
+        "hero_bg": "#12070A",
+        "headline_color": "#FFFFFF",
+        "accent_color": "#FBBF24",
+        "price_color": "#FBBF24",
+        "btn_bg": "#F59E0B",
+        "micro_trust_1": "Envío Gratis a Colombia",
+        "micro_trust_2": "Pagas al Recibir en Casa"
+      }
+    },
+    "credentials": {
+      "type": "ama-credentials",
+      "settings": {
+        "t1_title": "Registro Sanitario INVIMA",
+        "t1_sub": "Fórmula 100% legal y avalada en Colombia",
+        "t2_title": "20x Más Vitamina C",
+        "t2_sub": "Poder antioxidante superior a los cítricos",
+        "t3_title": "Colágeno + Biotina",
+        "t3_sub": "Nutrición dérmica y vitalidad capilar",
+        "t4_title": "Pago Contraentrega",
+        "t4_sub": "Pagas al repartidor en la puerta de tu casa"
+      }
+    },
+    "benefits": {
+      "type": "ama-benefits",
+      "settings": {
+        "badge": "BIENESTAR Y LONGEVIDAD CELULAR",
+        "title": "¿Por qué Amalaki transforma tu cuerpo de adentro hacia afuera?",
+        "lead": "El Amalaki es la fruta de la eterna juventud en la medicina ayurvédica. Su combinación con colágeno hidrolizado y vitaminas ofrece beneficios visibles desde las primeras semanas.",
+        "b1_title": "Piel Firme, Elástica y Luminosa",
+        "b1_desc": "El colágeno hidrolizado junto a los polifenoles del amalaki estimulan los fibroblastos dérmicos, atenuando líneas de expresión y sequedad.",
+        "b2_title": "Sistema Inmune y Defensas Blindadas",
+        "b2_desc": "Su altísima concentración de bioflavonoides y vitamina C biodisponible combate radicales libres, resfriados frecuentes y fatiga crónica.",
+        "b3_title": "Cabello Fuerte y Uñas Resistentes",
+        "b3_desc": "Nutre el folículo piloso desde la raíz, frenando la caída prematura y devolviendo brillo y grosor al cabello y dureza a las uñas.",
+        "b4_title": "Salud Cardiovascular y Digestiva",
+        "b4_desc": "Protege las paredes arteriales, apoya el metabolismo de los lípidos y promueve un tránsito digestivo ligero y desinflamatorio."
+      }
+    },
+    "ingredients": {
+      "type": "ama-ingredients",
+      "settings": {
+        "badge": "FÓRMULA SINÉRGICA COMPROBADA",
+        "title": "La sinergia botánica más potente para tu vitalidad",
+        "lead": "Cada porción de Amalaki combina los superalimentos antioxidantes más investigados por la ciencia nutricional.",
+        "ing1_badge": "Superfruta Sagrada",
+        "ing1_title": "Extracto de Amalaki",
+        "ing1_desc": "La fruta con mayor concentración de antioxidantes naturales del mundo, clave para frenar el envejecimiento celular.",
+        "ing2_badge": "Péptidos Bioactivos",
+        "ing2_title": "Colágeno Hidrolizado",
+        "ing2_desc": "Moléculas de colágeno micronizadas para una absorción inmediata en tejidos conectivos, piel y articulaciones.",
+        "ing3_badge": "Resveratrol & Antocianinas",
+        "ing3_title": "Uva y Arándanos",
+        "ing3_desc": "Frutos rojos con acción vasoprotectora y antiinflamatoria que mejoran la microcirculación y elasticidad cutánea.",
+        "ing4_badge": "Inmunonutrición",
+        "ing4_title": "Vitamina C + Zinc",
+        "ing4_desc": "Minerales y vitaminas esenciales para potenciar la asimilación del colágeno y blindar el sistema inmune.",
+        "usage_badge": "RUTINA DIARIA SALUDABLE",
+        "usage_title": "¿Cómo disfrutar tu bebida de Amalaki?",
+        "usage_1": "1 cucharada dosificadora (15-20g) al día.",
+        "usage_2": "En las mañanas en ayunas o con el desayuno para maximizar la absorción.",
+        "usage_3": "Disuelve en un vaso con agua fría o tibia, zumo o tu batido favorito.",
+        "usage_4": "Delicioso sabor natural a frutos rojos, sin azúcar y con estevia pura."
+      }
+    },
+    "pricing": {
+      "type": "ama-pricing",
+      "settings": {
+        "badge": "PROMOCIONES EXCLUSIVAS DE HOY",
+        "title": "Mientras más llevas, menos pagas por frasco",
+        "lead": "Elige tu tratamiento de renovación antioxidante y colágeno. Envío 100% gratis a toda Colombia y pagas solo cuando el repartidor te entregue en casa.",
+        "btn_text": "ELEGIR ESTE PAQUETE",
+        "p1_variant": "46348453642414",
+        "p1_title": "Lleva 1 Frasco",
+        "p1_subtitle": "Tratamiento inicial de 25-30 días",
+        "p1_old_price": "$95.000",
+        "p1_price": "$74.900",
+        "p1_save_tag": "AHORRAS $20.100",
+        "p1_perk1": "1 Frasco de 500 gramos",
+        "p1_perk2": "Envío Gratis a Toda Colombia",
+        "p1_perk3": "Pagas al recibir en casa",
+        "p2_variant": "46348451905710",
+        "p2_badge_top": "★ MÁS VENDIDO · RECOMENDADO",
+        "p2_title": "Lleva 2 Frascos",
+        "p2_subtitle": "Tratamiento continuo de 60 días",
+        "p2_old_price": "$190.000",
+        "p2_price": "$124.900",
+        "p2_unit_text": "Solo $62.450 por frasco",
+        "p2_save_tag": "AHORRAS $65.100 · EL MÁS POPULAR",
+        "p2_perk1": "Tratamiento Completo 1.000 gramos",
+        "p2_perk2": "2 Frascos de 500 g",
+        "p2_perk3": "Envío Prioritario 100% Gratis",
+        "p2_perk4": "Pago Contraentrega en casa",
+        "p3_variant": "46348451872942",
+        "p3_badge_top": "MÁXIMO AHORRO",
+        "p3_title": "Lleva 3 Frascos",
+        "p3_subtitle": "Renovación antioxidante de 90 días",
+        "p3_old_price": "$285.000",
+        "p3_price": "$164.900",
+        "p3_unit_text": "Solo $54.966 por frasco",
+        "p3_save_tag": "AHORRO MASIVO DE $120.100",
+        "p3_perk1": "3 Frascos de 500 g (1.500 g total)",
+        "p3_perk2": "Envío Prioritario 100% Gratis",
+        "p3_perk3": "Pago Contraentrega en casa"
+      }
+    },
+    "cod_steps": {
+      "type": "ama-cod-steps",
+      "settings": {
+        "badge": "CERO RIESGOS · 100% SEGURO",
+        "title": "¿Cómo funciona tu pedido contraentrega?",
+        "lead": "Comprar en World TV es tan fácil y confiable como recibir a un amigo en casa.",
+        "step1_title": "Pides en 30 Segundos",
+        "step1_desc": "Llenas el formulario con tus datos de entrega. No necesitas tarjeta de crédito ni transferencias bancarias.",
+        "step2_title": "Despacho Exprés Gratis",
+        "step2_desc": "Despachamos tu paquete con Envía, Coordinadora o Servientrega con guía de rastreo oficial en 24-48 horas.",
+        "step3_title": "Pagas al Recibir en Casa",
+        "step3_desc": "El mensajero llega a tu dirección, recibes tu Amalaki original y pagas el valor exacto en efectivo."
+      }
+    },
+    "order_form": {
+      "type": "ama-order-form",
+      "settings": {
+        "tag": "PEDIDO RÁPIDO SIN TARJETAS",
+        "title": "Diligencia tus datos de entrega",
+        "lead": "Envío prioritario gratis a toda Colombia. Pagas en efectivo al recibir."
+      }
+    },
+    "reviews": {
+      "type": "ama-reviews",
+      "settings": {
+        "badge": "TESTIMONIOS REALES",
+        "title": "Lo que dicen quienes ya toman Amalaki a diario",
+        "lead": "Más de 10.200 colombianos han recuperado su vitalidad, salud dérmica y bienestar digestivo.",
+        "r1_initials": "MC",
+        "r1_author": "Martha Cecilia Rincón",
+        "r1_city": "Bucaramanga, Santander",
+        "r1_text": "A mis 48 años sentía la piel muy opaca y las uñas quebradizas. Con el Amalaki en solo 3 semanas el cambio en mi rostro fue evidente, la gente me pregunta qué me hice. Tiene un sabor delicioso a frutos rojos.",
+        "r2_initials": "GL",
+        "r2_author": "Gloria Lucía Benítez",
+        "r2_city": "Pereira, Risaralda",
+        "r2_text": "Me encantó que me ayudó muchísimo con la digestión además de darme muchísima energía en las mañanas. El pedido me llegó en 2 días y pagué contraentrega sin problemas.",
+        "r3_initials": "ER",
+        "r3_author": "Esperanza Restrepo",
+        "r3_city": "Medellín, Antioquia",
+        "r3_text": "Llevo 2 meses tomándolo a diario y mis articulaciones ya no me duelen al subir escaleras. Además el colágeno me fortaleció el cabello muchísimo."
+      }
+    },
+    "faq": {
+      "type": "ama-faq",
+      "settings": {
+        "badge": "RESOLVEMOS TUS DUDAS",
+        "title": "Preguntas Frecuentes sobre Amalaki",
+        "lead": "Todo lo que necesitas saber antes de iniciar tu tratamiento.",
+        "faq1_q": "¿Cómo se debe tomar Amalaki y cuánto dura cada frasco?",
+        "faq1_a": "Toma 1 copa dosificadora (15 ml a 20 ml) una vez al día, preferiblemente en la mañana en ayunas o antes del almuerzo. Puedes consumirlo directamente o diluirlo en medio vaso de agua. Cada frasco rinde aproximadamente de 25 a 30 días de tratamiento continuo.",
+        "faq2_q": "¿Tiene Registro Sanitario Oficial INVIMA?",
+        "faq2_a": "Sí, cuenta con Registro Sanitario Vigente expedido por el INVIMA en Colombia, certificando que es un producto apto para consumo humano con altos estándares de calidad, seguridad y buenas prácticas de manufactura.",
+        "faq3_q": "¿En cuánto tiempo se comienzan a notar los resultados?",
+        "faq3_a": "El aumento de energía vital, la ligereza digestiva y la sensación de bienestar general se perciben desde la primera semana. Los beneficios antioxidantes en luminosidad de la piel, vitalidad capilar y fortalecimiento inmune se consolidan entre los 20 y 30 días de consumo constante.",
+        "faq4_q": "¿Tiene azúcares añadidos o calorías vacías?",
+        "faq4_a": "No. Amalaki está formulado libre de azúcar refinada añadida, con un perfil nutricional limpio apto para quienes cuidan su glucosa, peso y salud metabólica diaria.",
+        "faq5_q": "¿Cómo es el proceso de entrega y pago en casa?",
+        "faq5_a": "Diligencias el formulario con tus datos. Nosotros despachamos inmediatamente por transportadora oficial (Envía, Coordinadora o Servientrega). En un plazo de 24 a 48 horas en ciudades principales recibes tu producto y le pagas en efectivo al repartidor."
+      }
+    },
+    "sticky_bar": {
+      "type": "ama-sticky-bar",
+      "settings": {}
+    },
+    "footer": {
+      "type": "landing-footer",
+      "settings": {
+        "footer_text": "World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y entrega contraentrega en todo el país.",
+        "copyright_text": "© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.",
+        "bg_color": "#0A0A0F"
+      }
+    }
+  },
+  "order": [
+    "header",
+    "hero",
+    "credentials",
+    "benefits",
+    "ingredients",
+    "pricing",
+    "cod_steps",
+    "order_form",
+    "reviews",
+    "faq",
+    "footer",
+    "sticky_bar"
+  ]
+}

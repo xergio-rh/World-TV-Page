@@ -1,0 +1,220 @@
+{
+  "sections": {
+    "header": {
+      "type": "cnx-header",
+      "settings": {
+        "nav_badge": "Fórmula Tópica Alivio Rápido",
+        "nav_btn_text": "PEDIR CONTRAENTREGA",
+        "ticker_1": "DESPACHO PRIORITARIO HOY EN 24-48 HORAS",
+        "ticker_2": "REGISTRO SANITARIO INVIMA OFICIAL",
+        "ticker_3": "ENVÍO 100% GRATIS A TODA COLOMBIA",
+        "ticker_4": "PAGAS AL RECIBIR EN EFECTIVO EN CASA"
+      }
+    },
+    "hero": {
+      "type": "cnx-hero",
+      "settings": {
+        "rating_text": "4.9/5 · Más de 18.400 clientes aliviados",
+        "verified_tag": "VERIFICADO",
+        "headline": "Alivio inmediato y bienestar muscular profundo con",
+        "subhead": "Fórmula botánica tópica avanzada que combina el poder relajante del Cannabidiol (CBD), extracto puro de Árnica Montana, Cloruro de Magnesio y Colágeno Hidrolizado con un reconfortante toque de Vainilla.",
+        "badge_left": "Efecto Calmante Rápido",
+        "badge_right": "Pagas Solo al Recibir",
+        "btn_text": "PEDIR AHORA · PAGO CONTRAENTREGA",
+        "hero_price": "$134.900 COP",
+        "hero_old_price": "$170.000 COP",
+        "hero_save_tag": "AHORRAS 21%",
+        "shipping_note": "Envío Gratis a toda Colombia + Pago Contraentrega",
+        "trust_1": "Registro Sanitario INVIMA",
+        "trust_2": "Pagas al recibir en casa",
+        "trust_3": "Absorción ultra rápida",
+        "trust_4": "No deja sensación grasosa"
+      }
+    },
+    "credentials": {
+      "type": "cnx-credentials",
+      "settings": {
+        "cred_1_title": "Registro INVIMA",
+        "cred_1_desc": "Garantía sanitaria oficial",
+        "cred_2_title": "Envío Gratis",
+        "cred_2_desc": "Despacho a todo el país",
+        "cred_3_title": "Efecto Inmediato",
+        "cred_3_desc": "Sensación térmica de alivio",
+        "cred_4_title": "Sin Efectos Grasos",
+        "cred_4_desc": "Rápida penetración dérmica"
+      }
+    },
+    "benefits": {
+      "type": "cnx-benefits",
+      "settings": {
+        "badge_text": "ALIVIO FOCALIZADO & RECUPERACIÓN",
+        "title": "Recupera tu bienestar y libertad de movimiento",
+        "lead_text": "Fórmula botánica con CBD, Árnica y Magnesio diseñada para absorberse profundamente en la zona afectada y generar un alivio reconfortante desde la primera aplicación.",
+        "card_1_title": "Alivio Inmediato en Cuello, Hombros y Espalda",
+        "card_1_text": "Libera la rigidez acumulada por malas posturas o jornadas intensas, devolviendo soltura, confort y descanso a tu musculatura.",
+        "card_2_title": "Mayor Flexibilidad en Rodillas y Articulaciones",
+        "card_2_text": "Calma la sensación de crujidos y pesadez articular, permitiéndote subir escaleras, caminar y moverte con total ligereza y confianza.",
+        "card_3_title": "Recuperación Muscular y Piernas Livianas",
+        "card_3_text": "Desactiva calambres nocturnos y la sobrecarga al final del día, ayudándote a conciliar un sueño reparador y despertar con energía renovada."
+      }
+    },
+    "ingredients": {
+      "type": "cnx-ingredients",
+      "settings": {
+        "badge_text": "SINERGIA NATURAL DE ALTO IMPACTO",
+        "title": "5 Ingredientes Clave Formulados para Aliviar y Reparar",
+        "lead_text": "Una combinación botánica y mineral pensada para actuar de manera localizada, estimulando la circulación y calmando los tejidos inflamados.",
+        "ing_1_title": "Cannabidiol (CBD)",
+        "ing_1_desc": "Poderoso fitocannabinoide no psicoactivo que interactúa con los receptores cutáneos para modular la percepción del dolor.",
+        "ing_2_title": "Extracto de Árnica",
+        "ing_2_desc": "Planta medicinal por excelencia para hematomas, distensiones, golpes y contracturas rebeldes.",
+        "ing_3_title": "Cloruro de Magnesio",
+        "ing_3_desc": "Mineral relajante neuromuscular que desactiva nudos y espasmos nocturnos.",
+        "ing_4_title": "Colágeno Hidrolizado",
+        "ing_4_desc": "Nutre la dermis protegiendo las fibras articulares superficiales.",
+        "ing_5_title": "Extracto de Vainilla",
+        "ing_5_desc": "Aporta una agradable sensación térmica relajante y un aroma suave reconfortante."
+      }
+    },
+    "usage": {
+      "type": "cnx-usage",
+      "settings": {
+        "badge_text": "FÁCIL APLICACIÓN DIARIA",
+        "title": "Cómo Aplicar Cannabix para Maximizar el Alivio",
+        "step_1_title": "Dosifica una cantidad generosa",
+        "step_1_desc": "Limpia la zona afectada y aplica una porción equivalente al tamaño de una moneda.",
+        "step_2_title": "Masajea con movimientos circulares",
+        "step_2_desc": "Frota suavemente durante 2 a 3 minutos hasta que la crema se absorba por completo y sientas el efecto térmico.",
+        "step_3_title": "Repite 2 a 3 veces al día",
+        "step_3_desc": "Ideal por las mañanas al levantarte y por las noches antes de dormir para un descanso libre de tensiones."
+      }
+    },
+    "pricing": {
+      "type": "cnx-pricing",
+      "settings": {
+        "badge_text": "PROMOCIÓN EXCLUSIVA",
+        "title": "Elige tu Paquete de Cannabix con Envío Gratis",
+        "lead_text": "Selecciona el tratamiento ideal para ti. Despacho inmediato y pago 100% contraentrega en efectivo.",
+        "p1_variant": "47994652721326",
+        "p1_title": "1 Unidad (100g)",
+        "p1_subtitle": "Alivio individual y prueba inicial",
+        "p1_old_price": "$85.000 COP",
+        "p1_price": "$77.231 COP",
+        "p1_save_tag": "Ahorras $7.769 COP",
+        "p1_perk1": "1 Tubo de 100g con CBD y Árnica",
+        "p1_perk2": "Envío Gratis a toda Colombia",
+        "p1_perk3": "Pagas al recibir en efectivo",
+        "p1_btn_text": "ELEGIR 1 UNIDAD",
+        "p2_variant": "47994652688558",
+        "p2_ribbon": "★ MÁS POPULAR · RECOMENDADO",
+        "p2_title": "2 Unidades (200g)",
+        "p2_subtitle": "Dúo Alivio Continuo (Tratamiento Ideal)",
+        "p2_old_price": "$170.000 COP",
+        "p2_price": "$134.900 COP",
+        "p2_save_tag": "Ahorras $35.100 COP",
+        "p2_perk1": "2 Tubos de 100g (200g Total)",
+        "p2_perk2": "Tratamiento completo 60 a 90 días",
+        "p2_perk3": "Envío Gratis Prioritario",
+        "p2_perk4": "Pagas al recibir en efectivo",
+        "p2_btn_text": "ELEGIR DÚO ALIVIO",
+        "p3_variant": "47994652655790",
+        "p3_ribbon": "MAYOR AHORRO",
+        "p3_title": "3 Unidades (300g)",
+        "p3_subtitle": "Tratamiento Pro Familiar (Máxima Economía)",
+        "p3_old_price": "$255.000 COP",
+        "p3_price": "$179.900 COP",
+        "p3_save_tag": "Ahorras $75.100 COP",
+        "p3_perk1": "3 Tubos de 100g (300g Total)",
+        "p3_perk2": "Ideal para compartir en familia",
+        "p3_perk3": "Envío Gratis a toda Colombia",
+        "p3_perk4": "Pagas al recibir en efectivo",
+        "p3_btn_text": "ELEGIR PAQUETE X 3"
+      }
+    },
+    "cod_steps": {
+      "type": "cnx-cod-steps",
+      "settings": {
+        "badge_text": "SIN RIESGO · PAGO EN CASA",
+        "title": "¿Cómo Funciona el Envío y Pago Contraentrega?",
+        "lead_text": "Pedir tu tratamiento en World TV es seguro, rápido y 100% confiable. No necesitas tarjeta de crédito.",
+        "step_1_title": "Diligencias el Formulario",
+        "step_1_desc": "Selecciona tu paquete de Cannabix e ingresa tus datos de entrega en menos de 1 minuto.",
+        "step_2_title": "Despachamos Gratis a tu Puerta",
+        "step_2_desc": "Enviamos tu pedido el mismo día vía Servientrega, Coordinadora o Envía con número de guía.",
+        "step_3_title": "Pagas al Recibir en Efectivo",
+        "step_3_desc": "Revisas el paquete sellado y le entregas el dinero en efectivo al transportador. Cero riesgo para ti."
+      }
+    },
+    "order_form": {
+      "type": "cnx-order-form",
+      "settings": {
+        "badge_text": "PEDIDO INMEDIATO",
+        "title": "Diligencia tus Datos para Despacho Express",
+        "lead_text": "Pagas en efectivo al recibir en tu puerta. Envío 100% GRATIS a cualquier ciudad o municipio de Colombia."
+      }
+    },
+    "reviews": {
+      "type": "cnx-reviews",
+      "settings": {
+        "badge_text": "CLIENTES SATISFECHOS",
+        "title": "Lo que Dicen Quienes Ya Disfrutan del Alivio",
+        "lead_text": "Opiniones reales de colombianos que han transformado sus días gracias al poder botánico de Cannabix Crema.",
+        "r1_author": "Gonzalo Morales",
+        "r1_city": "Bogotá",
+        "r1_text": "Trabajo manejando taxi todo el día y los dolores de espalda baja y cintura no me dejaban dormir. Esta crema se absorbe rápido y en 10 minutos se siente cómo afloja el músculo. La recomiendo a ojos cerrados.",
+        "r2_author": "Marta Cecilia López",
+        "r2_city": "Medellín",
+        "r2_text": "Tengo 62 años y las rodillas me crujían al bajar escaleras. El frío de la mañana me dolía mucho. Con el combo de 2 frascos me ha rendido un montón y ya puedo caminar por el parque sin que me punce.",
+        "r3_author": "Camilo Rengifo",
+        "r3_city": "Cali",
+        "r3_text": "Entreno crossfit 4 días a la semana y las contracturas en los hombros eran constantes. Me aplico Cannabix después de entrenar y antes de dormir y amanezco sin pesadez. El pago contraentrega fue súper rápido."
+      }
+    },
+    "faq": {
+      "type": "cnx-faq",
+      "settings": {
+        "badge_text": "RESOLVEMOS TUS DUDAS",
+        "title": "Preguntas Frecuentes sobre Cannabix Crema",
+        "lead_text": "Todo lo que necesitas saber antes de iniciar tu tratamiento de alivio tópico.",
+        "q1": "¿Contiene THC o produce efectos psicoactivos?",
+        "a1": "Absolutamente NO. Cannabix está formulada exclusivamente con Cannabidiol (CBD) purificado libre de THC (0.0%). Es un producto cosmecéutico tópico totalmente seguro, 100% legal en Colombia y autorizado por el INVIMA. No altera los sentidos ni ingresa al torrente sanguíneo de forma sistémica.",
+        "q2": "¿En cuánto tiempo se empieza a sentir el efecto?",
+        "a2": "Gracias a su base dermocosmética de penetración rápida con extracto de vainilla y árnica, se percibe una agradable sensación reconfortante entre los primeros 5 y 15 minutos tras el masaje circular. Con el uso diario continuo, la acción desinflamatoria se acumula logrando bienestar sostenido.",
+        "q3": "¿Deja la piel pegajosa o mancha la ropa?",
+        "a3": "No. Su textura es ligera y emoliente, desarrollada para absorberse por completo en 2 a 3 minutos sin dejar película grasa, pegajosa ni brillo oleoso. Puedes vestirte inmediatamente después de la aplicación sin temor a manchar tus prendas.",
+        "q4": "¿Cómo funciona el pago contraentrega?",
+        "a4": "Diligencias el formulario con tu dirección y teléfono. Despachamos tu pedido por Servientrega, Coordinadora o Envía. Cuando el mensajero llegue a tu casa o trabajo, le pagas el valor exacto en efectivo. El envío es 100% GRATIS a nivel nacional."
+      }
+    },
+    "sticky_bar": {
+      "type": "cnx-sticky-bar",
+      "settings": {
+        "label_text": "Paquete Seleccionado:",
+        "btn_text": "PEDIR CONTRAENTREGA"
+      }
+    },
+    "footer": {
+      "type": "landing-footer",
+      "settings": {
+        "footer_text": "World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y entrega contraentrega en todo el país.",
+        "copyright_text": "© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.",
+        "bg_color": "#0A0A0F"
+      }
+    }
+  },
+  "order": [
+    "header",
+    "hero",
+    "credentials",
+    "benefits",
+    "ingredients",
+    "usage",
+    "pricing",
+    "cod_steps",
+    "order_form",
+    "reviews",
+    "faq",
+    "footer",
+    "sticky_bar"
+  ]
+}

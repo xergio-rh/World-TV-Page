@@ -1,0 +1,122 @@
+<!-- 7. CÓMO FUNCIONA EL PAGO CONTRAENTREGA -->
+<section class="ama-steps-section ama-amalaki-section" {{ section.shopify_attributes }}>
+  <div class="ama-section-container">
+    <div class="ama-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ama-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ama-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ama-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ama-steps-grid">
+      {% if section.settings.step1_title != blank %}
+        <div class="ama-step-card">
+          <div class="ama-step-num">1</div>
+          <h3>{{ section.settings.step1_title }}</h3>
+          {% if section.settings.step1_desc != blank %}
+            <p>{{ section.settings.step1_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.step2_title != blank %}
+        <div class="ama-step-card">
+          <div class="ama-step-num">2</div>
+          <h3>{{ section.settings.step2_title }}</h3>
+          {% if section.settings.step2_desc != blank %}
+            <p>{{ section.settings.step2_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.step3_title != blank %}
+        <div class="ama-step-card">
+          <div class="ama-step-num">3</div>
+          <h3>{{ section.settings.step3_title }}</h3>
+          {% if section.settings.step3_desc != blank %}
+            <p>{{ section.settings.step3_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "7. Pasos Contraentrega",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "CERO RIESGOS · 100% SEGURO"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "¿Cómo funciona tu pedido contraentrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Comprar en World TV es seguro, rápido y sin adelantar dinero."
+    },
+    {
+      "type": "header",
+      "content": "Paso 1"
+    },
+    {
+      "type": "text",
+      "id": "step1_title",
+      "label": "Título Paso 1",
+      "default": "Pides en 30 Segundos"
+    },
+    {
+      "type": "textarea",
+      "id": "step1_desc",
+      "label": "Descripción Paso 1",
+      "default": "Llenas el formulario con tus datos de entrega. No necesitas tarjeta de crédito ni transferencias bancarias."
+    },
+    {
+      "type": "header",
+      "content": "Paso 2"
+    },
+    {
+      "type": "text",
+      "id": "step2_title",
+      "label": "Título Paso 2",
+      "default": "Despacho Exprés Gratis"
+    },
+    {
+      "type": "textarea",
+      "id": "step2_desc",
+      "label": "Descripción Paso 2",
+      "default": "Despachamos tu paquete con Envía, Coordinadora o Servientrega con guía de rastreo oficial en 24-48 horas."
+    },
+    {
+      "type": "header",
+      "content": "Paso 3"
+    },
+    {
+      "type": "text",
+      "id": "step3_title",
+      "label": "Título Paso 3",
+      "default": "Pagas al Recibir en Casa"
+    },
+    {
+      "type": "textarea",
+      "id": "step3_desc",
+      "label": "Descripción Paso 3",
+      "default": "El mensajero llega a tu dirección, recibes tu Amalaki original y pagas el valor exacto en efectivo."
+    }
+  ]
+}
+{% endschema %}

@@ -24,7 +24,7 @@ body {
   color: var(--brand-dark);
   background-color: #FFFFFF;
   line-height: 1.5;
-  padding-top: 175px;
+  padding-top: 206px;
 }
 
 /* HEADER Y NAVEGACIÓN */
@@ -378,6 +378,45 @@ body {
 .pack-prices strong {
   font-size: 13px;
   color: var(--brand-red);
+}
+
+/* SELECTOR DE TALLAS LIMPIO PARA PRENDAS OUTLET */
+.size-pills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.size-pill-btn {
+  min-width: 58px;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 8px;
+  border: 1.5px solid #D5D5D5;
+  background: #FFFFFF;
+  color: var(--brand-dark);
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.size-pill-btn:hover {
+  border-color: var(--brand-dark);
+  background: #F9FAFB;
+}
+
+.size-pill-btn.active {
+  border-color: var(--brand-red);
+  background: #FFF1F2;
+  color: var(--brand-red);
+  box-shadow: 0 4px 12px rgba(217, 4, 41, 0.14);
 }
 
 .short-desc {

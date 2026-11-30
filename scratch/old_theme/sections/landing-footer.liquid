@@ -1,0 +1,61 @@
+<!-- SECCIÓN OFICIAL DE FOOTER UNIFICADO PARA LANDING PAGES EN SHOPIFY OS 2.0 -->
+<div role="contentinfo" class="wtv-unified-landing-footer" style="display: block !important; visibility: visible !important; opacity: 1 !important; height: auto !important; min-height: 180px !important; background: {{ section.settings.bg_color | default: 'rgba(10, 10, 15, 0.96)' }} !important; border-top: 1px solid rgba(255, 255, 255, 0.1) !important; padding: 48px 20px 115px !important; text-align: center !important; color: #94A3B8 !important; position: relative !important; z-index: 10 !important; margin: 0 !important; box-sizing: border-box !important;">
+  <div style="max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 16px;">
+    
+    <div style="display: flex; align-items: center; justify-content: center;">
+      {%- if section.settings.logo != blank -%}
+        {{ section.settings.logo | image_url: width: 280 | image_tag: loading: 'lazy', style: 'height: 36px; width: auto; max-width: 140px; display: block;' }}
+      {%- else -%}
+        <img src="{{ 'logo-white-text.png' | asset_url }}" alt="World TV Colombia" width="135" height="38" style="height: 36px; width: auto; max-width: 140px; display: block;" loading="lazy">
+      {%- endif -%}
+    </div>
+
+    <p style="font-size: 13px; line-height: 1.6; max-width: 620px; color: #CBD5E1; margin: 0; font-family: inherit;">
+      {{ section.settings.footer_text | default: 'World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y envíos a todo el país.' }}
+    </p>
+
+    <div style="width: 60px; height: 1px; background: rgba(255, 255, 255, 0.15); margin: 4px 0;"></div>
+
+    <p style="font-size: 11.5px; color: #64748B; margin: 0; letter-spacing: 0.02em;">
+      {{ section.settings.copyright_text | default: '© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.' }}
+    </p>
+
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Pie de Página Unificado",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo del Footer"
+    },
+    {
+      "type": "textarea",
+      "id": "footer_text",
+      "label": "Texto Informativo de la Tienda",
+      "default": "World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y envíos a todo el país."
+    },
+    {
+      "type": "text",
+      "id": "copyright_text",
+      "label": "Texto de Derechos Reservados",
+      "default": "© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4."
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Color de Fondo",
+      "default": "#0A0A0F"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Pie de Página Unificado"
+    }
+  ]
+}
+{% endschema %}
+

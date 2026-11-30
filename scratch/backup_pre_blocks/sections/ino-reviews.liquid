@@ -1,0 +1,187 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-reviews-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 9. OPINIONES DE CLIENTAS REALES -->
+<section class="ino-reviews-section ino-inositol-section" {{ section.shopify_attributes }}>
+  <div class="ino-section-container">
+    <div class="ino-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ino-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ino-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ino-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ino-reviews-grid">
+      {% if section.settings.r1_author != blank or section.settings.r1_text != blank %}
+        <div class="ino-review-card">
+          <div class="ino-review-top">
+            <div class="ino-stars-svg-row">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <span class="ino-rev-verified">Compra Verificada</span>
+          </div>
+          {% if section.settings.r1_text != blank %}
+            <p class="ino-rev-text">"{{ section.settings.r1_text }}"</p>
+          {% endif %}
+          <div class="ino-rev-author">
+            {% if section.settings.r1_author != blank %}
+              <strong>{{ section.settings.r1_author }}</strong>
+            {% endif %}
+            {% if section.settings.r1_city != blank %}
+              <span>{{ section.settings.r1_city }}</span>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+
+      {% if section.settings.r2_author != blank or section.settings.r2_text != blank %}
+        <div class="ino-review-card">
+          <div class="ino-review-top">
+            <div class="ino-stars-svg-row">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <span class="ino-rev-verified">Compra Verificada</span>
+          </div>
+          {% if section.settings.r2_text != blank %}
+            <p class="ino-rev-text">"{{ section.settings.r2_text }}"</p>
+          {% endif %}
+          <div class="ino-rev-author">
+            {% if section.settings.r2_author != blank %}
+              <strong>{{ section.settings.r2_author }}</strong>
+            {% endif %}
+            {% if section.settings.r2_city != blank %}
+              <span>{{ section.settings.r2_city }}</span>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+
+      {% if section.settings.r3_author != blank or section.settings.r3_text != blank %}
+        <div class="ino-review-card">
+          <div class="ino-review-top">
+            <div class="ino-stars-svg-row">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <span class="ino-rev-verified">Compra Verificada</span>
+          </div>
+          {% if section.settings.r3_text != blank %}
+            <p class="ino-rev-text">"{{ section.settings.r3_text }}"</p>
+          {% endif %}
+          <div class="ino-rev-author">
+            {% if section.settings.r3_author != blank %}
+              <strong>{{ section.settings.r3_author }}</strong>
+            {% endif %}
+            {% if section.settings.r3_city != blank %}
+              <span>{{ section.settings.r3_city }}</span>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "9. Reseñas de Clientes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Etiqueta",
+      "default": "RESULTADOS COMPROBADOS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Lo que dicen quienes ya recuperaron su balance"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Subtítulo",
+      "default": "Más de 6.700 mujeres en toda Colombia han transformado su ciclo, su piel y su serenidad."
+    },
+    {
+      "type": "text",
+      "id": "r1_author",
+      "label": "Autor 1",
+      "default": "Valentina M."
+    },
+    {
+      "type": "text",
+      "id": "r1_city",
+      "label": "Ciudad 1",
+      "default": "Medellín, Antioquia"
+    },
+    {
+      "type": "textarea",
+      "id": "r1_text",
+      "label": "Testimonio 1",
+      "default": "Tengo SOP desde hace 4 años y mis periodos eran un caos. A las tres semanas de tomar este Inositol me bajó puntual y sin los dolores horribles de antes. Además se me quitaron las ganas desesperadas de comer dulce en las tardes."
+    },
+    {
+      "type": "text",
+      "id": "r2_author",
+      "label": "Autor 2",
+      "default": "Daniela R."
+    },
+    {
+      "type": "text",
+      "id": "r2_city",
+      "label": "Ciudad 2",
+      "default": "Bogotá D.C."
+    },
+    {
+      "type": "textarea",
+      "id": "r2_text",
+      "label": "Testimonio 2",
+      "default": "La combinación con Biotina y B12 hace una diferencia enorme. Se me caía el pelo a mechones por el desbalance hormonal y ahora se siente tupido y brillante. Me encanta que no sabe feo y se disuelve rapidísimo."
+    },
+    {
+      "type": "text",
+      "id": "r3_author",
+      "label": "Autor 3",
+      "default": "Lorena P."
+    },
+    {
+      "type": "text",
+      "id": "r3_city",
+      "label": "Ciudad 3",
+      "default": "Cali, Valle"
+    },
+    {
+      "type": "textarea",
+      "id": "r3_text",
+      "label": "Testimonio 3",
+      "default": "Súper recomendado. Me llegó a Cali en dos días y pagué en efectivo en mi puerta sin problemas. Me siento con mucha más energía y la mente despejada, ya no tengo esa pesadez después de comer."
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    }
+  ]
+}
+{% endschema %}

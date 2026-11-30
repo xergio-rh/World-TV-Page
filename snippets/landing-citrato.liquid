@@ -1,0 +1,887 @@
+{%- style -%}
+  {% if section.settings.nav_bg != blank %}
+    #shopify-section-{{ section.id }} .cit-landing-nav { background-color: {{ section.settings.nav_bg }} !important; }
+  {% endif %}
+  {% if section.settings.ticker_bg != blank %}
+    #shopify-section-{{ section.id }} .cit-marquee-strip { background: {{ section.settings.ticker_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .cit-nav-cta-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 1. BARRA SUPERIOR DE ANUNCIO CON TICKER CONTINUO -->
+<div class="cit-marquee-strip cit-magnesio-section" {{ section.shopify_attributes }}>
+  <div class="cit-marquee-track">
+    <div class="cit-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+      <span>{{ section.settings.ticker_1 | default: 'DESPACHO PRIORITARIO HOY EN 24-48H' }}</span>
+    </div>
+    <div class="cit-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>{{ section.settings.ticker_2 | default: 'REGISTRO SANITARIO INVIMA OFICIAL' }}</span>
+    </div>
+    <div class="cit-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      <span>{{ section.settings.ticker_3 | default: 'ENVÍO INCLUIDO A TODA COLOMBIA' }}</span>
+    </div>
+    <div class="cit-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      <span>{{ section.settings.ticker_4 | default: 'PAGAS AL RECIBIR EN EFECTIVO EN CASA' }}</span>
+    </div>
+
+    <!-- Duplicado loop -->
+    <div class="cit-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+      <span>{{ section.settings.ticker_1 | default: 'DESPACHO PRIORITARIO HOY EN 24-48H' }}</span>
+    </div>
+    <div class="cit-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>{{ section.settings.ticker_2 | default: 'REGISTRO SANITARIO INVIMA OFICIAL' }}</span>
+    </div>
+    <div class="cit-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      <span>{{ section.settings.ticker_3 | default: 'ENVÍO INCLUIDO A TODA COLOMBIA' }}</span>
+    </div>
+    <div class="cit-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      <span>{{ section.settings.ticker_4 | default: 'PAGAS AL RECIBIR EN EFECTIVO EN CASA' }}</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVEGACIÓN PRINCIPAL LANDING -->
+<nav class="cit-landing-nav cit-magnesio-section" {{ section.shopify_attributes }}>
+  <a href="/citrato-de-magnesio" class="cit-nav-logo" aria-label="World TV Colombia">
+    {% if section.settings.logo != blank %}
+      <img src="{{ section.settings.logo | image_url: width: 300 }}" alt="{{ shop.name }}" width="150" height="42" loading="eager">
+    {% else %}
+      <img src="{{ 'logo-white-text.png' | asset_url }}" alt="World TV Colombia" width="150" height="42" loading="eager">
+    {% endif %}
+  </a>
+
+  <div class="cit-nav-trust-pill">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+    <span>{{ section.settings.trust_badge | default: 'Fórmula Relajación y Descanso' }}</span>
+  </div>
+
+  <button type="button" class="cit-nav-cta-btn" onclick="openCitratoModal('47991926554798', 84900, '1 Frasco (500 ml)')">
+    <span>{{ section.settings.cta_text | default: 'PEDIR CONTRAENTREGA' }}</span>
+  </button>
+</nav>
+
+{%- style -%}
+  {% if section.settings.hero_bg != blank %}
+    #shopify-section-{{ section.id }} .cit-hero-section { background-color: {{ section.settings.hero_bg }} !important; }
+  {% endif %}
+  {% if section.settings.price_color != blank %}
+    #shopify-section-{{ section.id }} .cit-price-current { color: {{ section.settings.price_color }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .cit-btn-cta-master { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 2. HERO PRINCIPAL DE ALTA CONVERSIÓN -->
+<section class="cit-hero-section cit-magnesio-section" {{ section.shopify_attributes }}>
+  <div class="cit-hero-grid">
+    
+    <!-- COLUMNA VISUAL DEL PRODUCTO -->
+    <div class="cit-hero-visual">
+      <div class="cit-visual-glow"></div>
+      
+      <div class="cit-badge-floating top-left">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+        <span>{{ section.settings.hero_badge_left | default: 'Fórmula Líquida · 500ml' }}</span>
+      </div>
+
+      {% if section.settings.hero_image != blank %}
+        <img id="citHeroImg" class="cit-main-product-img" src="{{ section.settings.hero_image | image_url: width: 900 }}" alt="{{ section.settings.hero_image.alt | default: 'Citrato de Magnesio Líquido New Life' }}" width="823" height="823" loading="eager">
+      {% else %}
+        <img id="citHeroImg" class="cit-main-product-img" src="{{ 'citrato_x1.png' | asset_url }}" alt="Citrato de Magnesio Líquido New Life" width="823" height="823" loading="eager">
+      {% endif %}
+
+      <div class="cit-badge-floating bottom-right">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>{{ section.settings.hero_badge_right | default: 'Pagas Solo al Recibir' }}</span>
+      </div>
+    </div>
+
+    <!-- COLUMNA COPY PERSUASIVO -->
+    <div class="cit-hero-copy">
+      
+      <!-- SOCIAL PROOF RATING -->
+      <div class="cit-rating-pill">
+        <div class="cit-stars">★★★★★</div>
+        <span class="cit-rating-text">{{ section.settings.rating_text | default: '4.9/5 · Más de 12.800 clientes satisfechos' }}</span>
+        <span class="cit-tag-verified">VERIFICADO</span>
+      </div>
+
+      <!-- TITULAR DE IMPACTO -->
+      <h1 class="cit-hero-headline">
+        {{ section.settings.headline_part1 | default: 'Duerme profundo, relaja tus músculos y ' }}
+        <span class="cit-accent-emerald">{{ section.settings.headline_accent | default: 'dile adiós al estrés y los calambres' }}</span>
+      </h1>
+
+      <!-- SUBTITULAR / DESCRIPCIÓN -->
+      <p class="cit-hero-subheadline">
+        {{ section.settings.subheadline | default: 'Fórmula pura con 400 mg de Citrato de Magnesio por porción, extracto natural de Manzanilla y Menta, con refrescante sabor a naranja. Máxima absorción celular para descanso ininterrumpido y bienestar muscular.' }}
+      </p>
+
+      <!-- TARJETA DE OFERTA RÁPIDA -->
+      <div class="cit-hero-price-box">
+        <div class="cit-price-row">
+          <span class="cit-price-current">{{ section.settings.price_display | default: '$84.900' }}</span>
+          <span class="cit-price-currency">COP</span>
+          <span class="cit-price-old">{{ section.settings.price_old | default: '$110.000' }}</span>
+          <span class="cit-pill-discount">{{ section.settings.discount_pill | default: 'AHORRA $25.100 · 1 FRASCO' }}</span>
+        </div>
+
+        <div class="cit-micro-trust">
+          <div class="cit-micro-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Envío Incluido a Colombia</span>
+          </div>
+          <div class="cit-micro-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span>Pagas al Recibir en Casa</span>
+          </div>
+        </div>
+
+        <button type="button" class="cit-btn-cta-master" onclick="openCitratoModal('47991926554798', 84900, '1 Frasco (500 ml)')">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          <span>{{ section.settings.btn_cta_text | default: 'PEDIR AHORA · PAGO CONTRAENTREGA' }}</span>
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 3. BARRA DE CONFIANZA Y CERTIFICACIONES -->
+<section class="cit-trust-bar-section cit-magnesio-section" {{ section.shopify_attributes }}>
+  <div class="cit-section-container">
+    <div class="cit-trust-grid">
+      
+      <div class="cit-trust-card">
+        <div class="cit-trust-icon-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        </div>
+        <div class="cit-trust-text">
+          <h4>{{ section.settings.t1_title | default: 'Registro Sanitario INVIMA' }}</h4>
+          <p>{{ section.settings.t1_sub | default: 'Fórmula 100% legal y segura en Colombia' }}</p>
+        </div>
+      </div>
+
+      <div class="cit-trust-card">
+        <div class="cit-trust-icon-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+        </div>
+        <div class="cit-trust-text">
+          <h4>{{ section.settings.t2_title | default: '400 mg de Magnesio Puro' }}</h4>
+          <p>{{ section.settings.t2_sub | default: 'Alta biodisponibilidad y absorción rápida' }}</p>
+        </div>
+      </div>
+
+      <div class="cit-trust-card">
+        <div class="cit-trust-icon-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+        </div>
+        <div class="cit-trust-text">
+          <h4>{{ section.settings.t3_title | default: 'Manzanilla + Menta' }}</h4>
+          <p>{{ section.settings.t3_sub | default: 'Hierbas relajantes de acción digestiva' }}</p>
+        </div>
+      </div>
+
+      <div class="cit-trust-card">
+        <div class="cit-trust-icon-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+        </div>
+        <div class="cit-trust-text">
+          <h4>{{ section.settings.t4_title | default: 'Pago Contraentrega' }}</h4>
+          <p>{{ section.settings.t4_sub | default: 'Pagas al repartidor al recibir en casa' }}</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 4. BENEFICIOS Y CIENCIA NEUROMUSCULAR -->
+<section class="cit-benefits-section cit-magnesio-section" id="beneficios" {{ section.shopify_attributes }}>
+  <div class="cit-section-container">
+    
+    <div class="cit-section-header">
+      <span class="cit-section-badge">{{ section.settings.badge | default: 'BIENESTAR NEUROMUSCULAR Y DESCANSO' }}</span>
+      <h2 class="cit-section-title">{{ section.settings.title | default: '¿Por qué el Citrato de Magnesio transforma tu descanso y energía?' }}</h2>
+      <p class="cit-section-lead">{{ section.settings.lead | default: 'El magnesio participa en más de 300 reacciones enzimáticas vitales. Nuestra fórmula líquida entra a tus células en minutos para soltar contracturas y calmar el sistema nervioso.' }}</p>
+    </div>
+
+    <div class="cit-benefits-grid">
+      
+      <div class="cit-benefit-card">
+        <div class="cit-b-icon emerald">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </div>
+        <h3>Sueño Profundo y Reparador</h3>
+        <p>Regula la producción de melatonina y relaja los receptores cerebrales de GABA, acabando con el insomnio y los despertares a medianoche.</p>
+      </div>
+
+      <div class="cit-benefit-card">
+        <div class="cit-b-icon mint">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        </div>
+        <h3>Alivio de Calambres y Rigidez</h3>
+        <p>Desactiva la contracción constante de las fibras musculares en piernas, pantorrillas, cuello y espalda, devolviendo movilidad y soltura.</p>
+      </div>
+
+      <div class="cit-benefit-card">
+        <div class="cit-b-icon amber">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
+        </div>
+        <h3>Control de Ansiedad y Tensión</h3>
+        <p>Disminuye los niveles de cortisol (hormona del estrés) y calma la taquicardia o inquietud provocada por el agotamiento diario.</p>
+      </div>
+
+      <div class="cit-benefit-card">
+        <div class="cit-b-icon gold">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        </div>
+        <h3>Tránsito Intestinal Suave y Ligero</h3>
+        <p>A diferencia de cápsulas pesadas, el citrato de magnesio líquido lubrica el colon y promueve evacuaciones naturales sin causar cólicos ni irritación.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 5. INGREDIENTES ACTIVOS Y FÓRMULA -->
+<section class="cit-ingredients-section cit-magnesio-section" id="ingredientes" {{ section.shopify_attributes }}>
+  <div class="cit-section-container">
+    
+    <div class="cit-section-header">
+      <span class="cit-section-badge">{{ section.settings.badge | default: 'FÓRMULA SINÉRGICA DE ALTA BIODISPONIBILIDAD' }}</span>
+      <h2 class="cit-section-title">{{ section.settings.title | default: 'Ingredientes puros diseñados para tu relajación total' }}</h2>
+      <p class="cit-section-lead">{{ section.settings.lead | default: 'Una sinergia única de citrato de magnesio líquido con hierbas aromáticas ancestrales y vitaminas esenciales.' }}</p>
+    </div>
+
+    <div class="cit-ing-grid">
+      
+      <div class="cit-ing-card">
+        <img class="cit-ing-icon-img" src="{{ 'citrato_ing_magnesio.png' | asset_url }}" alt="Citrato de Magnesio" width="74" height="74" loading="lazy">
+        <div class="cit-ing-badge">400 mg / Porción</div>
+        <h3>Citrato de Magnesio</h3>
+        <p>La sal de magnesio orgánico con mayor tasa de absorción celular. Relaja las fibras musculares, regula el ritmo cardíaco y promueve el descanso.</p>
+      </div>
+
+      <div class="cit-ing-card">
+        <img class="cit-ing-icon-img" src="{{ 'citrato_ing_manzanilla.png' | asset_url }}" alt="Manzanilla" width="74" height="74" loading="lazy">
+        <div class="cit-ing-badge">Apigenina Natural</div>
+        <h3>Manzanilla</h3>
+        <p>Planta medicinal con efecto ansiolítico suave que calma la mente hiperactiva, disminuye la irritabilidad y prepara el cuerpo para un sueño reparador.</p>
+      </div>
+
+      <div class="cit-ing-card">
+        <img class="cit-ing-icon-img" src="{{ 'citrato_ing_menta.png' | asset_url }}" alt="Menta" width="74" height="74" loading="lazy">
+        <div class="cit-ing-badge">Frescura Digestiva</div>
+        <h3>Menta</h3>
+        <p>Descongestiona el tracto digestivo, previene gases y pesadez nocturna, aportando una agradable sensación de frescura y relajación estomacal.</p>
+      </div>
+
+      <div class="cit-ing-card">
+        <img class="cit-ing-icon-img" src="{{ 'citrato_ing_vitaminas.png' | asset_url }}" alt="Complejo Vitamínico" width="74" height="74" loading="lazy">
+        <div class="cit-ing-badge">Vitamina C + Complejo B</div>
+        <h3>Complejo Vitamínico</h3>
+        <p>Co-factores indispensables para fijar el magnesio en las neuronas y optimizar la síntesis de energía celular (ATP) durante el día.</p>
+      </div>
+
+    </div>
+
+    <!-- MODO DE USO E IMAGEN DE RESPALDO -->
+    <div class="cit-usage-banner">
+      <div class="cit-usage-card">
+        <span class="cit-section-badge">RUTINA NOCTURNA FÁCIL</span>
+        <h3>¿Cómo se toma el Citrato de Magnesio?</h3>
+        <ul class="cit-usage-list">
+          <li><strong>Dosis:</strong> Toma 1 porción diaria (20 ml) con la tapa dosificadora incluida.</li>
+          <li><strong>Momento ideal:</strong> En la tarde o noche, 30 a 45 minutos antes de dormir para inducir el descanso.</li>
+          <li><strong>Preparación:</strong> Puedes tomarlo directo o diluirlo en medio vaso de agua o infusión tibia.</li>
+          <li><strong>Rendimiento:</strong> Cada frasco rinde 25 porciones completas de 400 mg de magnesio puro.</li>
+        </ul>
+      </div>
+      <div class="cit-usage-visual">
+        <img src="{{ 'uso_citrato.png' | asset_url }}" alt="Rutina de Bienestar Citrato de Magnesio" width="500" height="350" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 6. TABLA DE PAQUETES Y PRECIOS PROMOCIONALES -->
+<section class="cit-pricing-section cit-magnesio-section" id="ofertas" {{ section.shopify_attributes }}>
+  <div class="cit-section-container">
+    <div class="cit-section-header">
+      <span class="cit-section-badge">{{ section.settings.badge | default: 'PROMOCIONES EXCLUSIVAS DE HOY' }}</span>
+      <h2 class="cit-section-title">{{ section.settings.title | default: 'Mientras más llevas, menos pagas por frasco' }}</h2>
+      <p class="cit-section-lead">{{ section.settings.lead | default: 'Elige tu tratamiento de descanso y relajación muscular. Envío incluido a toda Colombia y pagas solo cuando el repartidor te entregue en casa.' }}</p>
+    </div>
+
+    <div class="cit-bundles-grid">
+      
+      <!-- PAQUETE 1: 1 FRASCO -->
+      <div class="cit-bundle-card" onclick="openCitratoModal('47991926554798', 84900, '1 Frasco (500 ml)')">
+        <div class="cit-bundle-top">
+          <h3>Lleva 1 Frasco</h3>
+          <p class="cit-bundle-subtitle">Tratamiento inicial de 25 días</p>
+        </div>
+        <img class="cit-bundle-img" src="{{ 'citrato_x1.png' | asset_url }}" alt="1 Frasco Citrato de Magnesio" width="130" height="150" loading="lazy">
+        <div class="cit-bundle-pricing">
+          <span class="cit-b-old">$110.000</span>
+          <div class="cit-b-current">$84.900 <small>COP</small></div>
+          <span class="cit-b-tag green">AHORRAS $25.100</span>
+        </div>
+        <ul class="cit-bundle-perks">
+          <li>✓ 1 Frasco de 500 ml (400 mg magnesio/toma)</li>
+          <li>✓ Envío Incluido a Toda Colombia</li>
+          <li>✓ Pagas al recibir en casa</li>
+        </ul>
+        <button type="button" class="cit-bundle-btn secondary">ELEGIR ESTE PAQUETE</button>
+      </div>
+
+      <!-- PAQUETE 2: 2 FRASCOS (MÁS VENDIDO / RECOMENDADO) -->
+      <div class="cit-bundle-card featured" onclick="openCitratoModal('47991926522030', 144900, 'Paquete x 2 (Más Vendido)')">
+        <div class="cit-bundle-ribbon">★ MÁS VENDIDO · RECOMENDADO</div>
+        <div class="cit-bundle-top">
+          <h3>Lleva 2 Frascos</h3>
+          <p class="cit-bundle-subtitle">Tratamiento continuo de 50 días</p>
+        </div>
+        <img class="cit-bundle-img" src="{{ 'citrato_x2.png' | asset_url }}" alt="2 Frascos Citrato de Magnesio" width="150" height="150" loading="lazy">
+        <div class="cit-bundle-pricing">
+          <span class="cit-b-old">$220.000</span>
+          <div class="cit-b-current">$144.900 <small>COP</small></div>
+          <span class="cit-b-unit">Solo $72.450 por frasco</span>
+          <span class="cit-b-tag gold">AHORRAS $75.100 · EL MÁS POPULAR</span>
+        </div>
+        <ul class="cit-bundle-perks">
+          <li>⭐ Tratamiento Completo 1.000 ml</li>
+          <li>✓ 2 Frascos de 500 ml (50 tomas)</li>
+          <li>✓ Envío Prioritario 100% Gratis</li>
+          <li>✓ Pago Contraentrega en casa</li>
+        </ul>
+        <button type="button" class="cit-bundle-btn primary">ELEGIR ESTE PAQUETE</button>
+      </div>
+
+      <!-- PAQUETE 3: 3 FRASCOS (MÁXIMO AHORRO) -->
+      <div class="cit-bundle-card" onclick="openCitratoModal('47991926489262', 184900, 'Paquete x 3 (Mayor Ahorro)')">
+        <div class="cit-bundle-badge-top">MÁXIMO AHORRO</div>
+        <div class="cit-bundle-top">
+          <h3>Lleva 3 Frascos</h3>
+          <p class="cit-bundle-subtitle">Renovación neuromuscular de 75 días</p>
+        </div>
+        <img class="cit-bundle-img" src="{{ 'citrato_x3.png' | asset_url }}" alt="3 Frascos Citrato de Magnesio" width="165" height="150" loading="lazy">
+        <div class="cit-bundle-pricing">
+          <span class="cit-b-old">$330.000</span>
+          <div class="cit-b-current">$184.900 <small>COP</small></div>
+          <span class="cit-b-unit">Solo $61.633 por frasco</span>
+          <span class="cit-b-tag emerald">AHORRO MASIVO DE $145.100</span>
+        </div>
+        <ul class="cit-bundle-perks">
+          <li>✓ 3 Frascos de 500 ml (1.500 ml total)</li>
+          <li>✓ Envío Prioritario 100% Gratis</li>
+          <li>✓ Pago Contraentrega en casa</li>
+        </ul>
+        <button type="button" class="cit-bundle-btn secondary">ELEGIR ESTE PAQUETE</button>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 7. CÓMO FUNCIONA EL PAGO CONTRAENTREGA -->
+<section class="cit-steps-section cit-magnesio-section" {{ section.shopify_attributes }}>
+  <div class="cit-section-container">
+    <div class="cit-section-header">
+      <span class="cit-section-badge">{{ section.settings.badge | default: 'CERO RIESGOS · 100% SEGURO' }}</span>
+      <h2 class="cit-section-title">{{ section.settings.title | default: '¿Cómo funciona tu pedido contraentrega?' }}</h2>
+      <p class="cit-section-lead">{{ section.settings.lead | default: 'Comprar en World TV es seguro, rápido y sin adelantar dinero.' }}</p>
+    </div>
+
+    <div class="cit-steps-grid">
+      
+      <div class="cit-step-card">
+        <div class="cit-step-num">1</div>
+        <h3>Pides en 30 Segundos</h3>
+        <p>Llenas el formulario con tus datos de entrega. No necesitas tarjeta de crédito ni transferencias bancarias.</p>
+      </div>
+
+      <div class="cit-step-card">
+        <div class="cit-step-num">2</div>
+        <h3>Despacho Exprés Gratis</h3>
+        <p>Despachamos tu paquete con Envía, Coordinadora o Servientrega con guía de rastreo oficial en 24-48 horas.</p>
+      </div>
+
+      <div class="cit-step-card">
+        <div class="cit-step-num">3</div>
+        <h3>Pagas al Recibir en Casa</h3>
+        <p>El mensajero llega a tu dirección, recibes tu Citrato de Magnesio original y pagas el valor exacto en efectivo.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 8. FORMULARIO DIRECTO INLINE EN LA PÁGINA -->
+<section class="cit-order-form-section cit-magnesio-section" id="pedido-directo" {{ section.shopify_attributes }}>
+  <div class="cit-section-container small">
+    <div class="cit-section-header">
+      <span class="cit-section-badge">{{ section.settings.tag | default: 'PEDIDO RÁPIDO SIN TARJETAS' }}</span>
+      <h2 class="cit-section-title">{{ section.settings.title | default: 'Diligencia tus datos de entrega' }}</h2>
+      <p class="cit-section-lead">{{ section.settings.lead | default: 'Envío prioritario incluido a toda Colombia. Pagas en efectivo al recibir.' }}</p>
+    </div>
+
+    <form class="cit-order-card" id="citInlineOrderForm" onsubmit="submitCitratoInlineOrder(event)">
+      
+      <!-- Selector de Paquete Integrado -->
+      <div class="cit-form-packages-block">
+        <label class="cit-form-label">Selecciona tu Paquete:</label>
+        <div class="cit-modal-packages" id="citInlinePackages">
+          
+          <label class="cit-modal-pkg-item" onclick="selectCitratoInlinePkg('47991926554798', 84900, '1 Frasco (500 ml)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="cit_inline_pack" value="47991926554798">
+              <div class="cit-modal-pkg-info">
+                <strong>1 Frasco (500 ml) · Tratamiento 25 días</strong>
+                <span>Envío Incluido a Colombia</span>
+              </div>
+            </div>
+            <div class="cit-modal-pkg-price">$84.900</div>
+          </label>
+
+          <label class="cit-modal-pkg-item active" onclick="selectCitratoInlinePkg('47991926522030', 144900, 'Paquete x 2 (Más Vendido)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="cit_inline_pack" value="47991926522030" checked>
+              <div class="cit-modal-pkg-info">
+                <strong>2 Frascos (1.000 ml) · MÁS POPULAR</strong>
+                <span>Tratamiento 50 días · Ahorras $75.100</span>
+              </div>
+            </div>
+            <div class="cit-modal-pkg-price">$144.900</div>
+          </label>
+
+          <label class="cit-modal-pkg-item" onclick="selectCitratoInlinePkg('47991926489262', 184900, 'Paquete x 3 (Mayor Ahorro)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="cit_inline_pack" value="47991926489262">
+              <div class="cit-modal-pkg-info">
+                <strong>3 Frascos (1.500 ml) · MÁXIMO AHORRO</strong>
+                <span>Tratamiento 75 días · Ahorras $145.100</span>
+              </div>
+            </div>
+            <div class="cit-modal-pkg-price">$184.900</div>
+          </label>
+
+        </div>
+      </div>
+
+      <!-- Campos de datos de contacto y entrega -->
+      <div class="cit-form-grid">
+        <div class="cit-form-group">
+          <label class="cit-form-label">Nombre y Apellidos *</label>
+          <input type="text" id="cit_inline_name" class="cit-input" required placeholder="Ej. Camila Morales">
+        </div>
+        <div class="cit-form-group">
+          <label class="cit-form-label">Teléfono Móvil (WhatsApp) *</label>
+          <input type="tel" id="cit_inline_phone" class="cit-input" required placeholder="Ej. 310 123 4567">
+        </div>
+        <div class="cit-form-group">
+          <label class="cit-form-label">Departamento *</label>
+          <input type="text" id="cit_inline_dept" class="cit-input" required placeholder="Ej. Antioquia">
+        </div>
+        <div class="cit-form-group">
+          <label class="cit-form-label">Ciudad / Municipio *</label>
+          <input type="text" id="cit_inline_city" class="cit-input" required placeholder="Ej. Medellín">
+        </div>
+        <div class="cit-form-group full">
+          <label class="cit-form-label">Dirección Completa de Entrega *</label>
+          <input type="text" id="cit_inline_address" class="cit-input" required placeholder="Ej. Calle 45 # 12 - 34, Apto 302, Barrio El Poblado">
+        </div>
+        <div class="cit-form-group full">
+          <label class="cit-form-label">Instrucciones Adicionales (Opcional)</label>
+          <input type="text" id="cit_inline_notes" class="cit-input" placeholder="Ej. Dejar en portería o timbre 201">
+        </div>
+      </div>
+
+      <button type="submit" class="cit-form-submit-btn">
+        <span>CONFIRMAR PEDIDO CONTRAENTREGA</span>
+      </button>
+
+      <div style="text-align: center; margin-top: 14px; font-size: 12px; color: #94A3B8; display: flex; align-items: center; justify-content: center; gap: 8px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>Tus datos están protegidos. Te confirmaremos por WhatsApp antes del despacho.</span>
+      </div>
+
+    </form>
+  </div>
+</section>
+
+<!-- 9. OPINIONES DE CLIENTES REALES -->
+<section class="cit-reviews-section cit-magnesio-section" id="testimonios" {{ section.shopify_attributes }}>
+  <div class="cit-section-container">
+    <div class="cit-section-header">
+      <span class="cit-section-badge">{{ section.settings.badge | default: 'TESTIMONIOS REALES' }}</span>
+      <h2 class="cit-section-title">{{ section.settings.title | default: 'Lo que dicen quienes ya recuperaron su descanso' }}</h2>
+      <p class="cit-section-lead">{{ section.settings.lead | default: 'Más de 12.800 personas en Colombia confían en nuestro Citrato de Magnesio con manzanilla y menta para dormir mejor y vivir sin contracturas.' }}</p>
+    </div>
+
+    <div class="cit-reviews-grid">
+      
+      <div class="cit-review-card">
+        <div class="cit-rev-top">
+          <div class="cit-rev-avatar">LM</div>
+          <div>
+            <h4>Liliana María Ospina</h4>
+            <span class="cit-rev-city">Medellín, Antioquia</span>
+          </div>
+          <span class="cit-verified-badge">✓ Verificado</span>
+        </div>
+        <div class="cit-rev-stars">★★★★★</div>
+        <p class="cit-rev-text">"Llevaba meses despertándome a las 3 a.m. con taquicardia y calambres horribles en las pantorrillas. Desde la primera semana tomando este citrato de magnesio líquido en la noche duermo de corrido hasta las 6 a.m. y me levanto con energía renovada."</p>
+      </div>
+
+      <div class="cit-review-card">
+        <div class="cit-rev-top">
+          <div class="cit-rev-avatar">CR</div>
+          <div>
+            <h4>Carlos Rodrigo Vega</h4>
+            <span class="cit-rev-city">Bogotá D.C.</span>
+          </div>
+          <span class="cit-verified-badge">✓ Verificado</span>
+        </div>
+        <div class="cit-rev-stars">★★★★★</div>
+        <p class="cit-rev-text">"Sufro de mucha tensión en el cuello y la espalda por trabajar sentado frente al computador. Este magnesio con menta y manzanilla me relajó los hombros increíblemente y tiene un sabor delicioso a naranja, nada empalagoso. El envío contraentrega fue impecable."</p>
+      </div>
+
+      <div class="cit-review-card">
+        <div class="cit-rev-top">
+          <div class="cit-rev-avatar">AP</div>
+          <div>
+            <h4>Adriana Patricia Gómez</h4>
+            <span class="cit-rev-city">Cali, Valle del Cauca</span>
+          </div>
+          <span class="cit-verified-badge">✓ Verificado</span>
+        </div>
+        <div class="cit-rev-stars">★★★★★</div>
+        <p class="cit-rev-text">"Pedí el paquete x 2 frascos. A diferencia de las pastillas que me caían pésimo al estómago, este líquido es muy suave y me ayudó muchísimo con la digestión lenta además de quitarme la ansiedad nocturna. 100% recomendado."</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 10. PREGUNTAS FRECUENTES -->
+<section class="cit-faq-section cit-magnesio-section" id="faq" {{ section.shopify_attributes }}>
+  <div class="cit-section-container small">
+    <div class="cit-section-header">
+      <span class="cit-section-badge">{{ section.settings.badge | default: 'RESOLVEMOS TUS DUDAS' }}</span>
+      <h2 class="cit-section-title">{{ section.settings.title | default: 'Preguntas Frecuentes sobre el Citrato de Magnesio' }}</h2>
+      <p class="cit-section-lead">{{ section.settings.lead | default: 'Todo lo que necesitas saber antes de iniciar tu tratamiento de relajación y bienestar.' }}</p>
+    </div>
+
+    <div class="cit-faq-list">
+      
+      <details class="cit-faq-item">
+        <summary>¿Por qué el Citrato de Magnesio líquido es superior a las pastillas o cápsulas?</summary>
+        <div class="cit-faq-answer">
+          <p>Al encontrarse ya disuelto y ligado al ácido cítrico orgánico, tu organismo lo absorbe hasta 3 veces más rápido en el intestino sin necesidad de romper comprimidos compactos ni provocar irritación estomacal.</p>
+        </div>
+      </details>
+
+      <details class="cit-faq-item">
+        <summary>¿A qué hora del día es mejor tomarlo?</summary>
+        <div class="cit-faq-answer">
+          <p>El momento más recomendado es en la noche, entre 30 y 45 minutos antes de acostarse. La manzanilla y el magnesio trabajan juntos para inducir el descanso y relajar la musculatura.</p>
+        </div>
+      </details>
+
+      <details class="cit-faq-item">
+        <summary>¿Cuenta con Registro Sanitario INVIMA en Colombia?</summary>
+        <div class="cit-faq-answer">
+          <p>Sí, cuenta con Registro Sanitario Oficial vigente emitido por el INVIMA, garantizando pureza, seguridad alimentaria y calidad farmacéutica en todos sus ingredientes.</p>
+        </div>
+      </details>
+
+      <details class="cit-faq-item">
+        <summary>¿En cuántos días comienzo a sentir los efectos?</summary>
+        <div class="cit-faq-answer">
+          <p>La relajación muscular y el alivio de la tensión se perciben desde las primeras tomas. La regularización del ciclo de sueño profundo y la disminución de calambres suelen consolidarse entre los primeros 5 y 10 días de uso continuo.</p>
+        </div>
+      </details>
+
+      <details class="cit-faq-item">
+        <summary>¿Cómo funciona la entrega y el pago contraentrega?</summary>
+        <div class="cit-faq-answer">
+          <p>Despachamos de inmediato con transportadoras oficiales (Envía, Coordinadora, Servientrega) con envío incluido. En 24 a 48 horas hábiles recibes en la puerta de tu hogar y pagas en efectivo al mensajero.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER INSTITUCIONAL Y GARANTÍAS CITRATO -->
+{% render 'landing-unified-footer' %}
+
+<!-- 11. BARRA FLOTANTE CTA EN MÓVIL -->
+<div class="cit-sticky-bottom-bar cit-magnesio-section" id="citStickyBar" {{ section.shopify_attributes }}>
+  <div class="cit-sticky-content">
+    <div class="cit-sticky-info">
+      <span class="cit-sticky-label">Paquete Recomendado:</span>
+      <span class="cit-sticky-price" id="citStickyPrice">$144.900 COP</span>
+    </div>
+    <button type="button" class="cit-sticky-btn" onclick="openCitratoModal('47991926522030', 144900, 'Paquete x 2 (Más Vendido)')">
+      <span>PEDIR AHORA</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </button>
+  </div>
+</div>
+
+
+<!-- MODAL DE PEDIDO RÁPIDO CONTRAENTREGA -->
+<div class="cit-modal-overlay" id="citModal" onclick="if(event.target === this) closeCitratoModal();">
+  <div class="cit-modal-dialog">
+    <button type="button" class="cit-modal-close" onclick="closeCitratoModal();" aria-label="Cerrar">&times;</button>
+    <h3 class="cit-modal-title">Completa tu Pedido Contraentrega</h3>
+    <p class="cit-modal-sub">Envío Incluido a Colombia · Pagas al repartidor en efectivo al recibir.</p>
+
+    <!-- Selector de Paquetes en Modal -->
+    <div class="cit-form-packages-block">
+      <label class="cit-form-label">Paquete Seleccionado:</label>
+      <div class="cit-modal-packages" id="citModalPackages">
+        
+        <label class="cit-modal-pkg-item" onclick="selectCitratoModalPkg('47991926554798', 84900, '1 Frasco (500 ml)', this)">
+          <div style="display: flex; align-items: center;">
+            <input type="radio" name="cit_modal_pack" value="47991926554798">
+            <div class="cit-modal-pkg-info">
+              <strong>1 Frasco (500 ml) · Tratamiento 25 días</strong>
+              <span>Envío Incluido a Toda Colombia</span>
+            </div>
+          </div>
+          <div class="cit-modal-pkg-price">$84.900</div>
+        </label>
+
+        <label class="cit-modal-pkg-item active" onclick="selectCitratoModalPkg('47991926522030', 144900, 'Paquete x 2 (Más Vendido)', this)">
+          <div style="display: flex; align-items: center;">
+            <input type="radio" name="cit_modal_pack" value="47991926522030" checked>
+            <div class="cit-modal-pkg-info">
+              <strong>2 Frascos (1.000 ml) · MÁS VENDIDO</strong>
+              <span>Tratamiento 50 días · Ahorras $75.100</span>
+            </div>
+          </div>
+          <div class="cit-modal-pkg-price">$144.900</div>
+        </label>
+
+        <label class="cit-modal-pkg-item" onclick="selectCitratoModalPkg('47991926489262', 184900, 'Paquete x 3 (Mayor Ahorro)', this)">
+          <div style="display: flex; align-items: center;">
+            <input type="radio" name="cit_modal_pack" value="47991926489262">
+            <div class="cit-modal-pkg-info">
+              <strong>3 Frascos (1.500 ml) · MÁXIMO AHORRO</strong>
+              <span>Tratamiento 75 días · Ahorras $145.100</span>
+            </div>
+          </div>
+          <div class="cit-modal-pkg-price">$184.900</div>
+        </label>
+
+      </div>
+    </div>
+
+    <!-- Formulario Modal -->
+    <form id="citModalOrderForm" onsubmit="submitCitratoModalOrder(event)">
+      <div class="cit-form-grid">
+        <div class="cit-form-group">
+          <label class="cit-form-label">Nombre Completo *</label>
+          <input type="text" id="citModalNombre" class="cit-input" required placeholder="Ej. Camila Morales">
+        </div>
+        <div class="cit-form-group">
+          <label class="cit-form-label">Celular WhatsApp *</label>
+          <input type="tel" id="citModalCelular" class="cit-input" required placeholder="Ej. 310 123 4567">
+        </div>
+        <div class="cit-form-group">
+          <label class="cit-form-label">Departamento *</label>
+          <input type="text" id="citModalDepto" class="cit-input" required placeholder="Ej. Antioquia">
+        </div>
+        <div class="cit-form-group">
+          <label class="cit-form-label">Ciudad / Municipio *</label>
+          <input type="text" id="citModalCiudad" class="cit-input" required placeholder="Ej. Medellín">
+        </div>
+        <div class="cit-form-group full">
+          <label class="cit-form-label">Dirección de Entrega *</label>
+          <input type="text" id="citModalDireccion" class="cit-input" required placeholder="Ej. Calle 45 # 12 - 34, Apto 302, Barrio El Poblado">
+        </div>
+        <div class="cit-form-group full">
+          <label class="cit-form-label">Notas Adicionales (Opcional)</label>
+          <input type="text" id="citModalNotas" class="cit-input" placeholder="Ej. Dejar en portería o timbre 201">
+        </div>
+      </div>
+
+      <button type="submit" class="cit-form-submit-btn">
+        <span>CONFIRMAR PEDIDO CONTRAENTREGA</span>
+      </button>
+    </form>
+
+  </div>
+</div>
+
+<script>
+  var citActivePackId = '47991926522030';
+  var citActivePrice = 144900;
+  var citActivePackName = 'Paquete x 2 (Más Vendido)';
+
+  function openCitratoModal(variantId, price, packName) {
+    if (variantId) {
+      citActivePackId = String(variantId);
+      citActivePrice = price;
+      citActivePackName = packName;
+    }
+    syncCitratoPackUI();
+    var modal = document.getElementById('citModal');
+    if (modal) modal.classList.add('active');
+  }
+
+  function closeCitratoModal() {
+    var modal = document.getElementById('citModal');
+    if (modal) modal.classList.remove('active');
+  }
+
+  function selectCitratoModalPkg(variantId, price, packName, el) {
+    citActivePackId = String(variantId);
+    citActivePrice = price;
+    citActivePackName = packName;
+    syncCitratoPackUI();
+  }
+
+  function selectCitratoInlinePkg(variantId, price, packName, el) {
+    citActivePackId = String(variantId);
+    citActivePrice = price;
+    citActivePackName = packName;
+    syncCitratoPackUI();
+  }
+
+  function syncCitratoPackUI() {
+    var formattedPrice = '$' + Number(citActivePrice).toLocaleString('es-CO') + ' COP';
+
+    // Modal sync
+    var modalItems = document.querySelectorAll('#citModalPackages .cit-modal-pkg-item');
+    modalItems.forEach(function(item) {
+      var radio = item.querySelector('input');
+      if (radio && radio.value === String(citActivePackId)) {
+        item.classList.add('active');
+        radio.checked = true;
+      } else {
+        item.classList.remove('active');
+      }
+    });
+
+    // Inline sync
+    var inlineItems = document.querySelectorAll('#citInlinePackages .cit-modal-pkg-item');
+    inlineItems.forEach(function(item) {
+      var radio = item.querySelector('input');
+      if (radio && radio.value === String(citActivePackId)) {
+        item.classList.add('active');
+        radio.checked = true;
+      } else {
+        item.classList.remove('active');
+      }
+    });
+
+    // Sticky Bar sync
+    var stickyPrice = document.getElementById('citStickyPrice');
+    if (stickyPrice) stickyPrice.textContent = formattedPrice;
+  }
+
+  function submitCitratoInlineOrder(e) {
+    e.preventDefault();
+    var nombre = document.getElementById('cit_inline_name').value.trim();
+    var tel = document.getElementById('cit_inline_phone').value.trim();
+    var depto = document.getElementById('cit_inline_dept').value.trim();
+    var ciudad = document.getElementById('cit_inline_city').value.trim();
+    var dir = document.getElementById('cit_inline_address').value.trim();
+    var notas = document.getElementById('cit_inline_notes') ? document.getElementById('cit_inline_notes').value.trim() : '';
+
+    sendCitratoOrder({
+      nombre: nombre,
+      tel: tel,
+      depto: depto,
+      ciudad: ciudad,
+      dir: dir,
+      notas: notas,
+      pack: citActivePackName,
+      price: citActivePrice,
+      variantId: citActivePackId
+    });
+  }
+
+  function submitCitratoModalOrder(e) {
+    e.preventDefault();
+    var nombre = document.getElementById('citModalNombre').value.trim();
+    var tel = document.getElementById('citModalCelular').value.trim();
+    var depto = document.getElementById('citModalDepto').value.trim();
+    var ciudad = document.getElementById('citModalCiudad').value.trim();
+    var dir = document.getElementById('citModalDireccion').value.trim();
+    var notas = document.getElementById('citModalNotas') ? document.getElementById('citModalNotas').value.trim() : '';
+
+    sendCitratoOrder({
+      nombre: nombre,
+      tel: tel,
+      depto: depto,
+      ciudad: ciudad,
+      dir: dir,
+      notas: notas,
+      pack: citActivePackName,
+      price: citActivePrice,
+      variantId: citActivePackId
+    });
+  }
+
+  function sendCitratoOrder(data) {
+    var msg = "🌿 *¡HOLA WORLD TV! Deseo realizar mi pedido Contraentrega de CITRATO DE MAGNESIO:*\n\n" +
+              "📦 *Paquete:* " + data.pack + " ($" + Number(data.price).toLocaleString('es-CO') + " COP)\n" +
+              "👤 *Nombre:* " + data.nombre + "\n" +
+              "📱 *WhatsApp:* " + data.tel + "\n" +
+              "📍 *Dirección:* " + data.dir + "\n" +
+              "🏙️ *Ciudad / Depto:* " + data.ciudad + ", " + data.depto + "\n";
+    if (data.notas) {
+      msg += "💬 *Notas de entrega:* " + data.notas + "\n";
+    }
+    msg += "\n🚚 *Envío Prioritario 100% Gratis · Pago al Recibir en Efectivo.*";
+
+    var waUrl = "https://wa.me/573170662156?text=" + encodeURIComponent(msg);
+    window.open(waUrl, "_blank");
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    syncCitratoPackUI();
+  });
+
+  // Sticky Bar Scroll Listener
+  (function() {
+    function initCitSticky() {
+      var bar = document.getElementById('citStickyBar');
+      if (!bar) return;
+      function onScroll() {
+        if (window.scrollY > 420) {
+          bar.classList.add('is-visible');
+        } else {
+          bar.classList.remove('is-visible');
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initCitSticky);
+    } else {
+      initCitSticky();
+    }
+  })();
+</script>

@@ -1,0 +1,231 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-ingredients-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 5. INGREDIENTES ACTIVOS CLINICAMENTE COMPROBADOS -->
+<section class="ino-ingredients-section ino-inositol-section" {{ section.shopify_attributes }}>
+  <div class="ino-section-container">
+    <div class="ino-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ino-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ino-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ino-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ino-ingredients-grid">
+      {% if section.settings.ing1_title != blank %}
+        <div class="ino-ing-card">
+          <div class="ino-ing-img-wrap">
+            {% if section.settings.ing1_image != blank %}
+              <img src="{{ section.settings.ing1_image | image_url: width: 200 }}" alt="{{ section.settings.ing1_title }}" width="90" height="90" loading="lazy">
+            {% else %}
+              <img src="{{ 'inositol_ing_inositol.png' | asset_url }}" alt="Inositol Puro" width="90" height="90" loading="lazy">
+            {% endif %}
+          </div>
+          <div class="ino-ing-content">
+            <h4>{{ section.settings.ing1_title }}</h4>
+            {% if section.settings.ing1_badge != blank %}
+              <span class="ino-ing-role">{{ section.settings.ing1_badge }}</span>
+            {% endif %}
+            {% if section.settings.ing1_desc != blank %}
+              <p>{{ section.settings.ing1_desc }}</p>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+
+      {% if section.settings.ing2_title != blank %}
+        <div class="ino-ing-card">
+          <div class="ino-ing-img-wrap">
+            {% if section.settings.ing2_image != blank %}
+              <img src="{{ section.settings.ing2_image | image_url: width: 200 }}" alt="{{ section.settings.ing2_title }}" width="90" height="90" loading="lazy">
+            {% else %}
+              <img src="{{ 'inositol_ing_biotina.png' | asset_url }}" alt="Biotina Vitamina B7" width="90" height="90" loading="lazy">
+            {% endif %}
+          </div>
+          <div class="ino-ing-content">
+            <h4>{{ section.settings.ing2_title }}</h4>
+            {% if section.settings.ing2_badge != blank %}
+              <span class="ino-ing-role">{{ section.settings.ing2_badge }}</span>
+            {% endif %}
+            {% if section.settings.ing2_desc != blank %}
+              <p>{{ section.settings.ing2_desc }}</p>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+
+      {% if section.settings.ing3_title != blank %}
+        <div class="ino-ing-card">
+          <div class="ino-ing-img-wrap">
+            {% if section.settings.ing3_image != blank %}
+              <img src="{{ section.settings.ing3_image | image_url: width: 200 }}" alt="{{ section.settings.ing3_title }}" width="90" height="90" loading="lazy">
+            {% else %}
+              <img src="{{ 'inositol_ing_folico.png' | asset_url }}" alt="Ácido Fólico B9" width="90" height="90" loading="lazy">
+            {% endif %}
+          </div>
+          <div class="ino-ing-content">
+            <h4>{{ section.settings.ing3_title }}</h4>
+            {% if section.settings.ing3_badge != blank %}
+              <span class="ino-ing-role">{{ section.settings.ing3_badge }}</span>
+            {% endif %}
+            {% if section.settings.ing3_desc != blank %}
+              <p>{{ section.settings.ing3_desc }}</p>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+
+      {% if section.settings.ing4_title != blank %}
+        <div class="ino-ing-card">
+          <div class="ino-ing-img-wrap">
+            {% if section.settings.ing4_image != blank %}
+              <img src="{{ section.settings.ing4_image | image_url: width: 200 }}" alt="{{ section.settings.ing4_title }}" width="90" height="90" loading="lazy">
+            {% else %}
+              <img src="{{ 'inositol_ing_b12.png' | asset_url }}" alt="Vitamina B12" width="90" height="90" loading="lazy">
+            {% endif %}
+          </div>
+          <div class="ino-ing-content">
+            <h4>{{ section.settings.ing4_title }}</h4>
+            {% if section.settings.ing4_badge != blank %}
+              <span class="ino-ing-role">{{ section.settings.ing4_badge }}</span>
+            {% endif %}
+            {% if section.settings.ing4_desc != blank %}
+              <p>{{ section.settings.ing4_desc }}</p>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "5. Ingredientes Clave",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Etiqueta",
+      "default": "COMPOSICIÓN DE GRADO NUTRICIONAL"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "4 Activos que potencian tu metabolismo y vitalidad"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Subtítulo",
+      "default": "Cada cucharada de Inositol World TV combina nutrientes sinérgicos libres de rellenos sintéticos o azúcares ocultos."
+    },
+    {
+      "type": "text",
+      "id": "ing1_title",
+      "label": "Ingrediente 1 - Nombre",
+      "default": "Myo-Inositol Puro"
+    },
+    {
+      "type": "text",
+      "id": "ing1_badge",
+      "label": "Ingrediente 1 - Rol",
+      "default": "Sensibilizador de Insulina & Ovulación"
+    },
+    {
+      "type": "textarea",
+      "id": "ing1_desc",
+      "label": "Ingrediente 1 - Detalle",
+      "default": "Mejora la respuesta a la glucosa en sangre, modula hormonas reproductivas y alivia los síntomas del Síndrome de Ovario Poliquístico (SOP)."
+    },
+    {
+      "type": "image_picker",
+      "id": "ing1_image",
+      "label": "Ingrediente 1 - Imagen"
+    },
+    {
+      "type": "text",
+      "id": "ing2_title",
+      "label": "Ingrediente 2 - Nombre",
+      "default": "Biotina (Vitamina B7)"
+    },
+    {
+      "type": "text",
+      "id": "ing2_badge",
+      "label": "Ingrediente 2 - Rol",
+      "default": "Fuerza Capilar & Piel Luminosa"
+    },
+    {
+      "type": "textarea",
+      "id": "ing2_desc",
+      "label": "Ingrediente 2 - Detalle",
+      "default": "Nutre los folículos pilosos desde la raíz para frenar la caída del cabello, fortalecer uñas quebradizas y devolver tersura al cutis."
+    },
+    {
+      "type": "image_picker",
+      "id": "ing2_image",
+      "label": "Ingrediente 2 - Imagen"
+    },
+    {
+      "type": "text",
+      "id": "ing3_title",
+      "label": "Ingrediente 3 - Nombre",
+      "default": "Ácido Fólico (Vitamina B9)"
+    },
+    {
+      "type": "text",
+      "id": "ing3_badge",
+      "label": "Ingrediente 3 - Rol",
+      "default": "Regeneración Celular & Ciclo"
+    },
+    {
+      "type": "textarea",
+      "id": "ing3_desc",
+      "label": "Ingrediente 3 - Detalle",
+      "default": "Fundamental para la síntesis de ADN, la maduración ovocitaria y la regularidad del ciclo menstrual femenino."
+    },
+    {
+      "type": "image_picker",
+      "id": "ing3_image",
+      "label": "Ingrediente 3 - Imagen"
+    },
+    {
+      "type": "text",
+      "id": "ing4_title",
+      "label": "Ingrediente 4 - Nombre",
+      "default": "Vitamina B12"
+    },
+    {
+      "type": "text",
+      "id": "ing4_badge",
+      "label": "Ingrediente 4 - Rol",
+      "default": "Energía Celular & Mente Serena"
+    },
+    {
+      "type": "textarea",
+      "id": "ing4_desc",
+      "label": "Ingrediente 4 - Detalle",
+      "default": "Combate el cansancio crónico, protege las fibras nerviosas y participa en la producción de neurotransmisores del buen humor."
+    },
+    {
+      "type": "image_picker",
+      "id": "ing4_image",
+      "label": "Ingrediente 4 - Imagen"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    }
+  ]
+}
+{% endschema %}

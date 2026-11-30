@@ -1,22 +1,29 @@
 <!-- HERO BANNER PRINCIPAL ROTATIVO (3 SLIDES) -->
-<section class="hero-section" id="heroBannerSlider" data-autoplay="true" data-interval="5000">
+<section class="hero-section" id="heroBannerSlider" data-autoplay="true" data-interval="5000" {{ section.shopify_attributes }}>
   <div class="hero-slides-track">
     <!-- SLIDE 1: MELENA DE LEÓN -->
+    {% assign s1_pc = section.settings.slide1_desktop_img | image_url: width: 1920 %}
+    {% assign s1_mob = section.settings.slide1_mobile_img | image_url: width: 800 %}
+    {% if section.settings.slide1_desktop_img == blank %}{% assign s1_pc = 'banner_hero_melena_pc.png' | asset_url %}{% endif %}
+    {% if section.settings.slide1_mobile_img == blank %}{% assign s1_mob = 'banner_hero_melena_mobile.jpg' | asset_url %}{% endif %}
     <div class="hero-slide active" data-slide-index="0">
       <div class="hero-slide-bg"
-           data-desktop-bg="{{ 'banner_hero_melena_pc.png' | asset_url }}"
-           data-mobile-bg="{{ 'banner_hero_melena_mobile.jpg' | asset_url }}"
-           style="background-image: url('{{ 'banner_hero_melena_pc.png' | asset_url }}');">
+           data-desktop-bg="{{ s1_pc }}"
+           data-mobile-bg="{{ s1_mob }}"
+           style="background-image: url('{{ s1_pc }}');">
       </div>
       <div class="hero-container">
         <div class="hero-content">
+          {% assign s1_h1 = section.settings.heading_line1 | default: 'Mente sin límites con' %}
+          {% assign s1_hi = section.settings.heading_highlight | default: 'Melena de León SI100' %}
+          {% assign s1_btn = section.settings.primary_btn_label | default: 'Comprar Melena de León' %}
           <h1 class="hero-title">
-            {{ section.settings.heading_line1 | default: 'Mente sin límites con' }}
-            <span>{{ section.settings.heading_highlight | default: 'Melena de León SI100' }}</span>
+            {{ s1_h1 }}
+            <span>{{ s1_hi }}</span>
           </h1>
           <div class="hero-ctas">
             <a href="{{ section.settings.primary_btn_url | default: '/products/melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino' }}" class="hero-btn-simple">
-              {{ section.settings.primary_btn_label | default: 'Comprar Melena de León' }}
+              {{ s1_btn }}
             </a>
           </div>
         </div>
@@ -24,21 +31,28 @@
     </div>
 
     <!-- SLIDE 2: COLASTEEL -->
+    {% assign s2_pc = section.settings.slide2_desktop_img | image_url: width: 1920 %}
+    {% assign s2_mob = section.settings.slide2_mobile_img | image_url: width: 800 %}
+    {% if section.settings.slide2_desktop_img == blank %}{% assign s2_pc = 'banner_hero_colasteel_pc.png' | asset_url %}{% endif %}
+    {% if section.settings.slide2_mobile_img == blank %}{% assign s2_mob = 'banner_hero_colasteel_mobile.png' | asset_url %}{% endif %}
     <div class="hero-slide" data-slide-index="1">
       <div class="hero-slide-bg"
-           data-desktop-bg="{{ 'banner_hero_colasteel_pc.png' | asset_url }}"
-           data-mobile-bg="{{ 'banner_hero_colasteel_mobile.png' | asset_url }}"
-           style="background-image: url('{{ 'banner_hero_colasteel_pc.png' | asset_url }}');">
+           data-desktop-bg="{{ s2_pc }}"
+           data-mobile-bg="{{ s2_mob }}"
+           style="background-image: url('{{ s2_pc }}');">
       </div>
       <div class="hero-container">
         <div class="hero-content">
+          {% assign s2_h1 = section.settings.slide2_heading_line1 | default: 'Vitalidad y movimiento con' %}
+          {% assign s2_hi = section.settings.slide2_heading_highlight | default: 'Colasteel Cloruro de Magnesio' %}
+          {% assign s2_btn = section.settings.slide2_btn_label | default: 'Comprar Colasteel' %}
           <h1 class="hero-title">
-            {{ section.settings.slide2_heading_line1 | default: 'Vitalidad y movimiento con' }}
-            <span>{{ section.settings.slide2_heading_highlight | default: 'Colasteel Cloruro de Magnesio' }}</span>
+            {{ s2_h1 }}
+            <span>{{ s2_hi }}</span>
           </h1>
           <div class="hero-ctas">
             <a href="{{ section.settings.slide2_btn_url | default: '/products/cloruro-500-gr-formula-unica' }}" class="hero-btn-simple">
-              {{ section.settings.slide2_btn_label | default: 'Comprar Colasteel' }}
+              {{ s2_btn }}
             </a>
           </div>
         </div>
@@ -46,21 +60,28 @@
     </div>
 
     <!-- SLIDE 3: INOSITOL & COLÁGENO MARINO -->
+    {% assign s3_pc = section.settings.slide3_desktop_img | image_url: width: 1920 %}
+    {% assign s3_mob = section.settings.slide3_mobile_img | image_url: width: 800 %}
+    {% if section.settings.slide3_desktop_img == blank %}{% assign s3_pc = 'banner_hero_combos_pc.png' | asset_url %}{% endif %}
+    {% if section.settings.slide3_mobile_img == blank %}{% assign s3_mob = 'banner_hero_combos_mobile.png' | asset_url %}{% endif %}
     <div class="hero-slide hero-slide-combos" data-slide-index="2">
       <div class="hero-slide-bg"
-           data-desktop-bg="{{ 'banner_hero_combos_pc.png' | asset_url }}"
-           data-mobile-bg="{{ 'banner_hero_combos_mobile.png' | asset_url }}"
-           style="background-image: url('{{ 'banner_hero_combos_pc.png' | asset_url }}');">
+           data-desktop-bg="{{ s3_pc }}"
+           data-mobile-bg="{{ s3_mob }}"
+           style="background-image: url('{{ s3_pc }}');">
       </div>
       <div class="hero-container">
         <div class="hero-content">
+          {% assign s3_h1 = section.settings.slide3_heading_line1 | default: 'Equilibrio, descanso y belleza con' %}
+          {% assign s3_hi = section.settings.slide3_heading_highlight | default: 'Inositol & Colágeno Marino' %}
+          {% assign s3_btn = section.settings.slide3_btn_label | default: 'Ver Productos' %}
           <h1 class="hero-title">
-            {{ section.settings.slide3_heading_line1 | default: 'Equilibrio, descanso y belleza con' }}
-            <span>{{ section.settings.slide3_heading_highlight | default: 'Inositol & Colágeno Marino' }}</span>
+            {{ s3_h1 }}
+            <span>{{ s3_hi }}</span>
           </h1>
           <div class="hero-ctas">
-            <a href="{{ section.settings.slide3_btn_url | default: '/collections/bebidas-funcionales-y-suplementos-naturales-para-el-bienestar-diario' }}" class="hero-btn-simple" onclick="if(window.navigateToWorldTV){window.navigateToWorldTV('nutricion'); return false;}">
-              {{ section.settings.slide3_btn_label | default: 'Ver Productos' }}
+            <a href="{{ section.settings.slide3_btn_url | default: '/collections/bebidas-funcionales-y-suplementos-naturales-para-el-bienestar-diario' }}" class="hero-btn-simple">
+              {{ s3_btn }}
             </a>
           </div>
         </div>
@@ -70,9 +91,9 @@
 
   <!-- INDICADORES (DOTS) EN DESKTOP -->
   <div class="hero-dots" aria-label="Navegación del banner principal">
-    <button type="button" class="hero-dot active" data-slide="0" aria-label="Ir a Melena de León"></button>
-    <button type="button" class="hero-dot" data-slide="1" aria-label="Ir a Colasteel"></button>
-    <button type="button" class="hero-dot" data-slide="2" aria-label="Ir a Inositol y Colágeno"></button>
+    <button type="button" class="hero-dot active" data-slide="0" aria-label="Ir al banner 1"></button>
+    <button type="button" class="hero-dot" data-slide="1" aria-label="Ir al banner 2"></button>
+    <button type="button" class="hero-dot" data-slide="2" aria-label="Ir al banner 3"></button>
   </div>
 
   <!-- FLECHAS DE NAVEGACIÓN LATERALES (SOLO MÓVIL) -->
@@ -92,6 +113,20 @@
 {
   "name": "Hero Banner Principal",
   "settings": [
+    {
+      "type": "header",
+      "content": "Diapositiva 1 (Melena de León)"
+    },
+    {
+      "type": "image_picker",
+      "id": "slide1_desktop_img",
+      "label": "Imagen Computador (Desktop) Slide 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "slide1_mobile_img",
+      "label": "Imagen Celular (Mobile) Slide 1"
+    },
     {
       "type": "text",
       "id": "heading_line1",
@@ -116,6 +151,20 @@
       "label": "Slide 1 - Enlace botón"
     },
     {
+      "type": "header",
+      "content": "Diapositiva 2 (Colasteel)"
+    },
+    {
+      "type": "image_picker",
+      "id": "slide2_desktop_img",
+      "label": "Imagen Computador (Desktop) Slide 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "slide2_mobile_img",
+      "label": "Imagen Celular (Mobile) Slide 2"
+    },
+    {
       "type": "text",
       "id": "slide2_heading_line1",
       "label": "Slide 2 - Título línea 1",
@@ -137,6 +186,20 @@
       "type": "url",
       "id": "slide2_btn_url",
       "label": "Slide 2 - Enlace botón"
+    },
+    {
+      "type": "header",
+      "content": "Diapositiva 3 (Combos / Inositol & Colágeno)"
+    },
+    {
+      "type": "image_picker",
+      "id": "slide3_desktop_img",
+      "label": "Imagen Computador (Desktop) Slide 3"
+    },
+    {
+      "type": "image_picker",
+      "id": "slide3_mobile_img",
+      "label": "Imagen Celular (Mobile) Slide 3"
     },
     {
       "type": "text",

@@ -1,0 +1,270 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-light { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.col_colasteel_bg != blank %}
+    #shopify-section-{{ section.id }} .col-colasteel { background: {{ section.settings.col_colasteel_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 11. TABLA COMPARATIVA DIRECTA (FRANJA CLARA CON MÓDULOS BLANCOS) -->
+<section class="cs-franja-light cs-table-section" {{ section.shopify_attributes }}>
+  <div class="cs-section">
+    <div class="cs-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="cs-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cs-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+  </div>
+
+  <div class="cs-table-wrap">
+    <table class="cs-compare-table">
+      <thead>
+        <tr>
+          <th>Característica</th>
+          {% if section.settings.col1_header != blank %}
+            <th class="col-colasteel">{{ section.settings.col1_header }}</th>
+          {% endif %}
+          {% if section.settings.col2_header != blank %}
+            <th>{{ section.settings.col2_header }}</th>
+          {% endif %}
+          {% if section.settings.col3_header != blank %}
+            <th>{{ section.settings.col3_header }}</th>
+          {% endif %}
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Forma farmacéutica</strong></td>
+          <td class="col-colasteel">
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+              {% if section.settings.row1_col1 != blank %}
+                <span>{{ section.settings.row1_col1 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+              {% if section.settings.row1_col2 != blank %}
+                <span>{{ section.settings.row1_col2 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2"><path d="M4.5 3h15"></path><path d="M6 3v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3"></path><path d="M6 14h12"></path></svg>
+              {% if section.settings.row1_col3 != blank %}
+                <span>{{ section.settings.row1_col3 }}</span>
+              {% endif %}
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Velocidad de absorción</strong></td>
+          <td class="col-colasteel">
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.3"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+              {% if section.settings.row2_col1 != blank %}
+                <span>{{ section.settings.row2_col1 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              {% if section.settings.row2_col2 != blank %}
+                <span>{{ section.settings.row2_col2 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              {% if section.settings.row2_col3 != blank %}
+                <span>{{ section.settings.row2_col3 }}</span>
+              {% endif %}
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Combinación de activos</strong></td>
+          <td class="col-colasteel">
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              {% if section.settings.row3_col1 != blank %}
+                <span>{{ section.settings.row3_col1 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              {% if section.settings.row3_col2 != blank %}
+                <span>{{ section.settings.row3_col2 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              {% if section.settings.row3_col3 != blank %}
+                <span>{{ section.settings.row3_col3 }}</span>
+              {% endif %}
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Sabor</strong></td>
+          <td class="col-colasteel">
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              {% if section.settings.row4_col1 != blank %}
+                <span>{{ section.settings.row4_col1 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              {% if section.settings.row4_col2 != blank %}
+                <span>{{ section.settings.row4_col2 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              {% if section.settings.row4_col3 != blank %}
+                <span>{{ section.settings.row4_col3 }}</span>
+              {% endif %}
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Digestibilidad</strong></td>
+          <td class="col-colasteel">
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              {% if section.settings.row5_col1 != blank %}
+                <span>{{ section.settings.row5_col1 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              {% if section.settings.row5_col2 != blank %}
+                <span>{{ section.settings.row5_col2 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              {% if section.settings.row5_col3 != blank %}
+                <span>{{ section.settings.row5_col3 }}</span>
+              {% endif %}
+            </span>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Compra 100% Protegida y Segura</strong></td>
+          <td class="col-colasteel">
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              {% if section.settings.row6_col1 != blank %}
+                <span>{{ section.settings.row6_col1 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              {% if section.settings.row6_col2 != blank %}
+                <span>{{ section.settings.row6_col2 }}</span>
+              {% endif %}
+            </span>
+          </td>
+          <td>
+            <span class="cs-table-cell-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              {% if section.settings.row6_col3 != blank %}
+                <span>{{ section.settings.row6_col3 }}</span>
+              {% endif %}
+            </span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "10. Tabla Comparativa",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "LA DIFERENCIA CLAVE"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "¿Por qué Colasteel frente a otras opciones?"
+    },
+    {
+      "type": "header",
+      "content": "🏷️ Cabeceras de Columnas"
+    },
+    {
+      "type": "text",
+      "id": "col1_header",
+      "label": "Columna 1 (Destacada)",
+      "default": "Colasteel Líquido"
+    },
+    {
+      "type": "text",
+      "id": "col2_header",
+      "label": "Columna 2",
+      "default": "Cápsulas comunes"
+    },
+    {
+      "type": "text",
+      "id": "col3_header",
+      "label": "Columna 3",
+      "default": "Polvos genéricos"
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "col_colasteel_bg",
+      "label": "Color Fondo Columna Colasteel"
+    }
+  ],
+  "presets": [
+    {
+      "name": "10. Tabla Comparativa"
+    }
+  ]
+}
+{% endschema %}

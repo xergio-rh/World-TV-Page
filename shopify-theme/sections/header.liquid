@@ -1,9 +1,27 @@
+{%- style -%}
+  {% if section.settings.announcement_bg != blank %}
+    .top-bar { background-color: {{ section.settings.announcement_bg }} !important; }
+  {% endif %}
+  {% if section.settings.announcement_color != blank %}
+    .top-bar { color: {{ section.settings.announcement_color }} !important; }
+  {% endif %}
+  {% if section.settings.header_bg != blank %}
+    .site-header { background-color: {{ section.settings.header_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
 <!-- CONTENEDOR FIJO SUPERIOR (TOP BAR + HEADER) -->
-<div class="header-sticky-wrapper" id="headerWrapper">
-  <div class="top-bar">
-    <svg class="inline-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18H3c-.6 0-1-.4-1-1V9c0-.6.4-1 1-1h2m14 10h2c.6 0 1-.4 1-1v-4c0-.5-.2-1-.5-1.4l-3-4c-.3-.4-.8-.6-1.3-.6H15v6m-10 4h10m-10 0a2 2 0 1 0 4 0m6 0a2 2 0 1 0 4 0M7 8h8v6H7V8z"></path></svg>
-    {{ section.settings.announcement_text | default: 'ENVÍO GRATIS + PAGO CONTRAENTREGA EN TODA COLOMBIA | PIDE HOY SOLO CON TUS DATOS Y PAGA AL RECIBIR EN CASA' }}
-  </div>
+<div class="header-sticky-wrapper" id="headerWrapper" {{ section.shopify_attributes }}>
+  {% if section.settings.show_announcement %}
+    {% if section.settings.announcement_text != blank %}
+      <div class="top-bar">
+        {% if section.settings.announcement_icon != false %}
+          <svg class="inline-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18H3c-.6 0-1-.4-1-1V9c0-.6.4-1 1-1h2m14 10h2c.6 0 1-.4 1-1v-4c0-.5-.2-1-.5-1.4l-3-4c-.3-.4-.8-.6-1.3-.6H15v6m-10 4h10m-10 0a2 2 0 1 0 4 0m6 0a2 2 0 1 0 4 0M7 8h8v6H7V8z"></path></svg>
+        {% endif %}
+        <span>{{ section.settings.announcement_text }}</span>
+      </div>
+    {% endif %}
+  {% endif %}
 
   <header class="site-header">
     <div class="header-main">
@@ -19,15 +37,15 @@
       <!-- Logo -->
       <a href="{{ routes.root_url }}" class="logo-link">
         {% if section.settings.logo != blank %}
-          <img src="{{ section.settings.logo | image_url: width: 280 }}" alt="{{ shop.name | escape }}" class="site-logo" width="280" height="280" loading="eager" fetchpriority="high" decoding="async">
+          <img src="{{ section.settings.logo | image_url: width: 350 }}" alt="{{ shop.name | escape }}" class="site-logo" style="max-width: {{ section.settings.logo_width | default: 160 }}px;" width="280" height="280" loading="eager" fetchpriority="high" decoding="async">
         {% else %}
-          <img src="{{ 'logo.png' | asset_url }}" alt="World TV" class="site-logo" width="451" height="256" loading="eager" fetchpriority="high" decoding="async">
+          <img src="{{ 'logo.png' | asset_url }}" alt="World TV" class="site-logo" style="max-width: {{ section.settings.logo_width | default: 160 }}px;" width="451" height="256" loading="eager" fetchpriority="high" decoding="async">
         {% endif %}
       </a>
 
       <!-- Barra de búsqueda clásica (Visible en PC) -->
       <form action="{{ routes.search_url }}" method="get" role="search" class="search-bar" onsubmit="return WTVCart.handleSearchSubmit(event, this);">
-        <input type="text" name="q" value="{{ search.terms | escape }}" placeholder="Buscar productos..." autocomplete="off" oninput="WTVCart.handleSearchInput(this)">
+        <input type="text" name="q" value="{{ search.terms | escape }}" placeholder="{{ section.settings.search_placeholder | default: 'Buscar productos...' }}" autocomplete="off" oninput="WTVCart.handleSearchInput(this)">
         <button type="submit" aria-label="Buscar" class="search-submit-btn" style="position: absolute; right: 14px; top: 50%; transform: translateY(-50%); background:none; border:none; padding:0; margin:0; cursor:pointer; display:flex; align-items:center; justify-content:center; color:#444; width:24px; height:24px; z-index:2;">
           <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="position:static; transform:none; display:block; width:18px; height:18px; color:inherit;">
             <circle cx="11" cy="11" r="8"></circle>
@@ -60,7 +78,7 @@
     <!-- Barra de búsqueda desplegable en móviles -->
     <div class="expandable-search-bar" id="expandableSearch">
       <form action="{{ routes.search_url }}" method="get" role="search" class="search-bar" onsubmit="return WTVCart.handleSearchSubmit(event, this);">
-        <input type="text" name="q" value="{{ search.terms | escape }}" placeholder="Buscar Melena de León, Gafas, Magnesio..." autocomplete="off" oninput="WTVCart.handleSearchInput(this)">
+        <input type="text" name="q" value="{{ search.terms | escape }}" placeholder="{{ section.settings.search_placeholder_mobile | default: 'Buscar Melena de León, Gafas, Magnesio...' }}" autocomplete="off" oninput="WTVCart.handleSearchInput(this)">
         <button type="submit" aria-label="Buscar" class="search-submit-btn" style="position: absolute; right: 14px; top: 50%; transform: translateY(-50%); background:none; border:none; padding:0; margin:0; cursor:pointer; display:flex; align-items:center; justify-content:center; color:#444; width:24px; height:24px; z-index:2;">
           <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="position:static; transform:none; display:block; width:18px; height:18px; color:inherit;">
             <circle cx="11" cy="11" r="8"></circle>
@@ -72,25 +90,41 @@
 
     <nav>
       <ul class="nav-links" id="navLinks">
-        <li>
-          {% if template.name == 'index' %}
-            <a href="{{ routes.root_url }}" data-wtv-nav="home" onclick="if(window.navigateToWorldTV){ window.navigateToWorldTV('home'); return false; }" style="color: var(--brand-red); font-weight:700;">Todos</a>
-          {% else %}
-            <a href="{{ routes.root_url }}" data-wtv-nav="home">Todos</a>
-          {% endif %}
-        </li>
-        <li>
-          <a href="{{ routes.collections_url }}/bebidas-funcionales-y-suplementos-naturales-para-el-bienestar-diario" data-wtv-nav="nutricion" onclick="if(window.navigateToWorldTV && document.getElementById('wtv-view-nutricion')){ window.navigateToWorldTV('nutricion'); return false; }" {% if collection.handle contains 'bebidas' %}style="color: var(--brand-red); font-weight:700;"{% endif %}>Nutrición</a>
-        </li>
-        <li>
-          <a href="{{ routes.collections_url }}/lentes-para-descanso-visual-y-proteccion-de-pantallas" data-wtv-nav="vision" onclick="if(window.navigateToWorldTV && document.getElementById('wtv-view-vision')){ window.navigateToWorldTV('vision'); return false; }" {% if collection.handle contains 'lentes' %}style="color: var(--brand-red); font-weight:700;"{% endif %}>Salud Visual</a>
-        </li>
-        <li>
-          <a href="{{ routes.collections_url }}/belleza-y-bienestar" data-wtv-nav="belleza" onclick="if(window.navigateToWorldTV && document.getElementById('wtv-view-belleza')){ window.navigateToWorldTV('belleza'); return false; }" {% if collection.handle contains 'belleza' %}style="color: var(--brand-red); font-weight:700;"{% endif %}>Belleza y Bienestar</a>
-        </li>
-        <li>
-          <a href="{{ routes.collections_url }}/outlet-prendas-moldeadoras-y-termicas" data-wtv-nav="outlet" onclick="if(window.navigateToWorldTV && document.getElementById('wtv-view-outlet')){ window.navigateToWorldTV('outlet'); return false; }" {% if collection.handle contains 'outlet' %}style="color: var(--brand-red); font-weight:700;"{% endif %}>Outlet Prendas Moldeadoras</a>
-        </li>
+        {% if section.settings.nav_1_label != blank %}
+          <li>
+            <a href="{{ section.settings.nav_1_url | default: routes.root_url }}" data-wtv-nav="home" {% if template.name == 'index' %}style="color: var(--brand-red); font-weight:700;"{% endif %}>
+              {{ section.settings.nav_1_label }}
+            </a>
+          </li>
+        {% endif %}
+        {% if section.settings.nav_2_label != blank %}
+          <li>
+            <a href="{{ section.settings.nav_2_url | default: '/collections/bebidas-funcionales-y-suplementos-naturales-para-el-bienestar-diario' }}" data-wtv-nav="nutricion" {% if collection.handle contains 'bebidas' %}style="color: var(--brand-red); font-weight:700;"{% endif %}>
+              {{ section.settings.nav_2_label }}
+            </a>
+          </li>
+        {% endif %}
+        {% if section.settings.nav_3_label != blank %}
+          <li>
+            <a href="{{ section.settings.nav_3_url | default: '/collections/lentes-para-descanso-visual-y-proteccion-de-pantallas' }}" data-wtv-nav="vision" {% if collection.handle contains 'lentes' %}style="color: var(--brand-red); font-weight:700;"{% endif %}>
+              {{ section.settings.nav_3_label }}
+            </a>
+          </li>
+        {% endif %}
+        {% if section.settings.nav_4_label != blank %}
+          <li>
+            <a href="{{ section.settings.nav_4_url | default: '/collections/belleza-y-bienestar' }}" data-wtv-nav="belleza" {% if collection.handle contains 'belleza' %}style="color: var(--brand-red); font-weight:700;"{% endif %}>
+              {{ section.settings.nav_4_label }}
+            </a>
+          </li>
+        {% endif %}
+        {% if section.settings.nav_5_label != blank %}
+          <li>
+            <a href="{{ section.settings.nav_5_url | default: '/collections/outlet-prendas-moldeadoras-y-termicas' }}" data-wtv-nav="outlet" {% if collection.handle contains 'outlet' %}style="color: var(--brand-red); font-weight:700;"{% endif %}>
+              {{ section.settings.nav_5_label }}
+            </a>
+          </li>
+        {% endif %}
       </ul>
     </nav>
   </header>
@@ -101,20 +135,129 @@
   "name": "Header y Barra Superior",
   "settings": [
     {
+      "type": "header",
+      "content": "📢 Barra de Anuncios Superior"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_announcement",
+      "label": "Mostrar Barra de Anuncio",
+      "default": true
+    },
+    {
       "type": "text",
       "id": "announcement_text",
-      "label": "Texto de la barra de anuncio",
-      "default": "ENVÍO GRATIS A TODA COLOMBIA EN COMPRAS MAYORES A $100.000 | PAGA AL RECIBIR"
+      "label": "Texto del Anuncio",
+      "default": "ENVÍO INCLUIDO + PAGO CONTRAENTREGA EN TODA COLOMBIA | PIDE HOY SOLO CON TUS DATOS Y PAGA AL RECIBIR EN CASA"
+    },
+    {
+      "type": "color",
+      "id": "announcement_bg",
+      "label": "Fondo Barra de Anuncio"
+    },
+    {
+      "type": "color",
+      "id": "announcement_color",
+      "label": "Color Texto Anuncio"
+    },
+    {
+      "type": "header",
+      "content": "🏷️ Logo y Marca"
     },
     {
       "type": "image_picker",
       "id": "logo",
-      "label": "Logo de la tienda"
+      "label": "Logo de la Tienda"
     },
     {
-      "type": "link_list",
-      "id": "menu",
-      "label": "Menú de navegación"
+      "type": "range",
+      "id": "logo_width",
+      "min": 100,
+      "max": 300,
+      "step": 10,
+      "unit": "px",
+      "label": "Ancho del Logo en Pantalla",
+      "default": 160
+    },
+    {
+      "type": "color",
+      "id": "header_bg",
+      "label": "Color Fondo Cabecera"
+    },
+    {
+      "type": "header",
+      "content": "🔍 Buscador"
+    },
+    {
+      "type": "text",
+      "id": "search_placeholder",
+      "label": "Texto Buscador Desktop",
+      "default": "Buscar productos..."
+    },
+    {
+      "type": "text",
+      "id": "search_placeholder_mobile",
+      "label": "Texto Buscador Móvil",
+      "default": "Buscar Melena de León, Gafas, Magnesio..."
+    },
+    {
+      "type": "header",
+      "content": "🧭 Menú de Navegación de Categorías"
+    },
+    {
+      "type": "text",
+      "id": "nav_1_label",
+      "label": "Enlace 1 - Nombre",
+      "default": "Todos"
+    },
+    {
+      "type": "url",
+      "id": "nav_1_url",
+      "label": "Enlace 1 - Destino"
+    },
+    {
+      "type": "text",
+      "id": "nav_2_label",
+      "label": "Enlace 2 - Nombre",
+      "default": "Nutrición"
+    },
+    {
+      "type": "url",
+      "id": "nav_2_url",
+      "label": "Enlace 2 - Destino"
+    },
+    {
+      "type": "text",
+      "id": "nav_3_label",
+      "label": "Enlace 3 - Nombre",
+      "default": "Salud Visual"
+    },
+    {
+      "type": "url",
+      "id": "nav_3_url",
+      "label": "Enlace 3 - Destino"
+    },
+    {
+      "type": "text",
+      "id": "nav_4_label",
+      "label": "Enlace 4 - Nombre",
+      "default": "Belleza y Bienestar"
+    },
+    {
+      "type": "url",
+      "id": "nav_4_url",
+      "label": "Enlace 4 - Destino"
+    },
+    {
+      "type": "text",
+      "id": "nav_5_label",
+      "label": "Enlace 5 - Nombre",
+      "default": "Outlet Prendas Moldeadoras"
+    },
+    {
+      "type": "url",
+      "id": "nav_5_url",
+      "label": "Enlace 5 - Destino"
     }
   ]
 }

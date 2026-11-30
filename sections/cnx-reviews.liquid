@@ -1,0 +1,149 @@
+<!-- 10. RESEÑAS -->
+<section class="cnx-section" {{ section.shopify_attributes }}>
+  <div class="cnx-section-header">
+    {% if section.settings.badge_text != blank %}
+      <span class="cnx-section-badge">{{ section.settings.badge_text }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cnx-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead_text != blank %}
+      <p class="cnx-section-lead">
+        {{ section.settings.lead_text }}
+      </p>
+    {% endif %}
+  </div>
+
+  <div class="cnx-reviews-grid">
+    {% if section.settings.r1_author != blank or section.settings.r1_text != blank %}
+      <div class="cnx-rev-card">
+        <div class="cnx-rev-stars">★★★★★</div>
+        {% if section.settings.r1_text != blank %}
+          <p class="cnx-rev-text">"{{ section.settings.r1_text }}"</p>
+        {% endif %}
+        <div class="cnx-rev-author">
+          {% if section.settings.r1_author != blank %}
+            <strong>{{ section.settings.r1_author }}</strong>
+          {% endif %}
+          {% if section.settings.r1_city != blank %}
+            <span>{{ section.settings.r1_city }} · Comprador Verificado</span>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+
+    {% if section.settings.r2_author != blank or section.settings.r2_text != blank %}
+      <div class="cnx-rev-card">
+        <div class="cnx-rev-stars">★★★★★</div>
+        {% if section.settings.r2_text != blank %}
+          <p class="cnx-rev-text">"{{ section.settings.r2_text }}"</p>
+        {% endif %}
+        <div class="cnx-rev-author">
+          {% if section.settings.r2_author != blank %}
+            <strong>{{ section.settings.r2_author }}</strong>
+          {% endif %}
+          {% if section.settings.r2_city != blank %}
+            <span>{{ section.settings.r2_city }} · Compradora Verificada</span>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+
+    {% if section.settings.r3_author != blank or section.settings.r3_text != blank %}
+      <div class="cnx-rev-card">
+        <div class="cnx-rev-stars">★★★★★</div>
+        {% if section.settings.r3_text != blank %}
+          <p class="cnx-rev-text">"{{ section.settings.r3_text }}"</p>
+        {% endif %}
+        <div class="cnx-rev-author">
+          {% if section.settings.r3_author != blank %}
+            <strong>{{ section.settings.r3_author }}</strong>
+          {% endif %}
+          {% if section.settings.r3_city != blank %}
+            <span>{{ section.settings.r3_city }} · Comprador Verificado</span>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cannabix - Reseñas",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Etiqueta Superior",
+      "default": "CLIENTES SATISFECHOS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "Lo que Dicen Quienes Ya Disfrutan del Alivio"
+    },
+    {
+      "type": "textarea",
+      "id": "lead_text",
+      "label": "Descripción Introductoria",
+      "default": "Opiniones reales de colombianos que han transformado sus días gracias al poder botánico de Cannabix Crema."
+    },
+    {
+      "type": "text",
+      "id": "r1_author",
+      "label": "Autor 1",
+      "default": "Gonzalo Morales"
+    },
+    {
+      "type": "text",
+      "id": "r1_city",
+      "label": "Ciudad 1",
+      "default": "Bogotá"
+    },
+    {
+      "type": "textarea",
+      "id": "r1_text",
+      "label": "Testimonio 1",
+      "default": "Trabajo manejando taxi todo el día y los dolores de espalda baja y cintura no me dejaban dormir. Esta crema se absorbe rápido y en 10 minutos se siente cómo afloja el músculo. La recomiendo a ojos cerrados."
+    },
+    {
+      "type": "text",
+      "id": "r2_author",
+      "label": "Autor 2",
+      "default": "Marta Cecilia López"
+    },
+    {
+      "type": "text",
+      "id": "r2_city",
+      "label": "Ciudad 2",
+      "default": "Medellín"
+    },
+    {
+      "type": "textarea",
+      "id": "r2_text",
+      "label": "Testimonio 2",
+      "default": "Tengo 62 años y las rodillas me crujían al bajar escaleras. El frío de la mañana me dolía mucho. Con el combo de 2 frascos me ha rendido un montón y ya puedo caminar por el parque sin que me punce."
+    },
+    {
+      "type": "text",
+      "id": "r3_author",
+      "label": "Autor 3",
+      "default": "Camilo Rengifo"
+    },
+    {
+      "type": "text",
+      "id": "r3_city",
+      "label": "Ciudad 3",
+      "default": "Cali"
+    },
+    {
+      "type": "textarea",
+      "id": "r3_text",
+      "label": "Testimonio 3",
+      "default": "Entreno crossfit 4 días a la semana y las contracturas en los hombros eran constantes. Me aplico Cannabix después de entrenar y antes de dormir y amanezco sin pesadez. El pago contraentrega fue súper rápido."
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,248 @@
+{%- style -%}
+  {% if section.settings.bg_color != blank %}
+    #shopify-section-{{ section.id }} .res-reviews-section { background: {{ section.settings.bg_color }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-review-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .res-review-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+  {% if section.settings.author_color != blank %}
+    #shopify-section-{{ section.id }} .res-review-author { color: {{ section.settings.author_color }} !important; }
+  {% endif %}
+  {% if section.settings.comment_color != blank %}
+    #shopify-section-{{ section.id }} .res-review-comment { color: {{ section.settings.comment_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 8. RESEÑAS Y PRUEBA SOCIAL -->
+<section class="res-reviews-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    {% if section.settings.badge != blank %}
+      <div class="res-section-badge">{{ section.settings.badge }}</div>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="res-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="res-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="res-reviews-grid">
+    <!-- Testimonio 1 -->
+    {%- for block in section.blocks -%}
+{%- if block.type == 'item_r' -%}
+{% if block.settings.author != blank %}
+      <div class="res-review-card" {{ block.shopify_attributes }} {% if block.settings.wtv_bg != blank or block.settings.wtv_color != blank %}style="{% if block.settings.wtv_bg != blank %}background:{{ block.settings.wtv_bg }} !important;{% endif %}{% if block.settings.wtv_color != blank %}color:{{ block.settings.wtv_color }} !important;{% endif %}"{% endif %}>
+        <div class="res-review-header">
+          <div>
+            <div class="res-review-author">{{ block.settings.author }}</div>
+            {% if block.settings.city != blank %}
+              <div class="res-review-location">{{ block.settings.city }}</div>
+            {% endif %}
+          </div>
+          <span class="res-verified-pill">{% if section.settings.txt_1 != blank %}{{ section.settings.txt_1 }}{% endif %}</span>
+        </div>
+        <div class="res-stars-svg-row">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if block.settings.comment != blank %}
+          <p class="res-review-comment">{{ block.settings.comment }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+{%- endif -%}
+{%- endfor -%}
+
+    <!-- Testimonio 2 -->
+    
+
+    <!-- Testimonio 3 -->
+    
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "9. Testimonios y Reseñas",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta",
+      "default": "EXPERIENCIAS REALES"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Lo que dicen quienes ya lo toman a diario"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Más de 8.400 personas en Colombia protegen sus células y revitalizan su piel con Resveratrol Líquido."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Etiqueta superior"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Color de fondo"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color de borde de reseñas"
+    },
+    {
+      "type": "color",
+      "id": "author_color",
+      "label": "Color del autor"
+    },
+    {
+      "type": "color",
+      "id": "comment_color",
+      "label": "Color del comentario"
+    },
+    {
+      "type": "header",
+      "content": "Otros textos de la sección"
+    },
+    {
+      "type": "text",
+      "id": "txt_1",
+      "label": "Texto: Compra Verificada",
+      "default": "Compra Verificada"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "9. Testimonios y Reseñas"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item_r",
+      "name": "Reseña",
+      "settings": [
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Nombre",
+          "default": "Claudia Elena Restrepo"
+        },
+        {
+          "type": "text",
+          "id": "city",
+          "label": "Ciudad",
+          "default": "Medellín, Antioquia"
+        },
+        {
+          "type": "textarea",
+          "id": "comment",
+          "label": "Comentario",
+          "default": "\"Llevo 3 semanas tomándolo en ayunas. El sabor a uva y ciruela es delicioso y lo mejor es que mi piel se siente mucho más hidratada y luminosa. Hasta la caída del cabello se frenó gracias a la biotina.\""
+        },
+        {
+          "type": "color",
+          "id": "wtv_bg",
+          "label": "Color de fondo de este cuadro"
+        },
+        {
+          "type": "color",
+          "id": "wtv_color",
+          "label": "Color de texto de este cuadro"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}
+{% endschema %}
+

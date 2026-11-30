@@ -1,0 +1,167 @@
+<!-- 11. PREGUNTAS FRECUENTES (FAQ) -->
+<section class="sf-faq-section sf-serum-section" {{ section.shopify_attributes }}>
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="sf-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="sf-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="sf-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="sf-faq-list">
+      {% if section.settings.faq1_q != blank %}
+      <div class="sf-faq-item">
+        <button type="button" class="sf-faq-question" onclick="toggleSfFaq(this)">
+          <span>{{ section.settings.faq1_q }}</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="sf-faq-answer">
+          <p>{{ section.settings.faq1_a }}</p>
+        </div>
+      </div>
+      {% endif %}
+
+      {% if section.settings.faq2_q != blank %}
+      <div class="sf-faq-item">
+        <button type="button" class="sf-faq-question" onclick="toggleSfFaq(this)">
+          <span>{{ section.settings.faq2_q }}</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="sf-faq-answer">
+          <p>{{ section.settings.faq2_a }}</p>
+        </div>
+      </div>
+      {% endif %}
+
+      {% if section.settings.faq3_q != blank %}
+      <div class="sf-faq-item">
+        <button type="button" class="sf-faq-question" onclick="toggleSfFaq(this)">
+          <span>{{ section.settings.faq3_q }}</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="sf-faq-answer">
+          <p>{{ section.settings.faq3_a }}</p>
+        </div>
+      </div>
+      {% endif %}
+
+      {% if section.settings.faq4_q != blank %}
+      <div class="sf-faq-item">
+        <button type="button" class="sf-faq-question" onclick="toggleSfFaq(this)">
+          <span>{{ section.settings.faq4_q }}</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="sf-faq-answer">
+          <p>{{ section.settings.faq4_a }}</p>
+        </div>
+      </div>
+      {% endif %}
+
+      {% if section.settings.faq5_q != blank %}
+      <div class="sf-faq-item">
+        <button type="button" class="sf-faq-question" onclick="toggleSfFaq(this)">
+          <span>{{ section.settings.faq5_q }}</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="sf-faq-answer">
+          <p>{{ section.settings.faq5_a }}</p>
+        </div>
+      </div>
+      {% endif %}
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "11. Preguntas Frecuentes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "RESOLVEMOS TUS DUDAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Preguntas Frecuentes"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Lead Sección",
+      "default": "Todo lo que necesitas saber antes de iniciar tu tratamiento de renovación dérmica."
+    },
+    {
+      "type": "text",
+      "id": "faq1_q",
+      "label": "Pregunta 1",
+      "default": "¿En cuánto tiempo se empiezan a notar los resultados?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq1_a",
+      "label": "Respuesta 1",
+      "default": "Desde la primera aplicación notarás la piel más hidratada, suave y con un resplandor inmediato gracias al ácido hialurónico y su base dermo-ligera. Los cambios en manchas, tono uniforme y firmeza suelen ser muy visibles a partir de la segunda y tercera semana de uso diario continuo."
+    },
+    {
+      "type": "text",
+      "id": "faq2_q",
+      "label": "Pregunta 2",
+      "default": "¿Es apto para pieles grasas o con tendencia a acné?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq2_a",
+      "label": "Respuesta 2",
+      "default": "¡Totalmente! Su formulación fue desarrollada sobre una base ultraligera 100% libre de aceites comedogénicos. Se absorbe en menos de 30 segundos sin obstruir poros ni generar brotes, siendo ideal para pieles mixtas, grasas, normales o secas."
+    },
+    {
+      "type": "text",
+      "id": "faq3_q",
+      "label": "Pregunta 3",
+      "default": "¿Se puede usar tanto de día como de noche?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq3_a",
+      "label": "Respuesta 3",
+      "default": "Sí, de hecho es lo recomendado para acelerar los resultados. En la mañana protege contra los radicales libres y la polución del día (recuerda sellar siempre con protector solar FPS 50+), y en la noche estimula la reparación celular y la regeneración de colágeno mientras descansas."
+    },
+    {
+      "type": "text",
+      "id": "faq4_q",
+      "label": "Pregunta 4",
+      "default": "¿Tiene registro sanitario oficial en Colombia?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq4_a",
+      "label": "Respuesta 4",
+      "default": "Sí, cuenta con Registro Sanitario Notificación Sanitaria Obligatoria expedida por el INVIMA en Colombia, fabricado bajo estrictas normas de Buenas Prácticas de Manufactura (BPM) cosmecéutica."
+    },
+    {
+      "type": "text",
+      "id": "faq5_q",
+      "label": "Pregunta 5",
+      "default": "¿Cómo se realiza el pago contraentrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq5_a",
+      "label": "Respuesta 5",
+      "default": "Diligencias tu formulario aquí en la página, despachamos tu pedido por transportadora oficial (Servientrega, Envía o Inter Rapidísimo) y cuando el mensajero llegue a tu casa u oficina, le pagas el valor exacto en efectivo. ¡Cero riesgo para ti!"
+    }
+  ]
+}
+{% endschema %}
+

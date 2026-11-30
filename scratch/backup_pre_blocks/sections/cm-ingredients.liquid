@@ -1,0 +1,286 @@
+<!-- 5. INGREDIENTES ACTIVOS COLAGENO MARINO -->
+<section class="cm-ingredients-section cm-colageno-section" id="ingredientes" {{ section.shopify_attributes }}>
+  <div class="cm-section-container">
+    <div class="cm-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="cm-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="cm-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="cm-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="cm-ing-grid">
+      {% if section.settings.ing1_title != blank %}
+        <div class="cm-ing-card">
+          {% if section.settings.ing1_image != blank %}
+            <img class="cm-ing-icon-img" src="{{ section.settings.ing1_image | image_url: width: 150 }}" alt="{{ section.settings.ing1_title }}" width="74" height="74" loading="lazy">
+          {% else %}
+            <img class="cm-ing-icon-img" src="{{ 'colageno_ing_marino.png' | asset_url }}" alt="Colágeno Marino" width="74" height="74" loading="lazy">
+          {% endif %}
+          {% if section.settings.ing1_badge != blank %}
+            <div class="cm-ing-badge">{{ section.settings.ing1_badge }}</div>
+          {% endif %}
+          <h3>{{ section.settings.ing1_title }}</h3>
+          {% if section.settings.ing1_desc != blank %}
+            <p>{{ section.settings.ing1_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.ing2_title != blank %}
+        <div class="cm-ing-card">
+          {% if section.settings.ing2_image != blank %}
+            <img class="cm-ing-icon-img" src="{{ section.settings.ing2_image | image_url: width: 150 }}" alt="{{ section.settings.ing2_title }}" width="74" height="74" loading="lazy">
+          {% else %}
+            <img class="cm-ing-icon-img" src="{{ 'colageno_ing_curcuma.png' | asset_url }}" alt="Cúrcuma y Jengibre" width="74" height="74" loading="lazy">
+          {% endif %}
+          {% if section.settings.ing2_badge != blank %}
+            <div class="cm-ing-badge">{{ section.settings.ing2_badge }}</div>
+          {% endif %}
+          <h3>{{ section.settings.ing2_title }}</h3>
+          {% if section.settings.ing2_desc != blank %}
+            <p>{{ section.settings.ing2_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.ing3_title != blank %}
+        <div class="cm-ing-card">
+          {% if section.settings.ing3_image != blank %}
+            <img class="cm-ing-icon-img" src="{{ section.settings.ing3_image | image_url: width: 150 }}" alt="{{ section.settings.ing3_title }}" width="74" height="74" loading="lazy">
+          {% else %}
+            <img class="cm-ing-icon-img" src="{{ 'colageno_ing_magnesio.png' | asset_url }}" alt="Cloruro de Magnesio" width="74" height="74" loading="lazy">
+          {% endif %}
+          {% if section.settings.ing3_badge != blank %}
+            <div class="cm-ing-badge">{{ section.settings.ing3_badge }}</div>
+          {% endif %}
+          <h3>{{ section.settings.ing3_title }}</h3>
+          {% if section.settings.ing3_desc != blank %}
+            <p>{{ section.settings.ing3_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.ing4_title != blank %}
+        <div class="cm-ing-card">
+          {% if section.settings.ing4_image != blank %}
+            <img class="cm-ing-icon-img" src="{{ section.settings.ing4_image | image_url: width: 150 }}" alt="{{ section.settings.ing4_title }}" width="74" height="74" loading="lazy">
+          {% else %}
+            <img class="cm-ing-icon-img" src="{{ 'colageno_ing_biotina.png' | asset_url }}" alt="Biotina & Vitamina C" width="74" height="74" loading="lazy">
+          {% endif %}
+          {% if section.settings.ing4_badge != blank %}
+            <div class="cm-ing-badge">{{ section.settings.ing4_badge }}</div>
+          {% endif %}
+          <h3>{{ section.settings.ing4_title }}</h3>
+          {% if section.settings.ing4_desc != blank %}
+            <p>{{ section.settings.ing4_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- MODO DE USO -->
+    {% if section.settings.usage_title != blank %}
+      <div class="cm-usage-banner">
+        <div class="cm-usage-card">
+          {% if section.settings.usage_badge != blank %}
+            <span class="cm-section-badge">{{ section.settings.usage_badge }}</span>
+          {% endif %}
+          <h3>{{ section.settings.usage_title }}</h3>
+          <ul class="cm-usage-list">
+            {% if section.settings.usage_1 != blank %}
+              <li><strong>Porción recomendada:</strong> {{ section.settings.usage_1 }}</li>
+            {% endif %}
+            {% if section.settings.usage_2 != blank %}
+              <li><strong>Momento de consumo:</strong> {{ section.settings.usage_2 }}</li>
+            {% endif %}
+            {% if section.settings.usage_3 != blank %}
+              <li><strong>Modo de mezcla:</strong> {{ section.settings.usage_3 }}</li>
+            {% endif %}
+            {% if section.settings.usage_4 != blank %}
+              <li><strong>Rendimiento:</strong> {{ section.settings.usage_4 }}</li>
+            {% endif %}
+          </ul>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "5. Ingredientes Activos",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "FÓRMULA ARTICULAR AVANZADA"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Sinergia de Péptidos Marinos y Extractos Botánicos"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Una fórmula científicamente diseñada para atacar el origen del desgaste óseo y articular."
+    },
+    {
+      "type": "header",
+      "content": "Ingrediente 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "ing1_image",
+      "label": "Icono Ingrediente 1"
+    },
+    {
+      "type": "text",
+      "id": "ing1_badge",
+      "label": "Badge Ingrediente 1",
+      "default": "Péptidos Tipo I & II"
+    },
+    {
+      "type": "text",
+      "id": "ing1_title",
+      "label": "Título Ingrediente 1",
+      "default": "Colágeno Marino Hidrolizado"
+    },
+    {
+      "type": "textarea",
+      "id": "ing1_desc",
+      "label": "Descripción Ingrediente 1",
+      "default": "Extraído de fuentes marinas puras, con absorción 1.5 veces más rápida que el colágeno vacuno para regenerar cartílagos."
+    },
+    {
+      "type": "header",
+      "content": "Ingrediente 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "ing2_image",
+      "label": "Icono Ingrediente 2"
+    },
+    {
+      "type": "text",
+      "id": "ing2_badge",
+      "label": "Badge Ingrediente 2",
+      "default": "Curcumina & Gingerol"
+    },
+    {
+      "type": "text",
+      "id": "ing2_title",
+      "label": "Título Ingrediente 2",
+      "default": "Cúrcuma y Jengibre"
+    },
+    {
+      "type": "textarea",
+      "id": "ing2_desc",
+      "label": "Descripción Ingrediente 2",
+      "default": "El dúo antiinflamatorio natural más potente del mundo. Frena la hinchazón y alivia la rigidez en rodillas y codos."
+    },
+    {
+      "type": "header",
+      "content": "Ingrediente 3"
+    },
+    {
+      "type": "image_picker",
+      "id": "ing3_image",
+      "label": "Icono Ingrediente 3"
+    },
+    {
+      "type": "text",
+      "id": "ing3_badge",
+      "label": "Badge Ingrediente 3",
+      "default": "Fijador Celular"
+    },
+    {
+      "type": "text",
+      "id": "ing3_title",
+      "label": "Título Ingrediente 3",
+      "default": "Cloruro de Magnesio"
+    },
+    {
+      "type": "textarea",
+      "id": "ing3_desc",
+      "label": "Descripción Ingrediente 3",
+      "default": "Mineral indispensable para fijar el calcio en los huesos y evitar contracturas y calambres musculares."
+    },
+    {
+      "type": "header",
+      "content": "Ingrediente 4"
+    },
+    {
+      "type": "image_picker",
+      "id": "ing4_image",
+      "label": "Icono Ingrediente 4"
+    },
+    {
+      "type": "text",
+      "id": "ing4_badge",
+      "label": "Badge Ingrediente 4",
+      "default": "Vitamina H & Antioxidante"
+    },
+    {
+      "type": "text",
+      "id": "ing4_title",
+      "label": "Título Ingrediente 4",
+      "default": "Biotina & Vitamina C"
+    },
+    {
+      "type": "textarea",
+      "id": "ing4_desc",
+      "label": "Descripción Ingrediente 4",
+      "default": "Catalizadores esenciales que estimulan la síntesis de queratina, devolviendo brillo al cabello y fuerza a las uñas."
+    },
+    {
+      "type": "header",
+      "content": "Modo de Uso"
+    },
+    {
+      "type": "text",
+      "id": "usage_badge",
+      "label": "Badge Modo de Uso",
+      "default": "RUTINA DIARIA FÁCIL"
+    },
+    {
+      "type": "text",
+      "id": "usage_title",
+      "label": "Título Modo de Uso",
+      "default": "¿Cómo tomar el Colágeno Marino?"
+    },
+    {
+      "type": "text",
+      "id": "usage_1",
+      "label": "Punto 1 Dosis",
+      "default": "Toma 1 porción diaria (20g) con la cuchara medidora incluida."
+    },
+    {
+      "type": "text",
+      "id": "usage_2",
+      "label": "Punto 2 Momento",
+      "default": "En la mañana en ayunas o antes de acostarte para regeneración nocturna."
+    },
+    {
+      "type": "text",
+      "id": "usage_3",
+      "label": "Punto 3 Mezcla",
+      "default": "Disuelve en agua tibia, leche vegetal, café o tu jugo favorito."
+    },
+    {
+      "type": "text",
+      "id": "usage_4",
+      "label": "Punto 4 Rendimiento",
+      "default": "Cada tarro rinde 35 porciones completas de tratamiento continuo."
+    }
+  ]
+}
+{% endschema %}

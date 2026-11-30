@@ -1,0 +1,427 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-pricing-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 6. TABLA DE PAQUETES Y PRECIOS PROMOCIONALES -->
+<section class="ino-pricing-section ino-inositol-section" id="ofertas" {{ section.shopify_attributes }}>
+  <div class="ino-section-container">
+    <div class="ino-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ino-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ino-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ino-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ino-bundles-grid">
+      
+      <!-- PAQUETE 1: 1 FRASCO -->
+      {% if section.settings.p1_title != blank %}
+        <div class="ino-bundle-card" onclick="openInositolModal('{{ section.settings.p1_variant | default: '47972060758190' }}', 94900, '{{ section.settings.p1_title | escape }}')">
+          <div class="ino-bundle-top">
+            <h3>{{ section.settings.p1_title }}</h3>
+            {% if section.settings.p1_subtitle != blank %}
+              <p class="ino-bundle-subtitle">{{ section.settings.p1_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.p1_image != blank %}
+            <img class="ino-bundle-img" src="{{ section.settings.p1_image | image_url: width: 300 }}" alt="{{ section.settings.p1_title }}" width="150" height="150" loading="lazy">
+          {% else %}
+            <img class="ino-bundle-img" src="{{ 'inositol_x1.png' | asset_url }}" alt="1 Frasco Inositol" width="150" height="150" loading="lazy">
+          {% endif %}
+          <div class="ino-bundle-pricing">
+            {% if section.settings.p1_old_price != blank %}
+              <span class="ino-b-old">{{ section.settings.p1_old_price }}</span>
+            {% endif %}
+            {% if section.settings.p1_price != blank %}
+              <div class="ino-b-current">{{ section.settings.p1_price }} <small>COP</small></div>
+            {% endif %}
+            {% if section.settings.p1_save_tag != blank %}
+              <span class="ino-b-tag green">{{ section.settings.p1_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="ino-bundle-perks">
+            {% if section.settings.p1_perk1 != blank %}<li>✓ {{ section.settings.p1_perk1 }}</li>{% endif %}
+            {% if section.settings.p1_perk2 != blank %}<li>✓ {{ section.settings.p1_perk2 }}</li>{% endif %}
+            {% if section.settings.p1_perk3 != blank %}<li>✓ {{ section.settings.p1_perk3 }}</li>{% endif %}
+            {% if section.settings.p1_perk4 != blank %}<li>✓ {{ section.settings.p1_perk4 }}</li>{% endif %}
+          </ul>
+          {% if section.settings.p1_btn_text != blank %}
+            <button type="button" class="ino-bundle-btn secondary">{{ section.settings.p1_btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- PAQUETE 2: 2 FRASCOS (MÁS VENDIDO / RECOMENDADO) -->
+      {% if section.settings.p2_title != blank %}
+        <div class="ino-bundle-card featured" onclick="openInositolModal('{{ section.settings.p2_variant | default: '47972060790958' }}', 164900, '{{ section.settings.p2_title | escape }}')">
+          {% if section.settings.p2_ribbon != blank %}
+            <div class="ino-bundle-ribbon">{{ section.settings.p2_ribbon }}</div>
+          {% endif %}
+          <div class="ino-bundle-top">
+            <h3>{{ section.settings.p2_title }}</h3>
+            {% if section.settings.p2_subtitle != blank %}
+              <p class="ino-bundle-subtitle">{{ section.settings.p2_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.p2_image != blank %}
+            <img class="ino-bundle-img" src="{{ section.settings.p2_image | image_url: width: 300 }}" alt="{{ section.settings.p2_title }}" width="160" height="150" loading="lazy">
+          {% else %}
+            <img class="ino-bundle-img" src="{{ 'inositol_x2.png' | asset_url }}" alt="2 Frascos Inositol" width="160" height="150" loading="lazy">
+          {% endif %}
+          <div class="ino-bundle-pricing">
+            {% if section.settings.p2_old_price != blank %}
+              <span class="ino-b-old">{{ section.settings.p2_old_price }}</span>
+            {% endif %}
+            {% if section.settings.p2_price != blank %}
+              <div class="ino-b-current">{{ section.settings.p2_price }} <small>COP</small></div>
+            {% endif %}
+            {% if section.settings.p2_unit_text != blank %}
+              <span class="ino-b-unit">{{ section.settings.p2_unit_text }}</span>
+            {% endif %}
+            {% if section.settings.p2_save_tag != blank %}
+              <span class="ino-b-tag gold">{{ section.settings.p2_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="ino-bundle-perks">
+            {% if section.settings.p2_perk1 != blank %}<li>⭐ {{ section.settings.p2_perk1 }}</li>{% endif %}
+            {% if section.settings.p2_perk2 != blank %}<li>✓ {{ section.settings.p2_perk2 }}</li>{% endif %}
+            {% if section.settings.p2_perk3 != blank %}<li>✓ {{ section.settings.p2_perk3 }}</li>{% endif %}
+            {% if section.settings.p2_perk4 != blank %}<li>✓ {{ section.settings.p2_perk4 }}</li>{% endif %}
+          </ul>
+          {% if section.settings.p2_btn_text != blank %}
+            <button type="button" class="ino-bundle-btn primary">{{ section.settings.p2_btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- PAQUETE 3: 3 FRASCOS (MÁXIMO AHORRO) -->
+      {% if section.settings.p3_title != blank %}
+        <div class="ino-bundle-card" onclick="openInositolModal('{{ section.settings.p3_variant | default: '47972060823726' }}', 214900, '{{ section.settings.p3_title | escape }}')">
+          {% if section.settings.p3_ribbon != blank %}
+            <div class="ino-bundle-badge-top">{{ section.settings.p3_ribbon }}</div>
+          {% endif %}
+          <div class="ino-bundle-top">
+            <h3>{{ section.settings.p3_title }}</h3>
+            {% if section.settings.p3_subtitle != blank %}
+              <p class="ino-bundle-subtitle">{{ section.settings.p3_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.p3_image != blank %}
+            <img class="ino-bundle-img" src="{{ section.settings.p3_image | image_url: width: 300 }}" alt="{{ section.settings.p3_title }}" width="170" height="150" loading="lazy">
+          {% else %}
+            <img class="ino-bundle-img" src="{{ 'inositol_x3.png' | asset_url }}" alt="3 Frascos Inositol" width="170" height="150" loading="lazy">
+          {% endif %}
+          <div class="ino-bundle-pricing">
+            {% if section.settings.p3_old_price != blank %}
+              <span class="ino-b-old">{{ section.settings.p3_old_price }}</span>
+            {% endif %}
+            {% if section.settings.p3_price != blank %}
+              <div class="ino-b-current">{{ section.settings.p3_price }} <small>COP</small></div>
+            {% endif %}
+            {% if section.settings.p3_unit_text != blank %}
+              <span class="ino-b-unit">{{ section.settings.p3_unit_text }}</span>
+            {% endif %}
+            {% if section.settings.p3_save_tag != blank %}
+              <span class="ino-b-tag purple">{{ section.settings.p3_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="ino-bundle-perks">
+            {% if section.settings.p3_perk1 != blank %}<li>✓ {{ section.settings.p3_perk1 }}</li>{% endif %}
+            {% if section.settings.p3_perk2 != blank %}<li>✓ {{ section.settings.p3_perk2 }}</li>{% endif %}
+            {% if section.settings.p3_perk3 != blank %}<li>✓ {{ section.settings.p3_perk3 }}</li>{% endif %}
+            {% if section.settings.p3_perk4 != blank %}<li>✓ {{ section.settings.p3_perk4 }}</li>{% endif %}
+          </ul>
+          {% if section.settings.p3_btn_text != blank %}
+            <button type="button" class="ino-bundle-btn secondary">{{ section.settings.p3_btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "6. Paquetes y Precios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Etiqueta",
+      "default": "PROMOCIONES EXCLUSIVAS DE HOY"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Mientras más llevas, menos pagas por frasco"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Subtítulo",
+      "default": "Elige tu tratamiento de equilibrio hormonal y metabólico. Envío 100% gratis a toda Colombia y pagas solo cuando el repartidor te entregue en casa."
+    },
+    {
+      "type": "header",
+      "content": "Paquete 1 (1 Frasco)"
+    },
+    {
+      "type": "text",
+      "id": "p1_variant",
+      "label": "ID Variante Paquete 1",
+      "default": "47972060758190"
+    },
+    {
+      "type": "text",
+      "id": "p1_title",
+      "label": "Título Paquete 1",
+      "default": "Lleva 1 Frasco"
+    },
+    {
+      "type": "text",
+      "id": "p1_subtitle",
+      "label": "Subtítulo Paquete 1",
+      "default": "Tratamiento inicial de 30 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p1_image",
+      "label": "Imagen Paquete 1"
+    },
+    {
+      "type": "text",
+      "id": "p1_old_price",
+      "label": "Precio Anterior P1",
+      "default": "$118.000"
+    },
+    {
+      "type": "text",
+      "id": "p1_price",
+      "label": "Precio Actual P1",
+      "default": "$94.900"
+    },
+    {
+      "type": "text",
+      "id": "p1_save_tag",
+      "label": "Tag Ahorro P1",
+      "default": "AHORRAS $23.100"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk1",
+      "label": "Beneficio 1 P1",
+      "default": "1 Frasco de 450 gramos"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk2",
+      "label": "Beneficio 2 P1",
+      "default": "Envío Gratis a Toda Colombia"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk3",
+      "label": "Beneficio 3 P1",
+      "default": "Pagas al recibir en casa"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk4",
+      "label": "Beneficio 4 P1"
+    },
+    {
+      "type": "text",
+      "id": "p1_btn_text",
+      "label": "Texto Botón P1",
+      "default": "ELEGIR ESTE PAQUETE"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 2 (2 Frascos - Más Vendido)"
+    },
+    {
+      "type": "text",
+      "id": "p2_variant",
+      "label": "ID Variante Paquete 2",
+      "default": "47972060790958"
+    },
+    {
+      "type": "text",
+      "id": "p2_ribbon",
+      "label": "Ribbon Superior P2",
+      "default": "★ MÁS VENDIDO · RECOMENDADO"
+    },
+    {
+      "type": "text",
+      "id": "p2_title",
+      "label": "Título Paquete 2",
+      "default": "Lleva 2 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p2_subtitle",
+      "label": "Subtítulo Paquete 2",
+      "default": "Tratamiento continuo de 60 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p2_image",
+      "label": "Imagen Paquete 2"
+    },
+    {
+      "type": "text",
+      "id": "p2_old_price",
+      "label": "Precio Anterior P2",
+      "default": "$236.000"
+    },
+    {
+      "type": "text",
+      "id": "p2_price",
+      "label": "Precio Actual P2",
+      "default": "$164.900"
+    },
+    {
+      "type": "text",
+      "id": "p2_unit_text",
+      "label": "Texto Precio Unitario P2",
+      "default": "Solo $82.450 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p2_save_tag",
+      "label": "Tag Ahorro P2",
+      "default": "AHORRAS $71.100 · EL MÁS POPULAR"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk1",
+      "label": "Beneficio 1 P2",
+      "default": "Tratamiento Completo 900 gramos"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk2",
+      "label": "Beneficio 2 P2",
+      "default": "2 Frascos de 450 g"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk3",
+      "label": "Beneficio 3 P2",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk4",
+      "label": "Beneficio 4 P2",
+      "default": "Pago Contraentrega en casa"
+    },
+    {
+      "type": "text",
+      "id": "p2_btn_text",
+      "label": "Texto Botón P2",
+      "default": "ELEGIR ESTE PAQUETE"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 3 (3 Frascos - Máximo Ahorro)"
+    },
+    {
+      "type": "text",
+      "id": "p3_variant",
+      "label": "ID Variante Paquete 3",
+      "default": "47972060823726"
+    },
+    {
+      "type": "text",
+      "id": "p3_ribbon",
+      "label": "Ribbon Superior P3",
+      "default": "MÁXIMO AHORRO"
+    },
+    {
+      "type": "text",
+      "id": "p3_title",
+      "label": "Título Paquete 3",
+      "default": "Lleva 3 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p3_subtitle",
+      "label": "Subtítulo Paquete 3",
+      "default": "Renovación metabólica de 90 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p3_image",
+      "label": "Imagen Paquete 3"
+    },
+    {
+      "type": "text",
+      "id": "p3_old_price",
+      "label": "Precio Anterior P3",
+      "default": "$354.000"
+    },
+    {
+      "type": "text",
+      "id": "p3_price",
+      "label": "Precio Actual P3",
+      "default": "$214.900"
+    },
+    {
+      "type": "text",
+      "id": "p3_unit_text",
+      "label": "Texto Precio Unitario P3",
+      "default": "Solo $71.633 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p3_save_tag",
+      "label": "Tag Ahorro P3",
+      "default": "AHORRO MASIVO DE $139.100"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk1",
+      "label": "Beneficio 1 P3",
+      "default": "3 Frascos de 450 g (1.350 g total)"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk2",
+      "label": "Beneficio 2 P3",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk3",
+      "label": "Beneficio 3 P3",
+      "default": "Pago Contraentrega en casa"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk4",
+      "label": "Beneficio 4 P3"
+    },
+    {
+      "type": "text",
+      "id": "p3_btn_text",
+      "label": "Texto Botón P3",
+      "default": "ELEGIR ESTE PAQUETE"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,230 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-hero-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 2. HERO PRINCIPAL DE ALTA CONVERSIÓN -->
+<section class="ino-hero-section ino-inositol-section" {{ section.shopify_attributes }}>
+  <div class="ino-hero-grid">
+    
+    <!-- COLUMNA VISUAL DEL PRODUCTO -->
+    <div class="ino-hero-visual">
+      <div class="ino-visual-glow"></div>
+      
+      {% if section.settings.badge_left != blank %}
+        <div class="ino-badge-floating top-left">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+          <span>{{ section.settings.badge_left }}</span>
+        </div>
+      {% endif %}
+
+      {% if section.settings.hero_image != blank %}
+        <img id="inoHeroImg" class="ino-main-product-img" src="{{ section.settings.hero_image | image_url: width: 900 }}" alt="{{ section.settings.hero_image.alt | default: 'Inositol Orebitol World TV' }}" width="823" height="823" loading="eager">
+      {% else %}
+        <img id="inoHeroImg" class="ino-main-product-img" src="{{ 'inositol_x1.png' | asset_url }}" alt="Inositol Orebitol World TV" width="823" height="823" loading="eager">
+      {% endif %}
+
+      {% if section.settings.badge_right != blank %}
+        <div class="ino-badge-floating bottom-right">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <span>{{ section.settings.badge_right }}</span>
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- COLUMNA COPY PERSUASIVO -->
+    <div class="ino-hero-copy">
+      
+      <!-- SOCIAL PROOF RATING -->
+      {% if section.settings.rating_text != blank or section.settings.verified_tag != blank %}
+        <div class="ino-rating-pill">
+          <div class="ino-stars">★★★★★</div>
+          {% if section.settings.rating_text != blank %}
+            <span class="ino-rating-text">{{ section.settings.rating_text }}</span>
+          {% endif %}
+          {% if section.settings.verified_tag != blank %}
+            <span class="ino-tag-verified">{{ section.settings.verified_tag }}</span>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- TITULAR DE IMPACTO -->
+      {% if section.settings.headline != blank %}
+        <h1 class="ino-hero-headline">
+          {{ section.settings.headline }}
+        </h1>
+      {% endif %}
+
+      <!-- SUBTÍTULO DESCRIPTIVO -->
+      {% if section.settings.subhead != blank %}
+        <p class="ino-hero-subhead">
+          {{ section.settings.subhead }}
+        </p>
+      {% endif %}
+
+      <!-- CAJA DE OFERTA Y PRECIO -->
+      {% if section.settings.price_current != blank %}
+        <div class="ino-hero-price-box">
+          <div class="ino-price-row">
+            <span class="ino-price-current">{{ section.settings.price_current }} <small>COP</small></span>
+            {% if section.settings.price_old != blank %}
+              <span class="ino-price-old">{{ section.settings.price_old }}</span>
+            {% endif %}
+            {% if section.settings.save_badge != blank %}
+              <span class="ino-discount-tag">{{ section.settings.save_badge }}</span>
+            {% endif %}
+          </div>
+          {% if section.settings.trust_note_1 != blank or section.settings.trust_note_2 != blank %}
+            <div class="ino-micro-trust">
+              {% if section.settings.trust_note_1 != blank %}<span>✓ {{ section.settings.trust_note_1 }}</span>{% endif %}
+              {% if section.settings.trust_note_2 != blank %}<span>✓ {{ section.settings.trust_note_2 }}</span>{% endif %}
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- BOTÓN MAESTRO DE ACCIÓN -->
+      <button type="button" class="ino-btn-cta-master" onclick="openInositolModal('47972060790958', 164900, 'Paquete x 2 (Más Vendido)')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        {% if section.settings.btn_text != blank %}
+          <span>{{ section.settings.btn_text }}</span>
+        {% endif %}
+      </button>
+
+      <!-- MICRO TRUST FOOTER -->
+      {% if section.settings.trust_item_1 != blank or section.settings.trust_item_2 != blank or section.settings.trust_item_3 != blank %}
+        <div class="ino-hero-badges-row">
+          {% if section.settings.trust_item_1 != blank %}
+            <div class="ino-hero-badge-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              <span>{{ section.settings.trust_item_1 }}</span>
+            </div>
+          {% endif %}
+          {% if section.settings.trust_item_2 != blank %}
+            <div class="ino-hero-badge-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.trust_item_2 }}</span>
+            </div>
+          {% endif %}
+          {% if section.settings.trust_item_3 != blank %}
+            <div class="ino-hero-badge-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+              <span>{{ section.settings.trust_item_3 }}</span>
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "2. Portada Hero",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Imagen del Producto 3D"
+    },
+    {
+      "type": "text",
+      "id": "badge_left",
+      "label": "Badge Flotante Izquierdo",
+      "default": "Fórmula Pura 450g"
+    },
+    {
+      "type": "text",
+      "id": "badge_right",
+      "label": "Badge Flotante Derecho",
+      "default": "Pagas Solo al Recibir"
+    },
+    {
+      "type": "text",
+      "id": "rating_text",
+      "label": "Texto Calificación",
+      "default": "4.9/5 · Más de 6.700 clientes satisfechos"
+    },
+    {
+      "type": "text",
+      "id": "verified_tag",
+      "label": "Tag Verificado",
+      "default": "VERIFICADO"
+    },
+    {
+      "type": "text",
+      "id": "headline",
+      "label": "Titular Principal (HTML permitido)",
+      "default": "Regula tus hormonas, equilibra tu ciclo y <span class=\"ino-accent-purple\">activa tu metabolismo</span> de forma natural"
+    },
+    {
+      "type": "textarea",
+      "id": "subhead",
+      "label": "Subtítulo Persuasivo",
+      "default": "El suplemento funcional en polvo con Myo-Inositol puro, Biotina, Ácido Fólico y Vitamina B12. Especialmente diseñado para aliviar los síntomas de SOP, desinflamar el cuerpo y controlar los antojos."
+    },
+    {
+      "type": "text",
+      "id": "price_current",
+      "label": "Precio Actual",
+      "default": "$94.900"
+    },
+    {
+      "type": "text",
+      "id": "price_old",
+      "label": "Precio Anterior",
+      "default": "$118.000"
+    },
+    {
+      "type": "text",
+      "id": "save_badge",
+      "label": "Badge Descuento",
+      "default": "-20% AHORRO"
+    },
+    {
+      "type": "text",
+      "id": "trust_note_1",
+      "label": "Nota Confianza 1",
+      "default": "Envío 100% Gratis a Colombia"
+    },
+    {
+      "type": "text",
+      "id": "trust_note_2",
+      "label": "Nota Confianza 2",
+      "default": "Pagas en Efectivo en Casa"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto Botón Principal",
+      "default": "PEDIR AHORA · PAGO CONTRAENTREGA"
+    },
+    {
+      "type": "text",
+      "id": "trust_item_1",
+      "label": "Badge Confianza 1",
+      "default": "Registro Sanitario INVIMA"
+    },
+    {
+      "type": "text",
+      "id": "trust_item_2",
+      "label": "Badge Confianza 2",
+      "default": "Fórmula 100% Funcional"
+    },
+    {
+      "type": "text",
+      "id": "trust_item_3",
+      "label": "Badge Confianza 3",
+      "default": "Sin Azúcar Añadida"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    }
+  ]
+}
+{% endschema %}

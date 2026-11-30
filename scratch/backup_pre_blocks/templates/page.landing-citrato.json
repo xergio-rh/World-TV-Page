@@ -1,0 +1,221 @@
+{
+  "sections": {
+    "header": {
+      "type": "cit-header",
+      "settings": {
+        "ticker_1": "DESPACHO PRIORITARIO HOY EN 24-48H",
+        "ticker_2": "REGISTRO SANITARIO INVIMA OFICIAL",
+        "ticker_3": "ENVÍO 100% GRATIS A TODA COLOMBIA",
+        "ticker_4": "PAGAS AL RECIBIR EN EFECTIVO EN CASA",
+        "trust_badge": "Fórmula Relajación y Descanso",
+        "cta_text": "PEDIR CONTRAENTREGA",
+        "nav_bg": "#07120e",
+        "ticker_bg": "#040c09",
+        "btn_bg": "#F59E0B"
+      }
+    },
+    "hero": {
+      "type": "cit-hero",
+      "settings": {
+        "hero_badge_left": "Fórmula Líquida · 500ml",
+        "hero_badge_right": "Pagas Solo al Recibir",
+        "rating_text": "4.9/5 · Más de 12.800 clientes satisfechos",
+        "verified_tag": "VERIFICADO",
+        "headline_part1": "Duerme profundo, relaja tus músculos y ",
+        "headline_accent": "dile adiós al estrés y los calambres",
+        "subheadline": "Fórmula pura con 400 mg de Citrato de Magnesio por porción, extracto natural de Manzanilla y Menta, con refrescante sabor a naranja. Máxima absorción celular para descanso ininterrumpido y bienestar muscular.",
+        "price_display": "$84.900",
+        "price_old": "$110.000",
+        "discount_pill": "AHORRA $25.100 · 1 FRASCO",
+        "btn_cta_text": "PEDIR AHORA · PAGO CONTRAENTREGA",
+        "hero_bg": "#07120e",
+        "price_color": "#34D399",
+        "btn_bg": "#F59E0B",
+        "micro_trust_1": "Envío Gratis a Colombia",
+        "micro_trust_2": "Pagas al Recibir en Casa"
+      }
+    },
+    "credentials": {
+      "type": "cit-credentials",
+      "settings": {
+        "t1_title": "Registro Sanitario INVIMA",
+        "t1_sub": "Fórmula 100% legal y segura en Colombia",
+        "t2_title": "400 mg de Magnesio Puro",
+        "t2_sub": "Alta biodisponibilidad y absorción rápida",
+        "t3_title": "Manzanilla + Menta",
+        "t3_sub": "Hierbas relajantes de acción digestiva",
+        "t4_title": "Pago Contraentrega",
+        "t4_sub": "Pagas al repartidor al recibir en casa"
+      }
+    },
+    "benefits": {
+      "type": "cit-benefits",
+      "settings": {
+        "badge": "BIENESTAR NEUROMUSCULAR Y DESCANSO",
+        "title": "¿Por qué el Citrato de Magnesio transforma tu descanso y energía?",
+        "lead": "El magnesio participa en más de 300 reacciones enzimáticas vitales. Nuestra fórmula líquida entra a tus células en minutos para soltar contracturas y calmar el sistema nervioso.",
+        "b1_title": "Sueño Profundo y Reparador",
+        "b1_desc": "Regula la producción de melatonina y relaja los receptores cerebrales de GABA, acabando con el insomnio y los despertares a medianoche.",
+        "b2_title": "Alivio de Calambres y Rigidez",
+        "b2_desc": "Desactiva la contracción constante de las fibras musculares en piernas, pantorrillas, cuello y espalda, devolviendo movilidad y soltura.",
+        "b3_title": "Control de Ansiedad y Tensión",
+        "b3_desc": "Disminuye los niveles de cortisol (hormona del estrés) y calma la taquicardia o inquietud provocada por el agotamiento diario.",
+        "b4_title": "Tránsito Intestinal Suave y Ligero",
+        "b4_desc": "A diferencia de cápsulas pesadas, el citrato de magnesio líquido lubrica el colon y promueve evacuaciones naturales sin causar cólicos ni irritación."
+      }
+    },
+    "ingredients": {
+      "type": "cit-ingredients",
+      "settings": {
+        "badge": "FÓRMULA SINÉRGICA DE ALTA BIODISPONIBILIDAD",
+        "title": "Ingredientes puros diseñados para tu relajación total",
+        "lead": "Una sinergia única de citrato de magnesio líquido con hierbas aromáticas ancestrales y vitaminas esenciales.",
+        "ing1_badge": "400 mg / Porción",
+        "ing1_title": "Citrato de Magnesio",
+        "ing1_desc": "La sal de magnesio orgánico con mayor tasa de absorción celular. Relaja las fibras musculares, regula el ritmo cardíaco y promueve el descanso.",
+        "ing2_badge": "Apigenina Natural",
+        "ing2_title": "Manzanilla",
+        "ing2_desc": "Planta medicinal con efecto ansiolítico suave que calma la mente hiperactiva, disminuye la irritabilidad y prepara el cuerpo para un sueño reparador.",
+        "ing3_badge": "Frescura Digestiva",
+        "ing3_title": "Menta",
+        "ing3_desc": "Descongestiona el tracto digestivo, previene gases y pesadez nocturna, aportando una agradable sensación de frescura y relajación estomacal.",
+        "ing4_badge": "Vitamina C + Complejo B",
+        "ing4_title": "Complejo Vitamínico",
+        "ing4_desc": "Co-factores indispensables para fijar el magnesio en las neuronas y optimizar la síntesis de energía celular (ATP) durante el día.",
+        "usage_badge": "RUTINA NOCTURNA FÁCIL",
+        "usage_title": "¿Cómo se toma el Citrato de Magnesio?",
+        "usage_1": "Toma 1 porción diaria (20 ml) con la tapa dosificadora incluida.",
+        "usage_2": "En la tarde o noche, 30 a 45 minutos antes de dormir para inducir el descanso.",
+        "usage_3": "Puedes tomarlo directo o diluirlo en medio vaso de agua o infusión tibia.",
+        "usage_4": "Cada frasco rinde 25 porciones completas de 400 mg de magnesio puro."
+      }
+    },
+    "pricing": {
+      "type": "cit-pricing",
+      "settings": {
+        "badge": "PROMOCIONES EXCLUSIVAS DE HOY",
+        "title": "Mientras más llevas, menos pagas por frasco",
+        "lead": "Elige tu tratamiento de descanso y relajación muscular. Envío 100% gratis a toda Colombia y pagas solo cuando el repartidor te entregue en casa.",
+        "btn_text": "ELEGIR ESTE PAQUETE",
+        "p1_variant": "47991926554798",
+        "p1_title": "Lleva 1 Frasco",
+        "p1_subtitle": "Tratamiento inicial de 25 días",
+        "p1_old_price": "$110.000",
+        "p1_price": "$84.900",
+        "p1_save_tag": "AHORRAS $25.100",
+        "p1_perk1": "1 Frasco de 500 ml (400 mg magnesio/toma)",
+        "p1_perk2": "Envío Gratis a Toda Colombia",
+        "p1_perk3": "Pagas al recibir en casa",
+        "p2_variant": "47991926522030",
+        "p2_badge_top": "★ MÁS VENDIDO · RECOMENDADO",
+        "p2_title": "Lleva 2 Frascos",
+        "p2_subtitle": "Tratamiento continuo de 50 días",
+        "p2_old_price": "$220.000",
+        "p2_price": "$144.900",
+        "p2_unit_text": "Solo $72.450 por frasco",
+        "p2_save_tag": "AHORRAS $75.100 · EL MÁS POPULAR",
+        "p2_perk1": "Tratamiento Completo 1.000 ml",
+        "p2_perk2": "2 Frascos de 500 ml (50 tomas)",
+        "p2_perk3": "Envío Prioritario 100% Gratis",
+        "p2_perk4": "Pago Contraentrega en casa",
+        "p3_variant": "47991926489262",
+        "p3_badge_top": "MÁXIMO AHORRO",
+        "p3_title": "Lleva 3 Frascos",
+        "p3_subtitle": "Renovación neuromuscular de 75 días",
+        "p3_old_price": "$330.000",
+        "p3_price": "$184.900",
+        "p3_unit_text": "Solo $61.633 por frasco",
+        "p3_save_tag": "AHORRO MASIVO DE $145.100",
+        "p3_perk1": "3 Frascos de 500 ml (1.500 ml total)",
+        "p3_perk2": "Envío Prioritario 100% Gratis",
+        "p3_perk3": "Pago Contraentrega en casa"
+      }
+    },
+    "cod_steps": {
+      "type": "cit-cod-steps",
+      "settings": {
+        "badge": "CERO RIESGOS · 100% SEGURO",
+        "title": "¿Cómo funciona tu pedido contraentrega?",
+        "lead": "Comprar en World TV es seguro, rápido y sin adelantar dinero.",
+        "step1_title": "Pides en 30 Segundos",
+        "step1_desc": "Llenas el formulario con tus datos de entrega. No necesitas tarjeta de crédito ni transferencias bancarias.",
+        "step2_title": "Despacho Exprés Gratis",
+        "step2_desc": "Despachamos tu paquete con Envía, Coordinadora o Servientrega con guía de rastreo oficial en 24-48 horas.",
+        "step3_title": "Pagas al Recibir en Casa",
+        "step3_desc": "El mensajero llega a tu dirección, recibes tu Citrato de Magnesio original y pagas el valor exacto en efectivo."
+      }
+    },
+    "order_form": {
+      "type": "cit-order-form",
+      "settings": {
+        "tag": "PEDIDO RÁPIDO SIN TARJETAS",
+        "title": "Diligencia tus datos de entrega",
+        "lead": "Envío prioritario gratis a toda Colombia. Pagas en efectivo al recibir."
+      }
+    },
+    "reviews": {
+      "type": "cit-reviews",
+      "settings": {
+        "badge": "TESTIMONIOS REALES",
+        "title": "Lo que dicen quienes ya recuperaron su descanso",
+        "lead": "Más de 12.800 personas en Colombia confían en nuestro Citrato de Magnesio con manzanilla y menta para dormir mejor y vivir sin contracturas.",
+        "r1_initials": "LM",
+        "r1_author": "Liliana María Ospina",
+        "r1_city": "Medellín, Antioquia",
+        "r1_text": "Llevaba meses despertándome a las 3 a.m. con taquicardia y calambres horribles en las pantorrillas. Desde la primera semana tomando este citrato de magnesio líquido en la noche duermo de corrido hasta las 6 a.m. y me levanto con energía renovada.",
+        "r2_initials": "CR",
+        "r2_author": "Carlos Rodrigo Vega",
+        "r2_city": "Bogotá D.C.",
+        "r2_text": "Sufro de mucha tensión en el cuello y la espalda por trabajar sentado frente al computador. Este magnesio con menta y manzanilla me relajó los hombros increíblemente y tiene un sabor delicioso a naranja, nada empalagoso. El envío contraentrega fue impecable.",
+        "r3_initials": "AP",
+        "r3_author": "Adriana Patricia Gómez",
+        "r3_city": "Cali, Valle del Cauca",
+        "r3_text": "Pedí el paquete x 2 frascos. A diferencia de las pastillas que me caían pésimo al estómago, este líquido es muy suave y me ayudó muchísimo con la digestión lenta además de quitarme la ansiedad nocturna. 100% recomendado."
+      }
+    },
+    "faq": {
+      "type": "cit-faq",
+      "settings": {
+        "badge": "RESOLVEMOS TUS DUDAS",
+        "title": "Preguntas Frecuentes sobre el Citrato de Magnesio",
+        "lead": "Todo lo que necesitas saber antes de iniciar tu tratamiento de relajación y bienestar.",
+        "faq1_q": "¿Por qué el Citrato de Magnesio líquido es superior a las pastillas o cápsulas?",
+        "faq1_a": "Al encontrarse ya disuelto y ligado al ácido cítrico orgánico, tu organismo lo absorbe hasta 3 veces más rápido en el intestino sin necesidad de romper comprimidos compactos ni provocar irritación estomacal.",
+        "faq2_q": "¿A qué hora del día es mejor tomarlo?",
+        "faq2_a": "El momento más recomendado es en la noche, entre 30 y 45 minutos antes de acostarse. La manzanilla y el magnesio trabajan juntos para inducir el descanso y relajar la musculatura.",
+        "faq3_q": "¿Cuenta con Registro Sanitario INVIMA en Colombia?",
+        "faq3_a": "Sí, cuenta con Registro Sanitario Oficial vigente emitido por el INVIMA, garantizando pureza, seguridad alimentaria y calidad farmacéutica en todos sus ingredientes.",
+        "faq4_q": "¿En cuántos días comienzo a sentir los efectos?",
+        "faq4_a": "La relajación muscular y el alivio de la tensión se perciben desde las primeras tomas. La regularización del ciclo de sueño profundo y la disminución de calambres suelen consolidarse entre los primeros 5 y 10 días de uso continuo.",
+        "faq5_q": "¿Cómo funciona la entrega y el pago contraentrega?",
+        "faq5_a": "Despachamos de inmediato con transportadoras oficiales (Envía, Coordinadora, Servientrega) con envío 100% gratis. En 24 a 48 horas hábiles recibes en la puerta de tu hogar y pagas en efectivo al mensajero."
+      }
+    },
+    "sticky_bar": {
+      "type": "cit-sticky-bar",
+      "settings": {}
+    },
+    "footer": {
+      "type": "landing-footer",
+      "settings": {
+        "footer_text": "World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y entrega contraentrega en todo el país.",
+        "copyright_text": "© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.",
+        "bg_color": "#0A0A0F"
+      }
+    }
+  },
+  "order": [
+    "header",
+    "hero",
+    "credentials",
+    "benefits",
+    "ingredients",
+    "pricing",
+    "cod_steps",
+    "order_form",
+    "reviews",
+    "faq",
+    "footer",
+    "sticky_bar"
+  ]
+}

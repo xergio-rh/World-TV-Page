@@ -1,0 +1,164 @@
+<!-- 5. 5 ACTIVOS BOTÁNICOS Y MINERALES -->
+<section class="cnx-section" style="background: #08140E; border-top: 1px solid var(--cnx-border); border-bottom: 1px solid var(--cnx-border);" {{ section.shopify_attributes }}>
+  <div class="cnx-section-header">
+    {% if section.settings.badge_text != blank %}
+      <span class="cnx-section-badge">{{ section.settings.badge_text }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cnx-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead_text != blank %}
+      <p class="cnx-section-lead">
+        {{ section.settings.lead_text }}
+      </p>
+    {% endif %}
+  </div>
+
+  <div class="cnx-ingredients-grid">
+    {% if section.settings.ing_1_title != blank %}
+      <div class="cnx-ing-card">
+        <div class="cnx-ing-img-box">
+          <img src="{{ 'cannabix_ing_cbd.png' | asset_url }}" alt="Cannabidiol CBD" width="120" height="120" loading="lazy">
+        </div>
+        <h4>{{ section.settings.ing_1_title }}</h4>
+        {% if section.settings.ing_1_desc != blank %}
+          <p>{{ section.settings.ing_1_desc }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.ing_2_title != blank %}
+      <div class="cnx-ing-card">
+        <div class="cnx-ing-img-box">
+          <img src="{{ 'cannabix_ing_arnica.png' | asset_url }}" alt="Árnica Montana" width="120" height="120" loading="lazy">
+        </div>
+        <h4>{{ section.settings.ing_2_title }}</h4>
+        {% if section.settings.ing_2_desc != blank %}
+          <p>{{ section.settings.ing_2_desc }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.ing_3_title != blank %}
+      <div class="cnx-ing-card">
+        <div class="cnx-ing-img-box">
+          <img src="{{ 'cannabix_ing_magnesio.png' | asset_url }}" alt="Cloruro de Magnesio" width="120" height="120" loading="lazy">
+        </div>
+        <h4>{{ section.settings.ing_3_title }}</h4>
+        {% if section.settings.ing_3_desc != blank %}
+          <p>{{ section.settings.ing_3_desc }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.ing_4_title != blank %}
+      <div class="cnx-ing-card">
+        <div class="cnx-ing-img-box">
+          <img src="{{ 'cannabix_ing_colageno.png' | asset_url }}" alt="Colágeno Hidrolizado" width="120" height="120" loading="lazy">
+        </div>
+        <h4>{{ section.settings.ing_4_title }}</h4>
+        {% if section.settings.ing_4_desc != blank %}
+          <p>{{ section.settings.ing_4_desc }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.ing_5_title != blank %}
+      <div class="cnx-ing-card">
+        <div class="cnx-ing-img-box">
+          <img src="{{ 'cannabix_ing_vainilla.png' | asset_url }}" alt="Extracto de Vainilla" width="120" height="120" loading="lazy">
+        </div>
+        <h4>{{ section.settings.ing_5_title }}</h4>
+        {% if section.settings.ing_5_desc != blank %}
+          <p>{{ section.settings.ing_5_desc }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cannabix - Ingredientes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Etiqueta Superior",
+      "default": "SINERGIA NATURAL DE ALTO IMPACTO"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "5 Ingredientes Clave Formulados para Aliviar y Reparar"
+    },
+    {
+      "type": "textarea",
+      "id": "lead_text",
+      "label": "Descripción Introductoria",
+      "default": "Una combinación botánica y mineral pensada para actuar de manera localizada, estimulando la circulación y calmando los tejidos inflamados."
+    },
+    {
+      "type": "text",
+      "id": "ing_1_title",
+      "label": "Nombre Ingrediente 1",
+      "default": "Cannabidiol (CBD)"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_1_desc",
+      "label": "Detalle Ingrediente 1",
+      "default": "Poderoso fitocannabinoide no psicoactivo que interactúa con los receptores cutáneos para modular la percepción del dolor."
+    },
+    {
+      "type": "text",
+      "id": "ing_2_title",
+      "label": "Nombre Ingrediente 2",
+      "default": "Extracto de Árnica"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_2_desc",
+      "label": "Detalle Ingrediente 2",
+      "default": "Planta medicinal por excelencia para hematomas, distensiones, golpes y contracturas rebeldes."
+    },
+    {
+      "type": "text",
+      "id": "ing_3_title",
+      "label": "Nombre Ingrediente 3",
+      "default": "Cloruro de Magnesio"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_3_desc",
+      "label": "Detalle Ingrediente 3",
+      "default": "Mineral relajante neuromuscular que desactiva nudos y espasmos nocturnos."
+    },
+    {
+      "type": "text",
+      "id": "ing_4_title",
+      "label": "Nombre Ingrediente 4",
+      "default": "Colágeno Hidrolizado"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_4_desc",
+      "label": "Detalle Ingrediente 4",
+      "default": "Nutre la dermis protegiendo las fibras articulares superficiales."
+    },
+    {
+      "type": "text",
+      "id": "ing_5_title",
+      "label": "Nombre Ingrediente 5",
+      "default": "Extracto de Vainilla"
+    },
+    {
+      "type": "textarea",
+      "id": "ing_5_desc",
+      "label": "Detalle Ingrediente 5",
+      "default": "Aporta una agradable sensación térmica relajante y un aroma suave reconfortante."
+    }
+  ]
+}
+{% endschema %}

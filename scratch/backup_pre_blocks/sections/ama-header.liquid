@@ -1,0 +1,184 @@
+{%- style -%}
+  {% if section.settings.nav_bg != blank %}
+    #shopify-section-{{ section.id }} .ama-landing-nav { background-color: {{ section.settings.nav_bg }} !important; }
+  {% endif %}
+  {% if section.settings.ticker_bg != blank %}
+    #shopify-section-{{ section.id }} .ama-marquee-strip { background: {{ section.settings.ticker_bg }} !important; }
+  {% endif %}
+  {% if section.settings.ticker_text_color != blank %}
+    #shopify-section-{{ section.id }} .ama-marquee-strip { color: {{ section.settings.ticker_text_color }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .ama-nav-cta-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_color != blank %}
+    #shopify-section-{{ section.id }} .ama-nav-cta-btn { color: {{ section.settings.btn_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 1. BARRA SUPERIOR DE ANUNCIO CON TICKER CONTINUO -->
+<div class="ama-marquee-strip ama-amalaki-section" {{ section.shopify_attributes }}>
+  <div class="ama-marquee-track">
+    <div class="ama-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E53935" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+      {% if section.settings.ticker_1 != blank %}
+        <span>{{ section.settings.ticker_1 }}</span>
+      {% endif %}
+    </div>
+    <div class="ama-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      {% if section.settings.ticker_2 != blank %}
+        <span>{{ section.settings.ticker_2 }}</span>
+      {% endif %}
+    </div>
+    <div class="ama-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E53935" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      {% if section.settings.ticker_3 != blank %}
+        <span>{{ section.settings.ticker_3 }}</span>
+      {% endif %}
+    </div>
+    <div class="ama-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      {% if section.settings.ticker_4 != blank %}
+        <span>{{ section.settings.ticker_4 }}</span>
+      {% endif %}
+    </div>
+
+    <!-- Duplicado para loop infinito fluido -->
+    <div class="ama-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E53935" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+      {% if section.settings.ticker_1 != blank %}
+        <span>{{ section.settings.ticker_1 }}</span>
+      {% endif %}
+    </div>
+    <div class="ama-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      {% if section.settings.ticker_2 != blank %}
+        <span>{{ section.settings.ticker_2 }}</span>
+      {% endif %}
+    </div>
+    <div class="ama-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E53935" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+      {% if section.settings.ticker_3 != blank %}
+        <span>{{ section.settings.ticker_3 }}</span>
+      {% endif %}
+    </div>
+    <div class="ama-marquee-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+      {% if section.settings.ticker_4 != blank %}
+        <span>{{ section.settings.ticker_4 }}</span>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<!-- NAVEGACIÓN PRINCIPAL LANDING -->
+<nav class="ama-landing-nav ama-amalaki-section" {{ section.shopify_attributes }}>
+  <a href="/amalaki" class="ama-nav-logo" aria-label="World TV Colombia">
+    {% if section.settings.logo != blank %}
+      <img src="{{ section.settings.logo | image_url: width: 300 }}" alt="{{ shop.name }}" width="150" height="42" loading="eager">
+    {% else %}
+      <img src="{{ 'logo-white-text.png' | asset_url }}" alt="World TV Colombia" width="150" height="42" loading="eager">
+    {% endif %}
+  </a>
+
+  <div class="ama-nav-trust-pill">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E53935" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+    {% if section.settings.trust_badge != blank %}
+      <span>{{ section.settings.trust_badge }}</span>
+    {% endif %}
+  </div>
+
+  <button type="button" class="ama-nav-cta-btn" onclick="openAmalakiModal('46348453642414', 74900, '1 Frasco (500g)')">
+    {% if section.settings.cta_text != blank %}
+      <span>{{ section.settings.cta_text }}</span>
+    {% endif %}
+  </button>
+</nav>
+
+{% schema %}
+{
+  "name": "1. Header y Ticker",
+  "settings": [
+    {
+      "type": "header",
+      "content": "📢 Ticker Superior"
+    },
+    {
+      "type": "text",
+      "id": "ticker_1",
+      "label": "Mensaje 1",
+      "default": "DESPACHO PRIORITARIO HOY EN 24-48H"
+    },
+    {
+      "type": "text",
+      "id": "ticker_2",
+      "label": "Mensaje 2",
+      "default": "REGISTRO SANITARIO INVIMA OFICIAL"
+    },
+    {
+      "type": "text",
+      "id": "ticker_3",
+      "label": "Mensaje 3",
+      "default": "ENVÍO 100% GRATIS A TODA COLOMBIA"
+    },
+    {
+      "type": "text",
+      "id": "ticker_4",
+      "label": "Mensaje 4",
+      "default": "PAGAS AL RECIBIR EN EFECTIVO EN CASA"
+    },
+    {
+      "type": "color",
+      "id": "ticker_bg",
+      "label": "Fondo Ticker",
+      "default": "#160508"
+    },
+    {
+      "type": "color",
+      "id": "ticker_text_color",
+      "label": "Color Texto Ticker",
+      "default": "#E53935"
+    },
+    {
+      "type": "header",
+      "content": "🧭 Barra de Navegación"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo Personalizado"
+    },
+    {
+      "type": "text",
+      "id": "trust_badge",
+      "label": "Texto Badge Central",
+      "default": "Sabor Frutos Rojos · Fórmula Certificada"
+    },
+    {
+      "type": "text",
+      "id": "cta_text",
+      "label": "Texto Botón CTA",
+      "default": "PEDIR CONTRAENTREGA"
+    },
+    {
+      "type": "color",
+      "id": "nav_bg",
+      "label": "Fondo Navegación",
+      "default": "#12070A"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color Botón CTA",
+      "default": "#F59E0B"
+    },
+    {
+      "type": "color",
+      "id": "btn_color",
+      "label": "Color Texto Botón",
+      "default": "#12070A"
+    }
+  ]
+}
+{% endschema %}

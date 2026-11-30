@@ -1,0 +1,169 @@
+<!-- 8. FORMULARIO DIRECTO INLINE EN LA PÁGINA -->
+<section class="cm-order-form-section cm-colageno-section" id="pedido-directo" {{ section.shopify_attributes }}>
+  <div class="cm-section-container small">
+    <div class="cm-section-header">
+      {% if section.settings.tag != blank %}
+        <span class="cm-section-badge">{{ section.settings.tag }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="cm-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="cm-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <form class="cm-order-card" id="cmInlineOrderForm" onsubmit="submitColagenoInlineOrder(event)">
+      
+      <!-- Selector de Paquete Integrado -->
+      <div class="cm-form-packages-block">
+        <label class="cm-form-label">Selecciona tu Paquete:</label>
+        <div class="cm-modal-packages" id="cmInlinePackages">
+          
+          <label class="cm-modal-pkg-item" onclick="selectColagenoInlinePkg('47991856267438', 84900, '1 Frasco (500 ml)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="cm_inline_pack" value="47991856267438">
+              <div class="cm-modal-pkg-info">
+                <strong>1 Frasco (500 ml) · Tratamiento 30 días</strong>
+                <span>Envío Incluido a Colombia</span>
+              </div>
+            </div>
+            <div class="cm-modal-pkg-price">$84.900</div>
+          </label>
+
+          <label class="cm-modal-pkg-item active" onclick="selectColagenoInlinePkg('47991856300206', 144900, 'Paquete x 2 (Más Vendido)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="cm_inline_pack" value="47991856300206" checked>
+              <div class="cm-modal-pkg-info">
+                <strong>2 Frascos (1.000 ml) · MÁS POPULAR</strong>
+                <span>Tratamiento 60 días · Ahorras $75.100</span>
+              </div>
+            </div>
+            <div class="cm-modal-pkg-price">$144.900</div>
+          </label>
+
+          <label class="cm-modal-pkg-item" onclick="selectColagenoInlinePkg('47991856332974', 184900, 'Paquete x 3 (Mayor Ahorro)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="cm_inline_pack" value="47991856332974">
+              <div class="cm-modal-pkg-info">
+                <strong>3 Frascos (1.500 ml) · MÁXIMO AHORRO</strong>
+                <span>Tratamiento 90 días · Ahorras $145.100</span>
+              </div>
+            </div>
+            <div class="cm-modal-pkg-price">$184.900</div>
+          </label>
+
+        </div>
+      </div>
+
+      <!-- Campos de Entrega -->
+      <div class="cm-form-group">
+        <label for="cmInlineNombre">Nombre y Apellido Completo *</label>
+        <input type="text" id="cmInlineNombre" required placeholder="Ej: Patricia Elena Morales">
+      </div>
+
+      <div class="cm-form-group">
+        <label for="cmInlineTelefono">Teléfono Celular (WhatsApp) *</label>
+        <input type="tel" id="cmInlineTelefono" required placeholder="Ej: 310 123 4567">
+      </div>
+
+      <div class="cm-form-row">
+        <div class="cm-form-group">
+          <label for="cmInlineDepto">Departamento *</label>
+          <select id="cmInlineDepto" required>
+            <option value="">Selecciona tu departamento...</option>
+            <option value="Antioquia">Antioquia</option>
+            <option value="Bogotá D.C.">Bogotá D.C.</option>
+            <option value="Valle del Cauca">Valle del Cauca</option>
+            <option value="Cundinamarca">Cundinamarca</option>
+            <option value="Atlántico">Atlántico</option>
+            <option value="Santander">Santander</option>
+            <option value="Bolívar">Bolívar</option>
+            <option value="Tolima">Tolima</option>
+            <option value="Caldas">Caldas</option>
+            <option value="Risaralda">Risaralda</option>
+            <option value="Huila">Huila</option>
+            <option value="Boyacá">Boyacá</option>
+            <option value="Meta">Meta</option>
+            <option value="Norte de Santander">Norte de Santander</option>
+            <option value="Quindío">Quindío</option>
+            <option value="Cesar">Cesar</option>
+            <option value="Córdoba">Córdoba</option>
+            <option value="Cauca">Cauca</option>
+            <option value="Nariño">Nariño</option>
+            <option value="Magdalena">Magdalena</option>
+            <option value="Sucre">Sucre</option>
+          </select>
+        </div>
+
+        <div class="cm-form-group">
+          <label for="cmInlineCiudad">Ciudad / Municipio *</label>
+          <input type="text" id="cmInlineCiudad" required placeholder="Ej: Cali / Palmira">
+        </div>
+      </div>
+
+      <div class="cm-form-group">
+        <label for="cmInlineDireccion">Dirección Completa de Entrega *</label>
+        <input type="text" id="cmInlineDireccion" required placeholder="Ej: Carrera 15 # 85-30 Apto 501">
+      </div>
+
+      <div class="cm-form-group">
+        <label for="cmInlineNotas">Barrio o Indicaciones (Opcional)</label>
+        <input type="text" id="cmInlineNotas" placeholder="Ej: Casa esquinera blanca, reja negra">
+      </div>
+
+      <!-- Resumen del Pedido -->
+      <div class="cm-order-summary">
+        <div class="cm-sum-row">
+          <span>Producto:</span>
+          <strong id="cmInlineSumTitle">Paquete x 2 (Más Vendido)</strong>
+        </div>
+        <div class="cm-sum-row">
+          <span>Envío a Colombia:</span>
+          <strong class="cm-free-shipping">¡GRATIS! ($0)</strong>
+        </div>
+        <div class="cm-sum-row total">
+          <span>Total a Pagar en Efectivo:</span>
+          <strong id="cmInlineSumTotal">$144.900 COP</strong>
+        </div>
+      </div>
+
+      <!-- Botón de Confirmación -->
+      <button type="submit" class="cm-form-submit-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+        <span>CONFIRMAR PEDIDO CONTRAENTREGA</span>
+      </button>
+
+      <p class="cm-form-security-note">
+        🔒 Tus datos están protegidos. Te contactaremos por WhatsApp con el número de guía de tu despacho.
+      </p>
+
+    </form>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "8. Formulario de Pedido",
+  "settings": [
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Tag Superior",
+      "default": "PEDIDO RÁPIDO SIN TARJETAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Formulario",
+      "default": "Diligencia tus datos de entrega"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Envío prioritario incluido a toda Colombia. Pagas en efectivo al recibir."
+    }
+  ]
+}
+{% endschema %}

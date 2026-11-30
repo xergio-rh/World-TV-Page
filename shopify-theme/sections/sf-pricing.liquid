@@ -1,0 +1,417 @@
+<!-- 7. TABLA DE PAQUETES Y PRECIOS PROMOCIONALES -->
+<section class="sf-pricing-section sf-serum-section" id="ofertas" {{ section.shopify_attributes }}>
+  <div class="sf-section-container">
+    <div class="sf-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="sf-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="sf-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="sf-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="sf-bundles-grid">
+      
+      <!-- PAQUETE 1: 1 FRASCO -->
+      {% if section.settings.p1_title != blank %}
+        <div class="sf-bundle-card" onclick="openSerumModal('{{ section.settings.p1_variant | default: '47994789134510' }}', 118405, '{{ section.settings.p1_title | escape }}')">
+          <div class="sf-bundle-top">
+            <h3>{{ section.settings.p1_title }}</h3>
+            {% if section.settings.p1_subtitle != blank %}
+              <p class="sf-bundle-subtitle">{{ section.settings.p1_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.pkg_1_img != blank %}
+            <img class="sf-bundle-img" src="{{ section.settings.pkg_1_img | image_url: width: 400 }}" alt="{{ section.settings.p1_title }}" width="175" height="160" loading="eager">
+          {% else %}
+            <img class="sf-bundle-img" src="{{ 'serum_x1.png' | asset_url }}" alt="1 Frasco Sérum Facial Vitamina C" width="175" height="160" loading="eager">
+          {% endif %}
+          <div class="sf-bundle-pricing">
+            {% if section.settings.p1_old_price != blank %}
+              <span class="sf-b-old">{{ section.settings.p1_old_price }}</span>
+            {% endif %}
+            {% if section.settings.p1_price != blank %}
+              <div class="sf-b-current">{{ section.settings.p1_price }} <small>COP</small></div>
+            {% endif %}
+            {% if section.settings.p1_save_tag != blank %}
+              <span class="sf-b-tag green">{{ section.settings.p1_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="sf-bundle-perks">
+            {% if section.settings.p1_perk1 != blank %}<li>✓ {{ section.settings.p1_perk1 }}</li>{% endif %}
+            {% if section.settings.p1_perk2 != blank %}<li>✓ {{ section.settings.p1_perk2 }}</li>{% endif %}
+            {% if section.settings.p1_perk3 != blank %}<li>✓ {{ section.settings.p1_perk3 }}</li>{% endif %}
+            {% if section.settings.p1_perk4 != blank %}<li>✓ {{ section.settings.p1_perk4 }}</li>{% endif %}
+          </ul>
+          {% if section.settings.p1_btn_text != blank %}
+            <button type="button" class="sf-bundle-btn secondary">{{ section.settings.p1_btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- PAQUETE 2: 2 FRASCOS (MÁS VENDIDO / RECOMENDADO) -->
+      {% if section.settings.p2_title != blank %}
+        <div class="sf-bundle-card featured" onclick="openSerumModal('{{ section.settings.p2_variant | default: '47994789101742' }}', 199900, '{{ section.settings.p2_title | escape }}')">
+          {% if section.settings.p2_ribbon != blank %}
+            <div class="sf-bundle-ribbon">{{ section.settings.p2_ribbon }}</div>
+          {% endif %}
+          <div class="sf-bundle-top">
+            <h3>{{ section.settings.p2_title }}</h3>
+            {% if section.settings.p2_subtitle != blank %}
+              <p class="sf-bundle-subtitle">{{ section.settings.p2_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.pkg_2_img != blank %}
+            <img class="sf-bundle-img" src="{{ section.settings.pkg_2_img | image_url: width: 400 }}" alt="{{ section.settings.p2_title }}" width="175" height="160" loading="eager">
+          {% else %}
+            <img class="sf-bundle-img" src="{{ 'serum_x2.png' | asset_url }}" alt="2 Frascos Sérum Facial Vitamina C" width="175" height="160" loading="eager">
+          {% endif %}
+          <div class="sf-bundle-pricing">
+            {% if section.settings.p2_old_price != blank %}
+              <span class="sf-b-old">{{ section.settings.p2_old_price }}</span>
+            {% endif %}
+            {% if section.settings.p2_price != blank %}
+              <div class="sf-b-current">{{ section.settings.p2_price }} <small>COP</small></div>
+            {% endif %}
+            {% if section.settings.p2_unit_text != blank %}
+              <span class="sf-b-unit">{{ section.settings.p2_unit_text }}</span>
+            {% endif %}
+            {% if section.settings.p2_save_tag != blank %}
+              <span class="sf-b-tag gold">{{ section.settings.p2_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="sf-bundle-perks">
+            {% if section.settings.p2_perk1 != blank %}<li>⭐ {{ section.settings.p2_perk1 }}</li>{% endif %}
+            {% if section.settings.p2_perk2 != blank %}<li>✓ {{ section.settings.p2_perk2 }}</li>{% endif %}
+            {% if section.settings.p2_perk3 != blank %}<li>✓ {{ section.settings.p2_perk3 }}</li>{% endif %}
+            {% if section.settings.p2_perk4 != blank %}<li>✓ {{ section.settings.p2_perk4 }}</li>{% endif %}
+          </ul>
+          {% if section.settings.p2_btn_text != blank %}
+            <button type="button" class="sf-bundle-btn primary">{{ section.settings.p2_btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- PAQUETE 3: 3 FRASCOS (MÁXIMO AHORRO) -->
+      {% if section.settings.p3_title != blank %}
+        <div class="sf-bundle-card" onclick="openSerumModal('{{ section.settings.p3_variant | default: '47994789068974' }}', 269900, '{{ section.settings.p3_title | escape }}')">
+          {% if section.settings.p3_ribbon != blank %}
+            <div class="sf-bundle-ribbon" style="background: linear-gradient(135deg, #10B981, #059669); color: #FFF;">{{ section.settings.p3_ribbon }}</div>
+          {% endif %}
+          <div class="sf-bundle-top">
+            <h3>{{ section.settings.p3_title }}</h3>
+            {% if section.settings.p3_subtitle != blank %}
+              <p class="sf-bundle-subtitle">{{ section.settings.p3_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.pkg_3_img != blank %}
+            <img class="sf-bundle-img" src="{{ section.settings.pkg_3_img | image_url: width: 400 }}" alt="{{ section.settings.p3_title }}" width="175" height="160" loading="eager">
+          {% else %}
+            <img class="sf-bundle-img" src="{{ 'serum_x3.png' | asset_url }}" alt="3 Frascos Sérum Facial Vitamina C" width="175" height="160" loading="eager">
+          {% endif %}
+          <div class="sf-bundle-pricing">
+            {% if section.settings.p3_old_price != blank %}
+              <span class="sf-b-old">{{ section.settings.p3_old_price }}</span>
+            {% endif %}
+            {% if section.settings.p3_price != blank %}
+              <div class="sf-b-current">{{ section.settings.p3_price }} <small>COP</small></div>
+            {% endif %}
+            {% if section.settings.p3_unit_text != blank %}
+              <span class="sf-b-unit">{{ section.settings.p3_unit_text }}</span>
+            {% endif %}
+            {% if section.settings.p3_save_tag != blank %}
+              <span class="sf-b-tag green">{{ section.settings.p3_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="sf-bundle-perks">
+            {% if section.settings.p3_perk1 != blank %}<li>💎 {{ section.settings.p3_perk1 }}</li>{% endif %}
+            {% if section.settings.p3_perk2 != blank %}<li>✓ {{ section.settings.p3_perk2 }}</li>{% endif %}
+            {% if section.settings.p3_perk3 != blank %}<li>✓ {{ section.settings.p3_perk3 }}</li>{% endif %}
+            {% if section.settings.p3_perk4 != blank %}<li>✓ {{ section.settings.p3_perk4 }}</li>{% endif %}
+          </ul>
+          {% if section.settings.p3_btn_text != blank %}
+            <button type="button" class="sf-bundle-btn secondary">{{ section.settings.p3_btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "7. Paquetes y Precios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "PROMOCIONES EXCLUSIVAS DE HOY"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Elige tu tratamiento de luminosidad facial"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Lead Sección",
+      "default": "Envío prioritario incluido a toda Colombia. Pagas en efectivo únicamente cuando el repartidor te entregue en tus manos."
+    },
+    {
+      "type": "header",
+      "content": "Paquete 1 (1 Frasco)"
+    },
+    {
+      "type": "text",
+      "id": "p1_variant",
+      "label": "ID Variante Paquete 1",
+      "default": "47994789134510"
+    },
+    {
+      "type": "text",
+      "id": "p1_title",
+      "label": "Título Paquete 1",
+      "default": "Lleva 1 Frasco"
+    },
+    {
+      "type": "text",
+      "id": "p1_subtitle",
+      "label": "Subtítulo Paquete 1",
+      "default": "Tratamiento inicial de 30 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "pkg_1_img",
+      "label": "Imagen Paquete 1"
+    },
+    {
+      "type": "text",
+      "id": "p1_old_price",
+      "label": "Precio Anterior P1",
+      "default": "$130.000"
+    },
+    {
+      "type": "text",
+      "id": "p1_price",
+      "label": "Precio Actual P1",
+      "default": "$118.405"
+    },
+    {
+      "type": "text",
+      "id": "p1_save_tag",
+      "label": "Tag Ahorro P1",
+      "default": "AHORRAS $11.595"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk1",
+      "label": "Beneficio 1 P1",
+      "default": "1 Frasco Sérum Facial con Gotero (20 ml)"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk2",
+      "label": "Beneficio 2 P1",
+      "default": "Envío Incluido a Toda Colombia"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk3",
+      "label": "Beneficio 3 P1",
+      "default": "Pagas al recibir en efectivo en casa"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk4",
+      "label": "Beneficio 4 P1"
+    },
+    {
+      "type": "text",
+      "id": "p1_btn_text",
+      "label": "Texto Botón P1",
+      "default": "ELEGIR ESTE PAQUETE"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 2 (2 Frascos - Más Vendido)"
+    },
+    {
+      "type": "text",
+      "id": "p2_variant",
+      "label": "ID Variante Paquete 2",
+      "default": "47994789101742"
+    },
+    {
+      "type": "text",
+      "id": "p2_ribbon",
+      "label": "Ribbon Superior P2",
+      "default": "★ MÁS VENDIDO · RECOMENDADO"
+    },
+    {
+      "type": "text",
+      "id": "p2_title",
+      "label": "Título Paquete 2",
+      "default": "Lleva 2 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p2_subtitle",
+      "label": "Subtítulo Paquete 2",
+      "default": "Dúo Luminosidad Continua (60 días)"
+    },
+    {
+      "type": "image_picker",
+      "id": "pkg_2_img",
+      "label": "Imagen Paquete 2"
+    },
+    {
+      "type": "text",
+      "id": "p2_old_price",
+      "label": "Precio Anterior P2",
+      "default": "$260.000"
+    },
+    {
+      "type": "text",
+      "id": "p2_price",
+      "label": "Precio Actual P2",
+      "default": "$199.900"
+    },
+    {
+      "type": "text",
+      "id": "p2_unit_text",
+      "label": "Texto Precio Unitario P2",
+      "default": "Solo $99.950 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p2_save_tag",
+      "label": "Tag Ahorro P2",
+      "default": "AHORRAS $60.100 · EL MÁS POPULAR"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk1",
+      "label": "Beneficio 1 P2",
+      "default": "Tratamiento Dermo-Intensivo 40 ml"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk2",
+      "label": "Beneficio 2 P2",
+      "default": "2 Frascos Sérum Facial Vitamina C"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk3",
+      "label": "Beneficio 3 P2",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk4",
+      "label": "Beneficio 4 P2",
+      "default": "Pago Contraentrega en casa"
+    },
+    {
+      "type": "text",
+      "id": "p2_btn_text",
+      "label": "Texto Botón P2",
+      "default": "ELEGIR ESTE PAQUETE"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 3 (3 Frascos - Máximo Ahorro)"
+    },
+    {
+      "type": "text",
+      "id": "p3_variant",
+      "label": "ID Variante Paquete 3",
+      "default": "47994789068974"
+    },
+    {
+      "type": "text",
+      "id": "p3_ribbon",
+      "label": "Ribbon Superior P3",
+      "default": "MÁXIMO AHORRO"
+    },
+    {
+      "type": "text",
+      "id": "p3_title",
+      "label": "Título Paquete 3",
+      "default": "Lleva 3 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p3_subtitle",
+      "label": "Subtítulo Paquete 3",
+      "default": "Tratamiento Clínico Completo (90 días)"
+    },
+    {
+      "type": "image_picker",
+      "id": "pkg_3_img",
+      "label": "Imagen Paquete 3"
+    },
+    {
+      "type": "text",
+      "id": "p3_old_price",
+      "label": "Precio Anterior P3",
+      "default": "$390.000"
+    },
+    {
+      "type": "text",
+      "id": "p3_price",
+      "label": "Precio Actual P3",
+      "default": "$269.900"
+    },
+    {
+      "type": "text",
+      "id": "p3_unit_text",
+      "label": "Texto Precio Unitario P3",
+      "default": "Solo $89.966 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p3_save_tag",
+      "label": "Tag Ahorro P3",
+      "default": "AHORRAS $120.100"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk1",
+      "label": "Beneficio 1 P3",
+      "default": "Máxima Despigmentación & Antiedad"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk2",
+      "label": "Beneficio 2 P3",
+      "default": "3 Frascos Sérum Facial Vitamina C (60 ml)"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk3",
+      "label": "Beneficio 3 P3",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk4",
+      "label": "Beneficio 4 P3",
+      "default": "Pago Contraentrega en casa"
+    },
+    {
+      "type": "text",
+      "id": "p3_btn_text",
+      "label": "Texto Botón P3",
+      "default": "ELEGIR ESTE PAQUETE"
+    }
+  ]
+}
+{% endschema %}

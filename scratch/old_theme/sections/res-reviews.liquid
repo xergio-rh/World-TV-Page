@@ -1,0 +1,225 @@
+{%- style -%}
+  {% if section.settings.bg_color != blank %}
+    #shopify-section-{{ section.id }} .res-reviews-section { background: {{ section.settings.bg_color }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-review-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .res-review-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+  {% if section.settings.author_color != blank %}
+    #shopify-section-{{ section.id }} .res-review-author { color: {{ section.settings.author_color }} !important; }
+  {% endif %}
+  {% if section.settings.comment_color != blank %}
+    #shopify-section-{{ section.id }} .res-review-comment { color: {{ section.settings.comment_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 8. RESEÑAS Y PRUEBA SOCIAL -->
+<section class="res-reviews-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    {% if section.settings.badge != blank %}
+      <div class="res-section-badge">{{ section.settings.badge }}</div>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="res-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="res-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="res-reviews-grid">
+    <!-- Testimonio 1 -->
+    {% if section.settings.r1_author != blank %}
+      <div class="res-review-card">
+        <div class="res-review-header">
+          <div>
+            <div class="res-review-author">{{ section.settings.r1_author }}</div>
+            {% if section.settings.r1_city != blank %}
+              <div class="res-review-location">{{ section.settings.r1_city }}</div>
+            {% endif %}
+          </div>
+          <span class="res-verified-pill">Compra Verificada</span>
+        </div>
+        <div class="res-stars-svg-row">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.r1_comment != blank %}
+          <p class="res-review-comment">{{ section.settings.r1_comment }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <!-- Testimonio 2 -->
+    {% if section.settings.r2_author != blank %}
+      <div class="res-review-card">
+        <div class="res-review-header">
+          <div>
+            <div class="res-review-author">{{ section.settings.r2_author }}</div>
+            {% if section.settings.r2_city != blank %}
+              <div class="res-review-location">{{ section.settings.r2_city }}</div>
+            {% endif %}
+          </div>
+          <span class="res-verified-pill">Compra Verificada</span>
+        </div>
+        <div class="res-stars-svg-row">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.r2_comment != blank %}
+          <p class="res-review-comment">{{ section.settings.r2_comment }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <!-- Testimonio 3 -->
+    {% if section.settings.r3_author != blank %}
+      <div class="res-review-card">
+        <div class="res-review-header">
+          <div>
+            <div class="res-review-author">{{ section.settings.r3_author }}</div>
+            {% if section.settings.r3_city != blank %}
+              <div class="res-review-location">{{ section.settings.r3_city }}</div>
+            {% endif %}
+          </div>
+          <span class="res-verified-pill">Compra Verificada</span>
+        </div>
+        <div class="res-stars-svg-row">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.r3_comment != blank %}
+          <p class="res-review-comment">{{ section.settings.r3_comment }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "9. Testimonios y Reseñas",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta",
+      "default": "EXPERIENCIAS REALES"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Lo que dicen quienes ya lo toman a diario"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Más de 8.400 personas en Colombia protegen sus células y revitalizan su piel con Resveratrol Líquido."
+    },
+    {
+      "type": "header",
+      "content": "⭐ Reseña 1"
+    },
+    {
+      "type": "text",
+      "id": "r1_author",
+      "label": "Nombre",
+      "default": "Claudia Elena Restrepo"
+    },
+    {
+      "type": "text",
+      "id": "r1_city",
+      "label": "Ciudad",
+      "default": "Medellín, Antioquia"
+    },
+    {
+      "type": "textarea",
+      "id": "r1_comment",
+      "label": "Comentario",
+      "default": "\"Llevo 3 semanas tomándolo en ayunas. El sabor a uva y ciruela es delicioso y lo mejor es que mi piel se siente mucho más hidratada y luminosa. Hasta la caída del cabello se frenó gracias a la biotina.\""
+    },
+    {
+      "type": "header",
+      "content": "⭐ Reseña 2"
+    },
+    {
+      "type": "text",
+      "id": "r2_author",
+      "label": "Nombre",
+      "default": "Fernando Gómez V."
+    },
+    {
+      "type": "text",
+      "id": "r2_city",
+      "label": "Ciudad",
+      "default": "Bogotá D.C."
+    },
+    {
+      "type": "textarea",
+      "id": "r2_comment",
+      "label": "Comentario",
+      "default": "\"Tenía problemas de pesadez y cansancio en las tardes. Me encanta que sea líquido porque se absorbe de inmediato y no me cae pesado al estómago. El paquete de 2 me llegó en 48 horas.\""
+    },
+    {
+      "type": "header",
+      "content": "⭐ Reseña 3"
+    },
+    {
+      "type": "text",
+      "id": "r3_author",
+      "label": "Nombre",
+      "default": "María Alejandra Durán"
+    },
+    {
+      "type": "text",
+      "id": "r3_city",
+      "label": "Ciudad",
+      "default": "Cali, Valle del Cauca"
+    },
+    {
+      "type": "textarea",
+      "id": "r3_comment",
+      "label": "Comentario",
+      "default": "\"Excelente atención y el pago contraentrega me dio total confianza. Tenía manchas solares y líneas de expresión que han mejorado notablemente. Ya voy por mi segundo frasco.\""
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    }
+  ],
+  "presets": [
+    {
+      "name": "9. Testimonios y Reseñas"
+    }
+  ]
+}
+{% endschema %}
+

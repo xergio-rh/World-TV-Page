@@ -1,0 +1,149 @@
+<!-- 10. PREGUNTAS FRECUENTES -->
+<section class="cm-faq-section cm-colageno-section" id="faq" {{ section.shopify_attributes }}>
+  <div class="cm-section-container small">
+    <div class="cm-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="cm-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="cm-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="cm-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="cm-faq-list">
+      {% if section.settings.faq1_q != blank %}
+      <details class="cm-faq-item">
+        <summary>{{ section.settings.faq1_q }}</summary>
+        <div class="cm-faq-answer">
+          <p>{{ section.settings.faq1_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq2_q != blank %}
+      <details class="cm-faq-item">
+        <summary>{{ section.settings.faq2_q }}</summary>
+        <div class="cm-faq-answer">
+          <p>{{ section.settings.faq2_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq3_q != blank %}
+      <details class="cm-faq-item">
+        <summary>{{ section.settings.faq3_q }}</summary>
+        <div class="cm-faq-answer">
+          <p>{{ section.settings.faq3_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq4_q != blank %}
+      <details class="cm-faq-item">
+        <summary>{{ section.settings.faq4_q }}</summary>
+        <div class="cm-faq-answer">
+          <p>{{ section.settings.faq4_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq5_q != blank %}
+      <details class="cm-faq-item">
+        <summary>{{ section.settings.faq5_q }}</summary>
+        <div class="cm-faq-answer">
+          <p>{{ section.settings.faq5_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "10. Preguntas Frecuentes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "RESOLVEMOS TUS DUDAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Preguntas Frecuentes sobre el Colágeno Marino"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Todo lo que necesitas saber antes de iniciar tu tratamiento."
+    },
+    {
+      "type": "text",
+      "id": "faq1_q",
+      "label": "Pregunta 1",
+      "default": "¿Qué diferencia tiene el Colágeno Marino frente al colágeno bovino común?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq1_a",
+      "label": "Respuesta 1",
+      "default": "El colágeno marino de tipo I posee péptidos con un peso molecular mucho menor que el colágeno bovino o porcino. Esto se traduce en una biodisponibilidad y tasa de asimilación hasta 1.5 veces más rápida en articulaciones, cartílagos y dermis."
+    },
+    {
+      "type": "text",
+      "id": "faq2_q",
+      "label": "Pregunta 2",
+      "default": "¿Cómo y a qué hora se debe tomar?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq2_a",
+      "label": "Respuesta 2",
+      "default": "Toma una copa dosificadora (15 ml) al día, preferiblemente en la mañana en ayunas o antes de la primera comida. Puedes tomarlo directamente o diluido en medio vaso de agua o jugo natural."
+    },
+    {
+      "type": "text",
+      "id": "faq3_q",
+      "label": "Pregunta 3",
+      "default": "¿Tiene Registro Sanitario Oficial INVIMA?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq3_a",
+      "label": "Respuesta 3",
+      "default": "Sí, cuenta con Registro Sanitario Vigente expedido por el INVIMA en Colombia, certificando los más altos estándares de inocuidad y buenas prácticas de manufactura."
+    },
+    {
+      "type": "text",
+      "id": "faq4_q",
+      "label": "Pregunta 4",
+      "default": "¿En cuánto tiempo se sienten los resultados?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq4_a",
+      "label": "Respuesta 4",
+      "default": "La disminución del dolor articular y el alivio de la rigidez matutina se notan usualmente entre los primeros 10 y 15 días. La hidratación dérmica y el fortalecimiento de uñas y cabello se consolidan a partir de la tercera semana de uso diario."
+    },
+    {
+      "type": "text",
+      "id": "faq5_q",
+      "label": "Pregunta 5",
+      "default": "¿Cómo es la entrega y el pago contraentrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq5_a",
+      "label": "Respuesta 5",
+      "default": "Haces tu pedido en el formulario, te enviamos el producto con flete 100% gratuito por Servientrega, Envía o Coordinadora, y le pagas al repartidor en efectivo cuando lo recibas en tus manos."
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,88 @@
+<!-- MAIN PRODUCT SECTION: RESVERATROL 500 ML -->
+<main class="product-main-container">
+  <div class="product-grid-layout">
+   
+    <!-- COLUMNA IZQUIERDA: GALERÍA DE IMÁGENES -->
+    <div class="product-gallery-card">
+      <div class="main-image-box">
+        <img id="mainProductImgResveratrol" src="{{ 'resveratrol_x1.png' | asset_url }}" alt="Resveratrol 500 ml" width="823" height="823" loading="lazy" decoding="async">
+      </div>
+      <div class="thumbs-row">
+        <div class="thumb-item active" onclick="var m=document.getElementById('mainProductImgResveratrol'); if(m) m.src='{{ 'resveratrol_x1.png' | asset_url }}';">
+          <img src="{{ 'resveratrol_x1.png' | asset_url }}" alt="Vista 1" width="823" height="823" loading="lazy" decoding="async">
+        </div>
+        <div class="thumb-item" onclick="var m=document.getElementById('mainProductImgResveratrol'); if(m) m.src='{{ 'resveratrol_x2_official.png' | asset_url }}';">
+          <img src="{{ 'resveratrol_x2_official.png' | asset_url }}" alt="Vista 2" width="500" height="500" loading="lazy" decoding="async">
+        </div>
+        <div class="thumb-item" onclick="var m=document.getElementById('mainProductImgResveratrol'); if(m) m.src='{{ 'resveratrol_x3.png' | asset_url }}';">
+          <img src="{{ 'resveratrol_x3.png' | asset_url }}" alt="Vista 3" width="500" height="500" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+
+    <!-- COLUMNA DERECHA: INFORMACIÓN, COMPRA Y DESCRIPCIÓN EXTENDIDA -->
+    <div class="product-info-card">
+      <span class="brand-tag">WORLDTV COLOMBIA</span>
+      <h1 class="product-title-main">Resveratrol 500 ml – Fórmula Única</h1>
+      <h2 class="product-subtitle-main">500 ml - Bebida Funcional Antioxidante con Colágeno, Biotina y Prebióticos</h2>
+      <div class="rating-row">
+        <div class="stars"></div>
+        <span class="rating-num">4.9</span>
+        <span class="reviews-count">+500 reseñas verificadas</span>
+      </div>
+      <div class="pricing-box">
+        <del class="old-price">$125.000</del>
+        <span class="current-price">$101.500 <small>COP</small></span>
+        <span class="save-pill">Ahorra $23.500</span>
+      </div>
+
+      <div class="stock-dispatch-badge" style="margin-top: 10px; margin-bottom: 14px;">
+        <span class="stock-dot"></span>
+        <span class="stock-text"><strong>Disponible para despacho hoy</strong> &bull; Entrega en 24-48h a toda Colombia</span>
+      </div>
+
+      <input type="hidden" id="selectedVariantIdRes" value="46782983700654">
+
+      <!-- SELECTOR DE PAQUETES -->
+      <div class="bundle-selector">
+        <label class="bundle-title">PAQUETES</label>
+        <div class="bundle-options">
+          <div class="bundle-card active" onclick="selectResveratrolCard(this, '46782983700654', 101500, 125000, 'Una Unidad', '{{ 'resveratrol_x1.png' | asset_url }}')">
+            <input type="radio" name="res_pack" checked>
+            <div class="bundle-info">
+              <span class="bundle-name">Una Unidad (500 ml)</span>
+              <span class="bundle-price">$101.500,00</span>
+            </div>
+          </div>
+          <div class="bundle-card popular" onclick="selectResveratrolCard(this, '46782983733422', 144900, 203000, 'Paquete x 2', '{{ 'resveratrol_x2_official.png' | asset_url }}')">
+            <span class="popular-tag">MÁS VENDIDO</span>
+            <input type="radio" name="res_pack">
+            <div class="bundle-info">
+              <span class="bundle-name">Paquete x 2 (1.000 ml)</span>
+              <span class="bundle-old-price">$203.000,00</span>
+              <span class="bundle-price">$144.900,00</span>
+            </div>
+          </div>
+          <div class="bundle-card" onclick="selectResveratrolCard(this, '46782983766190', 194900, 304500, 'Paquete x 3', '{{ 'resveratrol_x3.png' | asset_url }}')">
+            <span class="popular-tag" style="background:#34D399; color:#062817;">MÁXIMO AHORRO</span>
+            <input type="radio" name="res_pack">
+            <div class="bundle-info">
+              <span class="bundle-name">Paquete x 3 (1.500 ml)</span>
+              <span class="bundle-old-price">$304.500,00</span>
+              <span class="bundle-price">$194.900,00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="product-description-short">
+        Bebida funcional líquida con Resveratrol, Colágeno Hidrolizado, Biotina y Fibra Prebiótica. Elaborada con extractos naturales de uvas y ciruelas, sin azúcares añadidos, para proteger tus células del daño oxidativo, apoyar la salud cardiovascular y revitalizar tu piel y cabello.
+      </p>
+
+      <div class="product-actions">
+        <a href="/resveratrol" class="btn-primary buy-now-btn" style="text-align: center; display: block; text-decoration: none;">VER PÁGINA EXCLUSIVA RESVERATROL</a>
+      </div>
+    </div>
+  </div>
+</main>
+

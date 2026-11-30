@@ -1,0 +1,205 @@
+{
+  "sections": {
+    "header": {
+      "type": "res-header",
+      "settings": {
+        "ticker_1": "DESPACHO PRIORITARIO HOY EN 24-48H",
+        "ticker_2": "REGISTRO SANITARIO INVIMA OFICIAL",
+        "ticker_3": "ENVÍO 100% GRATIS A TODA COLOMBIA",
+        "ticker_4": "PAGAS AL RECIBIR EN EFECTIVO EN CASA",
+        "trust_badge": "Antioxidante Celular Verificado",
+        "cta_text": "PEDIR CONTRAENTREGA"
+      }
+    },
+    "hero": {
+      "type": "res-hero",
+      "settings": {
+        "hero_img_max_width": 380,
+        "hero_badge_left": "Fórmula Líquida · 500 ml",
+        "hero_badge_right": "Pagas Solo al Recibir",
+        "hero_rating_text": "4.9/5 · Más de 8.400 clientes satisfechos",
+        "hero_verified_tag": "Verificado",
+        "hero_headline": "Rejuvenece tus células y <span class=\"res-accent-gold\">frena la oxidación diaria</span>",
+        "hero_subheadline": "Elixir antioxidante líquido con <strong>Resveratrol puro, Colágeno y Biotina</strong>. Sabor uva y ciruela, 0% azúcar añadida.",
+        "hero_price": "$101.500",
+        "hero_old_price": "$125.000",
+        "hero_discount_tag": "AHORRA $23.500 · 1 FRASCO",
+        "hero_meta_shipping": "Envío Gratis a Colombia",
+        "hero_meta_cod": "Pagas al Recibir en Casa",
+        "hero_cta_text": "PEDIR AHORA · PAGO CONTRAENTREGA",
+        "default_variant_id": "46782983700654",
+        "headline_size": 34,
+        "subheadline_size": 14
+      }
+    },
+    "credentials": {
+      "type": "res-credentials",
+      "settings": {
+        "trust1_title": "Potente Antioxidante",
+        "trust1_desc": "Polifenoles puros de uvas y ciruelas",
+        "trust2_title": "Registro Sanitario INVIMA",
+        "trust2_desc": "Calidad y respaldo legal en Colombia",
+        "trust3_title": "Envío Gratis Nacional",
+        "trust3_desc": "Entrega prioritaria 24-48 horas",
+        "trust4_title": "Pago Contraentrega",
+        "trust4_desc": "Pagas en efectivo al recibir en casa"
+      }
+    },
+    "benefits": {
+      "type": "res-benefits",
+      "settings": {
+        "tag": "CIENCIA CELULAR & LONGEVIDAD",
+        "title": "¿Por qué el Resveratrol Líquido revoluciona tu bienestar?",
+        "lead": "Con el paso de los años y el estrés diario, los radicales libres oxidan las células de tu piel, vasos sanguíneos y órganos. Nuestra fórmula líquida de Resveratrol neutraliza la oxidación celular y estimula la síntesis de colágeno natural.",
+        "card1_title": "Estrés Oxidativo y Envejecimiento",
+        "card1_desc": "La contaminación, la mala alimentación y el estrés generan radicales libres que dañan las células, acelerando arrugas, manchas y fatiga celular constante.",
+        "card2_title": "Resveratrol Líquido + Colágeno & Biotina",
+        "card2_desc": "Biodisponibilidad líquida de máxima absorción. Neutraliza radicales libres, protege el sistema cardiovascular, hidrata profundamente la piel y fortalece cabello y uñas desde la raíz.",
+        "card3_title": "Cápsulas y Pastillas Secas",
+        "card3_desc": "Baja asimilación gástrica (menos del 15% activo retenido), rellenos sintéticos de almidón y lenta acción que diluye los beneficios del antioxidante."
+      }
+    },
+    "ingredients": {
+      "type": "res-ingredients",
+      "settings": {
+        "tag": "COMPOSICIÓN FUNCIONAL PREMIUM",
+        "title": "5 Activos en perfecta sinergia celular",
+        "lead": "Cada porción de Resveratrol 500 ml combina fitonutrientes y polifenoles bioactivos para proteger tu salud desde el interior.",
+        "ing1_title": "Resveratrol Puro",
+        "ing1_spec": "Polifenol de Longevidad",
+        "ing1_desc": "Extraído de uvas rojas y ciruelas. Neutraliza radicales libres, protege el endotelio vascular y activa defensas celulares.",
+        "ing2_title": "Colágeno Hidrolizado",
+        "ing2_spec": "Firmeza & Elasticidad",
+        "ing2_desc": "Péptidos bioactivos que nutren la dermis, reduciendo la flacidez y fortaleciendo cartílagos y tejidos conectivos.",
+        "ing3_title": "Biotina (Vitamina H)",
+        "ing3_spec": "Cabello, Piel y Uñas",
+        "ing3_desc": "Vitamina esencial que estimula la queratina natural, frenando la caída capilar y aportando brillo y resistencia.",
+        "ing4_title": "Fibra Prebiótica",
+        "ing4_spec": "Equilibrio Digestivo",
+        "ing4_desc": "Nutre la microbiota intestinal y optimiza al 100% la asimilación y biodisponibilidad de los polifenoles y vitaminas.",
+        "ing5_title": "Uvas Rojas & Ciruelas",
+        "ing5_spec": "Sabor Frutal 0% Azúcar",
+        "ing5_desc": "Extractos naturales de frutas ricas en antocianinas que brindan un sabor dulce y refrescante sin azúcar añadida."
+      }
+    },
+    "pricing": {
+      "type": "res-pricing",
+      "settings": {
+        "tag": "PROMOCIONES EXCLUSIVAS DE HOY",
+        "title": "Mientras más llevas, menos pagas por frasco",
+        "lead": "Elige tu tratamiento de juventud y vitalidad celular. Envío 100% gratis a toda Colombia y pagas solo cuando el repartidor te entregue en casa.",
+        "btn_text": "ELEGIR ESTE PAQUETE",
+        "p1_title": "Lleva 1 Frasco",
+        "p1_subtitle": "Tratamiento inicial de 25-30 días",
+        "p1_price": "$101.500",
+        "p1_old_price": "$125.000",
+        "p1_unit_text": "$101.500 por frasco",
+        "p1_save_tag": "Ahorras $23.500",
+        "p1_variant": "46782983700654",
+        "p2_badge": "MÁS VENDIDO · RECOMENDADO",
+        "p2_title": "Lleva 2 Frascos",
+        "p2_subtitle": "Tratamiento continuo de 60 días",
+        "p2_price": "$144.900",
+        "p2_old_price": "$203.000",
+        "p2_unit_text": "Solo $72.450 por frasco",
+        "p2_save_tag": "Ahorras $58.100 · El Más Popular",
+        "p2_variant": "46782983733422",
+        "p3_badge": "MÁXIMO AHORRO",
+        "p3_title": "Lleva 3 Frascos",
+        "p3_subtitle": "Renovación antioxidante de 90 días",
+        "p3_price": "$194.900",
+        "p3_old_price": "$304.500",
+        "p3_unit_text": "Solo $64.966 por frasco",
+        "p3_save_tag": "Ahorro masivo de $109.600",
+        "p3_variant": "46782983766190"
+      }
+    },
+    "cod_steps": {
+      "type": "res-cod-steps",
+      "settings": {
+        "tag": "MÁXIMA SEGURIDAD Y CONFIANZA",
+        "title": "Comprar es fácil, rápido y 100% seguro",
+        "lead": "No necesitas tarjetas de crédito ni pagar por adelantado. Recibe en tu casa u oficina y paga en efectivo.",
+        "step1_title": "Pides en 30 Segundos",
+        "step1_desc": "Diligencias el formulario con tu dirección de entrega y número de WhatsApp. Cero adelantos.",
+        "step2_title": "Despacho Inmediato",
+        "step2_desc": "Tu pedido sale en 24-48 horas con guía de rastreo oficial (Servientrega, Coordinadora, Interrapidísimo o Envía).",
+        "step3_title": "Pagas al Recibir",
+        "step3_desc": "El repartidor llega a tu puerta, revisas tu paquete y cancelas el valor en efectivo. Tranquilidad absoluta."
+      }
+    },
+    "order_form": {
+      "type": "res-order-form",
+      "settings": {
+        "tag": "PEDIDO RÁPIDO SIN TARJETAS",
+        "title": "Diligencia tus datos de entrega",
+        "lead": "Envío prioritario gratis a toda Colombia. Pagas en efectivo al recibir."
+      }
+    },
+    "reviews": {
+      "type": "res-reviews",
+      "settings": {
+        "tag": "EXPERIENCIAS REALES",
+        "title": "Lo que dicen quienes ya lo toman a diario",
+        "lead": "Más de 8.400 personas en Colombia protegen sus células y revitalizan su piel con Resveratrol Líquido.",
+        "r1_author": "Claudia Elena Restrepo",
+        "r1_city": "Medellín, Antioquia",
+        "r1_comment": "\"Llevo 3 semanas tomándolo en ayunas. El sabor a uva y ciruela es delicioso y lo mejor es que mi piel se siente mucho más hidratada y luminosa. Hasta la caída del cabello se frenó gracias a la biotina.\"",
+        "r2_author": "Fernando Gómez V.",
+        "r2_city": "Bogotá D.C.",
+        "r2_comment": "\"Tenía problemas de pesadez y cansancio en las tardes. Me encanta que sea líquido porque se absorbe de inmediato y no me cae pesado al estómago. El paquete de 2 me llegó en 48 horas.\"",
+        "r3_author": "María Alejandra Durán",
+        "r3_city": "Cali, Valle del Cauca",
+        "r3_comment": "\"Excelente atención y el pago contraentrega me dio total confianza. Tenía manchas solares y líneas de expresión que han mejorado notablemente. Ya voy por mi segundo frasco.\""
+      }
+    },
+    "faq": {
+      "type": "res-faq",
+      "settings": {
+        "tag": "RESOLVEMOS TUS DUDAS",
+        "title": "Preguntas Frecuentes",
+        "lead": "Todo lo que necesitas saber antes de ordenar tu Resveratrol Líquido.",
+        "faq1_q": "¿Cómo se debe tomar el Resveratrol Líquido?",
+        "faq1_a": "Toma una copa dosificadora (15 ml a 20 ml) una vez al día, preferiblemente en la mañana en ayunas o antes del almuerzo. Puedes consumirlo directamente o diluirlo en medio vaso de agua. Al ser líquido, su absorción y biodisponibilidad celular es inmediata.",
+        "faq2_q": "¿Tiene azúcar añadida o puede engordar?",
+        "faq2_a": "No tiene azúcar añadida. Su exquisito sabor proviene de extractos naturales de uvas rojas y ciruelas. Es completamente seguro para personas que cuidan sus calorías o niveles de glucosa.",
+        "faq3_q": "¿En cuánto tiempo comienzo a notar resultados?",
+        "faq3_a": "Desde la primera semana sentirás mayor vitalidad y ligereza. Entre la tercera y cuarta semana notarás mejoras visibles en la elasticidad, hidratación y luminosidad de tu piel, así como mayor fortaleza en uñas y cabello gracias al colágeno hidrolizado y la biotina.",
+        "faq4_q": "¿Cuenta con Registro Sanitario INVIMA?",
+        "faq4_a": "Sí, 100% legal y certificado en Colombia con Registro Sanitario INVIMA vigente. Es elaborado bajo estrictas normas de Buenas Prácticas de Manufactura (BPM).",
+        "faq5_q": "¿Cómo funciona el envío y el pago contraentrega?",
+        "faq5_a": "El envío es 100% GRATIS a cualquier ciudad o municipio de Colombia con cobertura. Despachamos en 24-48 horas con empresas oficiales (Servientrega, Coordinadora, Interrapidísimo o Envía). Pagas en efectivo directamente al repartidor cuando recibas tu paquete."
+      }
+    },
+    "sticky_bar": {
+      "type": "res-sticky-bar",
+      "settings": {
+        "price": "$101.500 COP",
+        "subtext": "1 Frasco (500 ml) · Envío Gratis",
+        "btn_text": "PEDIR AHORA"
+      }
+    },
+    "footer": {
+      "type": "landing-footer",
+      "settings": {
+        "footer_text": "World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y entrega contraentrega en todo el país.",
+        "copyright_text": "© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.",
+        "bg_color": "#0A0A0F"
+      }
+    }
+  },
+  "order": [
+    "header",
+    "hero",
+    "credentials",
+    "benefits",
+    "ingredients",
+    "pricing",
+    "cod_steps",
+    "order_form",
+    "reviews",
+    "faq",
+    "footer",
+    "sticky_bar"
+  ]
+}

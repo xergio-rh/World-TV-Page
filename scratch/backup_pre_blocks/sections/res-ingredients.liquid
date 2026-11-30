@@ -1,0 +1,273 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-ingredients-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-ingredient-card { background-color: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .res-ingredient-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 5. ACTIVOS E INGREDIENTES EN PERFECTA SINERGIA -->
+<section class="res-ingredients-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="res-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="res-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="res-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="res-ingredients-grid">
+    <!-- Ingrediente 1 -->
+    <div class="res-ingredient-card">
+      <div class="res-ingredient-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+      </div>
+      {% if section.settings.ing1_title != blank %}
+        <h4 class="res-ingredient-name">{{ section.settings.ing1_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing1_spec != blank %}
+        <span class="res-ingredient-spec">{{ section.settings.ing1_spec }}</span>
+      {% endif %}
+      {% if section.settings.ing1_desc != blank %}
+        <p class="res-ingredient-desc">{{ section.settings.ing1_desc }}</p>
+      {% endif %}
+    </div>
+
+    <!-- Ingrediente 2 -->
+    <div class="res-ingredient-card">
+      <div class="res-ingredient-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C77DFF" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      </div>
+      {% if section.settings.ing2_title != blank %}
+        <h4 class="res-ingredient-name">{{ section.settings.ing2_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing2_spec != blank %}
+        <span class="res-ingredient-spec">{{ section.settings.ing2_spec }}</span>
+      {% endif %}
+      {% if section.settings.ing2_desc != blank %}
+        <p class="res-ingredient-desc">{{ section.settings.ing2_desc }}</p>
+      {% endif %}
+    </div>
+
+    <!-- Ingrediente 3 -->
+    <div class="res-ingredient-card">
+      <div class="res-ingredient-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+      </div>
+      {% if section.settings.ing3_title != blank %}
+        <h4 class="res-ingredient-name">{{ section.settings.ing3_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing3_spec != blank %}
+        <span class="res-ingredient-spec">{{ section.settings.ing3_spec }}</span>
+      {% endif %}
+      {% if section.settings.ing3_desc != blank %}
+        <p class="res-ingredient-desc">{{ section.settings.ing3_desc }}</p>
+      {% endif %}
+    </div>
+
+    <!-- Ingrediente 4 -->
+    <div class="res-ingredient-card">
+      <div class="res-ingredient-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F7C948" stroke-width="2.2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path></svg>
+      </div>
+      {% if section.settings.ing4_title != blank %}
+        <h4 class="res-ingredient-name">{{ section.settings.ing4_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing4_spec != blank %}
+        <span class="res-ingredient-spec">{{ section.settings.ing4_spec }}</span>
+      {% endif %}
+      {% if section.settings.ing4_desc != blank %}
+        <p class="res-ingredient-desc">{{ section.settings.ing4_desc }}</p>
+      {% endif %}
+    </div>
+
+    <!-- Ingrediente 5 -->
+    <div class="res-ingredient-card">
+      <div class="res-ingredient-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E0218A" stroke-width="2.2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+      </div>
+      {% if section.settings.ing5_title != blank %}
+        <h4 class="res-ingredient-name">{{ section.settings.ing5_title }}</h4>
+      {% endif %}
+      {% if section.settings.ing5_spec != blank %}
+        <span class="res-ingredient-spec">{{ section.settings.ing5_spec }}</span>
+      {% endif %}
+      {% if section.settings.ing5_desc != blank %}
+        <p class="res-ingredient-desc">{{ section.settings.ing5_desc }}</p>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "5. Activos e Ingredientes",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "COMPOSICIÓN FUNCIONAL PREMIUM"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "5 Activos en perfecta sinergia celular"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Cada porción de Resveratrol 500 ml combina fitonutrientes y polifenoles bioactivos para proteger tu salud desde el interior."
+    },
+    {
+      "type": "header",
+      "content": "🍇 Ingrediente 1 - Resveratrol"
+    },
+    {
+      "type": "text",
+      "id": "ing1_title",
+      "label": "Nombre",
+      "default": "Resveratrol Puro"
+    },
+    {
+      "type": "text",
+      "id": "ing1_spec",
+      "label": "Especificación",
+      "default": "Polifenol de Longevidad"
+    },
+    {
+      "type": "textarea",
+      "id": "ing1_desc",
+      "label": "Beneficio",
+      "default": "Extraído de uvas rojas y ciruelas. Neutraliza radicales libres, protege el endotelio vascular y activa defensas celulares."
+    },
+    {
+      "type": "header",
+      "content": "💧 Ingrediente 2 - Colágeno"
+    },
+    {
+      "type": "text",
+      "id": "ing2_title",
+      "label": "Nombre",
+      "default": "Colágeno Hidrolizado"
+    },
+    {
+      "type": "text",
+      "id": "ing2_spec",
+      "label": "Especificación",
+      "default": "Firmeza & Elasticidad"
+    },
+    {
+      "type": "textarea",
+      "id": "ing2_desc",
+      "label": "Beneficio",
+      "default": "Péptidos bioactivos que nutren la dermis, reduciendo la flacidez y fortaleciendo cartílagos y tejidos conectivos."
+    },
+    {
+      "type": "header",
+      "content": "✨ Ingrediente 3 - Biotina"
+    },
+    {
+      "type": "text",
+      "id": "ing3_title",
+      "label": "Nombre",
+      "default": "Biotina (Vitamina H)"
+    },
+    {
+      "type": "text",
+      "id": "ing3_spec",
+      "label": "Especificación",
+      "default": "Cabello, Piel y Uñas"
+    },
+    {
+      "type": "textarea",
+      "id": "ing3_desc",
+      "label": "Beneficio",
+      "default": "Vitamina esencial que estimula la queratina natural, frenando la caída capilar y aportando brillo y resistencia."
+    },
+    {
+      "type": "header",
+      "content": "🌿 Ingrediente 4 - Fibra Prebiótica"
+    },
+    {
+      "type": "text",
+      "id": "ing4_title",
+      "label": "Nombre",
+      "default": "Fibra Prebiótica"
+    },
+    {
+      "type": "text",
+      "id": "ing4_spec",
+      "label": "Especificación",
+      "default": "Equilibrio Digestivo"
+    },
+    {
+      "type": "textarea",
+      "id": "ing4_desc",
+      "label": "Beneficio",
+      "default": "Nutre la microbiota intestinal y optimiza al 100% la asimilación y biodisponibilidad de los polifenoles y vitaminas."
+    },
+    {
+      "type": "header",
+      "content": "🍒 Ingrediente 5 - Uvas y Ciruelas"
+    },
+    {
+      "type": "text",
+      "id": "ing5_title",
+      "label": "Nombre",
+      "default": "Uvas Rojas & Ciruelas"
+    },
+    {
+      "type": "text",
+      "id": "ing5_spec",
+      "label": "Especificación",
+      "default": "Sabor Frutal 0% Azúcar"
+    },
+    {
+      "type": "textarea",
+      "id": "ing5_desc",
+      "label": "Beneficio",
+      "default": "Extractos naturales de frutas ricas en antocianinas que brindan un sabor dulce y refrescante sin azúcar añadida."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    }
+  ],
+  "presets": [
+    {
+      "name": "5. Activos e Ingredientes"
+    }
+  ]
+}
+{% endschema %}
+

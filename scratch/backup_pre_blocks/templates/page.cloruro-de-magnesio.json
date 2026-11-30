@@ -1,0 +1,282 @@
+{
+  "sections": {
+    "cs_header": {
+      "type": "cs-header",
+      "settings": {
+        "show_marquee": true,
+        "marquee_1": "ENVÍO GRATIS A TODA COLOMBIA",
+        "marquee_2": "COMPRA 100% SEGURA Y PROTEGIDA",
+        "marquee_3": "FÓRMULA 100% LÍQUIDA DE RÁPIDA ABSORCIÓN",
+        "marquee_4": "REGISTRO SANITARIO INVIMA OFICIAL",
+        "marquee_5": "DESPACHO INMEDIATO EN 24-48 HORAS",
+        "logo_height": 54,
+        "nav_trust_text": "Fórmula Original Verificada",
+        "nav_cta_text": "COMPRAR AHORA"
+      }
+    },
+    "cs_hero": {
+      "type": "cs-hero",
+      "settings": {
+        "hero_badge_left": "Fórmula Líquida 500 ml",
+        "hero_badge_right": "Garantía Oficial INVIMA",
+        "hero_rating_text": "4.9/5 · Más de 12.450 clientes satisfechos",
+        "hero_verified_tag": "Verificado",
+        "hero_headline": "Vuelve a moverte <span class=\"cs-accent-cyan\">sin rigidez ni dolor</span> articular todos los días",
+        "hero_subheadline": "El único tratamiento líquido que combina Cloruro de Magnesio puro con Colágeno Hidrolizado, Complejo B y Extracto de Té. Diseñado para regenerar cartílagos, lubricar articulaciones y devolverte la flexibilidad natural.",
+        "hero_feature_1": "Absorción 5X más rápida",
+        "hero_feature_2": "Delicioso sabor a Uva",
+        "hero_feature_3": "Sin polvos ni pastillas",
+        "hero_offer_badge": "OFERTA DE LANZAMIENTO",
+        "hero_price_current": "$101.031",
+        "hero_price_old": "$127.500",
+        "hero_discount_tag": "-21% AHORRO",
+        "hero_offer_meta_1": "Envío 100% Gratis a Colombia",
+        "hero_offer_meta_2": "Compra 100% Protegida",
+        "hero_cta_text": "COMPRAR AHORA",
+        "hero_cta_subtext": "Solicitud protegida en 30 segundos. Despacho prioritario hoy mismo.",
+        "hero_img_max_width": 440,
+        "headline_size": 40,
+        "subheadline_size": 16
+      }
+    },
+    "cs_badges": {
+      "type": "cs-badges",
+      "settings": {
+        "trust1_title": "Envío Gratis Nacional",
+        "trust1_desc": "Entrega en 24 a 48 horas",
+        "trust2_title": "Compra Segura",
+        "trust2_desc": "Respaldo y garantía oficial",
+        "trust3_title": "Registro Sanitario INVIMA",
+        "trust3_desc": "Calidad y respaldo oficial",
+        "trust4_title": "Fórmula 100% Funcional",
+        "trust4_desc": "Sin azúcar añadida"
+      }
+    },
+    "cs_absorption": {
+      "type": "cs-absorption",
+      "settings": {
+        "tag": "EL SECRETO DE LA ABSORCIÓN",
+        "title": "¿Por qué Colasteel es superior a cualquier colágeno o pastilla?",
+        "lead": "La mayoría de suplementos en pastillas o polvos pierden hasta un 70% de efectividad en el estómago. Colasteel es una bebida líquida iónica que el organismo asimila de forma instantánea.",
+        "card1_title": "Cápsulas y Pastillas",
+        "card1_desc": "Tardan horas en degradarse, provocan pesadez gástrica y el cuerpo solo absorbe un 25% de los nutrientes antes de desecharlos.",
+        "card2_badge": "MÁXIMA BIODISPONIBILIDAD",
+        "card2_title": "Colasteel Líquido",
+        "card2_desc": "Absorción celular inmediata del 98%. Los nutrientes llegan de forma directa a las articulaciones, cartílagos y músculos sin maltratar tu digestión.",
+        "card3_title": "Colágenos en Polvo",
+        "card3_desc": "Suelen apelmazarse, tienen sabor desagradable a pescado o químicos, y resultan difíciles de mezclar en el día a día."
+      }
+    },
+    "cs_comparison": {
+      "type": "cs-comparison",
+      "settings": {
+        "tag": "COMPARA TU REALIDAD",
+        "title": "No te acostumbres a vivir con molestias articulares",
+        "lead": "El dolor al levantarse de la cama o al subir escaleras no es vejez inevitable: es falta de magnesio y colágeno biodisponible en tus cartílagos.",
+        "bad_title": "Sin Colasteel",
+        "bad_point_1": "Rodillas rígidas y crujidos al levantarte por la mañana.",
+        "bad_point_2": "Dolor punzante al subir escaleras, agacharte o cargar bolsas.",
+        "bad_point_3": "Cansancio muscular continuo y calambres nocturnos que interrumpen tu sueño.",
+        "bad_point_4": "Dependencia de analgésicos temporales que irritan tu estómago.",
+        "good_title": "Con Colasteel Líquido",
+        "good_point_1": "Te levantas ligero, sin rigidez y listo para tu rutina diaria.",
+        "good_point_2": "Articulaciones lubricadas: subes y bajas escaleras con total confianza.",
+        "good_point_3": "Músculos descansados, cero calambres y sueño profundo reparador.",
+        "good_point_4": "Nutrición natural profunda sin químicos ni efectos secundarios."
+      }
+    },
+    "cs_ingredients": {
+      "type": "cs-ingredients",
+      "settings": {
+        "tag": "COMPOSICIÓN DE ÉLITE",
+        "title": "Lo que contiene cada cucharada de Colasteel",
+        "lead": "Una sinergia de nutrientes diseñada por expertos para restaurar tus tejidos de adentro hacia afuera.",
+        "ing1_title": "Cloruro de Magnesio",
+        "ing1_desc": "Mineral esencial que fija el calcio en los huesos, relaja los músculos y alivia espasmos.",
+        "ing2_title": "Colágeno Hidrolizado",
+        "ing2_desc": "Regenera los cartílagos desgastados, aporta firmeza y elasticidad a tendones y ligamentos.",
+        "ing3_title": "Complejo B",
+        "ing3_desc": "Vitamina B1, B2, B6 y B12 para desinflamar terminaciones nerviosas y energizar el cuerpo.",
+        "ing4_title": "Extracto de Té",
+        "ing4_desc": "Poderoso antioxidante natural que combate el envejecimiento celular y la inflamación articular.",
+        "ing5_title": "Delicioso Sabor a Uva",
+        "ing5_desc": "Agradable y refrescante. Cero sabor a medicina o polvos arenosos."
+      }
+    },
+    "cs_routine": {
+      "type": "cs-routine",
+      "settings": {
+        "tag": "FÁCIL Y PRÁCTICO",
+        "title": "Tu rutina diaria en 3 pasos",
+        "step1_title": "Mide tu dosis",
+        "step1_desc": "Toma 1 copa dosificadora o cucharada sopera (15 ml) preferiblemente en las mañanas.",
+        "step2_title": "Tómalo con gusto",
+        "step2_desc": "Tómalo directamente o mézclalo en medio vaso de agua, jugo natural o infusión.",
+        "step3_title": "Mantén la constancia",
+        "step3_desc": "El tratamiento continuo de 60 a 90 días permite la regeneración sostenida del cartílago.",
+        "time1_pill": "SEMANA 1",
+        "time1_title": "Primeros Alivios",
+        "time1_desc": "Disminuyen los calambres nocturnos, la pesadez muscular y te despiertas con menos rigidez en cuello y rodillas.",
+        "time2_pill": "MES 1",
+        "time2_title": "Mayor Flexibilidad",
+        "time2_desc": "Subir escaleras y caminar distancias largas ya no es una tortura. Tus articulaciones se sienten lubricadas y livianas.",
+        "time3_pill": "MES 3 (RECOMENDADO)",
+        "time3_title": "Regeneración Completa",
+        "time3_desc": "Recuperas la confianza total en tu movilidad. Haces tus paseos y actividades favoritas sin temor al dolor."
+      }
+    },
+    "cs_pricing": {
+      "type": "cs-pricing",
+      "settings": {
+        "tag": "PROMOCIONES EXCLUSIVAS DE HOY",
+        "title": "Mientras más llevas, menos pagas por frasco",
+        "lead": "Elige el tratamiento ideal para ti con Envío 100% gratis a toda Colombia y garantía oficial en cada entrega.",
+        "p1_variant": "46782984323246",
+        "p1_title": "Lleva 1 Frasco",
+        "p1_subtitle": "Prueba inicial de 20 días",
+        "p1_price": "$101.031",
+        "p1_old_price": "$127.500",
+        "p1_unit_text": "$101.031 por frasco",
+        "p1_save_tag": "Ahorras $26.469",
+        "p1_perk1": "1 Frasco de 500 ml",
+        "p1_perk2": "Envío Gratis a Colombia",
+        "p1_perk3": "Compra 100% Protegida",
+        "p2_variant": "46782984356014",
+        "p2_badge": "MÁS VENDIDO · RECOMENDADO",
+        "p2_title": "Lleva 2 Frascos",
+        "p2_subtitle": "Tratamiento efectivo de 40 días",
+        "p2_price": "$179.800",
+        "p2_old_price": "$202.062",
+        "p2_unit_text": "Solo $89.900 por frasco",
+        "p2_save_tag": "Ahorras $22.262 extra",
+        "p2_perk1": "2 Frascos de 500 ml (1000 ml total)",
+        "p2_perk2": "Envío Prioritario 100% Gratis",
+        "p2_perk3": "Compra 100% Protegida",
+        "p2_perk4": "Tratamiento continuo ideal",
+        "p3_variant": "46782984388782",
+        "p3_badge": "MÁXIMO AHORRO",
+        "p3_title": "Lleva 3 Frascos",
+        "p3_subtitle": "Regeneración total de 60 días",
+        "p3_price": "$221.250",
+        "p3_old_price": "$303.093",
+        "p3_unit_text": "Solo $73.750 por frasco",
+        "p3_save_tag": "Ahorro masivo de $81.843",
+        "p3_perk1": "3 Frascos de 500 ml (1500 ml total)",
+        "p3_perk2": "Precio más bajo por frasco",
+        "p3_perk3": "Envío Prioritario 100% Gratis",
+        "p3_perk4": "Compra 100% Protegida",
+        "gifts_header": "3 BENEFICIOS EXCLUSIVOS INCLUIDOS EN TU ORDEN HOY",
+        "g1_tag": "BENEFICIO #1",
+        "g1_title": "ENVÍO NACIONAL GRATIS",
+        "g1_desc": "Despacho asegurado a cualquier ciudad o municipio de Colombia.",
+        "g2_tag": "BENEFICIO #2",
+        "g2_title": "GARANTÍA DE SATISFACCIÓN",
+        "g2_desc": "Respaldamos tu producto con política oficial de tranquilidad.",
+        "g3_tag": "BENEFICIO #3",
+        "g3_title": "GUÍA DIGITAL DE SALUD ARTICULAR",
+        "g3_desc": "Ejercicios suaves y consejos nutricionales para regenerar cartílagos.",
+        "btn_text": "COMPRAR AHORA"
+      }
+    },
+    "cs_reviews": {
+      "type": "cs-reviews",
+      "settings": {
+        "tag": "OPINIONES REALES",
+        "title": "Lo que dicen quienes ya recuperaron su movilidad",
+        "r1_initials": "GF",
+        "r1_author": "Gloria Fernández (58 años)",
+        "r1_city": "Medellín, Antioquia",
+        "r1_text": "“Sufría mucho al bajar las escaleras de mi casa por el dolor en la rodilla derecha. Ya voy por mi segundo frasco de Colasteel y el cambio ha sido del cielo a la tierra. No deja mal sabor y es muy fácil de tomar.”",
+        "r2_initials": "CM",
+        "r2_author": "Carlos Mario Restrepo (64 años)",
+        "r2_city": "Bogotá D.C.",
+        "r2_text": "“Había probado colágenos en polvo que no se disolvían y me daban gastritis. Colasteel me quitó los calambres de las noches desde la primera semana. El pedido me llegó en 2 días y con excelente atención.”",
+        "r3_initials": "MT",
+        "r3_author": "Martha Toro (51 años)",
+        "r3_city": "Cali, Valle",
+        "r3_text": "“Excelente producto. Mis dedos amanecían rígidos y me costaba abrir las manos. Con la copita diaria de Colasteel siento mis articulaciones suaves y sin inflamación. Recomiendo pedir el paquete de 3.”"
+      }
+    },
+    "cs_table": {
+      "type": "cs-table",
+      "settings": {
+        "tag": "LA DIFERENCIA CLAVE",
+        "title": "¿Por qué Colasteel frente a otras opciones?",
+        "col1_header": "Colasteel Líquido",
+        "col2_header": "Cápsulas comunes",
+        "col3_header": "Polvos genéricos"
+      }
+    },
+    "cs_faq": {
+      "type": "cs-faq",
+      "settings": {
+        "tag": "RESOLVEMOS TUS DUDAS",
+        "title": "Preguntas Frecuentes",
+        "faq1_q": "¿Cómo se debe tomar Colasteel?",
+        "faq1_a": "Se recomienda tomar una copa dosificadora o cucharada sopera (15 ml) todos los días, preferiblemente en la mañana. Puedes tomarlo directamente o diluirlo en agua, jugo o batido. Cada frasco rinde 33 tomas.",
+        "faq2_q": "¿En cuánto tiempo empiezo a sentir resultados?",
+        "faq2_a": "Muchos clientes reportan alivio en calambres y disminución de la rigidez en los primeros 7 a 10 días. Para regenerar cartílagos desgastados y lograr una flexibilidad profunda, recomendamos realizar el tratamiento continuo de 60 a 90 días (Paquete de 2 o 3 frascos).",
+        "faq3_q": "¿Tiene contraindicaciones o azúcar?",
+        "faq3_a": "Colasteel es un producto 0% azúcar añadida, ideal para personas que cuidan sus niveles de glucosa. Como todo suplemento, si tienes alguna condición renal severa o estás en embarazo, consulta a tu médico.",
+        "faq4_q": "¿Cómo funciona el envío y formas de pago?",
+        "faq4_a": "Despachamos tu paquete de forma prioritaria con transportadoras oficiales (Servientrega, Interrapidísimo o Coordinadora) con entrega en 24-48 horas hábiles y múltiples facilidades de pago seguro.",
+        "faq5_q": "¿Cuánto tarda en llegar mi pedido?",
+        "faq5_a": "Para ciudades principales como Bogotá, Medellín, Cali, Barranquilla y Bucaramanga, la entrega suele ser de 24 a 48 horas hábiles. Para otros municipios toma entre 2 y 4 días hábiles. Te enviaremos tu número de guía de seguimiento."
+      }
+    },
+    "sticky_bar": {
+      "type": "cs-sticky-bar",
+      "settings": {
+        "label": "1 Frasco (500 ml):",
+        "price": "$101.031 COP",
+        "btn_text": "COMPRAR AHORA",
+        "modal_title": "Completa tu orden",
+        "modal_trust_badge_1": "Envío Gratis a Colombia",
+        "modal_trust_badge_2": "Compra 100% Protegida",
+        "p1_name": "1 Frasco Cloruro + Colágeno (500 ml)",
+        "p1_desc": "Tratamiento 20 días",
+        "p1_price_display": "$101.031",
+        "p1_price_num": 101031,
+        "p1_variant": "46782984323246",
+        "p2_badge": "[MÁS VENDIDO]",
+        "p2_name": "Paquete x 2 Frascos",
+        "p2_desc": "Tratamiento 40 días ($89.900 c/u)",
+        "p2_price_display": "$179.800",
+        "p2_price_num": 179800,
+        "p2_variant": "46782984356014",
+        "p3_badge": "[MÁXIMO AHORRO]",
+        "p3_name": "Paquete x 3 Frascos",
+        "p3_desc": "Tratamiento 60 días ($73.750 c/u)",
+        "p3_price_display": "$221.250",
+        "p3_price_num": 221250,
+        "p3_variant": "46782984388782",
+        "modal_cta_text": "CONTINUAR AL PAGO",
+        "modal_whatsapp_text": "Pedir o Asesoría por WhatsApp",
+        "modal_whatsapp_phone": "573170662156"
+      }
+    },
+    "footer": {
+      "type": "landing-footer",
+      "settings": {
+        "footer_text": "World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y envíos a todo el país.",
+        "copyright_text": "© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.",
+        "bg_color": "#0A0A0F"
+      }
+    }
+  },
+  "order": [
+    "cs_header",
+    "cs_hero",
+    "cs_badges",
+    "cs_absorption",
+    "cs_comparison",
+    "cs_ingredients",
+    "cs_routine",
+    "cs_pricing",
+    "cs_reviews",
+    "cs_table",
+    "cs_faq",
+    "footer",
+    "sticky_bar"
+  ]
+}

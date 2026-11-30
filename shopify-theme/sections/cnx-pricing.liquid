@@ -1,0 +1,472 @@
+<!-- 7. SELECCIÓN DE PAQUETES -->
+<section class="cnx-section" id="cnxBundlesSection" {{ section.shopify_attributes }}>
+  <div class="cnx-section-header">
+    {% if section.settings.badge_text != blank %}
+      <span class="cnx-section-badge">{{ section.settings.badge_text }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cnx-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead_text != blank %}
+      <p class="cnx-section-lead">{{ section.settings.lead_text }}</p>
+    {% endif %}
+  </div>
+
+  <div class="cnx-bundles-grid">
+    <!-- PAQUETE 1: 1 UNIDAD -->
+    {% if section.settings.p1_title != blank %}
+      <div class="cnx-bundle-card" onclick="openCannabixModal('{{ section.settings.p1_variant | default: '47994652721326' }}', 77231, '{{ section.settings.p1_title | escape }}')">
+        <div class="cnx-bundle-top">
+          <h3>{{ section.settings.p1_title }}</h3>
+          {% if section.settings.p1_subtitle != blank %}
+            <p class="cnx-bundle-subtitle">{{ section.settings.p1_subtitle }}</p>
+          {% endif %}
+        </div>
+
+        {% if section.settings.p1_image != blank %}
+          <img class="cnx-bundle-img" src="{{ section.settings.p1_image | image_url: width: 400 }}" alt="{{ section.settings.p1_title }}" width="200" height="200" loading="eager">
+        {% else %}
+          <img class="cnx-bundle-img" src="{{ 'cannabix_x1.png' | asset_url }}" alt="Cannabix 1 Crema" width="200" height="200" loading="eager">
+        {% endif %}
+
+        <div class="cnx-bundle-pricing">
+          {% if section.settings.p1_price != blank %}
+            <span class="cnx-bundle-price-main">{{ section.settings.p1_price }}</span>
+          {% endif %}
+          {% if section.settings.p1_old_price != blank %}
+            <span class="cnx-bundle-price-strikethrough">{{ section.settings.p1_old_price }}</span>
+          {% endif %}
+          <br>
+          {% if section.settings.p1_save_tag != blank %}
+            <span class="cnx-bundle-savings-tag">{{ section.settings.p1_save_tag }}</span>
+          {% endif %}
+        </div>
+
+        <ul class="cnx-bundle-features">
+          {% if section.settings.p1_perk1 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p1_perk1 }}</span>
+            </li>
+          {% endif %}
+          {% if section.settings.p1_perk2 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p1_perk2 }}</span>
+            </li>
+          {% endif %}
+          {% if section.settings.p1_perk3 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p1_perk3 }}</span>
+            </li>
+          {% endif %}
+          {% if section.settings.p1_perk4 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p1_perk4 }}</span>
+            </li>
+          {% endif %}
+        </ul>
+
+        {% if section.settings.p1_btn_text != blank %}
+          <button type="button" class="cnx-bundle-btn secondary">{{ section.settings.p1_btn_text }}</button>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <!-- PAQUETE 2: 2 UNIDADES -->
+    {% if section.settings.p2_title != blank %}
+      <div class="cnx-bundle-card featured" onclick="openCannabixModal('{{ section.settings.p2_variant | default: '47994652688558' }}', 134900, '{{ section.settings.p2_title | escape }}')">
+        {% if section.settings.p2_ribbon != blank %}
+          <div class="cnx-bundle-ribbon">{{ section.settings.p2_ribbon }}</div>
+        {% endif %}
+
+        <div class="cnx-bundle-top">
+          <h3>{{ section.settings.p2_title }}</h3>
+          {% if section.settings.p2_subtitle != blank %}
+            <p class="cnx-bundle-subtitle">{{ section.settings.p2_subtitle }}</p>
+          {% endif %}
+        </div>
+
+        {% if section.settings.p2_image != blank %}
+          <img class="cnx-bundle-img" src="{{ section.settings.p2_image | image_url: width: 400 }}" alt="{{ section.settings.p2_title }}" width="200" height="200" loading="eager">
+        {% else %}
+          <img class="cnx-bundle-img" src="{{ 'cannabix_x2.png' | asset_url }}" alt="Cannabix 2 Cremas Dúo" width="200" height="200" loading="eager">
+        {% endif %}
+
+        <div class="cnx-bundle-pricing">
+          {% if section.settings.p2_price != blank %}
+            <span class="cnx-bundle-price-main">{{ section.settings.p2_price }}</span>
+          {% endif %}
+          {% if section.settings.p2_old_price != blank %}
+            <span class="cnx-bundle-price-strikethrough">{{ section.settings.p2_old_price }}</span>
+          {% endif %}
+          <br>
+          {% if section.settings.p2_save_tag != blank %}
+            <span class="cnx-bundle-savings-tag">{{ section.settings.p2_save_tag }}</span>
+          {% endif %}
+        </div>
+
+        <ul class="cnx-bundle-features">
+          {% if section.settings.p2_perk1 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p2_perk1 }}</span>
+            </li>
+          {% endif %}
+          {% if section.settings.p2_perk2 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p2_perk2 }}</span>
+            </li>
+          {% endif %}
+          {% if section.settings.p2_perk3 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p2_perk3 }}</span>
+            </li>
+          {% endif %}
+          {% if section.settings.p2_perk4 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p2_perk4 }}</span>
+            </li>
+          {% endif %}
+        </ul>
+
+        {% if section.settings.p2_btn_text != blank %}
+          <button type="button" class="cnx-bundle-btn primary">{{ section.settings.p2_btn_text }}</button>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <!-- PAQUETE 3: 3 UNIDADES -->
+    {% if section.settings.p3_title != blank %}
+      <div class="cnx-bundle-card" onclick="openCannabixModal('{{ section.settings.p3_variant | default: '47994652655790' }}', 179900, '{{ section.settings.p3_title | escape }}')">
+        {% if section.settings.p3_ribbon != blank %}
+          <div class="cnx-bundle-ribbon" style="background: linear-gradient(135deg, #059669, #047857);">{{ section.settings.p3_ribbon }}</div>
+        {% endif %}
+
+        <div class="cnx-bundle-top">
+          <h3>{{ section.settings.p3_title }}</h3>
+          {% if section.settings.p3_subtitle != blank %}
+            <p class="cnx-bundle-subtitle">{{ section.settings.p3_subtitle }}</p>
+          {% endif %}
+        </div>
+
+        {% if section.settings.p3_image != blank %}
+          <img class="cnx-bundle-img" src="{{ section.settings.p3_image | image_url: width: 400 }}" alt="{{ section.settings.p3_title }}" width="200" height="200" loading="eager">
+        {% else %}
+          <img class="cnx-bundle-img" src="{{ 'cannabix_x3.png' | asset_url }}" alt="Cannabix 3 Cremas Pack" width="200" height="200" loading="eager">
+        {% endif %}
+
+        <div class="cnx-bundle-pricing">
+          {% if section.settings.p3_price != blank %}
+            <span class="cnx-bundle-price-main">{{ section.settings.p3_price }}</span>
+          {% endif %}
+          {% if section.settings.p3_old_price != blank %}
+            <span class="cnx-bundle-price-strikethrough">{{ section.settings.p3_old_price }}</span>
+          {% endif %}
+          <br>
+          {% if section.settings.p3_save_tag != blank %}
+            <span class="cnx-bundle-savings-tag">{{ section.settings.p3_save_tag }}</span>
+          {% endif %}
+        </div>
+
+        <ul class="cnx-bundle-features">
+          {% if section.settings.p3_perk1 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p3_perk1 }}</span>
+            </li>
+          {% endif %}
+          {% if section.settings.p3_perk2 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p3_perk2 }}</span>
+            </li>
+          {% endif %}
+          {% if section.settings.p3_perk3 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p3_perk3 }}</span>
+            </li>
+          {% endif %}
+          {% if section.settings.p3_perk4 != blank %}
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.p3_perk4 }}</span>
+            </li>
+          {% endif %}
+        </ul>
+
+        {% if section.settings.p3_btn_text != blank %}
+          <button type="button" class="cnx-bundle-btn secondary">{{ section.settings.p3_btn_text }}</button>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cannabix - Paquetes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Etiqueta Superior",
+      "default": "PROMOCIÓN EXCLUSIVA"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "Elige tu Paquete de Cannabix con Envío Incluido"
+    },
+    {
+      "type": "textarea",
+      "id": "lead_text",
+      "label": "Descripción Introductoria",
+      "default": "Selecciona el tratamiento ideal para ti. Despacho inmediato y pago 100% contraentrega en efectivo."
+    },
+    {
+      "type": "header",
+      "content": "Paquete 1 (1 Unidad)"
+    },
+    {
+      "type": "text",
+      "id": "p1_variant",
+      "label": "ID Variante Paquete 1",
+      "default": "47994652721326"
+    },
+    {
+      "type": "text",
+      "id": "p1_title",
+      "label": "Título Paquete 1",
+      "default": "1 Unidad (100g)"
+    },
+    {
+      "type": "text",
+      "id": "p1_subtitle",
+      "label": "Subtítulo Paquete 1",
+      "default": "Alivio individual y prueba inicial"
+    },
+    {
+      "type": "image_picker",
+      "id": "p1_image",
+      "label": "Imagen Paquete 1"
+    },
+    {
+      "type": "text",
+      "id": "p1_old_price",
+      "label": "Precio Anterior P1",
+      "default": "$85.000 COP"
+    },
+    {
+      "type": "text",
+      "id": "p1_price",
+      "label": "Precio Actual P1",
+      "default": "$77.231 COP"
+    },
+    {
+      "type": "text",
+      "id": "p1_save_tag",
+      "label": "Tag Ahorro P1",
+      "default": "Ahorras $7.769 COP"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk1",
+      "label": "Beneficio 1 P1",
+      "default": "1 Tubo de 100g con CBD y Árnica"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk2",
+      "label": "Beneficio 2 P1",
+      "default": "Envío Incluido a toda Colombia"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk3",
+      "label": "Beneficio 3 P1",
+      "default": "Pagas al recibir en efectivo"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk4",
+      "label": "Beneficio 4 P1"
+    },
+    {
+      "type": "text",
+      "id": "p1_btn_text",
+      "label": "Texto Botón P1",
+      "default": "ELEGIR 1 UNIDAD"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 2 (2 Unidades - Dúo)"
+    },
+    {
+      "type": "text",
+      "id": "p2_variant",
+      "label": "ID Variante Paquete 2",
+      "default": "47994652688558"
+    },
+    {
+      "type": "text",
+      "id": "p2_ribbon",
+      "label": "Ribbon Superior P2",
+      "default": "★ MÁS POPULAR · RECOMENDADO"
+    },
+    {
+      "type": "text",
+      "id": "p2_title",
+      "label": "Título Paquete 2",
+      "default": "2 Unidades (200g)"
+    },
+    {
+      "type": "text",
+      "id": "p2_subtitle",
+      "label": "Subtítulo Paquete 2",
+      "default": "Dúo Alivio Continuo (Tratamiento Ideal)"
+    },
+    {
+      "type": "image_picker",
+      "id": "p2_image",
+      "label": "Imagen Paquete 2"
+    },
+    {
+      "type": "text",
+      "id": "p2_old_price",
+      "label": "Precio Anterior P2",
+      "default": "$170.000 COP"
+    },
+    {
+      "type": "text",
+      "id": "p2_price",
+      "label": "Precio Actual P2",
+      "default": "$134.900 COP"
+    },
+    {
+      "type": "text",
+      "id": "p2_save_tag",
+      "label": "Tag Ahorro P2",
+      "default": "Ahorras $35.100 COP"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk1",
+      "label": "Beneficio 1 P2",
+      "default": "2 Tubos de 100g (200g Total)"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk2",
+      "label": "Beneficio 2 P2",
+      "default": "Tratamiento completo 60 a 90 días"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk3",
+      "label": "Beneficio 3 P2",
+      "default": "Envío Incluido Prioritario"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk4",
+      "label": "Beneficio 4 P2",
+      "default": "Pagas al recibir en efectivo"
+    },
+    {
+      "type": "text",
+      "id": "p2_btn_text",
+      "label": "Texto Botón P2",
+      "default": "ELEGIR DÚO ALIVIO"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 3 (3 Unidades - Pro Familiar)"
+    },
+    {
+      "type": "text",
+      "id": "p3_variant",
+      "label": "ID Variante Paquete 3",
+      "default": "47994652655790"
+    },
+    {
+      "type": "text",
+      "id": "p3_ribbon",
+      "label": "Ribbon Superior P3",
+      "default": "MAYOR AHORRO"
+    },
+    {
+      "type": "text",
+      "id": "p3_title",
+      "label": "Título Paquete 3",
+      "default": "3 Unidades (300g)"
+    },
+    {
+      "type": "text",
+      "id": "p3_subtitle",
+      "label": "Subtítulo Paquete 3",
+      "default": "Tratamiento Pro Familiar (Máxima Economía)"
+    },
+    {
+      "type": "image_picker",
+      "id": "p3_image",
+      "label": "Imagen Paquete 3"
+    },
+    {
+      "type": "text",
+      "id": "p3_old_price",
+      "label": "Precio Anterior P3",
+      "default": "$255.000 COP"
+    },
+    {
+      "type": "text",
+      "id": "p3_price",
+      "label": "Precio Actual P3",
+      "default": "$179.900 COP"
+    },
+    {
+      "type": "text",
+      "id": "p3_save_tag",
+      "label": "Tag Ahorro P3",
+      "default": "Ahorras $75.100 COP"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk1",
+      "label": "Beneficio 1 P3",
+      "default": "3 Tubos de 100g (300g Total)"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk2",
+      "label": "Beneficio 2 P3",
+      "default": "Ideal para compartir en familia"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk3",
+      "label": "Beneficio 3 P3",
+      "default": "Envío Incluido a toda Colombia"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk4",
+      "label": "Beneficio 4 P3",
+      "default": "Pagas al recibir en efectivo"
+    },
+    {
+      "type": "text",
+      "id": "p3_btn_text",
+      "label": "Texto Botón P3",
+      "default": "ELEGIR PAQUETE X 3"
+    }
+  ]
+}
+{% endschema %}

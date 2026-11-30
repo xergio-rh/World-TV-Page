@@ -1,0 +1,159 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-benefits-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 4. BENEFICIOS CLÍNICOS Y METABÓLICOS -->
+<section class="ino-benefits-section ino-inositol-section" {{ section.shopify_attributes }}>
+  <div class="ino-section-container">
+    <div class="ino-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ino-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ino-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ino-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ino-benefits-grid">
+      {% if section.settings.b1_title != blank or section.settings.b1_desc != blank %}
+        <div class="ino-benefit-card">
+          <div class="ino-benefit-header">
+            <div class="ino-benefit-badge-num">1</div>
+            {% if section.settings.b1_title != blank %}
+              <h3 class="ino-benefit-title">{{ section.settings.b1_title }}</h3>
+            {% endif %}
+          </div>
+          {% if section.settings.b1_desc != blank %}
+            <p class="ino-benefit-desc">{{ section.settings.b1_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b2_title != blank or section.settings.b2_desc != blank %}
+        <div class="ino-benefit-card">
+          <div class="ino-benefit-header">
+            <div class="ino-benefit-badge-num">2</div>
+            {% if section.settings.b2_title != blank %}
+              <h3 class="ino-benefit-title">{{ section.settings.b2_title }}</h3>
+            {% endif %}
+          </div>
+          {% if section.settings.b2_desc != blank %}
+            <p class="ino-benefit-desc">{{ section.settings.b2_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b3_title != blank or section.settings.b3_desc != blank %}
+        <div class="ino-benefit-card">
+          <div class="ino-benefit-header">
+            <div class="ino-benefit-badge-num">3</div>
+            {% if section.settings.b3_title != blank %}
+              <h3 class="ino-benefit-title">{{ section.settings.b3_title }}</h3>
+            {% endif %}
+          </div>
+          {% if section.settings.b3_desc != blank %}
+            <p class="ino-benefit-desc">{{ section.settings.b3_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b4_title != blank or section.settings.b4_desc != blank %}
+        <div class="ino-benefit-card">
+          <div class="ino-benefit-header">
+            <div class="ino-benefit-badge-num">4</div>
+            {% if section.settings.b4_title != blank %}
+              <h3 class="ino-benefit-title">{{ section.settings.b4_title }}</h3>
+            {% endif %}
+          </div>
+          {% if section.settings.b4_desc != blank %}
+            <p class="ino-benefit-desc">{{ section.settings.b4_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "4. Beneficios Principales",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Etiqueta",
+      "default": "TRANSFORMACIÓN INTEGRAL"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "El equilibrio que tu cuerpo necesita por dentro y por fuera"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Subtítulo",
+      "default": "Una fórmula científicamente diseñada para atacar la raíz del desbalance hormonal."
+    },
+    {
+      "type": "text",
+      "id": "b1_title",
+      "label": "Título Beneficio 1",
+      "default": "Equilibrio Hormonal & Ciclos Regulares"
+    },
+    {
+      "type": "textarea",
+      "id": "b1_desc",
+      "label": "Detalle Beneficio 1",
+      "default": "El Myo-Inositol restablece la comunicación hormonal ovárica, ayudando a normalizar periodos irregulares y reducir cólicos severos."
+    },
+    {
+      "type": "text",
+      "id": "b2_title",
+      "label": "Título Beneficio 2",
+      "default": "Control de Glucosa y Antojos de Dulce"
+    },
+    {
+      "type": "textarea",
+      "id": "b2_desc",
+      "label": "Detalle Beneficio 2",
+      "default": "Optimiza la sensibilidad a la insulina celular, frenando picos de ansiedad por carbohidratos y favoreciendo un metabolismo ágil."
+    },
+    {
+      "type": "text",
+      "id": "b3_title",
+      "label": "Título Beneficio 3",
+      "default": "Piel Sin Brotes & Cabello Más Fuerte"
+    },
+    {
+      "type": "textarea",
+      "id": "b3_desc",
+      "label": "Detalle Beneficio 3",
+      "default": "La sinergia de Biotina con B12 frena la caída capilar provocada por el estrés androgénico y calma el acné inflamatorio en mejillas y mentón."
+    },
+    {
+      "type": "text",
+      "id": "b4_title",
+      "label": "Título Beneficio 4",
+      "default": "Energía Estable & Menor Hinchazón"
+    },
+    {
+      "type": "textarea",
+      "id": "b4_desc",
+      "label": "Detalle Beneficio 4",
+      "default": "Desactiva la pesadez estomacal, combate la retención de líquidos matutina y despeja la niebla mental para un día lleno de serenidad."
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    }
+  ]
+}
+{% endschema %}

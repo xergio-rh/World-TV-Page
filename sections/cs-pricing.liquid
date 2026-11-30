@@ -1,0 +1,770 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-pricing-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-bundle-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_featured_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-bundle-card.featured { background: {{ section.settings.card_featured_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-bundle-select-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .cs-bundle-select-btn { color: {{ section.settings.btn_text_color }} !important; }
+  {% endif %}
+
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white,
+    #shopify-section-{{ section.id }} .cs-franja-light,
+    #shopify-section-{{ section.id }} section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white,
+    #shopify-section-{{ section.id }} .cs-franja-light,
+    #shopify-section-{{ section.id }} section { background-color: {{ section.settings.wtv_bg }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-title,
+    #shopify-section-{{ section.id }} .cs-hero-title,
+    #shopify-section-{{ section.id }} h1,
+    #shopify-section-{{ section.id }} h2 { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_heading != blank %}
+    #shopify-section-{{ section.id }} .cs-section-title,
+    #shopify-section-{{ section.id }} .cs-hero-title,
+    #shopify-section-{{ section.id }} h1,
+    #shopify-section-{{ section.id }} h2,
+    #shopify-section-{{ section.id }} h3 { color: {{ section.settings.wtv_heading }} !important; }
+  {% endif %}
+  {% if section.settings.lead_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-lead,
+    #shopify-section-{{ section.id }} p { color: {{ section.settings.lead_color }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_text != blank %}
+    #shopify-section-{{ section.id }} .cs-section-lead,
+    #shopify-section-{{ section.id }} p,
+    #shopify-section-{{ section.id }} li,
+    #shopify-section-{{ section.id }} span { color: {{ section.settings.wtv_text }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 9. SECCIÓN PRINCIPAL DE OFERTAS Y PAQUETES (EL BLOQUE DE CONVERSIÓN) -->
+<section class="cs-pricing-section" id="ofertas" {{ section.shopify_attributes }}>
+  <div class="cs-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="cs-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cs-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="cs-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="cs-bundles-grid">
+    
+    <!-- PAQUETE 1: LLEVA 1 -->
+    <div class="cs-bundle-card" onclick="openColasteelModal('{{ section.settings.p1_variant }}', 101031, '1 Frasco (Prueba 20 días)')">
+      {% if section.settings.p1_title != blank %}
+        <div class="cs-bundle-title">{{ section.settings.p1_title }}</div>
+      {% endif %}
+      {% if section.settings.p1_subtitle != blank %}
+        <div class="cs-bundle-subtitle">{{ section.settings.p1_subtitle }}</div>
+      {% endif %}
+      {% if section.settings.p1_image != blank %}
+        <img class="cs-bundle-img" src="{{ section.settings.p1_image | image_url: width: 300 }}" alt="{{ section.settings.p1_title }}" width="140" height="140" loading="lazy">
+      {% else %}
+        <img class="cs-bundle-img" src="{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url }}" alt="1 Frasco Colasteel" width="140" height="140" loading="lazy">
+      {% endif %}
+      <div class="cs-bundle-pricing">
+        {% if section.settings.p1_old_price != blank %}
+          <div class="cs-bundle-old-price">{{ section.settings.p1_old_price }}</div>
+        {% endif %}
+        <div class="cs-bundle-main-price">{{ section.settings.p1_price }} <small style="font-size:14px; color:var(--cs-cyan);">{% if section.settings.txt_1 != blank %}{{ section.settings.txt_1 }}{% endif %}</small></div>
+        {% if section.settings.p1_unit_text != blank %}
+          <div class="cs-bundle-per-unit">{{ section.settings.p1_unit_text }}</div>
+        {% endif %}
+        {% if section.settings.p1_save_tag != blank %}
+          <div class="cs-bundle-savings-pill">{{ section.settings.p1_save_tag }}</div>
+        {% endif %}
+      </div>
+      <ul class="cs-bundle-perks">
+        {% if section.settings.p1_perk1 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p1_perk1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p1_perk2 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p1_perk2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p1_perk3 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p1_perk3 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+      {% if section.settings.btn_text != blank %}
+        <button type="button" class="cs-bundle-select-btn">{{ section.settings.btn_text }}</button>
+      {% endif %}
+    </div>
+
+    <!-- PAQUETE 2: LLEVA 2 (MÁS VENDIDO) -->
+    <div class="cs-bundle-card featured" onclick="openColasteelModal('{{ section.settings.p2_variant }}', 179800, 'Paquete x 2 (Más Vendido - 40 días)')">
+      <span class="cs-bundle-badge-top">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-1px; margin-right:4px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        {{ section.settings.p2_badge }}
+      </span>
+      {% if section.settings.p2_title != blank %}
+        <div class="cs-bundle-title">{{ section.settings.p2_title }}</div>
+      {% endif %}
+      {% if section.settings.p2_subtitle != blank %}
+        <div class="cs-bundle-subtitle">{{ section.settings.p2_subtitle }}</div>
+      {% endif %}
+      {% if section.settings.p2_image != blank %}
+        <img class="cs-bundle-img" src="{{ section.settings.p2_image | image_url: width: 300 }}" alt="{{ section.settings.p2_title }}" width="140" height="140" loading="lazy">
+      {% else %}
+        <img class="cs-bundle-img" src="{{ 'cloruroX2.png' | asset_url }}" alt="2 Frascos Colasteel" width="140" height="140" loading="lazy">
+      {% endif %}
+      <div class="cs-bundle-pricing">
+        {% if section.settings.p2_old_price != blank %}
+          <div class="cs-bundle-old-price">{{ section.settings.p2_old_price }}</div>
+        {% endif %}
+        <div class="cs-bundle-main-price">{{ section.settings.p2_price }} <small style="font-size:14px; color:var(--cs-cyan);">{% if section.settings.txt_2 != blank %}{{ section.settings.txt_2 }}{% endif %}</small></div>
+        {% if section.settings.p2_unit_text != blank %}
+          <div class="cs-bundle-per-unit" style="color:var(--cs-gold); font-size:13.5px;">{{ section.settings.p2_unit_text }}</div>
+        {% endif %}
+        {% if section.settings.p2_save_tag != blank %}
+          <div class="cs-bundle-savings-pill">{{ section.settings.p2_save_tag }}</div>
+        {% endif %}
+      </div>
+      <ul class="cs-bundle-perks">
+        {% if section.settings.p2_perk1 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p2_perk2 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p2_perk3 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk3 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p2_perk4 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p2_perk4 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+      {% if section.settings.btn_text != blank %}
+        <button type="button" class="cs-bundle-select-btn">{{ section.settings.btn_text }}</button>
+      {% endif %}
+    </div>
+
+    <!-- PAQUETE 3: LLEVA 3 (TRATAMIENTO COMPLETO) -->
+    <div class="cs-bundle-card" onclick="openColasteelModal('{{ section.settings.p3_variant }}', 221250, 'Paquete x 3 (Mayor Ahorro - 60 días)')">
+      <span class="cs-bundle-badge-top" style="background:#2563EB; color:#fff;">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:-1px; margin-right:4px;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        {{ section.settings.p3_badge }}
+      </span>
+      {% if section.settings.p3_title != blank %}
+        <div class="cs-bundle-title">{{ section.settings.p3_title }}</div>
+      {% endif %}
+      {% if section.settings.p3_subtitle != blank %}
+        <div class="cs-bundle-subtitle">{{ section.settings.p3_subtitle }}</div>
+      {% endif %}
+      {% if section.settings.p3_image != blank %}
+        <img class="cs-bundle-img" src="{{ section.settings.p3_image | image_url: width: 300 }}" alt="{{ section.settings.p3_title }}" width="140" height="140" loading="lazy">
+      {% else %}
+        <img class="cs-bundle-img" src="{{ 'CloruroX3.png' | asset_url }}" alt="3 Frascos Colasteel" width="140" height="140" loading="lazy">
+      {% endif %}
+      <div class="cs-bundle-pricing">
+        {% if section.settings.p3_old_price != blank %}
+          <div class="cs-bundle-old-price">{{ section.settings.p3_old_price }}</div>
+        {% endif %}
+        <div class="cs-bundle-main-price">{{ section.settings.p3_price }} <small style="font-size:14px; color:var(--cs-cyan);">{% if section.settings.txt_3 != blank %}{{ section.settings.txt_3 }}{% endif %}</small></div>
+        {% if section.settings.p3_unit_text != blank %}
+          <div class="cs-bundle-per-unit" style="color:#34D399; font-size:13.5px;">{{ section.settings.p3_unit_text }}</div>
+        {% endif %}
+        {% if section.settings.p3_save_tag != blank %}
+          <div class="cs-bundle-savings-pill" style="background:rgba(16,185,129,0.2); color:#34D399; border-color:rgba(16,185,129,0.4);">{{ section.settings.p3_save_tag }}</div>
+        {% endif %}
+      </div>
+      <ul class="cs-bundle-perks">
+        {% if section.settings.p3_perk1 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk1 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p3_perk2 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk2 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p3_perk3 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk3 }}</span>
+          </li>
+        {% endif %}
+        {% if section.settings.p3_perk4 != blank %}
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.8"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.p3_perk4 }}</span>
+          </li>
+        {% endif %}
+      </ul>
+      {% if section.settings.btn_text != blank %}
+        <button type="button" class="cs-bundle-select-btn">{{ section.settings.btn_text }}</button>
+      {% endif %}
+    </div>
+
+  </div>
+
+  <!-- STACK DE 3 REGALOS POR COMPRA HOY -->
+  <div class="cs-gifts-stack-box">
+    <div class="cs-gifts-header">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.3"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>
+      {% if section.settings.gifts_header != blank %}
+        <span>{{ section.settings.gifts_header }}</span>
+      {% endif %}
+    </div>
+    <div class="cs-gifts-grid">
+      <div class="cs-gift-item">
+        <div class="cs-gift-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        </div>
+        {% if section.settings.g1_tag != blank %}
+          <span class="cs-gift-tag">{{ section.settings.g1_tag }}</span>
+        {% endif %}
+        {% if section.settings.g1_title != blank %}
+          <h5>{{ section.settings.g1_title }}</h5>
+        {% endif %}
+        {% if section.settings.g1_desc != blank %}
+          <p>{{ section.settings.g1_desc }}</p>
+        {% endif %}
+        <div class="cs-gift-val"><del>$20.000</del> {% if section.settings.txt_4 != blank %}{{ section.settings.txt_4 }}{% endif %}</div>
+      </div>
+
+      <div class="cs-gift-item">
+        <div class="cs-gift-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+        </div>
+        {% if section.settings.g2_tag != blank %}
+          <span class="cs-gift-tag">{{ section.settings.g2_tag }}</span>
+        {% endif %}
+        {% if section.settings.g2_title != blank %}
+          <h5>{{ section.settings.g2_title }}</h5>
+        {% endif %}
+        {% if section.settings.g2_desc != blank %}
+          <p>{{ section.settings.g2_desc }}</p>
+        {% endif %}
+        <div class="cs-gift-val"><del>$15.000</del> {% if section.settings.txt_5 != blank %}{{ section.settings.txt_5 }}{% endif %}</div>
+      </div>
+
+      <div class="cs-gift-item">
+        <div class="cs-gift-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+        </div>
+        {% if section.settings.g3_tag != blank %}
+          <span class="cs-gift-tag">{{ section.settings.g3_tag }}</span>
+        {% endif %}
+        {% if section.settings.g3_title != blank %}
+          <h5>{{ section.settings.g3_title }}</h5>
+        {% endif %}
+        {% if section.settings.g3_desc != blank %}
+          <p>{{ section.settings.g3_desc }}</p>
+        {% endif %}
+        <div class="cs-gift-val"><del>$25.000</del> {% if section.settings.txt_6 != blank %}{{ section.settings.txt_6 }}{% endif %}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "8. Paquetes y Ofertas",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "PROMOCIONES EXCLUSIVAS DE HOY"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Mientras más llevas, menos pagas por frasco"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Elige el tratamiento ideal para ti con Envío incluido a toda Colombia y garantía oficial en cada entrega."
+    },
+    {
+      "type": "header",
+      "content": "📦 Paquete 1 (1 Frasco)"
+    },
+    {
+      "type": "text",
+      "id": "p1_variant",
+      "label": "ID Variante Shopify (P1)",
+      "default": "46782984323246"
+    },
+    {
+      "type": "text",
+      "id": "p1_title",
+      "label": "Título",
+      "default": "Lleva 1 Frasco"
+    },
+    {
+      "type": "text",
+      "id": "p1_subtitle",
+      "label": "Subtítulo",
+      "default": "Prueba inicial de 20 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p1_image",
+      "label": "Imagen Paquete 1"
+    },
+    {
+      "type": "text",
+      "id": "p1_price",
+      "label": "Precio Actual",
+      "default": "$101.031"
+    },
+    {
+      "type": "text",
+      "id": "p1_old_price",
+      "label": "Precio Tachado",
+      "default": "$127.500"
+    },
+    {
+      "type": "text",
+      "id": "p1_unit_text",
+      "label": "Texto Por Frasco",
+      "default": "$101.031 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p1_save_tag",
+      "label": "Tag Ahorro",
+      "default": "Ahorras $26.469"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk1",
+      "label": "Beneficio 1",
+      "default": "1 Frasco de 500 ml"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk2",
+      "label": "Beneficio 2",
+      "default": "Envío Incluido a Colombia"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk3",
+      "label": "Beneficio 3",
+      "default": "Compra 100% Protegida"
+    },
+    {
+      "type": "header",
+      "content": "⭐ Paquete 2 (2 Frascos - Más Vendido)"
+    },
+    {
+      "type": "text",
+      "id": "p2_variant",
+      "label": "ID Variante Shopify (P2)",
+      "default": "46782984356014"
+    },
+    {
+      "type": "text",
+      "id": "p2_badge",
+      "label": "Badge Destacado",
+      "default": "MÁS VENDIDO · RECOMENDADO"
+    },
+    {
+      "type": "text",
+      "id": "p2_title",
+      "label": "Título",
+      "default": "Lleva 2 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p2_subtitle",
+      "label": "Subtítulo",
+      "default": "Tratamiento efectivo de 40 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p2_image",
+      "label": "Imagen Paquete 2"
+    },
+    {
+      "type": "text",
+      "id": "p2_price",
+      "label": "Precio Actual",
+      "default": "$179.800"
+    },
+    {
+      "type": "text",
+      "id": "p2_old_price",
+      "label": "Precio Tachado",
+      "default": "$202.062"
+    },
+    {
+      "type": "text",
+      "id": "p2_unit_text",
+      "label": "Texto Por Frasco",
+      "default": "Solo $89.900 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p2_save_tag",
+      "label": "Tag Ahorro",
+      "default": "Ahorras $22.262 extra"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk1",
+      "label": "Beneficio 1",
+      "default": "2 Frascos de 500 ml (1000 ml total)"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk2",
+      "label": "Beneficio 2",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk3",
+      "label": "Beneficio 3",
+      "default": "Compra 100% Protegida"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk4",
+      "label": "Beneficio 4",
+      "default": "Tratamiento continuo ideal"
+    },
+    {
+      "type": "header",
+      "content": "🏆 Paquete 3 (3 Frascos - Mayor Ahorro)"
+    },
+    {
+      "type": "text",
+      "id": "p3_variant",
+      "label": "ID Variante Shopify (P3)",
+      "default": "46782984388782"
+    },
+    {
+      "type": "text",
+      "id": "p3_badge",
+      "label": "Badge Destacado",
+      "default": "MÁXIMO AHORRO"
+    },
+    {
+      "type": "text",
+      "id": "p3_title",
+      "label": "Título",
+      "default": "Lleva 3 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p3_subtitle",
+      "label": "Subtítulo",
+      "default": "Regeneración total de 60 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p3_image",
+      "label": "Imagen Paquete 3"
+    },
+    {
+      "type": "text",
+      "id": "p3_price",
+      "label": "Precio Actual",
+      "default": "$221.250"
+    },
+    {
+      "type": "text",
+      "id": "p3_old_price",
+      "label": "Precio Tachado",
+      "default": "$303.093"
+    },
+    {
+      "type": "text",
+      "id": "p3_unit_text",
+      "label": "Texto Por Frasco",
+      "default": "Solo $73.750 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p3_save_tag",
+      "label": "Tag Ahorro",
+      "default": "Ahorro masivo de $81.843"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk1",
+      "label": "Beneficio 1",
+      "default": "3 Frascos de 500 ml (1500 ml total)"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk2",
+      "label": "Beneficio 2",
+      "default": "Precio más bajo por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk3",
+      "label": "Beneficio 3",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk4",
+      "label": "Beneficio 4",
+      "default": "Compra 100% Protegida"
+    },
+    {
+      "type": "header",
+      "content": "🎁 Stack de 3 Regalos / Beneficios"
+    },
+    {
+      "type": "text",
+      "id": "gifts_header",
+      "label": "Título Stack Regalos",
+      "default": "3 BENEFICIOS EXCLUSIVOS INCLUIDOS EN TU ORDEN HOY"
+    },
+    {
+      "type": "text",
+      "id": "g1_tag",
+      "label": "Regalo 1 Tag",
+      "default": "BENEFICIO #1"
+    },
+    {
+      "type": "text",
+      "id": "g1_title",
+      "label": "Regalo 1 Título",
+      "default": "ENVÍO NACIONAL GRATIS"
+    },
+    {
+      "type": "text",
+      "id": "g1_desc",
+      "label": "Regalo 1 Descripción",
+      "default": "Despacho asegurado a cualquier ciudad o municipio de Colombia."
+    },
+    {
+      "type": "text",
+      "id": "g2_tag",
+      "label": "Regalo 2 Tag",
+      "default": "BENEFICIO #2"
+    },
+    {
+      "type": "text",
+      "id": "g2_title",
+      "label": "Regalo 2 Título",
+      "default": "GARANTÍA DE SATISFACCIÓN"
+    },
+    {
+      "type": "text",
+      "id": "g2_desc",
+      "label": "Regalo 2 Descripción",
+      "default": "Respaldamos tu producto con política oficial de tranquilidad."
+    },
+    {
+      "type": "text",
+      "id": "g3_tag",
+      "label": "Regalo 3 Tag",
+      "default": "BENEFICIO #3"
+    },
+    {
+      "type": "text",
+      "id": "g3_title",
+      "label": "Regalo 3 Título",
+      "default": "GUÍA DIGITAL DE SALUD ARTICULAR"
+    },
+    {
+      "type": "text",
+      "id": "g3_desc",
+      "label": "Regalo 3 Descripción",
+      "default": "Ejercicios suaves y consejos nutricionales para regenerar cartílagos."
+    },
+    {
+      "type": "header",
+      "content": "🔘 Botones y Colores (Opcional)"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto Botones de Paquete",
+      "default": "COMPRAR AHORA"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjeta Normal"
+    },
+    {
+      "type": "color",
+      "id": "card_featured_bg",
+      "label": "Color Fondo Tarjeta Destacada"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color Botón Paquete"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Color Texto Botón"
+    },
+    {
+      "type": "header",
+      "content": "Otros textos de la sección"
+    },
+    {
+      "type": "text",
+      "id": "txt_1",
+      "label": "Texto: COP",
+      "default": "COP"
+    },
+    {
+      "type": "text",
+      "id": "txt_2",
+      "label": "Texto: COP",
+      "default": "COP"
+    },
+    {
+      "type": "text",
+      "id": "txt_3",
+      "label": "Texto: COP",
+      "default": "COP"
+    },
+    {
+      "type": "text",
+      "id": "txt_4",
+      "label": "Texto: GRATIS",
+      "default": "GRATIS"
+    },
+    {
+      "type": "text",
+      "id": "txt_5",
+      "label": "Texto: GRATIS",
+      "default": "GRATIS"
+    },
+    {
+      "type": "text",
+      "id": "txt_6",
+      "label": "Texto: GRATIS",
+      "default": "GRATIS"
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores de Ofertas y Paquetes"
+    },
+    {
+      "type": "color",
+      "id": "price_color",
+      "label": "Color de los precios destacados"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "8. Paquetes y Ofertas"
+    }
+  ]
+}
+{% endschema %} %}

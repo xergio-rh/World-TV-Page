@@ -1,0 +1,221 @@
+{%- style -%}
+  {% if section.settings.hero_bg != blank %}
+    #shopify-section-{{ section.id }} .ama-hero-section { background-color: {{ section.settings.hero_bg }} !important; }
+  {% endif %}
+  {% if section.settings.price_color != blank %}
+    #shopify-section-{{ section.id }} .ama-price-current { color: {{ section.settings.price_color }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .ama-btn-cta-master { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 2. HERO PRINCIPAL DE ALTA CONVERSIÓN -->
+<section class="ama-hero-section ama-amalaki-section" {{ section.shopify_attributes }}>
+  <div class="ama-hero-grid">
+    
+    <!-- COLUMNA VISUAL DEL PRODUCTO -->
+    <div class="ama-hero-visual">
+      <div class="ama-visual-glow"></div>
+      
+      {% if section.settings.hero_badge_left != blank %}
+        <div class="ama-badge-floating top-left">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#F43F5E" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+          <span>{{ section.settings.hero_badge_left }}</span>
+        </div>
+      {% endif %}
+
+      {% if section.settings.hero_image != blank %}
+        <img id="amaHeroImg" class="ama-main-product-img" src="{{ section.settings.hero_image | image_url: width: 900 }}" alt="{{ section.settings.hero_image.alt | default: 'Amalaki Bebida Funcional con Colágeno' }}" width="823" height="823" loading="eager">
+      {% else %}
+        <img id="amaHeroImg" class="ama-main-product-img" src="{{ 'amalaki_x1.png' | asset_url }}" alt="Amalaki Bebida Funcional con Colágeno" width="823" height="823" loading="eager">
+      {% endif %}
+
+      {% if section.settings.hero_badge_right != blank %}
+        <div class="ama-badge-floating bottom-right">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <span>{{ section.settings.hero_badge_right }}</span>
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- COLUMNA COPY PERSUASIVO -->
+    <div class="ama-hero-copy">
+      
+      <!-- SOCIAL PROOF RATING -->
+      <div class="ama-rating-pill">
+        <div class="ama-stars">★★★★★</div>
+        {% if section.settings.rating_text != blank %}
+          <span class="ama-rating-text">{{ section.settings.rating_text }}</span>
+        {% endif %}
+        {% if section.settings.verified_tag != blank %}
+          <span class="ama-tag-verified">{{ section.settings.verified_tag }}</span>
+        {% endif %}
+      </div>
+
+      <!-- TITULAR DE IMPACTO -->
+      <h1 class="ama-hero-headline">
+        {{ section.settings.headline_part1 }}
+        {% if section.settings.headline_accent != blank %}
+          <span class="ama-accent-rose">{{ section.settings.headline_accent }}</span>
+        {% endif %}
+      </h1>
+
+      <!-- SUBTITULAR / DESCRIPCIÓN -->
+      {% if section.settings.subheadline != blank %}
+        <p class="ama-hero-subheadline">
+          {{ section.settings.subheadline }}
+        </p>
+      {% endif %}
+
+      <!-- TARJETA DE OFERTA RÁPIDA -->
+      <div class="ama-hero-price-box">
+        <div class="ama-price-row">
+          {% if section.settings.price_display != blank %}
+            <span class="ama-price-current">{{ section.settings.price_display }}</span>
+          {% endif %}
+          <span class="ama-price-currency">COP</span>
+          {% if section.settings.price_old != blank %}
+            <span class="ama-price-old">{{ section.settings.price_old }}</span>
+          {% endif %}
+          {% if section.settings.discount_pill != blank %}
+            <span class="ama-pill-discount">{{ section.settings.discount_pill }}</span>
+          {% endif %}
+        </div>
+
+        <div class="ama-micro-trust">
+          {% if section.settings.micro_trust_1 != blank %}
+            <div class="ama-micro-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>{{ section.settings.micro_trust_1 }}</span>
+            </div>
+          {% endif %}
+          {% if section.settings.micro_trust_2 != blank %}
+            <div class="ama-micro-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              <span>{{ section.settings.micro_trust_2 }}</span>
+            </div>
+          {% endif %}
+        </div>
+
+        {% if section.settings.btn_cta_text != blank %}
+          <button type="button" class="ama-btn-cta-master" onclick="openAmalakiModal('46348453642414', 74900, '1 Frasco (500g)')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            <span>{{ section.settings.btn_cta_text }}</span>
+          </button>
+        {% endif %}
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "2. Hero Principal",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Imagen Principal 3D del Producto"
+    },
+    {
+      "type": "text",
+      "id": "hero_badge_left",
+      "label": "Badge Flotante Superior",
+      "default": "Bebida Funcional · 500g"
+    },
+    {
+      "type": "text",
+      "id": "hero_badge_right",
+      "label": "Badge Flotante Inferior",
+      "default": "Pagas Solo al Recibir"
+    },
+    {
+      "type": "text",
+      "id": "rating_text",
+      "label": "Texto Calificación",
+      "default": "4.9/5 · Más de 11.200 clientes renovados"
+    },
+    {
+      "type": "text",
+      "id": "verified_tag",
+      "label": "Tag Verificado",
+      "default": "VERIFICADO"
+    },
+    {
+      "type": "text",
+      "id": "headline_part1",
+      "label": "Titular Parte 1",
+      "default": "Piel luminosa, defensas blindadas y "
+    },
+    {
+      "type": "text",
+      "id": "headline_accent",
+      "label": "Titular Acento",
+      "default": "antioxidantes puros de la naturaleza"
+    },
+    {
+      "type": "textarea",
+      "id": "subheadline",
+      "label": "Subtítulo Persuasivo",
+      "default": "Bebida funcional con súper-fruta Amalaki (grosella de la India), Colágeno Hidrolizado, Uva, Arándanos y Vitamina C. Poderoso efecto antiedad que revitaliza cabello, uñas, articulaciones y sistema inmune."
+    },
+    {
+      "type": "text",
+      "id": "price_display",
+      "label": "Precio Actual",
+      "default": "$74.900"
+    },
+    {
+      "type": "text",
+      "id": "price_old",
+      "label": "Precio Anterior",
+      "default": "$95.000"
+    },
+    {
+      "type": "text",
+      "id": "discount_pill",
+      "label": "Etiqueta Descuento",
+      "default": "AHORRAS $20.100 · 1 FRASCO"
+    },
+    {
+      "type": "text",
+      "id": "micro_trust_1",
+      "label": "Texto Micro Confianza 1",
+      "default": "Envío Incluido a Colombia"
+    },
+    {
+      "type": "text",
+      "id": "micro_trust_2",
+      "label": "Texto Micro Confianza 2",
+      "default": "Pagas al Recibir en Casa"
+    },
+    {
+      "type": "text",
+      "id": "btn_cta_text",
+      "label": "Texto Botón CTA",
+      "default": "PEDIR AHORA · PAGO CONTRAENTREGA"
+    },
+    {
+      "type": "color",
+      "id": "hero_bg",
+      "label": "Color Fondo Sección",
+      "default": "#14070A"
+    },
+    {
+      "type": "color",
+      "id": "price_color",
+      "label": "Color Precio",
+      "default": "#F43F5E"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color Botón CTA",
+      "default": "#E11D48"
+    }
+  ]
+}
+{% endschema %}

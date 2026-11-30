@@ -1,0 +1,156 @@
+<!-- 4. BENEFICIOS COLAGENO MARINO -->
+<section class="cm-benefits-section cm-colageno-section" id="beneficios" {{ section.shopify_attributes }}>
+  <div class="cm-section-container">
+    <div class="cm-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="cm-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="cm-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="cm-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="cm-benefits-grid">
+      {% if section.settings.b1_title != blank %}
+        <div class="cm-benefit-card">
+          <div class="cm-b-icon sky">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0284C7" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3>{{ section.settings.b1_title }}</h3>
+          {% if section.settings.b1_desc != blank %}
+            <p>{{ section.settings.b1_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b2_title != blank %}
+        <div class="cm-benefit-card">
+          <div class="cm-b-icon amber">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
+          </div>
+          <h3>{{ section.settings.b2_title }}</h3>
+          {% if section.settings.b2_desc != blank %}
+            <p>{{ section.settings.b2_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b3_title != blank %}
+        <div class="cm-benefit-card">
+          <div class="cm-b-icon emerald">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </div>
+          <h3>{{ section.settings.b3_title }}</h3>
+          {% if section.settings.b3_desc != blank %}
+            <p>{{ section.settings.b3_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b4_title != blank %}
+        <div class="cm-benefit-card">
+          <div class="cm-b-icon rose">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F43F5E" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </div>
+          <h3>{{ section.settings.b4_title }}</h3>
+          {% if section.settings.b4_desc != blank %}
+            <p>{{ section.settings.b4_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "4. Beneficios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "BIODISPONIBILIDAD SUPERIOR"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "¿Por qué el Colágeno Marino es 1.5 veces más potente que el bovino?"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Gracias a su bajo peso molecular, los péptidos marinos atraviesan la barrera intestinal y van directo a nutrir cartílagos, tendones y piel."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 1"
+    },
+    {
+      "type": "text",
+      "id": "b1_title",
+      "label": "Título Beneficio 1",
+      "default": "Regeneración de Cartílagos y Meniscos"
+    },
+    {
+      "type": "textarea",
+      "id": "b1_desc",
+      "label": "Descripción Beneficio 1",
+      "default": "Reconstruye la matriz extracelular articular, reduciendo la fricción hueso con hueso y eliminando crujidos y pesadez en rodillas y caderas."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 2"
+    },
+    {
+      "type": "text",
+      "id": "b2_title",
+      "label": "Título Beneficio 2",
+      "default": "Poder Antiinflamatorio con Cúrcuma & Jengibre"
+    },
+    {
+      "type": "textarea",
+      "id": "b2_desc",
+      "label": "Descripción Beneficio 2",
+      "default": "Desinflama las articulaciones enrojecidas o adoloridas sin irritar el estómago ni requerir analgésicos químicos de uso crónico."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 3"
+    },
+    {
+      "type": "text",
+      "id": "b3_title",
+      "label": "Título Beneficio 3",
+      "default": "Flexibilidad Matutina y Movilidad Total"
+    },
+    {
+      "type": "textarea",
+      "id": "b3_desc",
+      "label": "Descripción Beneficio 3",
+      "default": "Lubrica el líquido sinovial articular, permitiéndote levantarte de la cama o del sofá con soltura y agilidad desde las primeras semanas."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 4"
+    },
+    {
+      "type": "text",
+      "id": "b4_title",
+      "label": "Título Beneficio 4",
+      "default": "Firmeza en Piel, Uñas Fuertes y Cabello Sedoso"
+    },
+    {
+      "type": "textarea",
+      "id": "b4_desc",
+      "label": "Descripción Beneficio 4",
+      "default": "Aporta los aminoácidos clave (glicina, prolina e hidroxiprolina) que frenan la flacidez, combaten la caída del cabello y endurecen uñas quebradizas."
+    }
+  ]
+}
+{% endschema %}

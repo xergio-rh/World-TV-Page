@@ -1,0 +1,181 @@
+<!-- 8. FORMULARIO DIRECTO INLINE EN LA PÁGINA -->
+<section class="ama-order-form-section ama-amalaki-section" id="pedido-directo" {{ section.shopify_attributes }}>
+  <div class="ama-section-container small">
+    <div class="ama-section-header">
+      {% if section.settings.tag != blank %}
+        <span class="ama-section-badge">{{ section.settings.tag }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ama-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ama-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <form class="ama-order-card" id="amaInlineOrderForm" onsubmit="submitAmalakiInlineOrder(event)">
+      
+      <!-- Selector de Paquete Integrado -->
+      <div class="ama-form-packages-block">
+        <label class="ama-form-label">Selecciona tu Paquete:</label>
+        <div class="ama-modal-packages" id="amaInlinePackages">
+          
+          <label class="ama-modal-pkg-item" onclick="selectAmalakiInlinePkg('46348453642414', 74900, '1 Frasco (500g)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="ama_inline_pack" value="46348453642414">
+              <div class="ama-modal-pkg-info">
+                <strong>1 Frasco (500g) · Tratamiento 30 días</strong>
+                <span>Envío Incluido a Colombia</span>
+              </div>
+            </div>
+            <div class="ama-modal-pkg-price">$74.900</div>
+          </label>
+
+          <label class="ama-modal-pkg-item active" onclick="selectAmalakiInlinePkg('46348451905710', 124900, 'Paquete x 2 (Más Vendido)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="ama_inline_pack" value="46348451905710" checked>
+              <div class="ama-modal-pkg-info">
+                <strong>2 Frascos (1.000g) · MÁS POPULAR</strong>
+                <span>Tratamiento 60 días · Ahorras $65.100</span>
+              </div>
+            </div>
+            <div class="ama-modal-pkg-price">$124.900</div>
+          </label>
+
+          <label class="ama-modal-pkg-item" onclick="selectAmalakiInlinePkg('46348451938478', 164900, 'Paquete x 3 (Mayor Ahorro)', this)">
+            <div style="display: flex; align-items: center;">
+              <input type="radio" name="ama_inline_pack" value="46348451938478">
+              <div class="ama-modal-pkg-info">
+                <strong>3 Frascos (1.500g) · MÁXIMO AHORRO</strong>
+                <span>Tratamiento 90 días · Ahorras $120.100</span>
+              </div>
+            </div>
+            <div class="ama-modal-pkg-price">$164.900</div>
+          </label>
+
+        </div>
+      </div>
+
+      <!-- Campos de Entrega -->
+      <div class="ama-form-group">
+        <label for="amaInlineNombre">Nombre y Apellido Completo *</label>
+        <input type="text" id="amaInlineNombre" required placeholder="Ej: Marcela Gómez Restrepo">
+      </div>
+
+      <div class="ama-form-group">
+        <label for="amaInlineTelefono">Teléfono Celular (WhatsApp) *</label>
+        <input type="tel" id="amaInlineTelefono" required placeholder="Ej: 310 123 4567">
+      </div>
+
+      <div class="ama-form-row">
+        <div class="ama-form-group">
+          <label for="amaInlineDepto">Departamento *</label>
+          <select id="amaInlineDepto" required onchange="updateAmalakiInlineCities()">
+            <option value="">Selecciona tu departamento...</option>
+            <option value="Antioquia">Antioquia</option>
+            <option value="Bogotá D.C.">Bogotá D.C.</option>
+            <option value="Valle del Cauca">Valle del Cauca</option>
+            <option value="Cundinamarca">Cundinamarca</option>
+            <option value="Atlántico">Atlántico</option>
+            <option value="Santander">Santander</option>
+            <option value="Bolívar">Bolívar</option>
+            <option value="Tolima">Tolima</option>
+            <option value="Caldas">Caldas</option>
+            <option value="Risaralda">Risaralda</option>
+            <option value="Huila">Huila</option>
+            <option value="Boyacá">Boyacá</option>
+            <option value="Meta">Meta</option>
+            <option value="Norte de Santander">Norte de Santander</option>
+            <option value="Quindío">Quindío</option>
+            <option value="Cesar">Cesar</option>
+            <option value="Córdoba">Córdoba</option>
+            <option value="Cauca">Cauca</option>
+            <option value="Nariño">Nariño</option>
+            <option value="Magdalena">Magdalena</option>
+            <option value="Sucre">Sucre</option>
+            <option value="La Guajira">La Guajira</option>
+            <option value="Casanare">Casanare</option>
+            <option value="Caquetá">Caquetá</option>
+            <option value="Chocó">Chocó</option>
+            <option value="Putumayo">Putumayo</option>
+            <option value="Arauca">Arauca</option>
+            <option value="Amazonas">Amazonas</option>
+            <option value="Guaviare">Guaviare</option>
+            <option value="San Andrés">San Andrés y Providencia</option>
+            <option value="Vichada">Vichada</option>
+            <option value="Vaupés">Vaupés</option>
+            <option value="Guainía">Guainía</option>
+          </select>
+        </div>
+
+        <div class="ama-form-group">
+          <label for="amaInlineCiudad">Ciudad / Municipio *</label>
+          <input type="text" id="amaInlineCiudad" required placeholder="Ej: Medellín / Envigado">
+        </div>
+      </div>
+
+      <div class="ama-form-group">
+        <label for="amaInlineDireccion">Dirección Completa de Entrega *</label>
+        <input type="text" id="amaInlineDireccion" required placeholder="Ej: Calle 45 # 12-34 Apto 302 / Barrio El Poblado">
+      </div>
+
+      <div class="ama-form-group">
+        <label for="amaInlineNotas">Instrucciones de Entrega (Opcional)</label>
+        <input type="text" id="amaInlineNotas" placeholder="Ej: Dejar en portería o llamar antes de entregar">
+      </div>
+
+      <!-- Resumen del Pedido -->
+      <div class="ama-order-summary">
+        <div class="ama-sum-row">
+          <span>Producto:</span>
+          <strong id="amaInlineSumTitle">Paquete x 2 (Más Vendido)</strong>
+        </div>
+        <div class="ama-sum-row">
+          <span>Envío a Colombia:</span>
+          <strong class="ama-free-shipping">¡GRATIS! ($0)</strong>
+        </div>
+        <div class="ama-sum-row total">
+          <span>Total a Pagar en Efectivo:</span>
+          <strong id="amaInlineSumTotal">$124.900 COP</strong>
+        </div>
+      </div>
+
+      <!-- Botón de Confirmación -->
+      <button type="submit" class="ama-form-submit-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+        <span>CONFIRMAR PEDIDO CONTRAENTREGA</span>
+      </button>
+
+      <p class="ama-form-security-note">
+        🔒 Tus datos están protegidos. Te contactaremos por WhatsApp para enviarte el número de guía de tu despacho.
+      </p>
+
+    </form>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "8. Formulario de Pedido",
+  "settings": [
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Tag Superior",
+      "default": "PEDIDO RÁPIDO SIN TARJETAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Formulario",
+      "default": "Diligencia tus datos de entrega"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Envío prioritario incluido a toda Colombia. Pagas en efectivo al recibir."
+    }
+  ]
+}
+{% endschema %}

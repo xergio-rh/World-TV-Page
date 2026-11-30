@@ -1,0 +1,191 @@
+<!-- 9. OPINIONES DE CLIENTES REALES COLAGENO MARINO -->
+<section class="cm-reviews-section cm-colageno-section" id="testimonios" {{ section.shopify_attributes }}>
+  <div class="cm-section-container">
+    <div class="cm-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="cm-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="cm-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="cm-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="cm-reviews-grid">
+      {% if section.settings.r1_author != blank %}
+        <div class="cm-review-card">
+          <div class="cm-rev-top">
+            {% if section.settings.r1_initials != blank %}
+              <div class="cm-rev-avatar">{{ section.settings.r1_initials }}</div>
+            {% endif %}
+            <div>
+              <h4>{{ section.settings.r1_author }}</h4>
+              {% if section.settings.r1_city != blank %}
+                <span class="cm-rev-city">{{ section.settings.r1_city }}</span>
+              {% endif %}
+            </div>
+            <span class="cm-verified-badge">✓ Verificado</span>
+          </div>
+          <div class="cm-rev-stars">★★★★★</div>
+          {% if section.settings.r1_text != blank %}
+            <p class="cm-rev-text">"{{ section.settings.r1_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.r2_author != blank %}
+        <div class="cm-review-card">
+          <div class="cm-rev-top">
+            {% if section.settings.r2_initials != blank %}
+              <div class="cm-rev-avatar">{{ section.settings.r2_initials }}</div>
+            {% endif %}
+            <div>
+              <h4>{{ section.settings.r2_author }}</h4>
+              {% if section.settings.r2_city != blank %}
+                <span class="cm-rev-city">{{ section.settings.r2_city }}</span>
+              {% endif %}
+            </div>
+            <span class="cm-verified-badge">✓ Verificado</span>
+          </div>
+          <div class="cm-rev-stars">★★★★★</div>
+          {% if section.settings.r2_text != blank %}
+            <p class="cm-rev-text">"{{ section.settings.r2_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.r3_author != blank %}
+        <div class="cm-review-card">
+          <div class="cm-rev-top">
+            {% if section.settings.r3_initials != blank %}
+              <div class="cm-rev-avatar">{{ section.settings.r3_initials }}</div>
+            {% endif %}
+            <div>
+              <h4>{{ section.settings.r3_author }}</h4>
+              {% if section.settings.r3_city != blank %}
+                <span class="cm-rev-city">{{ section.settings.r3_city }}</span>
+              {% endif %}
+            </div>
+            <span class="cm-verified-badge">✓ Verificado</span>
+          </div>
+          <div class="cm-rev-stars">★★★★★</div>
+          {% if section.settings.r3_text != blank %}
+            <p class="cm-rev-text">"{{ section.settings.r3_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "9. Reseñas de Clientes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "RESULTADOS COMPROBADOS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Más de 16.800 Personas Volvieron a Moverse Sin Dolor"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Historias reales de recuperación articular en toda Colombia."
+    },
+    {
+      "type": "header",
+      "content": "Reseña 1"
+    },
+    {
+      "type": "text",
+      "id": "r1_initials",
+      "label": "Iniciales Reseña 1",
+      "default": "SQ"
+    },
+    {
+      "type": "text",
+      "id": "r1_author",
+      "label": "Nombre Autor 1",
+      "default": "Sandra Eugenia Quintero"
+    },
+    {
+      "type": "text",
+      "id": "r1_city",
+      "label": "Ciudad Autor 1",
+      "default": "Bucaramanga, Santander"
+    },
+    {
+      "type": "textarea",
+      "id": "r1_text",
+      "label": "Testimonio 1",
+      "default": "A mis 52 años sentía crujidos en las manos y la piel muy seca. Con este colágeno marino y ajonjolí mis uñas dejaron de quebrarse y los dedos no se me inflaman en las mañanas. Producto 10 de 10."
+    },
+    {
+      "type": "header",
+      "content": "Reseña 2"
+    },
+    {
+      "type": "text",
+      "id": "r2_initials",
+      "label": "Iniciales Reseña 2",
+      "default": "HV"
+    },
+    {
+      "type": "text",
+      "id": "r2_author",
+      "label": "Nombre Autor 2",
+      "default": "Héctor Fabio Valencia"
+    },
+    {
+      "type": "text",
+      "id": "r2_city",
+      "label": "Ciudad Autor 2",
+      "default": "Manizales, Caldas"
+    },
+    {
+      "type": "textarea",
+      "id": "r2_text",
+      "label": "Testimonio 2",
+      "default": "Excelente combinación de cúrcuma y colágeno. Sufría de bursitis en el hombro derecho y el dolor punzante disminuyó un 90% en 3 semanas. Muy satisfecho con la atención y la entrega."
+    },
+    {
+      "type": "header",
+      "content": "Reseña 3"
+    },
+    {
+      "type": "text",
+      "id": "r3_initials",
+      "label": "Iniciales Reseña 3",
+      "default": "MY"
+    },
+    {
+      "type": "text",
+      "id": "r3_author",
+      "label": "Nombre Autor 3",
+      "default": "Miryam Yaneth Cárdenas"
+    },
+    {
+      "type": "text",
+      "id": "r3_city",
+      "label": "Ciudad Autor 3",
+      "default": "Bogotá D.C."
+    },
+    {
+      "type": "textarea",
+      "id": "r3_text",
+      "label": "Testimonio 3",
+      "default": "Tengo desgaste en la rodilla izquierda y no podía subir escaleras. Este colágeno marino me devolvió la tranquilidad para caminar sin renguear. Lo recomiendo con los ojos cerrados."
+    }
+  ]
+}
+{% endschema %}

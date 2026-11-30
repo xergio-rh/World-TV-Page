@@ -1,0 +1,157 @@
+<!-- 4. BENEFICIOS Y CIENCIA NEUROMUSCULAR -->
+<section class="cit-benefits-section cit-magnesio-section" id="beneficios" {{ section.shopify_attributes }}>
+  <div class="cit-section-container">
+    
+    <div class="cit-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="cit-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="cit-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="cit-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="cit-benefits-grid">
+      {% if section.settings.b1_title != blank %}
+        <div class="cit-benefit-card">
+          <div class="cit-b-icon emerald">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </div>
+          <h3>{{ section.settings.b1_title }}</h3>
+          {% if section.settings.b1_desc != blank %}
+            <p>{{ section.settings.b1_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b2_title != blank %}
+        <div class="cit-benefit-card">
+          <div class="cit-b-icon mint">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3>{{ section.settings.b2_title }}</h3>
+          {% if section.settings.b2_desc != blank %}
+            <p>{{ section.settings.b2_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b3_title != blank %}
+        <div class="cit-benefit-card">
+          <div class="cit-b-icon amber">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
+          </div>
+          <h3>{{ section.settings.b3_title }}</h3>
+          {% if section.settings.b3_desc != blank %}
+            <p>{{ section.settings.b3_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.b4_title != blank %}
+        <div class="cit-benefit-card">
+          <div class="cit-b-icon gold">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          </div>
+          <h3>{{ section.settings.b4_title }}</h3>
+          {% if section.settings.b4_desc != blank %}
+            <p>{{ section.settings.b4_desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "4. Beneficios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge de Sección",
+      "default": "BENEFICIOS COMPROBADOS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "¿Por qué el Citrato de Magnesio transforma tu descanso y tu día?"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "El 80% de los adultos sufren deficiencia de magnesio sin saberlo, manifestando insomnio, calambres, fatiga y estrés crónico."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 1"
+    },
+    {
+      "type": "text",
+      "id": "b1_title",
+      "label": "Título Beneficio 1",
+      "default": "Sueño Profundo y Reparador"
+    },
+    {
+      "type": "textarea",
+      "id": "b1_desc",
+      "label": "Descripción Beneficio 1",
+      "default": "Regula la producción de melatonina y relaja los receptores cerebrales de GABA, acabando con el insomnio y los despertares a medianoche."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 2"
+    },
+    {
+      "type": "text",
+      "id": "b2_title",
+      "label": "Título Beneficio 2",
+      "default": "Alivio de Calambres y Rigidez"
+    },
+    {
+      "type": "textarea",
+      "id": "b2_desc",
+      "label": "Descripción Beneficio 2",
+      "default": "Desactiva la contracción constante de las fibras musculares en piernas, pantorrillas, cuello y espalda, devolviendo movilidad y soltura."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 3"
+    },
+    {
+      "type": "text",
+      "id": "b3_title",
+      "label": "Título Beneficio 3",
+      "default": "Control de Ansiedad y Tensión"
+    },
+    {
+      "type": "textarea",
+      "id": "b3_desc",
+      "label": "Descripción Beneficio 3",
+      "default": "Disminuye los niveles de cortisol (hormona del estrés) y calma la taquicardia o inquietud provocada por el agotamiento diario."
+    },
+    {
+      "type": "header",
+      "content": "Beneficio 4"
+    },
+    {
+      "type": "text",
+      "id": "b4_title",
+      "label": "Título Beneficio 4",
+      "default": "Tránsito Intestinal Suave y Ligero"
+    },
+    {
+      "type": "textarea",
+      "id": "b4_desc",
+      "label": "Descripción Beneficio 4",
+      "default": "A diferencia de cápsulas pesadas, el citrato de magnesio líquido lubrica el colon y promueve evacuaciones naturales sin causar cólicos ni irritación."
+    }
+  ]
+}
+{% endschema %}

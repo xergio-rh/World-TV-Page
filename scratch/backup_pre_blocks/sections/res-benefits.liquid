@@ -1,0 +1,178 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-benefits-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .res-section-title { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.lead_color != blank %}
+    #shopify-section-{{ section.id }} .res-section-lead { color: {{ section.settings.lead_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 4. BENEFICIOS Y CIENCIA ANTIOXIDANTE -->
+<section class="res-benefits-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="res-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="res-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="res-section-lead">
+        {{ section.settings.lead }}
+      </p>
+    {% endif %}
+  </div>
+
+  <div class="res-benefits-grid">
+    <!-- Card 1: Oxidación celular -->
+    {% if section.settings.card1_title != blank %}
+    <div class="res-benefit-card">
+      <div class="res-benefit-icon" style="background: rgba(239, 68, 68, 0.14); border: 1px solid #EF4444;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+      </div>
+      {% if section.settings.card1_title != blank %}
+        <h3 class="res-benefit-title">{{ section.settings.card1_title }}</h3>
+      {% endif %}
+      {% if section.settings.card1_desc != blank %}
+        <p class="res-benefit-desc">{{ section.settings.card1_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+
+    <!-- Card 2: Resveratrol Líquido (Featured) -->
+    {% if section.settings.card2_title != blank %}
+    <div class="res-benefit-card featured">
+      <div class="res-benefit-icon" style="background: rgba(199, 125, 255, 0.2); border: 1px solid var(--res-violet-bright);">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C77DFF" stroke-width="2.4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+      </div>
+      {% if section.settings.card2_title != blank %}
+        <h3 class="res-benefit-title" style="color: var(--res-gold);">{{ section.settings.card2_title }}</h3>
+      {% endif %}
+      {% if section.settings.card2_desc != blank %}
+        <p class="res-benefit-desc">{{ section.settings.card2_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+
+    <!-- Card 3: Cápsulas genéricas -->
+    {% if section.settings.card3_title != blank %}
+    <div class="res-benefit-card">
+      <div class="res-benefit-icon" style="background: rgba(168, 152, 188, 0.14); border: 1px solid #a898bc;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a898bc" stroke-width="2.2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+      </div>
+      {% if section.settings.card3_title != blank %}
+        <h3 class="res-benefit-title">{{ section.settings.card3_title }}</h3>
+      {% endif %}
+      {% if section.settings.card3_desc != blank %}
+        <p class="res-benefit-desc">{{ section.settings.card3_desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "4. Beneficios y Ciencia",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "CIENCIA CELULAR & LONGEVIDAD"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "¿Por qué el Resveratrol Líquido revoluciona tu bienestar?"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Explicativo",
+      "default": "Con el paso de los años y el estrés diario, los radicales libres oxidan las células de tu piel, vasos sanguíneos y órganos. Nuestra fórmula líquida de Resveratrol neutraliza la oxidación celular y estimula la síntesis de colágeno natural."
+    },
+    {
+      "type": "header",
+      "content": "🥀 Tarjeta 1 - Estrés Oxidativo"
+    },
+    {
+      "type": "text",
+      "id": "card1_title",
+      "label": "Título Tarjeta 1",
+      "default": "Estrés Oxidativo y Envejecimiento"
+    },
+    {
+      "type": "textarea",
+      "id": "card1_desc",
+      "label": "Descripción Tarjeta 1",
+      "default": "La contaminación, la mala alimentación y el estrés generan radicales libres que dañan las células, acelerando arrugas, manchas y fatiga celular constante."
+    },
+    {
+      "type": "header",
+      "content": "🍇 Tarjeta 2 - Resveratrol Líquido (Destacada)"
+    },
+    {
+      "type": "text",
+      "id": "card2_title",
+      "label": "Título Tarjeta 2",
+      "default": "Resveratrol Líquido + Colágeno & Biotina"
+    },
+    {
+      "type": "textarea",
+      "id": "card2_desc",
+      "label": "Descripción Tarjeta 2",
+      "default": "Biodisponibilidad líquida de máxima absorción. Neutraliza radicales libres, protege el sistema cardiovascular, hidrata profundamente la piel y fortalece cabello y uñas desde la raíz."
+    },
+    {
+      "type": "header",
+      "content": "💊 Tarjeta 3 - Pastillas Genéricas"
+    },
+    {
+      "type": "text",
+      "id": "card3_title",
+      "label": "Título Tarjeta 3",
+      "default": "Cápsulas y Pastillas Secas"
+    },
+    {
+      "type": "textarea",
+      "id": "card3_desc",
+      "label": "Descripción Tarjeta 3",
+      "default": "Baja asimilación gástrica (menos del 15% activo retenido), rellenos sintéticos de almidón y lenta acción que diluye los beneficios del antioxidante."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Color Título Principal"
+    },
+    {
+      "type": "color",
+      "id": "lead_color",
+      "label": "Color Subtítulo"
+    }
+  ],
+  "presets": [
+    {
+      "name": "4. Beneficios y Ciencia"
+    }
+  ]
+}
+{% endschema %}
+

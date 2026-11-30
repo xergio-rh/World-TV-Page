@@ -1,0 +1,163 @@
+<!-- LO MÁS VENDIDO -->
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .bestsellers-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<section class="bestsellers-section" {{ section.shopify_attributes }}>
+  <div class="section-header">
+    {% if section.settings.heading != blank %}
+      <h2>{{ section.settings.heading }}</h2>
+    {% endif %}
+    {% if section.settings.subheading != blank %}
+      <p>{{ section.settings.subheading }}</p>
+    {% endif %}
+  </div>
+
+  <div class="products-grid">
+    {% assign target_collection = collections[section.settings.collection] %}
+    {% if target_collection == blank or target_collection.products_count == 0 %}
+      {% assign target_collection = collections['promociones'] %}
+    {% endif %}
+    {% if target_collection == blank or target_collection.products_count == 0 %}
+      {% assign target_collection = collections['bebidas-funcionales-y-suplementos-naturales-para-el-bienestar-diario'] %}
+    {% endif %}
+
+    {% if target_collection != blank and target_collection.products_count > 0 %}
+      {% for product in target_collection.products limit: section.settings.products_to_show %}
+        {% assign p_handle = product.handle | downcase %}
+        {% assign p_title = product.title | downcase %}
+        {% if section.settings.hide_test_products != false %}
+          {% if p_handle contains 'prueba' or p_handle contains 'test' or p_title contains 'prueba' or p_title contains 'test' %}
+            {% continue %}
+          {% endif %}
+        {% endif %}
+        {% if section.settings.excluded_products != blank %}
+          {% assign excl_items = section.settings.excluded_products | downcase | split: ',' %}
+          {% assign is_excl = false %}
+          {% for item in excl_items %}
+            {% assign clean_item = item | strip %}
+            {% if clean_item != blank and p_handle contains clean_item or p_title contains clean_item %}
+              {% assign is_excl = true %}
+              {% break %}
+            {% endif %}
+          {% endfor %}
+          {% if is_excl %}{% continue %}{% endif %}
+        {% endif %}
+        {% assign first_var = product.selected_or_first_available_variant %}
+        {% assign v_raw = first_var.price | divided_by: 100 %}
+        {% assign v_old_raw = first_var.compare_at_price | default: 0 | divided_by: 100 %}
+        {% if product.handle contains 'cannabi' or product.handle contains 'canabi' %}
+          {% assign prod_price_cop = 77231 %}
+          {% assign prod_old_cop = 85000 %}
+        {% elsif product.handle contains 'serum' %}
+          {% assign prod_price_cop = 118405 %}
+          {% assign prod_old_cop = 130000 %}
+        {% elsif product.handle contains 'cloruro' or product.handle contains 'colasteel' or product.handle contains 'colageno' or product.handle contains 'citrato' %}
+          {% assign prod_price_cop = 101031 %}
+          {% assign prod_old_cop = 127500 %}
+        {% elsif first_var.taxable %}
+          {% assign prod_price_cop = v_raw | times: 119 | divided_by: 100 %}
+          {% assign prod_old_cop = v_old_raw | times: 119 | divided_by: 100 %}
+        {% else %}
+          {% assign prod_price_cop = v_raw %}
+          {% assign prod_old_cop = v_old_raw %}
+        {% endif %}
+        <article class="product-card" onclick="window.location.href='{{ product.url }}'" style="cursor: pointer;">
+          <div class="product-img-box">
+            {% if product.featured_image %}
+              <img src="{{ product.featured_image | image_url: width: 500 }}" alt="{{ product.title | escape }}" width="500" height="500" loading="lazy" decoding="async">
+            {% else %}
+              <img src="{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}" alt="{{ product.title | escape }}" width="1080" height="1080" loading="lazy" decoding="async">
+            {% endif %}
+          </div>
+          <h3 class="product-title">{{ product.title }}</h3>
+          <p class="product-subtitle">{{ product.type | default: 'Fórmula Exclusiva World TV' }}</p>
+          <div class="product-bottom">
+            <div class="product-price">{{ prod_price_cop | times: 100 | money }}</div>
+            <button class="add-btn" type="button"
+                    onclick="event.stopPropagation(); WTVCart.addItem({
+                      id: '{{ product.handle }}-{{ first_var.id }}',
+                      variantId: {{ first_var.id }},
+                      title: {{ product.title | json | escape }},
+                      packTitle: {{ first_var.title | json | escape }},
+                      price: {{ prod_price_cop }},
+                      oldPrice: {{ prod_old_cop | default: 0 }},
+                      image: '{% if product.featured_image %}{{ product.featured_image | image_url: width: 300 }}{% else %}{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}{% endif %}'
+                    }, true);">
+              {{ section.settings.btn_text | default: 'Añadir +' }}
+            </button>
+          </div>
+        </article>
+      {% endfor %}
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Lo Más Vendido",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Título de la Sección",
+      "default": "LO MÁS VENDIDO"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subtítulo de la Sección",
+      "default": "Fórmulas seleccionadas por miles de colombianos para su bienestar diario."
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Colección de Productos"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "min": 2,
+      "max": 12,
+      "step": 1,
+      "default": 4,
+      "label": "Cantidad de productos a mostrar"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto del Botón",
+      "default": "Añadir +"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "header",
+      "content": "🛡️ Filtro de Productos y Pruebas"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_test_products",
+      "label": "Ocultar automáticamente productos de prueba ('prueba' / 'test')",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "excluded_products",
+      "label": "Ocultar productos específicos por nombre o handle",
+      "default": "prueba",
+      "info": "Escribe palabras clave o handles separados por coma para ocultarlos directamente desde el editor."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Lo Más Vendido"
+    }
+  ]
+}
+{% endschema %}

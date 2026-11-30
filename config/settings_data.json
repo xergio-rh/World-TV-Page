@@ -12,6 +12,1532 @@
     "checkout_logo_size": "large",
     "checkout_accent_color": "#D90429",
     "checkout_button_color": "#D90429",
-    "checkout_call_to_action_color": "#D90429"
+    "checkout_call_to_action_color": "#D90429",
+    "sections": {
+      "landing-colasteel-replica": {
+        "type": "landing-colasteel-replica",
+        "blocks": {
+          "hb_1": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "bone",
+              "title": "Protege y flexibiliza tus articulaciones",
+              "subtitle": ""
+            }
+          },
+          "hb_2": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "utensils",
+              "title": "Solo 1 dosis diaria, cero pastillas duras",
+              "subtitle": ""
+            }
+          },
+          "hb_3": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "badge",
+              "title": "Aval oficial INVIMA RSA-0012879-2021",
+              "subtitle": ""
+            }
+          },
+          "hb_4": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "leaf",
+              "title": "Sabor a uva natural · 0% azúcar añadida",
+              "subtitle": ""
+            }
+          },
+          "ing_1": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "cloruro.png",
+              "title": "Cloruro de Magnesio",
+              "desc": "Mineral maestro que fija el calcio óseo, previene calambres nocturnos y disuelve la sobrecarga muscular acumulada."
+            }
+          },
+          "ing_2": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "colageno.png",
+              "title": "Colágeno Hidrolizado",
+              "desc": "Aporta los componentes estructurales para lubricar articulaciones, amortiguar impactos y restaurar cartílagos desgastados."
+            }
+          },
+          "ing_3": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "complejoB.png",
+              "title": "Complejo B (B1, B2, B6, B12)",
+              "desc": "Complejo neuroprotector que reduce la fatiga física, protege las terminaciones nerviosas y apoya la recuperación motriz."
+            }
+          },
+          "ing_4": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "extractodete.png",
+              "title": "Extracto de Té Verde",
+              "desc": "Elevada concentración de polifenoles antioxidantes que combaten el daño oxidativo y previenen el deterioro articular prematuro."
+            }
+          },
+          "ing_5": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "uba.png",
+              "title": "Delicioso Sabor a Uva Natural",
+              "desc": "Sabor agradable y refrescante. Cero regusto químico amargo, 100% amigable con tu digestión y libre de azúcares."
+            }
+          },
+          "kit_1": {
+            "type": "kit_package",
+            "settings": {
+              "pkg_id": 1,
+              "variant_id": "46782984323246",
+              "is_featured": false,
+              "badge_text": "OPCIÓN INDIVIDUAL · 30 DÍAS",
+              "badge_bg": "#f1f5f9",
+              "badge_color": "#334155",
+              "title": "1 Frasco Colasteel",
+              "subtitle": "Fase de inicio para 30 tomas (500 ml)",
+              "default_asset": "cloruro_pkg_1.png",
+              "price": "$101.031",
+              "compare_price": "$127.500",
+              "savings_text": "Ahorras $26.469 (21% OFF)",
+              "btn_text": "COMPRAR AHORA",
+              "btn_style": "dark",
+              "modal_title": "1 Frasco Individual",
+              "modal_subtitle": "Tratamiento para 30 días · 30 tomas (500 ml)",
+              "modal_sub_color": "#94a3b8"
+            }
+          },
+          "kit_2": {
+            "type": "kit_package",
+            "settings": {
+              "pkg_id": 2,
+              "variant_id": "46782984356014",
+              "is_featured": true,
+              "badge_text": "🔥 RECOMENDADO · 60 DÍAS",
+              "badge_bg": "#dbeafe",
+              "badge_color": "#1d4ed8",
+              "title": "Paquete x 2 Frascos",
+              "subtitle": "Ideal para consolidar alivio y flexibilidad ($89.900 c/u)",
+              "default_asset": "cloruro_pkg_2.png",
+              "price": "$179.800",
+              "compare_price": "$255.000",
+              "savings_text": "Ahorras $75.200 (30% OFF · $89.900 c/u)",
+              "btn_text": "COMPRAR AHORA",
+              "btn_style": "green",
+              "modal_title": "Paquete x 2 Frascos",
+              "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $75.200",
+              "modal_sub_color": "#38bdf8"
+            }
+          },
+          "kit_3": {
+            "type": "kit_package",
+            "settings": {
+              "pkg_id": 3,
+              "variant_id": "46782984388782",
+              "is_featured": false,
+              "badge_text": "MÁXIMO AHORRO · 90 DÍAS",
+              "badge_bg": "#dcfce7",
+              "badge_color": "#166534",
+              "title": "Paquete x 3 Frascos",
+              "subtitle": "Nutrición articular intensiva y duradera ($73.750 c/u)",
+              "default_asset": "cloruro_pkg_3.png",
+              "price": "$221.250",
+              "compare_price": "$382.500",
+              "savings_text": "Máximo Ahorro: $161.250 (42% OFF · $73.750 c/u)",
+              "btn_text": "COMPRAR AHORA",
+              "btn_style": "dark",
+              "modal_title": "Paquete x 3 Frascos",
+              "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $161.250",
+              "modal_sub_color": "#34d399"
+            }
+          },
+          "rev_1": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Hernando Patiño",
+              "city": "Cliente verificado · Medellín",
+              "quote": "“Subir las escaleras de mi segundo piso era un suplicio para mis tobillos. Llevo un mes tomando mi copita cada mañana y ahora bajo a caminar al parque sin esa rigidez que me frenaba.”",
+              "avatar_preset": "person_man1"
+            }
+          },
+          "rev_2": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Claudia Patricia Morales",
+              "city": "Cliente verificado · Bogotá",
+              "quote": "“Ya puedo salir a pasear a mi perro Toby todas las mañanas sin que me traqueen las rodillas. El sabor a uva pasa súper rico con agua fría y no cae nada pesado al estómago.”",
+              "avatar_preset": "pet_dog1"
+            }
+          },
+          "rev_3": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Gloria Inés Aristizábal",
+              "city": "Cliente verificado · Manizales",
+              "quote": "“Compré la promoción de 3 frascos para compartir con mi esposo. Nos encantó que no toca tragar cápsulas gigantes ni batir polvos que dejan grumos. Se siente la energía desde la primera semana.”",
+              "avatar_preset": "family1"
+            }
+          },
+          "rev_4": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Mauricio Valderrama",
+              "city": "Cliente verificado · Bucaramanga",
+              "quote": "“Trabajo manejando camión varias horas al día y terminaba con la espalda baja tiesa. Desde que empecé el tratamiento con Colasteel duermo de corrido y amanezco mucho más suelto.”",
+              "avatar_preset": "landscape_mountain"
+            }
+          },
+          "rev_5": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Esperanza Quintero",
+              "city": "Cliente verificado · Pereira",
+              "quote": "“A mis 64 años había probado de todo para el desgaste en las manos al tejer. Este jarabe me devolvió la agilidad en los dedos y el mensajero fue muy amable al entregármelo en la puerta.”",
+              "avatar_preset": "person_senior_woman"
+            }
+          },
+          "rev_6": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Andrés Felipe Castaño",
+              "city": "Cliente verificado · Barranquilla",
+              "quote": "“Se lo regalé a mis papás y quedaron tan encantados que ya vamos por el segundo pedido. El pago contraentrega nos dio total tranquilidad porque revisamos la caja antes de pagar.”",
+              "avatar_preset": "person_woman1"
+            }
+          },
+          "rev_7": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Yolanda Becerra",
+              "city": "Cliente verificado · Ibagué",
+              "quote": "“Los calambres nocturnos en las pantorrillas no me dejaban descansar bien. Apenas llevaba diez días tomándolo en ayunas y el alivio muscular fue impresionante. Vale cada peso.”",
+              "avatar_preset": "pet_cat1"
+            }
+          },
+          "rev_8": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Álvaro José Mejía",
+              "city": "Cliente verificado · Armenia",
+              "quote": "“Me daba desconfianza pedir por internet, pero me escribieron al WhatsApp con el número de guía y en dos días estaba en mi casa. La fórmula líquida se absorbe muchísimo mejor.”",
+              "avatar_preset": "person_senior_man"
+            }
+          },
+          "rev_9": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Sandra Milena Vargas",
+              "city": "Cliente verificado · Cartagena",
+              "quote": "“Hago caminatas frente al mar y sentía punzadas constantes en la cadera. Con el paquete dúo de Colasteel recuperé el ritmo y ya no siento ese cansancio pesado al terminar el día.”",
+              "avatar_preset": "landscape_beach"
+            }
+          },
+          "rev_10": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Guillermo León Henao",
+              "city": "Cliente verificado · Villavicencio",
+              "quote": "“Lo que más destaco es que no tiene azúcar añadida y cuenta con su registro INVIMA claro en la etiqueta. Uno siente las articulaciones lubricadas y menos inflamadas al levantarse.”",
+              "avatar_preset": "person_man2"
+            }
+          },
+          "rev_11": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Beatriz Eugenia Salazar",
+              "city": "Cliente verificado · Santa Marta",
+              "quote": "“Mi traumatólogo me sugirió complementar con magnesio y colágeno. Encontrar ambos activos juntos en versión líquida fue lo máximo; ya no olvido mi toma diaria porque sabe delicioso.”",
+              "avatar_preset": "pet_dog2"
+            }
+          },
+          "rev_12": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Diana Marcela Rincón",
+              "city": "Cliente verificado · Cúcuta",
+              "quote": "“Paso ocho horas frente al computador y el dolor de cuello y hombros era diario. Con una sola cucharada cada mañana me siento más descansada, vital y con mucha mejor movilidad.”",
+              "avatar_preset": "person_woman2"
+            }
+          },
+          "row_1": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Fórmula 100% líquida de absorción inmediata",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "row_2": {
+            "type": "table_row",
+            "settings": {
+              "feature": "5 activos funcionales en sinergia",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "row_3": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Calidad oficial",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "row_4": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Sabor natural a uva 0% azúcar añadida",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "row_5": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Pagas en efectivo",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "row_6": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Despacho prioritario a todo Colombia",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "faq_1": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Qué beneficios específicos aporta la fórmula de Colasteel?",
+              "answer": "Es un tratamiento líquido de alta biodisponibilidad que combina Cloruro de Magnesio puro, Colágeno Hidrolizado, Complejo B y extractos naturales para cuidar articulaciones, huesos y músculos.",
+              "open_default": true
+            }
+          },
+          "faq_2": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cuál es el modo de consumo y dosis recomendada?",
+              "answer": "Toma 1 cucharada dosificadora (15 ml) al día, preferiblemente por la mañana. Al ser una fórmula 100% líquida con agradable sabor a uva natural, puedes tomarla pura o diluida en medio vaso de agua o jugo sin dejar grumos.",
+              "open_default": false
+            }
+          },
+          "faq_3": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿A partir de qué momento se percibe el alivio?",
+              "answer": "La mayoría de usuarios perciben menor rigidez matutina y mayor descanso muscular desde las primeras 1 a 2 semanas. Para consolidar la nutrición y flexibilidad articular a largo plazo, se recomienda el tratamiento de 2 a 3 frascos (60 a 90 días).",
+              "open_default": false
+            }
+          },
+          "faq_4": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Existen contraindicaciones para su consumo?",
+              "answer": "Es un suplemento dietario natural, libre de azúcar añadida y amigable con la digestión. No se recomienda en embarazo, lactancia ni menores de edad. Si presentas alguna condición médica o renal preexistente, consulta previamente con tu médico.",
+              "open_default": false
+            }
+          },
+          "faq_5": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cuenta con certificación oficial sanitaria INVIMA?",
+              "answer": "Sí. Colasteel cuenta con Registro Sanitario Oficial INVIMA RSA-0012879-2021 vigente en Colombia, lo cual respalda su calidad, pureza e inocuidad en cada frasco.",
+              "open_default": false
+            }
+          },
+          "faq_6": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cómo funciona la forma de pago contra entrega?",
+              "answer": "Realizas tu pedido hoy sin pagar por adelantado. Despachamos tu paquete gratis y solo abonas el valor en efectivo directamente al transportador en el momento en que recibes el producto en la puerta de tu casa.",
+              "open_default": false
+            }
+          },
+          "faq_7": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿En cuántos días hábiles llega mi paquete?",
+              "answer": "En ciudades principales la entrega toma de 1 a 3 días hábiles, y en municipios o poblaciones intermedias entre 3 y 5 días hábiles. Te enviamos el número de guía por WhatsApp para que sigas tu envío en tiempo real.",
+              "open_default": false
+            }
+          }
+        },
+        "block_order": [
+          "hb_1",
+          "hb_2",
+          "hb_3",
+          "hb_4",
+          "ing_1",
+          "ing_2",
+          "ing_3",
+          "ing_4",
+          "ing_5",
+          "kit_1",
+          "kit_2",
+          "kit_3",
+          "rev_1",
+          "rev_2",
+          "rev_3",
+          "rev_4",
+          "rev_5",
+          "rev_6",
+          "rev_7",
+          "rev_8",
+          "rev_9",
+          "rev_10",
+          "rev_11",
+          "rev_12",
+          "row_1",
+          "row_2",
+          "row_3",
+          "row_4",
+          "row_5",
+          "row_6",
+          "faq_1",
+          "faq_2",
+          "faq_3",
+          "faq_4",
+          "faq_5",
+          "faq_6",
+          "faq_7"
+        ],
+        "settings": {
+          "color_bg_dark": "#030712",
+          "color_bg_light": "#f0f7ff",
+          "color_bg_kits": "#f1f5f9",
+          "color_brand": "#2563eb",
+          "color_cyan": "#38bdf8",
+          "color_text_dark": "#0f172a",
+          "color_text_light": "#f8fafc",
+          "color_cta_start": "#10b981",
+          "color_cta_end": "#059669",
+          "color_cta_text": "#ffffff",
+          "color_btn_dark": "#0c1324",
+          "color_savings": "#16a34a",
+          "font_heading": "Plus Jakarta Sans",
+          "font_body": "Inter",
+          "h1_size_pc": 52,
+          "h1_size_mob": 28,
+          "h2_size_pc": 48,
+          "h2_size_mob": 30,
+          "body_size": 16,
+          "card_radius": 24,
+          "section_py": 88,
+          "enable_animations": true,
+          "show_topbar": true,
+          "show_header": true,
+          "show_hero": true,
+          "show_why": true,
+          "show_before_after": true,
+          "show_lifestyle": true,
+          "show_ingredients": true,
+          "show_steps": true,
+          "show_evolution": true,
+          "show_kits": true,
+          "show_reviews": true,
+          "show_comparison": true,
+          "show_security": true,
+          "show_faq": true,
+          "show_final_cta": true,
+          "show_sticky_bar": true,
+          "topbar_text": "📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · ✅ REGISTRO INVIMA RSA-0012879-2021 · ",
+          "logo_height": 38,
+          "hero_rating": "4.9/5",
+          "hero_reviews_count": "· +14.800 clientes felices",
+          "hero_invima_badge": "INVIMA RSA-0012879-2021",
+          "hero_title_highlight_pc": "Recupera tu flexibilidad y bienestar:",
+          "hero_title_rest_pc": "la solución líquida con Cloruro de Magnesio y Colágeno diseñada para tu día a día",
+          "hero_title_highlight_mob": "Recupera tu flexibilidad:",
+          "hero_title_rest_mob": "Cloruro de Magnesio y Colágeno Líquido",
+          "hero_desc_mob": "Fórmula sinérgica 100% líquida con Cloruro de Magnesio y Colágeno Hidrolizado que acompaña tus articulaciones todos los días. Sin polvos ni cápsulas.",
+          "hero_benefits_eyebrow": "BENEFICIOS",
+          "hero_price_label": "Precio de lanzamiento",
+          "hero_price_main": "$101.031",
+          "hero_price_compare": "$127.500",
+          "hero_discount_badge": "-21%",
+          "hero_savings_text": "Ahorras $26.469",
+          "hero_shipping_note": "Despacho prioritario · Pagas en efectivo",
+          "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+          "why_eyebrow": "POR QUÉ ELEGIRNOS",
+          "why_title": "La ventaja definitiva para tu",
+          "why_title_highlight": "salud articular",
+          "why_subtitle": "Miles de hogares en Colombia comprueban su efectividad a diario.",
+          "ba_eyebrow": "¿TE IDENTIFICAS?",
+          "ba_title": "¿Sientes que el desgaste frena tus días?",
+          "ba_subtitle": "Colasteel fue formulado para ayudarte a superar las molestias constantes en rodillas, hombros, espalda y manos.",
+          "lifestyle_eyebrow": "VIDA EN MOVIMIENTO",
+          "lifestyle_title": "Redescubre el placer de",
+          "lifestyle_title_highlight": "moverte a tu ritmo",
+          "lifestyle_desc": "Caminar sin temor, disfrutar cada salida con los tuyos y retomar tus proyectos cotidianos. Bríndale a tus cartílagos y huesos los nutrientes necesarios para estar activos.",
+          "lifestyle_cta": "QUIERO RECUPERAR MI MOVILIDAD",
+          "ing_eyebrow": "FÓRMULA SINÉRGICA",
+          "ing_title": "El poder activo en",
+          "ing_title_highlight": "cada toma diaria",
+          "ing_subtitle": "Una combinación magistral de micronutrientes biodisponibles que trabajan en sinergia para revitalizar y proteger tus tejidos conectivos.",
+          "steps_title": "3 sencillos pasos en tu día",
+          "evo_title": "Así evoluciona tu experiencia con",
+          "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
+          "kits_title": "Kits de Colasteel con",
+          "kits_title_highlight": "Envío Incluido",
+          "kits_subtitle": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta",
+          "kit_img_height": 160,
+          "reviews_summary": "4.9/5 · Más de 14.800 clientes felices en toda Colombia",
+          "reviews_title": "Voces reales de personas que recuperaron su",
+          "comp_title": "¿Por qué Colasteel supera a los suplementos comunes?",
+          "faq_title": "Preguntas habituales sobre Colasteel",
+          "final_cta_title": "Regálale a tu cuerpo la",
+          "final_cta_highlight": "libertad de moverte sin dolor",
+          "footer_legal": "Suplemento dietario. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. No recomendado en embarazo, lactancia ni menores de edad. Reg. San. INVIMA RSA-0012879-2021.",
+          "whatsapp_number": "573170662156",
+          "preview_modal": false
+        }
+      },
+      "landing-melena-replica": {
+        "type": "landing-melena-replica",
+        "blocks": {
+          "ml_hb_1": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "check",
+              "title": "Claridad mental, memoria ágil y enfoque sostenido",
+              "subtitle": ""
+            }
+          },
+          "ml_hb_2": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "utensils",
+              "title": "Energía limpia sin taquicardia ni bajón de tarde",
+              "subtitle": ""
+            }
+          },
+          "ml_hb_3": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "badge",
+              "title": "Calidad oficial certificada con Registro INVIMA",
+              "subtitle": ""
+            }
+          },
+          "ml_hb_4": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "leaf",
+              "title": "Delicioso sabor a capuchino · 0% azúcar añadida",
+              "subtitle": ""
+            }
+          },
+          "ml_ing_1": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "melena.png",
+              "title": "Melena de León (1.500 mg)",
+              "desc": "Hongo nootrópico maestro que estimula el Factor de Crecimiento Nervioso (NGF), apoyando la memoria, la neuroplasticidad y el enfoque diario."
+            }
+          },
+          "ml_ing_2": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "ganoderma.png",
+              "title": "Ganoderma Lucidum (700 mg)",
+              "desc": "Adaptógeno milenario que regula el estrés oxidativo, promueve una mente serena pero 100% despierta y fortalece tus defensas."
+            }
+          },
+          "ml_ing_3": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "complejoB.png",
+              "title": "Complejo B (B1, B2, B3, B6, B12)",
+              "desc": "Vitaminas neurotrópicas esenciales que optimizan el metabolismo energético cerebral y combaten la fatiga mental."
+            }
+          },
+          "ml_ing_4": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "image_30.png",
+              "title": "Hongo Shiitake (3.000 mg)",
+              "desc": "Concentrado rico en beta-glucanos bioactivos que favorecen la vitalidad celular, la oxigenación y el soporte inmunológico."
+            }
+          },
+          "ml_ing_5": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "vitC.png",
+              "title": "Vitamina C + Sabor Capuchino",
+              "desc": "Potente antioxidante celular en una mezcla cremosa sabor a capuchino gourmet, libre de azúcares añadidos y suave con tu digestión."
+            }
+          },
+          "ml_kit_1": {
+            "type": "kit_package",
+            "settings": {
+              "pkg_id": 1,
+              "variant_id": "46764428198062",
+              "is_featured": false,
+              "badge_text": "OPCIÓN INDIVIDUAL · 30 DÍAS",
+              "badge_bg": "#f5efe4",
+              "badge_color": "#5c4632",
+              "title": "1 Envase Melena SI100",
+              "subtitle": "Fase de inicio para 30 porciones (450 g)",
+              "default_asset": "melena_pkg_1.png",
+              "price": "$94.900",
+              "compare_price": "$118.900",
+              "savings_text": "Ahorras $24.000 (20% OFF)",
+              "btn_text": "COMPRAR AHORA",
+              "btn_style": "dark",
+              "modal_title": "1 Envase Individual (450 g)",
+              "modal_subtitle": "Tratamiento para 30 días · 30 porciones",
+              "modal_sub_color": "#cbb89d"
+            }
+          },
+          "ml_kit_2": {
+            "type": "kit_package",
+            "settings": {
+              "pkg_id": 2,
+              "variant_id": "46764428230830",
+              "is_featured": true,
+              "badge_text": "🔥 RECOMENDADO · 60 DÍAS",
+              "badge_bg": "#fef3c7",
+              "badge_color": "#b45309",
+              "title": "Paquete x 2 Envases",
+              "subtitle": "Ideal para consolidar enfoque y memoria ($82.450 c/u)",
+              "default_asset": "melena_pkg_2.png",
+              "price": "$164.900",
+              "compare_price": "$189.800",
+              "savings_text": "Ahorras $24.900 (Envío Incluido · $82.450 c/u)",
+              "btn_text": "COMPRAR AHORA",
+              "btn_style": "green",
+              "modal_title": "Paquete x 2 Envases (900 g)",
+              "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $24.900",
+              "modal_sub_color": "#fbbf24"
+            }
+          },
+          "ml_kit_3": {
+            "type": "kit_package",
+            "settings": {
+              "pkg_id": 3,
+              "variant_id": "46764428263598",
+              "is_featured": false,
+              "badge_text": "MÁXIMO AHORRO · 90 DÍAS",
+              "badge_bg": "#dcfce7",
+              "badge_color": "#166534",
+              "title": "Paquete x 3 Envases",
+              "subtitle": "Nutrición neurocognitiva completa ($71.633 c/u)",
+              "default_asset": "melena_pkg_3.png",
+              "price": "$214.900",
+              "compare_price": "$284.700",
+              "savings_text": "Máximo Ahorro: $69.800 (25% OFF · $71.633 c/u)",
+              "btn_text": "COMPRAR AHORA",
+              "btn_style": "dark",
+              "modal_title": "Paquete x 3 Envases (1.350 g)",
+              "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $69.800",
+              "modal_sub_color": "#34d399"
+            }
+          },
+          "ml_rev_1": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Esteban Montoya",
+              "city": "Cliente verificado · Medellín",
+              "quote": "“Trabajo programando todo el día y el tercer café ya me daba tembladeira. Llevo tres semanas con Melena de León en las mañanas y la claridad mental es impresionante, cero nervios.”",
+              "avatar_preset": "person_man1"
+            }
+          },
+          "ml_rev_2": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Natalia Gómez Arango",
+              "city": "Cliente verificado · Bogotá",
+              "quote": "“Lo preparo con leche de almendras caliente y queda igualito a un capuchino de cafetería. Ya no me da ese sueño pesado después del almuerzo y rindo muchísimo más en la oficina.”",
+              "avatar_preset": "person_woman1"
+            }
+          },
+          "ml_rev_3": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Familia Rincón Parra",
+              "city": "Cliente verificado · Bucaramanga",
+              "quote": "“Pedimos el kit de 3 tarros para la casa. Mi esposo y yo lo tomamos antes de salir a trabajar y hasta mi hijo universitario lo usa en época de parciales para concentrarse mejor.”",
+              "avatar_preset": "family1"
+            }
+          },
+          "ml_rev_4": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Camilo Andrés Vélez",
+              "city": "Cliente verificado · Cali",
+              "quote": "“Se me olvidaban las cosas más simples en las reuniones. Desde que empecé con esta fórmula de Melena, Ganoderma y Shiitake siento la mente despierta y enfocada desde temprano.”",
+              "avatar_preset": "landscape_mountain"
+            }
+          },
+          "ml_rev_5": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Martha Cecilia Orozco",
+              "city": "Cliente verificado · Manizales",
+              "quote": "“A mis 61 años buscaba algo natural para cuidar mi memoria y mantenerme activa. El sabor a capuchino es delicioso, no tiene azúcar y me llegó en dos días con pago contraentrega.”",
+              "avatar_preset": "person_senior_woman"
+            }
+          },
+          "ml_rev_6": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Laura Valentina Díaz",
+              "city": "Cliente verificado · Pereira",
+              "quote": "“Estudio medicina y las jornadas largas de lectura me agotaban. Con una sola taza en la mañana retengo mucho mejor lo que leo sin sentir palpitaciones ni pesadez estomacal.”",
+              "avatar_preset": "pet_dog1"
+            }
+          },
+          "ml_rev_7": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Jorge Eliécer Salamanca",
+              "city": "Cliente verificado · Barranquilla",
+              "quote": "“Soy contador y en cierres contables terminaba con la cabeza saturada. Este suplemento me quitó la niebla mental por completo y sabe espectacular tanto frío como caliente.”",
+              "avatar_preset": "person_senior_man"
+            }
+          },
+          "ml_rev_8": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Paola Andrea Restrepo",
+              "city": "Cliente verificado · Envigado",
+              "quote": "“Había probado cápsulas importadas y eran carísimas. Tener Melena de León con Ganoderma, Shiitake y Complejo B en un tarro grande de 450 gramos rinde todo el mes de verdad.”",
+              "avatar_preset": "pet_cat1"
+            }
+          },
+          "ml_rev_9": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Sebastián Morales",
+              "city": "Cliente verificado · Cartagena",
+              "quote": "“Lo tomo batido con hielo antes de entrenar y entrar a trabajar. Te da una energía limpia y estable que dura horas, sin el bajón horrible que dejan las bebidas energizantes.”",
+              "avatar_preset": "landscape_beach"
+            }
+          },
+          "ml_rev_10": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Ricardo Arturo Peña",
+              "city": "Cliente verificado · Ibagué",
+              "quote": "“Muy cumplidos con el despacho. Me enviaron la guía por WhatsApp y le pagué en efectivo al mensajero al revisar mis dos envases sellados con su registro INVIMA.”",
+              "avatar_preset": "person_man2"
+            }
+          },
+          "ml_rev_11": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Mónica Liliana Duarte",
+              "city": "Cliente verificado · Villavicencio",
+              "quote": "“Sufría de gastritis con el tinto oscuro, pero esta mezcla sabor capuchino me cae súper liviana y me mantiene concentrada toda la mañana en mi consultorio.”",
+              "avatar_preset": "pet_dog2"
+            }
+          },
+          "ml_rev_12": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Carolina Betancur",
+              "city": "Cliente verificado · Armenia",
+              "quote": "“Ya voy por mi segundo paquete x2. Es increíble cómo mejora el ánimo, la fluidez para hablar en público y el descanso en las noches porque no te deja acelerada.”",
+              "avatar_preset": "person_woman2"
+            }
+          },
+          "ml_row_1": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Triple hongo funcional: Melena (1.500mg) + Ganoderma + Shiitake",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "ml_row_2": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Enfoque y energía limpia sin taquicardia ni bajones",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "ml_row_3": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Reforzado con Complejo B y Vitamina C antioxidante",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "ml_row_4": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Delicioso sabor a capuchino · 0% azúcar añadida",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "ml_row_5": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Pagas en efectivo al recibir en la puerta de tu casa",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "ml_row_6": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Envase rendidor de 450 g (30 porciones reales)",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "ml_faq_1": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Qué beneficios aporta la fórmula de Melena de León SI100?",
+              "answer": "Combina Melena de León (1.500 mg), Ganoderma (700 mg), Shiitake (3.000 mg), Complejo B y Vitamina C para estimular la claridad mental, la memoria, el enfoque sostenido y las defensas naturales sin causar nerviosismo.",
+              "open_default": true
+            }
+          },
+          "ml_faq_2": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cómo se prepara y cuál es la dosis diaria recomendada?",
+              "answer": "Agrega 1 cucharada dosificadora (15 g) en un vaso o taza de agua caliente, tibia o fría (o en tu leche vegetal o tradicional favorita) y mezcla bien. Tómalo 1 vez al día, idealmente en la mañana.",
+              "open_default": false
+            }
+          },
+          "ml_faq_3": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Produce taquicardia o nervios como el café convencional?",
+              "answer": "No. A diferencia del exceso de cafeína aislada, la sinergia adaptógena con Ganoderma y Complejo B brinda energía equilibrada, enfoque sereno y cero bajones bruscos a media tarde.",
+              "open_default": false
+            }
+          },
+          "ml_faq_4": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Contiene azúcar añadida y cuántas porciones rinde cada envase?",
+              "answer": "Es una fórmula con 0% azúcar añadida y delicioso sabor a capuchino. Cada envase contiene 450 gramos netos, lo que te rinde 30 porciones completas de uso diario.",
+              "open_default": false
+            }
+          },
+          "ml_faq_5": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cuenta con Registro Sanitario Oficial INVIMA en Colombia?",
+              "answer": "Sí. Melena de León SI100 cuenta con Registro Sanitario Oficial INVIMA vigente en Colombia, garantizando calidad, inocuidad y respaldo en cada lote.",
+              "open_default": false
+            }
+          },
+          "ml_faq_6": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cómo funciona el pago contra entrega?",
+              "answer": "Haces tu pedido hoy sin pagar nada por adelantado. Despachamos tu paquete con envío incluido y le pagas el valor exacto al transportador cuando lo recibas en tus manos.",
+              "open_default": false
+            }
+          },
+          "ml_faq_7": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cuánto tarda en llegar mi pedido?",
+              "answer": "En ciudades principales la entrega toma de 1 a 3 días hábiles, y en municipios intermedios de 3 a 5 días hábiles. Recibes guía de seguimiento por WhatsApp.",
+              "open_default": false
+            }
+          }
+        },
+        "block_order": [
+          "ml_hb_1",
+          "ml_hb_2",
+          "ml_hb_3",
+          "ml_hb_4",
+          "ml_ing_1",
+          "ml_ing_2",
+          "ml_ing_3",
+          "ml_ing_4",
+          "ml_ing_5",
+          "ml_kit_1",
+          "ml_kit_2",
+          "ml_kit_3",
+          "ml_rev_1",
+          "ml_rev_2",
+          "ml_rev_3",
+          "ml_rev_4",
+          "ml_rev_5",
+          "ml_rev_6",
+          "ml_rev_7",
+          "ml_rev_8",
+          "ml_rev_9",
+          "ml_rev_10",
+          "ml_rev_11",
+          "ml_rev_12",
+          "ml_row_1",
+          "ml_row_2",
+          "ml_row_3",
+          "ml_row_4",
+          "ml_row_5",
+          "ml_row_6",
+          "ml_faq_1",
+          "ml_faq_2",
+          "ml_faq_3",
+          "ml_faq_4",
+          "ml_faq_5",
+          "ml_faq_6",
+          "ml_faq_7"
+        ],
+        "settings": {
+          "color_bg_dark": "#09090b",
+          "color_bg_light": "#fffdf5",
+          "color_bg_kits": "#fef9e7",
+          "color_brand": "#eab308",
+          "color_cyan": "#fde047",
+          "color_text_dark": "#0f0f12",
+          "color_text_light": "#fefcf7",
+          "color_cta_start": "#10b981",
+          "color_cta_end": "#059669",
+          "color_cta_text": "#ffffff",
+          "color_btn_dark": "#0f0f12",
+          "color_savings": "#16a34a",
+          "font_heading": "Plus Jakarta Sans",
+          "font_body": "Inter",
+          "h1_size_pc": 52,
+          "h1_size_mob": 28,
+          "h2_size_pc": 48,
+          "h2_size_mob": 30,
+          "body_size": 16,
+          "card_radius": 24,
+          "section_py": 88,
+          "enable_animations": true,
+          "show_topbar": true,
+          "show_header": true,
+          "show_hero": true,
+          "show_why": true,
+          "show_before_after": true,
+          "show_lifestyle": true,
+          "show_ingredients": true,
+          "show_steps": true,
+          "show_evolution": true,
+          "show_kits": true,
+          "show_reviews": true,
+          "show_comparison": true,
+          "show_security": true,
+          "show_faq": true,
+          "show_final_cta": true,
+          "show_sticky_bar": true,
+          "topbar_text": "📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · 🧠 FÓRMULA ADAPTÓGENA CON REGISTRO INVIMA · ",
+          "logo_height": 38,
+          "hero_rating": "4.9/5",
+          "hero_reviews_count": "· +11.400 clientes felices",
+          "hero_invima_badge": "REGISTRO OFICIAL INVIMA",
+          "hero_title_highlight_pc": "Despierta tu enfoque y claridad mental:",
+          "hero_title_rest_pc": "la fórmula adaptógena con Melena de León, Ganoderma y Shiitake diseñada para tu día a día",
+          "hero_title_highlight_mob": "Despierta tu claridad mental:",
+          "hero_title_rest_mob": "Melena de León Adaptógena Sabor Capuchino",
+          "hero_desc_mob": "Fórmula nootrópica en polvo con Melena de León (1.500 mg), Ganoderma, Shiitake y Complejo B. Energía limpia sin taquicardia y 0% azúcar añadida.",
+          "hero_benefits_eyebrow": "BENEFICIOS",
+          "hero_price_label": "Precio especial de hoy",
+          "hero_price_main": "$94.900",
+          "hero_price_compare": "$118.900",
+          "hero_discount_badge": "-20%",
+          "hero_savings_text": "Ahorras $24.000",
+          "hero_shipping_note": "Despacho prioritario · Pagas en efectivo",
+          "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+          "why_eyebrow": "POR QUÉ ELEGIRNOS",
+          "why_title": "El impulso definitivo para tu",
+          "why_title_highlight": "agilidad mental",
+          "why_subtitle": "Miles de profesionales, estudiantes y hogares en Colombia disfrutan su enfoque diario.",
+          "ba_eyebrow": "¿TE IDENTIFICAS?",
+          "ba_title": "¿Sientes que la niebla mental frena tus días?",
+          "ba_subtitle": "Melena de León SI100 fue formulada para ayudarte a superar el cansancio mental, las distracciones y la falta de concentración.",
+          "lifestyle_eyebrow": "MENTE EN EQUILIBRIO",
+          "lifestyle_title": "Redescubre el poder de",
+          "lifestyle_title_highlight": "enfocarte al 100%",
+          "lifestyle_desc": "Avanzar en tus proyectos con fluidez, recordar lo importante y disfrutar de energía estable de principio a fin. Nutre tu mente todos los días con hongos funcionales puros.",
+          "lifestyle_cta": "QUIERO POTENCIAR MI ENFOQUE",
+          "ing_eyebrow": "SINERGIA ADAPTÓGENA",
+          "ing_title": "5 activos nootrópicos en",
+          "ing_title_highlight": "cada taza diaria",
+          "ing_subtitle": "Una combinación magistral de hongos adaptógenos y vitaminas neurotrópicas que trabajan en sinergia para revitalizar tu mente y bienestar.",
+          "steps_title": "3 sencillos pasos en tu día",
+          "evo_title": "Así evoluciona tu experiencia con",
+          "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
+          "kits_title": "Kits de Melena de León con",
+          "kits_title_highlight": "Envío Incluido",
+          "kits_subtitle": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta",
+          "kit_img_height": 160,
+          "reviews_summary": "4.9/5 · Más de 11.400 clientes felices en toda Colombia",
+          "reviews_title": "Experiencias reales de quienes despertaron su",
+          "comp_title": "¿Por qué Melena de León SI100 supera al café y cápsulas comunes?",
+          "faq_title": "Preguntas habituales sobre Melena de León",
+          "final_cta_title": "Regálale a tu mente el",
+          "final_cta_highlight": "enfoque y la claridad que merece",
+          "footer_legal": "Alimento en polvo con hongos funcionales y vitaminas. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Registro Sanitario Oficial INVIMA vigente en Colombia.",
+          "whatsapp_number": "573170662156",
+          "preview_modal": false
+        }
+      },
+      "landing-resveratrol-replica": {
+        "type": "landing-resveratrol-replica",
+        "blocks": {
+          "res_hb_1": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "shield",
+              "title": "Protege tus células frente al estrés oxidativo",
+              "subtitle": ""
+            }
+          },
+          "res_hb_2": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "droplet",
+              "title": "Colágeno y Biotina para piel firme, cabello y uñas",
+              "subtitle": ""
+            }
+          },
+          "res_hb_3": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "badge",
+              "title": "Calidad oficial certificada con Registro INVIMA",
+              "subtitle": ""
+            }
+          },
+          "res_hb_4": {
+            "type": "hero_benefit",
+            "settings": {
+              "icon": "leaf",
+              "title": "Sabor natural a uva y ciruela · 0% azúcar añadida",
+              "subtitle": ""
+            }
+          },
+          "res_ing_1": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "resveratrol_ing_resveratrol.png",
+              "title": "Resveratrol",
+              "desc": "Potente antioxidante que protege las células del daño oxidativo y apoya la salud cardiovascular."
+            }
+          },
+          "res_ing_2": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "colageno.png",
+              "title": "Colágeno Hidrolizado",
+              "desc": "Favorece la elasticidad y firmeza de la piel, fortaleciendo tejidos y articulaciones desde adentro."
+            }
+          },
+          "res_ing_3": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "resveratrol_ing_biotina.png",
+              "title": "Biotina",
+              "desc": "Nutriente esencial para el fortalecimiento capilar, la luminosidad de la piel y la resistencia de las uñas."
+            }
+          },
+          "res_ing_4": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "resveratrol_ing_fibra.png",
+              "title": "Fibra Prebiótica",
+              "desc": "Apoya el equilibrio de la flora intestinal y mejora la asimilación de los antioxidantes y vitaminas."
+            }
+          },
+          "res_ing_5": {
+            "type": "ingredient_card",
+            "settings": {
+              "default_asset": "resveratrol_ing_frutas.png",
+              "title": "Uvas y Ciruelas",
+              "desc": "Fuente natural de polifenoles bioactivos con un sabor delicioso y libre de azúcares añadidos."
+            }
+          },
+          "res_kit_1": {
+            "type": "kit_package",
+            "settings": {
+              "pkg_id": 1,
+              "variant_id": "46782983700654",
+              "is_featured": false,
+              "badge_text": "OPCIÓN INDIVIDUAL · 33 DÍAS",
+              "badge_bg": "#f3e8ff",
+              "badge_color": "#6b21a8",
+              "title": "1 Frasco Resveratrol",
+              "subtitle": "Fase de inicio para 33 tomas (500 ml)",
+              "default_asset": "resveratrol_pkg_1.png",
+              "price": "$101.500",
+              "compare_price": "$125.000",
+              "savings_text": "Ahorras $23.500 (19% OFF)",
+              "btn_text": "COMPRAR AHORA",
+              "btn_style": "dark",
+              "modal_title": "1 Frasco Individual (500 ml)",
+              "modal_subtitle": "Tratamiento para 33 tomas · Envío incluido",
+              "modal_sub_color": "#c4b5fd"
+            }
+          },
+          "res_kit_2": {
+            "type": "kit_package",
+            "settings": {
+              "pkg_id": 2,
+              "variant_id": "46782983733422",
+              "is_featured": true,
+              "badge_text": "🔥 RECOMENDADO · 66 DÍAS",
+              "badge_bg": "#f3e8ff",
+              "badge_color": "#7e22ce",
+              "title": "Paquete x 2 Frascos",
+              "subtitle": "Ideal para renovar piel y cabello ($72.450 c/u)",
+              "default_asset": "resveratrol_pkg_2.png",
+              "price": "$144.900",
+              "compare_price": "$203.000",
+              "savings_text": "Ahorras $58.100 (29% OFF · $72.450 c/u)",
+              "btn_text": "COMPRAR AHORA",
+              "btn_style": "green",
+              "modal_title": "Paquete x 2 Frascos (1.000 ml)",
+              "modal_subtitle": "RECOMENDADO · 66 días · Ahorras $58.100",
+              "modal_sub_color": "#e879f9"
+            }
+          },
+          "res_kit_3": {
+            "type": "kit_package",
+            "settings": {
+              "pkg_id": 3,
+              "variant_id": "46782983766190",
+              "is_featured": false,
+              "badge_text": "MÁXIMO AHORRO · 99 DÍAS",
+              "badge_bg": "#dcfce7",
+              "badge_color": "#166534",
+              "title": "Paquete x 3 Frascos",
+              "subtitle": "Tratamiento antioxidante intensivo ($64.967 c/u)",
+              "default_asset": "resveratrol_pkg_3.png",
+              "price": "$194.900",
+              "compare_price": "$304.500",
+              "savings_text": "Máximo Ahorro: $109.600 (36% OFF · $64.967 c/u)",
+              "btn_text": "COMPRAR AHORA",
+              "btn_style": "dark",
+              "modal_title": "Paquete x 3 Frascos (1.500 ml)",
+              "modal_subtitle": "MÁXIMO AHORRO · 99 días · Ahorras $109.600",
+              "modal_sub_color": "#34d399"
+            }
+          },
+          "res_rev_1": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Juliana Posada",
+              "city": "Cliente verificado · Medellín",
+              "quote": "“Llevo un mes tomando mi copita en ayunas y la piel del rostro se me ve mucho más hidratada y pareja. Además el sabor a uva con ciruela es riquísimo.”",
+              "avatar_preset": "person_woman1"
+            }
+          },
+          "res_rev_2": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Óscar Iván Delgado",
+              "city": "Cliente verificado · Bogotá",
+              "quote": "“Me lo recomendaron por el tema cardiovascular y la digestión. Al ser líquido no me cae pesado como las cápsulas y la fibra prebiótica me ha sentado de maravilla.”",
+              "avatar_preset": "person_man1"
+            }
+          },
+          "res_rev_3": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Lucía Fernanda Tobón",
+              "city": "Cliente verificado · Cali",
+              "quote": "“Se me caía muchísimo el cabello al peinarme y las uñas se me partían. Con el paquete de 2 frascos de Resveratrol y Biotina ya noto el cambio increíble.”",
+              "avatar_preset": "pet_cat1"
+            }
+          },
+          "res_rev_4": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Humberto Saldarriaga",
+              "city": "Cliente verificado · Bucaramanga",
+              "quote": "“Excelente presentación de 500 ml sin azúcar añadida. Pedí el combo de 3 frascos para compartir con mi esposa y nos llegó al segundo día con pago contraentrega.”",
+              "avatar_preset": "person_senior_man"
+            }
+          },
+          "res_rev_5": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Patricia Elena Yepes",
+              "city": "Cliente verificado · Pereira",
+              "quote": "“A mis 56 años sentía la piel muy reseca por el sol. Combinar resveratrol con colágeno hidrolizado y biotina en una sola toma diaria me facilitó toda la rutina.”",
+              "avatar_preset": "person_senior_woman"
+            }
+          },
+          "res_rev_6": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "1",
+              "stars": 5,
+              "author": "Mateo Cifuentes",
+              "city": "Cliente verificado · Manizales",
+              "quote": "“Entreno al aire libre y buscaba un antioxidante real. Se siente la vitalidad desde la segunda semana y me dio confianza ver el registro INVIMA en la botella.”",
+              "avatar_preset": "landscape_mountain"
+            }
+          },
+          "res_rev_7": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Adriana Marcela Cruz",
+              "city": "Cliente verificado · Barranquilla",
+              "quote": "“El calor de la costa me resecaba mucho el rostro. Desde que tomo Resveratrol todas las mañanas siento la cara más luminosa y firme.”",
+              "avatar_preset": "landscape_beach"
+            }
+          },
+          "res_rev_8": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Familia Cardona Giraldo",
+              "city": "Cliente verificado · Armenia",
+              "quote": "“Compramos los 3 frascos en promoción. El mensajero llegó puntual, revisamos los sellos de seguridad y pagamos en efectivo en la puerta.”",
+              "avatar_preset": "family1"
+            }
+          },
+          "res_rev_9": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Valeria Botero",
+              "city": "Cliente verificado · Envigado",
+              "quote": "“Me encanta que no tiene azúcar ni deja sabor amargo. Lo mezclo en agua bien fría y es mi momento favorito de autocuidado en la mañana.”",
+              "avatar_preset": "pet_dog1"
+            }
+          },
+          "res_rev_10": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Héctor Fabio Quintero",
+              "city": "Cliente verificado · Ibagué",
+              "quote": "“Trabajo bajo mucho estrés y notaba cansancio constante. Este elixir antioxidante me ayudó a sentirme más liviano, activo y con mejor digestión.”",
+              "avatar_preset": "person_man2"
+            }
+          },
+          "res_rev_11": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Lorena Villalobos",
+              "city": "Cliente verificado · Cartagena",
+              "quote": "“Había gastado fortuna en sueros tópicos y me faltaba nutrir la piel desde adentro. Con Resveratrol y Colágeno el cambio en firmeza se nota muchísimo.”",
+              "avatar_preset": "person_woman2"
+            }
+          },
+          "res_rev_12": {
+            "type": "review_item",
+            "settings": {
+              "row_num": "2",
+              "stars": 5,
+              "author": "Dora Inés Velásquez",
+              "city": "Cliente verificado · Villavicencio",
+              "quote": "“Súper recomendado el paquete de 2 frascos, sale muy económico por unidad y el acompañamiento por WhatsApp con el número de guía fue excelente.”",
+              "avatar_preset": "pet_dog2"
+            }
+          },
+          "res_row_1": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Fórmula líquida con absorción celular inmediata",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "res_row_2": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Resveratrol + Colágeno Hidrolizado + Biotina en 1 toma",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "res_row_3": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Con Fibra Prebiótica para mejor asimilación digestiva",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "res_row_4": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Sabor natural a uvas y ciruelas · 0% azúcar añadida",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "res_row_5": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Pagas en efectivo al recibir en la puerta de tu casa",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "res_row_6": {
+            "type": "table_row",
+            "settings": {
+              "feature": "Frasco rendidor de 500 ml (33 porciones aprox.)",
+              "colasteel_has": true,
+              "other_has": false
+            }
+          },
+          "res_faq_1": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Qué beneficios aporta el Resveratrol Líquido?",
+              "answer": "Combina Resveratrol antioxidante, Colágeno Hidrolizado, Biotina, Fibra Prebiótica y polifenoles de uvas y ciruelas para proteger tus células y revitalizar piel, cabello y uñas.",
+              "open_default": true
+            }
+          },
+          "res_faq_2": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cómo se toma y cuál es la dosis diaria?",
+              "answer": "Toma 1 cucharada (15 mL) al día, preferiblemente en la mañana o con tus comidas. Agita bien el frasco antes de servir; puedes tomarlo directo o disuelto en medio vaso de agua.",
+              "open_default": false
+            }
+          },
+          "res_faq_3": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Tiene azúcar añadida o cae pesado?",
+              "answer": "No. Es una fórmula 0% azúcar añadida endulzada naturalmente con notas de uvas y ciruelas, y enriquecida con fibra prebiótica para cuidar tu flora intestinal.",
+              "open_default": false
+            }
+          },
+          "res_faq_4": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿En cuánto tiempo se notan los cambios en piel y cabello?",
+              "answer": "Desde las primeras semanas notas mayor ligereza y vitalidad; entre la tercera y cuarta semana la piel luce más hidratada y el cabello y uñas más resistentes gracias al colágeno y la biotina.",
+              "open_default": false
+            }
+          },
+          "res_faq_5": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cuenta con Registro Sanitario INVIMA en Colombia?",
+              "answer": "Sí. Resveratrol 500 ml cuenta con Registro Sanitario Oficial INVIMA vigente en Colombia, garantizando calidad, pureza y respaldo en cada frasco.",
+              "open_default": false
+            }
+          },
+          "res_faq_6": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cómo funciona el pago contraentrega?",
+              "answer": "Realizas tu pedido sin tarjetas ni adelantos. Despachamos tu pedido con envío incluido y pagas en efectivo directamente al mensajero al recibir en tu casa.",
+              "open_default": false
+            }
+          },
+          "res_faq_7": {
+            "type": "faq_question",
+            "settings": {
+              "question": "¿Cuánto tarda en llegar mi envío?",
+              "answer": "En ciudades principales tarda de 1 a 3 días hábiles y en municipios intermedios de 3 a 5 días hábiles. Te enviamos tu guía por WhatsApp.",
+              "open_default": false
+            }
+          }
+        },
+        "block_order": [
+          "res_hb_1",
+          "res_hb_2",
+          "res_hb_3",
+          "res_hb_4",
+          "res_ing_1",
+          "res_ing_2",
+          "res_ing_3",
+          "res_ing_4",
+          "res_ing_5",
+          "res_kit_1",
+          "res_kit_2",
+          "res_kit_3",
+          "res_rev_1",
+          "res_rev_2",
+          "res_rev_3",
+          "res_rev_4",
+          "res_rev_5",
+          "res_rev_6",
+          "res_rev_7",
+          "res_rev_8",
+          "res_rev_9",
+          "res_rev_10",
+          "res_rev_11",
+          "res_rev_12",
+          "res_row_1",
+          "res_row_2",
+          "res_row_3",
+          "res_row_4",
+          "res_row_5",
+          "res_row_6",
+          "res_faq_1",
+          "res_faq_2",
+          "res_faq_3",
+          "res_faq_4",
+          "res_faq_5",
+          "res_faq_6",
+          "res_faq_7"
+        ],
+        "settings": {
+          "color_bg_dark": "#09090b",
+          "color_bg_light": "#faf7ff",
+          "color_bg_kits": "#f3edff",
+          "color_brand": "#9333ea",
+          "color_cyan": "#d946ef",
+          "color_text_dark": "#130921",
+          "color_text_light": "#faf8ff",
+          "color_cta_start": "#10b981",
+          "color_cta_end": "#059669",
+          "color_cta_text": "#ffffff",
+          "color_btn_dark": "#130921",
+          "color_savings": "#16a34a",
+          "font_heading": "Plus Jakarta Sans",
+          "font_body": "Inter",
+          "h1_size_pc": 52,
+          "h1_size_mob": 28,
+          "h2_size_pc": 48,
+          "h2_size_mob": 30,
+          "body_size": 16,
+          "card_radius": 24,
+          "section_py": 88,
+          "enable_animations": true,
+          "show_topbar": true,
+          "show_header": true,
+          "show_hero": true,
+          "show_why": true,
+          "show_before_after": true,
+          "show_lifestyle": true,
+          "show_ingredients": true,
+          "show_steps": true,
+          "show_evolution": true,
+          "show_kits": true,
+          "show_reviews": true,
+          "show_comparison": true,
+          "show_security": true,
+          "show_faq": true,
+          "show_final_cta": true,
+          "show_sticky_bar": true,
+          "topbar_text": "📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · 🍇 ANTIOXIDANTE CELULAR CON REGISTRO INVIMA · ",
+          "logo_height": 38,
+          "hero_rating": "4.9/5",
+          "hero_reviews_count": "· +9.600 clientes felices",
+          "hero_invima_badge": "REGISTRO OFICIAL INVIMA",
+          "hero_title_highlight_pc": "Protege tus células y rejuvenece tu piel:",
+          "hero_title_rest_pc": "el elixir líquido con Resveratrol, Colágeno Hidrolizado y Biotina diseñado para tu bienestar diario",
+          "hero_title_highlight_mob": "Protege tus células hoy:",
+          "hero_title_rest_mob": "Resveratrol Líquido con Colágeno y Biotina",
+          "hero_desc_mob": "Fórmula líquida antioxidante con Resveratrol, Colágeno Hidrolizado, Biotina y Fibra Prebiótica. Sabor natural a uvas y ciruelas, 0% azúcar añadida.",
+          "hero_benefits_eyebrow": "BENEFICIOS",
+          "hero_price_label": "Precio especial de hoy",
+          "hero_price_main": "$101.500",
+          "hero_price_compare": "$125.000",
+          "hero_discount_badge": "-19%",
+          "hero_savings_text": "Ahorras $23.500",
+          "hero_shipping_note": "Despacho prioritario · Pagas en efectivo",
+          "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+          "why_eyebrow": "POR QUÉ ELEGIRNOS",
+          "why_title": "La defensa definitiva para tu",
+          "why_title_highlight": "juventud celular",
+          "why_subtitle": "Miles de colombianos cuidan su piel, cabello y corazón todos los días.",
+          "ba_eyebrow": "¿TE IDENTIFICAS?",
+          "ba_title": "¿Notas que el estrés oxidativo apaga tu vitalidad?",
+          "ba_subtitle": "Resveratrol 500 ml fue formulado para neutralizar los radicales libres, nutrir tu piel desde adentro y devolverle fuerza a tu cabello.",
+          "lifestyle_eyebrow": "BELLEZA Y LONGEVIDAD",
+          "lifestyle_title": "Refleja por fuera tu",
+          "lifestyle_title_highlight": "vitalidad interior",
+          "lifestyle_desc": "Lucir una piel más firme e hidratada, fortalecer tu cabello y cuidar tu salud cardiovascular con una fórmula líquida rica en polifenoles.",
+          "lifestyle_cta": "QUIERO PROTEGER MIS CÉLULAS",
+          "ing_eyebrow": "SINERGIA ANTIOXIDANTE",
+          "ing_title": "5 bioactivos celulares en",
+          "ing_title_highlight": "cada copa diaria",
+          "ing_subtitle": "Polifenoles de uvas y ciruelas junto a colágeno, biotina y fibra prebiótica para nutrir tu organismo con máxima absorción.",
+          "steps_title": "3 sencillos pasos en tu día",
+          "evo_title": "Así evoluciona tu experiencia con",
+          "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
+          "kits_title": "Kits de Resveratrol con",
+          "kits_title_highlight": "Envío Incluido",
+          "kits_subtitle": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta",
+          "kit_img_height": 160,
+          "reviews_summary": "4.9/5 · Más de 9.600 clientes felices en toda Colombia",
+          "reviews_title": "Historias reales de quienes renovaron su",
+          "comp_title": "¿Por qué Resveratrol Líquido supera a las cápsulas comunes?",
+          "faq_title": "Preguntas habituales sobre Resveratrol",
+          "final_cta_title": "Regálale a tus células la",
+          "final_cta_highlight": "protección y firmeza que merecen",
+          "footer_legal": "Bebida funcional líquida con Resveratrol, Colágeno y Biotina. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Registro Sanitario Oficial INVIMA vigente en Colombia.",
+          "whatsapp_number": "573170662156",
+          "preview_modal": false
+        }
+      }
+    }
   }
 }

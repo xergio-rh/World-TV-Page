@@ -1,170 +1,190 @@
-<!-- HERO BANNER PRINCIPAL ROTATIVO (3 SLIDES) -->
-<section class="hero-section" id="heroBannerSlider" data-autoplay="true" data-interval="5000">
+<!-- HERO BANNER PRINCIPAL ROTATIVO DINÁMICO (BLOQUES) -->
+<section class="hero-section" id="heroBannerSlider" data-autoplay="true" data-interval="5000" {{ section.shopify_attributes }}>
   <div class="hero-slides-track">
-    <!-- SLIDE 1: MELENA DE LEÓN -->
-    <div class="hero-slide active" data-slide-index="0">
-      <div class="hero-slide-bg"
-           data-desktop-bg="{{ 'banner_hero_melena_pc.png' | asset_url }}"
-           data-mobile-bg="{{ 'banner_hero_melena_mobile.jpg' | asset_url }}"
-           style="background-image: url('{{ 'banner_hero_melena_pc.png' | asset_url }}');">
-      </div>
-      <div class="hero-container">
-        <div class="hero-content">
-          <h1 class="hero-title">
-            {{ section.settings.heading_line1 | default: 'Mente sin límites con' }}
-            <span>{{ section.settings.heading_highlight | default: 'Melena de León SI100' }}</span>
-          </h1>
-          <div class="hero-ctas">
-            <a href="{{ section.settings.primary_btn_url | default: '/products/melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino' }}" class="hero-btn-simple">
-              {{ section.settings.primary_btn_label | default: 'Comprar Melena de León' }}
-            </a>
+    {%- if section.blocks.size > 0 -%}
+      {%- for block in section.blocks -%}
+        {% assign s_pc = block.settings.desktop_img | image_url: width: 1920 %}
+        {% assign s_mob = block.settings.mobile_img | image_url: width: 800 %}
+        {% if block.settings.desktop_img == blank %}
+          {% if forloop.index == 1 %}{% assign s_pc = 'banner_hero_melena_pc.png' | asset_url %}
+          {% elsif forloop.index == 2 %}{% assign s_pc = 'banner_hero_colasteel_pc.png' | asset_url %}
+          {% else %}{% assign s_pc = 'banner_hero_combos_pc.png' | asset_url %}
+          {% endif %}
+        {% endif %}
+        {% if block.settings.mobile_img == blank %}
+          {% if forloop.index == 1 %}{% assign s_mob = 'banner_hero_melena_mobile.jpg' | asset_url %}
+          {% elsif forloop.index == 2 %}{% assign s_mob = 'banner_hero_colasteel_mobile.png' | asset_url %}
+          {% else %}{% assign s_mob = 'banner_hero_combos_mobile.png' | asset_url %}
+          {% endif %}
+        {% endif %}
+        <div class="hero-slide{% if forloop.first %} active{% endif %}" data-slide-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+          <div class="hero-slide-bg"
+               data-desktop-bg="{{ s_pc }}"
+               data-mobile-bg="{{ s_mob }}"
+               style="background-image: url('{{ s_pc }}');">
+          </div>
+          <div class="hero-container">
+            <div class="hero-content">
+              {% if block.settings.heading_line1 != blank or block.settings.heading_highlight != blank %}
+                <h1 class="hero-title"{% if block.settings.text_color != blank %} style="color:{{ block.settings.text_color }} !important;"{% endif %}>
+                  {{ block.settings.heading_line1 }}
+                  {% if block.settings.heading_highlight != blank %}
+                    <span>{{ block.settings.heading_highlight }}</span>
+                  {% endif %}
+                </h1>
+              {% endif %}
+              {% if block.settings.btn_label != blank %}
+                <div class="hero-ctas">
+                  <a href="{{ block.settings.btn_url | default: '/products/melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino' }}" class="hero-btn-simple" style="{% if block.settings.btn_bg != blank %}background:{{ block.settings.btn_bg }} !important;{% endif %}{% if block.settings.btn_color != blank %}color:{{ block.settings.btn_color }} !important;{% endif %}">
+                    {{ block.settings.btn_label }}
+                  </a>
+                </div>
+              {% endif %}
+            </div>
           </div>
         </div>
-      </div>
-    </div>
-
-    <!-- SLIDE 2: COLASTEEL -->
-    <div class="hero-slide" data-slide-index="1">
-      <div class="hero-slide-bg"
-           data-desktop-bg="{{ 'banner_hero_colasteel_pc.png' | asset_url }}"
-           data-mobile-bg="{{ 'banner_hero_colasteel_mobile.png' | asset_url }}"
-           style="background-image: url('{{ 'banner_hero_colasteel_pc.png' | asset_url }}');">
-      </div>
-      <div class="hero-container">
-        <div class="hero-content">
-          <h1 class="hero-title">
-            {{ section.settings.slide2_heading_line1 | default: 'Vitalidad y movimiento con' }}
-            <span>{{ section.settings.slide2_heading_highlight | default: 'Colasteel Cloruro de Magnesio' }}</span>
-          </h1>
-          <div class="hero-ctas">
-            <a href="{{ section.settings.slide2_btn_url | default: '/products/cloruro-500-gr-formula-unica' }}" class="hero-btn-simple">
-              {{ section.settings.slide2_btn_label | default: 'Comprar Colasteel' }}
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- SLIDE 3: INOSITOL & COLÁGENO MARINO -->
-    <div class="hero-slide hero-slide-combos" data-slide-index="2">
-      <div class="hero-slide-bg"
-           data-desktop-bg="{{ 'banner_hero_combos_pc.png' | asset_url }}"
-           data-mobile-bg="{{ 'banner_hero_combos_mobile.png' | asset_url }}"
-           style="background-image: url('{{ 'banner_hero_combos_pc.png' | asset_url }}');">
-      </div>
-      <div class="hero-container">
-        <div class="hero-content">
-          <h1 class="hero-title">
-            {{ section.settings.slide3_heading_line1 | default: 'Equilibrio, descanso y belleza con' }}
-            <span>{{ section.settings.slide3_heading_highlight | default: 'Inositol & Colágeno Marino' }}</span>
-          </h1>
-          <div class="hero-ctas">
-            <a href="{{ section.settings.slide3_btn_url | default: '/collections/bebidas-funcionales-y-suplementos-naturales-para-el-bienestar-diario' }}" class="hero-btn-simple" onclick="if(window.navigateToWorldTV){window.navigateToWorldTV('nutricion'); return false;}">
-              {{ section.settings.slide3_btn_label | default: 'Ver Productos' }}
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
+      {%- endfor -%}
+    {%- endif -%}
   </div>
 
-  <!-- INDICADORES (DOTS) EN DESKTOP -->
-  <div class="hero-dots" aria-label="Navegación del banner principal">
-    <button type="button" class="hero-dot active" data-slide="0" aria-label="Ir a Melena de León"></button>
-    <button type="button" class="hero-dot" data-slide="1" aria-label="Ir a Colasteel"></button>
-    <button type="button" class="hero-dot" data-slide="2" aria-label="Ir a Inositol y Colágeno"></button>
+  <div class="hero-slider-nav">
+    <button class="hero-slider-btn prev" id="heroPrevBtn" aria-label="Slide anterior">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+    <div class="hero-slider-dots" id="heroDots">
+      {%- if section.blocks.size > 0 -%}
+        {%- for block in section.blocks -%}
+          <button class="hero-dot{% if forloop.first %} active{% endif %}" data-slide-index="{{ forloop.index0 }}" aria-label="Slide {{ forloop.index }}"></button>
+        {%- endfor -%}
+      {%- else -%}
+        <button class="hero-dot active" data-slide-index="0" aria-label="Slide 1"></button>
+        <button class="hero-dot" data-slide-index="1" aria-label="Slide 2"></button>
+        <button class="hero-dot" data-slide-index="2" aria-label="Slide 3"></button>
+      {%- endif -%}
+    </div>
+    <button class="hero-slider-btn next" id="heroNextBtn" aria-label="Slide siguiente">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </button>
   </div>
-
-  <!-- FLECHAS DE NAVEGACIÓN LATERALES (SOLO MÓVIL) -->
-  <button type="button" class="hero-arrow hero-arrow-prev" aria-label="Ver banner anterior">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="15 18 9 12 15 6"></polyline>
-    </svg>
-  </button>
-  <button type="button" class="hero-arrow hero-arrow-next" aria-label="Ver banner siguiente">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <polyline points="9 18 15 12 9 6"></polyline>
-    </svg>
-  </button>
 </section>
 
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
 {% schema %}
 {
   "name": "Hero Banner Principal",
+  "max_blocks": 10,
   "settings": [
     {
-      "type": "text",
-      "id": "heading_line1",
-      "label": "Slide 1 - Título línea 1",
-      "default": "Mente sin límites con"
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
     },
     {
-      "type": "text",
-      "id": "heading_highlight",
-      "label": "Slide 1 - Título destacado",
-      "default": "Melena de León SI100"
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
     },
     {
-      "type": "text",
-      "id": "primary_btn_label",
-      "label": "Slide 1 - Texto botón",
-      "default": "Comprar Melena de León"
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
     },
     {
-      "type": "url",
-      "id": "primary_btn_url",
-      "label": "Slide 1 - Enlace botón"
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
     },
     {
-      "type": "text",
-      "id": "slide2_heading_line1",
-      "label": "Slide 2 - Título línea 1",
-      "default": "Vitalidad y movimiento con"
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
     },
     {
-      "type": "text",
-      "id": "slide2_heading_highlight",
-      "label": "Slide 2 - Título destacado",
-      "default": "Colasteel Cloruro de Magnesio"
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
     },
     {
-      "type": "text",
-      "id": "slide2_btn_label",
-      "label": "Slide 2 - Texto botón",
-      "default": "Comprar Colasteel"
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
     },
     {
-      "type": "url",
-      "id": "slide2_btn_url",
-      "label": "Slide 2 - Enlace botón"
-    },
-    {
-      "type": "text",
-      "id": "slide3_heading_line1",
-      "label": "Slide 3 - Título línea 1",
-      "default": "Equilibrio, descanso y belleza con"
-    },
-    {
-      "type": "text",
-      "id": "slide3_heading_highlight",
-      "label": "Slide 3 - Título destacado",
-      "default": "Inositol & Colágeno Marino"
-    },
-    {
-      "type": "text",
-      "id": "slide3_btn_label",
-      "label": "Slide 3 - Texto botón",
-      "default": "Ver Productos"
-    },
-    {
-      "type": "url",
-      "id": "slide3_btn_url",
-      "label": "Slide 3 - Enlace botón"
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
     }
   ],
-  "presets": [
+  "blocks": [
     {
-      "name": "Hero Banner Principal"
+      "type": "slide",
+      "name": "Diapositiva / Slide",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "desktop_img",
+          "label": "Imagen Banner PC (1920x600 aprox)"
+        },
+        {
+          "type": "image_picker",
+          "id": "mobile_img",
+          "label": "Imagen Banner Móvil (800x800 aprox)"
+        },
+        {
+          "type": "text",
+          "id": "heading_line1",
+          "label": "Línea 1 del Título",
+          "default": "Mente sin límites con"
+        },
+        {
+          "type": "text",
+          "id": "heading_highlight",
+          "label": "Texto Destacado (en Rojo)",
+          "default": "Melena de León SI100"
+        },
+        {
+          "type": "text",
+          "id": "btn_label",
+          "label": "Texto del Botón",
+          "default": "Comprar Ahora"
+        },
+        {
+          "type": "url",
+          "id": "btn_url",
+          "label": "Enlace del Botón"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Color del Título"
+        },
+        {
+          "type": "color",
+          "id": "btn_bg",
+          "label": "Color de Fondo del Botón"
+        },
+        {
+          "type": "color",
+          "id": "btn_color",
+          "label": "Color de Texto del Botón"
+        }
+      ]
     }
   ]
 }

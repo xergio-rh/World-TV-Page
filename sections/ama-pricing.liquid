@@ -1,0 +1,404 @@
+<!-- 6. TABLA DE PAQUETES Y PRECIOS AMALAKI -->
+<section class="ama-pricing-section ama-amalaki-section" id="ofertas" {{ section.shopify_attributes }}>
+  <div class="ama-section-container">
+    <div class="ama-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ama-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ama-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ama-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ama-bundles-grid">
+      <!-- PAQUETE 1: 1 FRASCO -->
+      {% if section.settings.p1_title != blank %}
+        <div class="ama-bundle-card" onclick="openAmalakiModal('{{ section.settings.p1_variant }}', 74900, '1 Frasco (500g)')">
+          <div class="ama-bundle-top">
+            <h3>{{ section.settings.p1_title }}</h3>
+            {% if section.settings.p1_subtitle != blank %}
+              <p class="ama-bundle-subtitle">{{ section.settings.p1_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.p1_image != blank %}
+            <img class="ama-bundle-img" src="{{ section.settings.p1_image | image_url: width: 300 }}" alt="{{ section.settings.p1_title }}" width="150" height="150" loading="lazy">
+          {% else %}
+            <img class="ama-bundle-img" src="{{ 'amalaki_x1.png' | asset_url }}" alt="1 Frasco Amalaki" width="150" height="150" loading="lazy">
+          {% endif %}
+          <div class="ama-bundle-pricing">
+            {% if section.settings.p1_old_price != blank %}
+              <span class="ama-b-old">{{ section.settings.p1_old_price }}</span>
+            {% endif %}
+            <div class="ama-b-current">{{ section.settings.p1_price }} <small>COP</small></div>
+            {% if section.settings.p1_save_tag != blank %}
+              <span class="ama-b-tag green">{{ section.settings.p1_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="ama-bundle-perks">
+            {% if section.settings.p1_perk1 != blank %}
+              <li>✓ {{ section.settings.p1_perk1 }}</li>
+            {% endif %}
+            {% if section.settings.p1_perk2 != blank %}
+              <li>✓ {{ section.settings.p1_perk2 }}</li>
+            {% endif %}
+            {% if section.settings.p1_perk3 != blank %}
+              <li>✓ {{ section.settings.p1_perk3 }}</li>
+            {% endif %}
+          </ul>
+          {% if section.settings.btn_text != blank %}
+            <button type="button" class="ama-bundle-btn secondary">{{ section.settings.btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- PAQUETE 2: 2 FRASCOS (MÁS VENDIDO / RECOMENDADO) -->
+      {% if section.settings.p2_title != blank %}
+        <div class="ama-bundle-card featured" onclick="openAmalakiModal('{{ section.settings.p2_variant }}', 124900, 'Paquete x 2 (Más Vendido)')">
+          {% if section.settings.p2_badge_top != blank %}
+            <div class="ama-bundle-ribbon">{{ section.settings.p2_badge_top }}</div>
+          {% endif %}
+          <div class="ama-bundle-top">
+            <h3>{{ section.settings.p2_title }}</h3>
+            {% if section.settings.p2_subtitle != blank %}
+              <p class="ama-bundle-subtitle">{{ section.settings.p2_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.p2_image != blank %}
+            <img class="ama-bundle-img" src="{{ section.settings.p2_image | image_url: width: 300 }}" alt="{{ section.settings.p2_title }}" width="160" height="150" loading="lazy">
+          {% else %}
+            <img class="ama-bundle-img" src="{{ 'amalaki_x2.png' | asset_url }}" alt="2 Frascos Amalaki" width="160" height="150" loading="lazy">
+          {% endif %}
+          <div class="ama-bundle-pricing">
+            {% if section.settings.p2_old_price != blank %}
+              <span class="ama-b-old">{{ section.settings.p2_old_price }}</span>
+            {% endif %}
+            <div class="ama-b-current">{{ section.settings.p2_price }} <small>COP</small></div>
+            {% if section.settings.p2_unit_text != blank %}
+              <span class="ama-b-unit">{{ section.settings.p2_unit_text }}</span>
+            {% endif %}
+            {% if section.settings.p2_save_tag != blank %}
+              <span class="ama-b-tag gold">{{ section.settings.p2_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="ama-bundle-perks">
+            {% if section.settings.p2_perk1 != blank %}
+              <li>⭐ {{ section.settings.p2_perk1 }}</li>
+            {% endif %}
+            {% if section.settings.p2_perk2 != blank %}
+              <li>✓ {{ section.settings.p2_perk2 }}</li>
+            {% endif %}
+            {% if section.settings.p2_perk3 != blank %}
+              <li>✓ {{ section.settings.p2_perk3 }}</li>
+            {% endif %}
+            {% if section.settings.p2_perk4 != blank %}
+              <li>✓ {{ section.settings.p2_perk4 }}</li>
+            {% endif %}
+          </ul>
+          {% if section.settings.btn_text != blank %}
+            <button type="button" class="ama-bundle-btn primary">{{ section.settings.btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <!-- PAQUETE 3: 3 FRASCOS (MÁXIMO AHORRO) -->
+      {% if section.settings.p3_title != blank %}
+        <div class="ama-bundle-card" onclick="openAmalakiModal('{{ section.settings.p3_variant }}', 164900, 'Paquete x 3 (Mayor Ahorro)')">
+          {% if section.settings.p3_badge_top != blank %}
+            <div class="ama-bundle-badge-top">{{ section.settings.p3_badge_top }}</div>
+          {% endif %}
+          <div class="ama-bundle-top">
+            <h3>{{ section.settings.p3_title }}</h3>
+            {% if section.settings.p3_subtitle != blank %}
+              <p class="ama-bundle-subtitle">{{ section.settings.p3_subtitle }}</p>
+            {% endif %}
+          </div>
+          {% if section.settings.p3_image != blank %}
+            <img class="ama-bundle-img" src="{{ section.settings.p3_image | image_url: width: 300 }}" alt="{{ section.settings.p3_title }}" width="170" height="150" loading="lazy">
+          {% else %}
+            <img class="ama-bundle-img" src="{{ 'amalaki_x3.png' | asset_url }}" alt="3 Frascos Amalaki" width="170" height="150" loading="lazy">
+          {% endif %}
+          <div class="ama-bundle-pricing">
+            {% if section.settings.p3_old_price != blank %}
+              <span class="ama-b-old">{{ section.settings.p3_old_price }}</span>
+            {% endif %}
+            <div class="ama-b-current">{{ section.settings.p3_price }} <small>COP</small></div>
+            {% if section.settings.p3_unit_text != blank %}
+              <span class="ama-b-unit">{{ section.settings.p3_unit_text }}</span>
+            {% endif %}
+            {% if section.settings.p3_save_tag != blank %}
+              <span class="ama-b-tag emerald">{{ section.settings.p3_save_tag }}</span>
+            {% endif %}
+          </div>
+          <ul class="ama-bundle-perks">
+            {% if section.settings.p3_perk1 != blank %}
+              <li>✓ {{ section.settings.p3_perk1 }}</li>
+            {% endif %}
+            {% if section.settings.p3_perk2 != blank %}
+              <li>✓ {{ section.settings.p3_perk2 }}</li>
+            {% endif %}
+            {% if section.settings.p3_perk3 != blank %}
+              <li>✓ {{ section.settings.p3_perk3 }}</li>
+            {% endif %}
+          </ul>
+          {% if section.settings.btn_text != blank %}
+            <button type="button" class="ama-bundle-btn secondary">{{ section.settings.btn_text }}</button>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "6. Paquetes y Precios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "PROMOCIONES EXCLUSIVAS DE HOY"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Elige tu Paquete de Amalaki"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Envío incluido a toda Colombia con pago contraentrega en efectivo en la puerta de tu casa."
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto Botón General",
+      "default": "ELEGIR ESTE PAQUETE"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 1 (1 Frasco)"
+    },
+    {
+      "type": "text",
+      "id": "p1_variant",
+      "label": "ID Variante Shopify P1",
+      "default": "46348453642414"
+    },
+    {
+      "type": "text",
+      "id": "p1_title",
+      "label": "Título Paquete 1",
+      "default": "Lleva 1 Frasco"
+    },
+    {
+      "type": "text",
+      "id": "p1_subtitle",
+      "label": "Subtítulo Paquete 1",
+      "default": "Tratamiento inicial de 25-30 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p1_image",
+      "label": "Imagen Paquete 1"
+    },
+    {
+      "type": "text",
+      "id": "p1_old_price",
+      "label": "Precio Anterior P1",
+      "default": "$95.000"
+    },
+    {
+      "type": "text",
+      "id": "p1_price",
+      "label": "Precio Actual P1",
+      "default": "$74.900"
+    },
+    {
+      "type": "text",
+      "id": "p1_save_tag",
+      "label": "Tag Ahorro P1",
+      "default": "AHORRAS $20.100"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk1",
+      "label": "Beneficio 1 P1",
+      "default": "1 Frasco de 500 gramos"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk2",
+      "label": "Beneficio 2 P1",
+      "default": "Envío Incluido a Toda Colombia"
+    },
+    {
+      "type": "text",
+      "id": "p1_perk3",
+      "label": "Beneficio 3 P1",
+      "default": "Pagas al recibir en casa"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 2 (2 Frascos - Recomendado)"
+    },
+    {
+      "type": "text",
+      "id": "p2_variant",
+      "label": "ID Variante Shopify P2",
+      "default": "46348451905710"
+    },
+    {
+      "type": "text",
+      "id": "p2_badge_top",
+      "label": "Badge Destacado P2",
+      "default": "★ MÁS VENDIDO · RECOMENDADO"
+    },
+    {
+      "type": "text",
+      "id": "p2_title",
+      "label": "Título Paquete 2",
+      "default": "Lleva 2 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p2_subtitle",
+      "label": "Subtítulo Paquete 2",
+      "default": "Tratamiento continuo de 60 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p2_image",
+      "label": "Imagen Paquete 2"
+    },
+    {
+      "type": "text",
+      "id": "p2_old_price",
+      "label": "Precio Anterior P2",
+      "default": "$190.000"
+    },
+    {
+      "type": "text",
+      "id": "p2_price",
+      "label": "Precio Actual P2",
+      "default": "$124.900"
+    },
+    {
+      "type": "text",
+      "id": "p2_unit_text",
+      "label": "Texto por Unidad P2",
+      "default": "Solo $62.450 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p2_save_tag",
+      "label": "Tag Ahorro P2",
+      "default": "AHORRAS $65.100 · EL MÁS POPULAR"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk1",
+      "label": "Beneficio 1 P2",
+      "default": "Tratamiento Completo 1.000 gramos"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk2",
+      "label": "Beneficio 2 P2",
+      "default": "2 Frascos de 500 g"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk3",
+      "label": "Beneficio 3 P2",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p2_perk4",
+      "label": "Beneficio 4 P2",
+      "default": "Pago Contraentrega en casa"
+    },
+    {
+      "type": "header",
+      "content": "Paquete 3 (3 Frascos - Mayor Ahorro)"
+    },
+    {
+      "type": "text",
+      "id": "p3_variant",
+      "label": "ID Variante Shopify P3",
+      "default": "46348451872942"
+    },
+    {
+      "type": "text",
+      "id": "p3_badge_top",
+      "label": "Badge Destacado P3",
+      "default": "MÁXIMO AHORRO"
+    },
+    {
+      "type": "text",
+      "id": "p3_title",
+      "label": "Título Paquete 3",
+      "default": "Lleva 3 Frascos"
+    },
+    {
+      "type": "text",
+      "id": "p3_subtitle",
+      "label": "Subtítulo Paquete 3",
+      "default": "Renovación antioxidante de 90 días"
+    },
+    {
+      "type": "image_picker",
+      "id": "p3_image",
+      "label": "Imagen Paquete 3"
+    },
+    {
+      "type": "text",
+      "id": "p3_old_price",
+      "label": "Precio Anterior P3",
+      "default": "$285.000"
+    },
+    {
+      "type": "text",
+      "id": "p3_price",
+      "label": "Precio Actual P3",
+      "default": "$164.900"
+    },
+    {
+      "type": "text",
+      "id": "p3_unit_text",
+      "label": "Texto por Unidad P3",
+      "default": "Solo $54.966 por frasco"
+    },
+    {
+      "type": "text",
+      "id": "p3_save_tag",
+      "label": "Tag Ahorro P3",
+      "default": "AHORRO MASIVO DE $120.100"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk1",
+      "label": "Beneficio 1 P3",
+      "default": "3 Frascos de 500 g (1.500 g total)"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk2",
+      "label": "Beneficio 2 P3",
+      "default": "Envío Prioritario 100% Gratis"
+    },
+    {
+      "type": "text",
+      "id": "p3_perk3",
+      "label": "Beneficio 3 P3",
+      "default": "Pago Contraentrega en casa"
+    }
+  ]
+}
+{% endschema %}

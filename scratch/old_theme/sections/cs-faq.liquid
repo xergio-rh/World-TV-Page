@@ -1,0 +1,225 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.faq_item_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-faq-item { background: {{ section.settings.faq_item_bg }} !important; }
+  {% endif %}
+  {% if section.settings.faq_item_border != blank %}
+    #shopify-section-{{ section.id }} .cs-faq-item { border-color: {{ section.settings.faq_item_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 12. PREGUNTAS FRECUENTES (FAQ) (FRANJA BLANCA) -->
+<section class="cs-franja-white cs-faq-section" {{ section.shopify_attributes }}>
+  <div class="cs-section">
+    <div class="cs-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="cs-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cs-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+  </div>
+
+  <div class="cs-faq-list">
+    <div class="cs-faq-item active" onclick="toggleColasteelFaq(this)">
+      <div class="cs-faq-question">
+        {% if section.settings.faq1_q != blank %}
+          <span>{{ section.settings.faq1_q }}</span>
+        {% endif %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+      {% if section.settings.faq1_a != blank %}
+        <div class="cs-faq-answer">
+          {{ section.settings.faq1_a }}
+        </div>
+      {% endif %}
+    </div>
+
+    <div class="cs-faq-item" onclick="toggleColasteelFaq(this)">
+      <div class="cs-faq-question">
+        {% if section.settings.faq2_q != blank %}
+          <span>{{ section.settings.faq2_q }}</span>
+        {% endif %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+      {% if section.settings.faq2_a != blank %}
+        <div class="cs-faq-answer">
+          {{ section.settings.faq2_a }}
+        </div>
+      {% endif %}
+    </div>
+
+    <div class="cs-faq-item" onclick="toggleColasteelFaq(this)">
+      <div class="cs-faq-question">
+        {% if section.settings.faq3_q != blank %}
+          <span>{{ section.settings.faq3_q }}</span>
+        {% endif %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+      {% if section.settings.faq3_a != blank %}
+        <div class="cs-faq-answer">
+          {{ section.settings.faq3_a }}
+        </div>
+      {% endif %}
+    </div>
+
+    <div class="cs-faq-item" onclick="toggleColasteelFaq(this)">
+      <div class="cs-faq-question">
+        {% if section.settings.faq4_q != blank %}
+          <span>{{ section.settings.faq4_q }}</span>
+        {% endif %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+      {% if section.settings.faq4_a != blank %}
+        <div class="cs-faq-answer">
+          {{ section.settings.faq4_a }}
+        </div>
+      {% endif %}
+    </div>
+
+    <div class="cs-faq-item" onclick="toggleColasteelFaq(this)">
+      <div class="cs-faq-question">
+        {% if section.settings.faq5_q != blank %}
+          <span>{{ section.settings.faq5_q }}</span>
+        {% endif %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+      {% if section.settings.faq5_a != blank %}
+        <div class="cs-faq-answer">
+          {{ section.settings.faq5_a }}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "11. Preguntas Frecuentes",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "RESOLVEMOS TUS DUDAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Preguntas Frecuentes"
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 1"
+    },
+    {
+      "type": "text",
+      "id": "faq1_q",
+      "label": "Pregunta",
+      "default": "¿Cómo se debe tomar Colasteel?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq1_a",
+      "label": "Respuesta",
+      "default": "Se recomienda tomar una copa dosificadora o cucharada sopera (15 ml) todos los días, preferiblemente en la mañana. Puedes tomarlo directamente o diluirlo en agua, jugo o batido. Cada frasco rinde 33 tomas."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 2"
+    },
+    {
+      "type": "text",
+      "id": "faq2_q",
+      "label": "Pregunta",
+      "default": "¿En cuánto tiempo empiezo a sentir resultados?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq2_a",
+      "label": "Respuesta",
+      "default": "Muchos clientes reportan alivio en calambres y disminución de la rigidez en los primeros 7 a 10 días. Para regenerar cartílagos desgastados y lograr una flexibilidad profunda, recomendamos realizar el tratamiento continuo de 60 a 90 días (Paquete de 2 o 3 frascos)."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 3"
+    },
+    {
+      "type": "text",
+      "id": "faq3_q",
+      "label": "Pregunta",
+      "default": "¿Tiene contraindicaciones o azúcar?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq3_a",
+      "label": "Respuesta",
+      "default": "Colasteel es un producto 0% azúcar añadida, ideal para personas que cuidan sus niveles de glucosa. Como todo suplemento, si tienes alguna condición renal severa o estás en embarazo, consulta a tu médico."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 4"
+    },
+    {
+      "type": "text",
+      "id": "faq4_q",
+      "label": "Pregunta",
+      "default": "¿Cómo funciona el envío y formas de pago?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq4_a",
+      "label": "Respuesta",
+      "default": "Despachamos tu paquete de forma prioritaria con transportadoras oficiales (Servientrega, Interrapidísimo o Coordinadora) con entrega en 24-48 horas hábiles y múltiples facilidades de pago seguro."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 5"
+    },
+    {
+      "type": "text",
+      "id": "faq5_q",
+      "label": "Pregunta",
+      "default": "¿Cuánto tarda en llegar mi pedido?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq5_a",
+      "label": "Respuesta",
+      "default": "Para ciudades principales como Bogotá, Medellín, Cali, Barranquilla y Bucaramanga, la entrega suele ser de 24 a 48 horas hábiles. Para otros municipios toma entre 2 y 4 días hábiles. Te enviaremos tu número de guía de seguimiento."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "faq_item_bg",
+      "label": "Color Fondo Preguntas"
+    },
+    {
+      "type": "color",
+      "id": "faq_item_border",
+      "label": "Color Borde Preguntas"
+    }
+  ],
+  "presets": [
+    {
+      "name": "11. Preguntas Frecuentes"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,191 @@
+<!-- 9. OPINIONES DE CLIENTES REALES -->
+<section class="cit-reviews-section cit-magnesio-section" id="testimonios" {{ section.shopify_attributes }}>
+  <div class="cit-section-container">
+    <div class="cit-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="cit-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="cit-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="cit-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="cit-reviews-grid">
+      {% if section.settings.r1_author != blank %}
+        <div class="cit-review-card">
+          <div class="cit-rev-top">
+            {% if section.settings.r1_initials != blank %}
+              <div class="cit-rev-avatar">{{ section.settings.r1_initials }}</div>
+            {% endif %}
+            <div>
+              <h4>{{ section.settings.r1_author }}</h4>
+              {% if section.settings.r1_city != blank %}
+                <span class="cit-rev-city">{{ section.settings.r1_city }}</span>
+              {% endif %}
+            </div>
+            <span class="cit-verified-badge">✓ Verificado</span>
+          </div>
+          <div class="cit-rev-stars">★★★★★</div>
+          {% if section.settings.r1_text != blank %}
+            <p class="cit-rev-text">"{{ section.settings.r1_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.r2_author != blank %}
+        <div class="cit-review-card">
+          <div class="cit-rev-top">
+            {% if section.settings.r2_initials != blank %}
+              <div class="cit-rev-avatar">{{ section.settings.r2_initials }}</div>
+            {% endif %}
+            <div>
+              <h4>{{ section.settings.r2_author }}</h4>
+              {% if section.settings.r2_city != blank %}
+                <span class="cit-rev-city">{{ section.settings.r2_city }}</span>
+              {% endif %}
+            </div>
+            <span class="cit-verified-badge">✓ Verificado</span>
+          </div>
+          <div class="cit-rev-stars">★★★★★</div>
+          {% if section.settings.r2_text != blank %}
+            <p class="cit-rev-text">"{{ section.settings.r2_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.r3_author != blank %}
+        <div class="cit-review-card">
+          <div class="cit-rev-top">
+            {% if section.settings.r3_initials != blank %}
+              <div class="cit-rev-avatar">{{ section.settings.r3_initials }}</div>
+            {% endif %}
+            <div>
+              <h4>{{ section.settings.r3_author }}</h4>
+              {% if section.settings.r3_city != blank %}
+                <span class="cit-rev-city">{{ section.settings.r3_city }}</span>
+              {% endif %}
+            </div>
+            <span class="cit-verified-badge">✓ Verificado</span>
+          </div>
+          <div class="cit-rev-stars">★★★★★</div>
+          {% if section.settings.r3_text != blank %}
+            <p class="cit-rev-text">"{{ section.settings.r3_text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "9. Reseñas de Clientes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "RESULTADOS COMPROBADOS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Lo Que Dicen Quienes Ya Recuperaron su Descanso"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Más de 18.400 colombianos han transformado sus noches y su energía muscular con nuestra fórmula líquida."
+    },
+    {
+      "type": "header",
+      "content": "Reseña 1"
+    },
+    {
+      "type": "text",
+      "id": "r1_initials",
+      "label": "Iniciales Reseña 1",
+      "default": "LM"
+    },
+    {
+      "type": "text",
+      "id": "r1_author",
+      "label": "Nombre Autor 1",
+      "default": "Liliana María Ospina"
+    },
+    {
+      "type": "text",
+      "id": "r1_city",
+      "label": "Ciudad Autor 1",
+      "default": "Medellín, Antioquia"
+    },
+    {
+      "type": "textarea",
+      "id": "r1_text",
+      "label": "Testimonio 1",
+      "default": "Llevaba meses despertándome a las 3 a.m. con taquicardia y calambres horribles en las pantorrillas. Desde la primera semana tomando este citrato de magnesio líquido en la noche duermo de corrido hasta las 6 a.m. y me levanto con energía renovada."
+    },
+    {
+      "type": "header",
+      "content": "Reseña 2"
+    },
+    {
+      "type": "text",
+      "id": "r2_initials",
+      "label": "Iniciales Reseña 2",
+      "default": "CR"
+    },
+    {
+      "type": "text",
+      "id": "r2_author",
+      "label": "Nombre Autor 2",
+      "default": "Carlos Rodrigo Vega"
+    },
+    {
+      "type": "text",
+      "id": "r2_city",
+      "label": "Ciudad Autor 2",
+      "default": "Bogotá D.C."
+    },
+    {
+      "type": "textarea",
+      "id": "r2_text",
+      "label": "Testimonio 2",
+      "default": "Sufro de mucha tensión en el cuello y la espalda por trabajar sentado frente al computador. Este magnesio con menta y manzanilla me relajó los hombros increíblemente y tiene un sabor delicioso a naranja, nada empalagoso. El envío contraentrega fue impecable."
+    },
+    {
+      "type": "header",
+      "content": "Reseña 3"
+    },
+    {
+      "type": "text",
+      "id": "r3_initials",
+      "label": "Iniciales Reseña 3",
+      "default": "AP"
+    },
+    {
+      "type": "text",
+      "id": "r3_author",
+      "label": "Nombre Autor 3",
+      "default": "Adriana Patricia Gómez"
+    },
+    {
+      "type": "text",
+      "id": "r3_city",
+      "label": "Ciudad Autor 3",
+      "default": "Cali, Valle del Cauca"
+    },
+    {
+      "type": "textarea",
+      "id": "r3_text",
+      "label": "Testimonio 3",
+      "default": "Pedí el paquete x 2 frascos. A diferencia de las pastillas que me caían pésimo al estómago, este líquido es muy suave y me ayudó muchísimo con la digestión lenta además de quitarme la ansiedad nocturna. 100% recomendado."
+    }
+  ]
+}
+{% endschema %}

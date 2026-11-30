@@ -1,0 +1,125 @@
+<!-- 6. RUTINA DE USO -->
+<section class="cnx-section" {{ section.shopify_attributes }}>
+  <div class="cnx-usage-block">
+    <div class="cnx-usage-visual">
+      {% if section.settings.usage_image != blank %}
+        <img src="{{ section.settings.usage_image | image_url: width: 600 }}" alt="Rutina de masaje con Cannabix" width="600" height="340" loading="lazy">
+      {% else %}
+        <img src="{{ 'canabis_back.jpeg' | asset_url }}" alt="Rutina de masaje con Cannabix" width="600" height="340" loading="lazy">
+      {% endif %}
+    </div>
+    <div class="cnx-usage-content">
+      {% if section.settings.badge_text != blank %}
+        <span class="cnx-section-badge">{{ section.settings.badge_text }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2>{{ section.settings.title }}</h2>
+      {% endif %}
+      
+      <div class="cnx-usage-steps">
+        {% if section.settings.step_1_title != blank or section.settings.step_1_desc != blank %}
+          <div class="cnx-step-item">
+            <span class="cnx-step-num">1</span>
+            <div>
+              {% if section.settings.step_1_title != blank %}
+                <strong>{{ section.settings.step_1_title }}</strong>
+              {% endif %}
+              {% if section.settings.step_1_desc != blank %}
+                <p>{{ section.settings.step_1_desc }}</p>
+              {% endif %}
+            </div>
+          </div>
+        {% endif %}
+
+        {% if section.settings.step_2_title != blank or section.settings.step_2_desc != blank %}
+          <div class="cnx-step-item">
+            <span class="cnx-step-num">2</span>
+            <div>
+              {% if section.settings.step_2_title != blank %}
+                <strong>{{ section.settings.step_2_title }}</strong>
+              {% endif %}
+              {% if section.settings.step_2_desc != blank %}
+                <p>{{ section.settings.step_2_desc }}</p>
+              {% endif %}
+            </div>
+          </div>
+        {% endif %}
+
+        {% if section.settings.step_3_title != blank or section.settings.step_3_desc != blank %}
+          <div class="cnx-step-item">
+            <span class="cnx-step-num">3</span>
+            <div>
+              {% if section.settings.step_3_title != blank %}
+                <strong>{{ section.settings.step_3_title }}</strong>
+              {% endif %}
+              {% if section.settings.step_3_desc != blank %}
+                <p>{{ section.settings.step_3_desc }}</p>
+              {% endif %}
+            </div>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cannabix - Modo de Uso",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "usage_image",
+      "label": "Imagen Guía de Uso"
+    },
+    {
+      "type": "text",
+      "id": "badge_text",
+      "label": "Etiqueta Superior",
+      "default": "FÁCIL APLICACIÓN DIARIA"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título de Sección",
+      "default": "Cómo Aplicar Cannabix para Maximizar el Alivio"
+    },
+    {
+      "type": "text",
+      "id": "step_1_title",
+      "label": "Título Paso 1",
+      "default": "Dosifica una cantidad generosa"
+    },
+    {
+      "type": "textarea",
+      "id": "step_1_desc",
+      "label": "Detalle Paso 1",
+      "default": "Limpia la zona afectada y aplica una porción equivalente al tamaño de una moneda."
+    },
+    {
+      "type": "text",
+      "id": "step_2_title",
+      "label": "Título Paso 2",
+      "default": "Masajea con movimientos circulares"
+    },
+    {
+      "type": "textarea",
+      "id": "step_2_desc",
+      "label": "Detalle Paso 2",
+      "default": "Frota suavemente durante 2 a 3 minutos hasta que la crema se absorba por completo y sientas el efecto térmico."
+    },
+    {
+      "type": "text",
+      "id": "step_3_title",
+      "label": "Título Paso 3",
+      "default": "Repite 2 a 3 veces al día"
+    },
+    {
+      "type": "textarea",
+      "id": "step_3_desc",
+      "label": "Detalle Paso 3",
+      "default": "Ideal por las mañanas al levantarte y por las noches antes de dormir para un descanso libre de tensiones."
+    }
+  ]
+}
+{% endschema %}

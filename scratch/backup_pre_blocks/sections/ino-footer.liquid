@@ -1,0 +1,34 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-landing-footer { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 11. FOOTER MINIMALISTA Y SEGURO -->
+<footer class="ino-landing-footer ino-inositol-section" {{ section.shopify_attributes }}>
+  <div class="ino-section-container text-center">
+    <div class="ino-footer-logo">
+      <img src="{{ 'logo-white-text.png' | asset_url }}" alt="World TV Colombia" width="130" height="38" loading="lazy">
+    </div>
+    <p class="ino-footer-copy">World TV Colombia • Todos los derechos reservados © {{ 'now' | date: '%Y' }}</p>
+    <p class="ino-footer-disclaimer">Suplemento dietario en polvo. No es un medicamento y no reemplaza una alimentación balanceada. Consulte a su médico ante cualquier duda.</p>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "11. Pie de Página",
+  "settings": [
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Footer"
+    }
+  ],
+  "presets": [
+    {
+      "name": "11. Pie de Página"
+    }
+  ]
+}
+{% endschema %}

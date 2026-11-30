@@ -1,0 +1,237 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-faq-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.faq_item_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-faq-item { background: {{ section.settings.faq_item_bg }} !important; }
+  {% endif %}
+  {% if section.settings.faq_item_border != blank %}
+    #shopify-section-{{ section.id }} .ml-faq-item { border-color: {{ section.settings.faq_item_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 10. PREGUNTAS FRECUENTES (FAQ) -->
+<section class="ml-faq-section ml-melena-section" id="faq" {{ section.shopify_attributes }}>
+  <div class="ml-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="ml-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="ml-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="ml-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="ml-faq-accordion">
+    <!-- Pregunta 1 -->
+    <div class="ml-faq-item active" onclick="toggleMelenaFaq(this)">
+      <button type="button" class="ml-faq-question">
+        {% if section.settings.faq1_q != blank %}
+          <span>{{ section.settings.faq1_q }}</span>
+        {% endif %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2CA50" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      {% if section.settings.faq1_a != blank %}
+        <div class="ml-faq-answer">
+          {{ section.settings.faq1_a }}
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Pregunta 2 -->
+    <div class="ml-faq-item" onclick="toggleMelenaFaq(this)">
+      <button type="button" class="ml-faq-question">
+        {% if section.settings.faq2_q != blank %}
+          <span>{{ section.settings.faq2_q }}</span>
+        {% endif %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2CA50" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      {% if section.settings.faq2_a != blank %}
+        <div class="ml-faq-answer">
+          {{ section.settings.faq2_a }}
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Pregunta 3 -->
+    <div class="ml-faq-item" onclick="toggleMelenaFaq(this)">
+      <button type="button" class="ml-faq-question">
+        {% if section.settings.faq3_q != blank %}
+          <span>{{ section.settings.faq3_q }}</span>
+        {% endif %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2CA50" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      {% if section.settings.faq3_a != blank %}
+        <div class="ml-faq-answer">
+          {{ section.settings.faq3_a }}
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Pregunta 4 -->
+    <div class="ml-faq-item" onclick="toggleMelenaFaq(this)">
+      <button type="button" class="ml-faq-question">
+        {% if section.settings.faq4_q != blank %}
+          <span>{{ section.settings.faq4_q }}</span>
+        {% endif %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2CA50" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      {% if section.settings.faq4_a != blank %}
+        <div class="ml-faq-answer">
+          {{ section.settings.faq4_a }}
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Pregunta 5 -->
+    <div class="ml-faq-item" onclick="toggleMelenaFaq(this)">
+      <button type="button" class="ml-faq-question">
+        {% if section.settings.faq5_q != blank %}
+          <span>{{ section.settings.faq5_q }}</span>
+        {% endif %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2CA50" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      {% if section.settings.faq5_a != blank %}
+        <div class="ml-faq-answer">
+          {{ section.settings.faq5_a }}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "10. Preguntas Frecuentes",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta",
+      "default": "RESOLVEMOS TUS DUDAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Preguntas Frecuentes"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Todo lo que necesitas saber antes de ordenar tu Melena de León Cappuccino."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 1"
+    },
+    {
+      "type": "text",
+      "id": "faq1_q",
+      "label": "Pregunta 1",
+      "default": "¿Cómo se prepara y cómo se toma?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq1_a",
+      "label": "Respuesta 1",
+      "default": "Disuelve 1 cucharada (aprox. 15g) en 150ml - 200ml de agua caliente o tu leche vegetal preferida (almendras, avena o coco). Usa el espumador eléctrico incluido en los paquetes de 2 y 3 frascos durante 10 segundos para lograr una textura cremosa de cappuccino italiano gourmet."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 2"
+    },
+    {
+      "type": "text",
+      "id": "faq2_q",
+      "label": "Pregunta 2",
+      "default": "¿Tiene azúcar añadida o rompe el ayuno?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq2_a",
+      "label": "Respuesta 2",
+      "default": "Es 100% libre de azúcares refinados añadidos y bajo en carbohidratos, compatible con protocolos keto y ayuno intermitente sin generar picos de glucosa ni de insulina."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 3"
+    },
+    {
+      "type": "text",
+      "id": "faq3_q",
+      "label": "Pregunta 3",
+      "default": "¿Me va a dar taquicardia o nervios como el café normal?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq3_a",
+      "label": "Respuesta 3",
+      "default": "No. A diferencia del café estándar, la combinación de Melena de León con Ganoderma Lucidum actúa como un regulador adaptogénico. Proporciona claridad mental y energía sostenida y serena durante más de 6 horas sin temblores ni caída de energía a media tarde."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 4"
+    },
+    {
+      "type": "text",
+      "id": "faq4_q",
+      "label": "Pregunta 4",
+      "default": "¿Tiene Registro Sanitario INVIMA oficial?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq4_a",
+      "label": "Respuesta 4",
+      "default": "Sí, Melena de León Cappuccino cuenta con Registro Sanitario INVIMA en Colombia, fabricado bajo rigurosas Buenas Prácticas de Manufactura (BPM) con extractos estandarizados de la más alta pureza."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 5"
+    },
+    {
+      "type": "text",
+      "id": "faq5_q",
+      "label": "Pregunta 5",
+      "default": "¿Cómo funciona el Pago Contraentrega y cuánto tarda?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq5_a",
+      "label": "Respuesta 5",
+      "default": "Solo diligencias tus datos de envío en esta página. El despacho es prioritario y tarda de 24 a 48 horas en Bogotá, Medellín, Cali, Barranquilla, Bucaramanga y principales municipios. Le pagas en efectivo o transferencia al repartidor cuando llegue a tu casa."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "faq_item_bg",
+      "label": "Color Fondo Preguntas"
+    },
+    {
+      "type": "color",
+      "id": "faq_item_border",
+      "label": "Color Borde Preguntas"
+    }
+  ],
+  "presets": [
+    {
+      "name": "10. Preguntas Frecuentes"
+    }
+  ]
+}
+{% endschema %}

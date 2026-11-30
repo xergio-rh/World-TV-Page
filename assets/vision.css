@@ -23,7 +23,7 @@ body {
   color: var(--brand-dark);
   background-color: #FFFFFF;
   line-height: 1.5;
-  padding-top: 175px;
+  padding-top: 206px;
 }
 
 /* --- HEADER INTELIGENTE --- */
@@ -185,8 +185,10 @@ body {
 }
 
 .vision-hero-content h1 span {
+  color: #FFE387;
   border-bottom: 3px solid #FFB703;
   padding-bottom: 2px;
+  display: inline-block;
 }
 
 .vision-hero-content p {

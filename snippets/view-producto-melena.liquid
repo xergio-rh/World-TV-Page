@@ -43,11 +43,15 @@
         <span class="stock-text"><strong>Disponible para despacho hoy</strong> &bull; Entrega en 24-48h a toda Colombia</span>
       </div>
 
+      <input type="hidden" id="selectedVariantId" value="46764428230830">
+      <input type="hidden" id="selectedProductHandle" value="melena-de-leon-en-polvo-formula-unica-sabor-a-capuchino">
+      <input type="hidden" id="selectedProductTitle" value="Melena de León en Polvo">
+
       <!-- SELECTOR DE PAQUETES -->
       <div class="packages-section">
         <span class="pack-label">Paquetes</span>
         <div class="packages-grid">
-          <div class="pack-option" onclick="selectPackage(this, '127.500','94.900')">
+          <div class="pack-option" data-variant-id="46764428198062" data-pack-title="Una unidad" data-price="94900" data-old-price="127500" onclick="selectPackage(this, '127.500','94.900')">
             <span class="pack-title">Una unidad</span>
             <img src="{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}" alt="1 Frasco" width="823" height="823" loading="lazy" decoding="async">
             <div class="pack-prices">
@@ -55,7 +59,7 @@
               <strong>$94.900</strong>
             </div>
           </div>
-          <div class="pack-option active" onclick="selectPackage(this, '202.062','179.800')">
+          <div class="pack-option active" data-variant-id="46764428230830" data-pack-title="Paquete x 2" data-price="179800" data-old-price="202062" onclick="selectPackage(this, '202.062','179.800')">
             <span class="badge-best">MAS VENDIDO</span>
             <span class="pack-title">Paquete x 2</span>
             <img src="{{ 'melenaX2.png' | asset_url }}" alt="2 Frascos" width="500" height="500" loading="lazy" decoding="async">
@@ -64,7 +68,7 @@
               <strong>$179.800</strong>
             </div>
           </div>
-          <div class="pack-option" onclick="selectPackage(this, '303.093','221.250')">
+          <div class="pack-option" data-variant-id="46764428263598" data-pack-title="Paquete x 3" data-price="221250" data-old-price="303093" onclick="selectPackage(this, '303.093','221.250')">
             <span class="pack-title">Paquete x 3</span>
             <img src="{{ 'melenaX3.png' | asset_url }}" alt="3 Frascos" width="500" height="499" loading="lazy" decoding="async">
             <div class="pack-prices">

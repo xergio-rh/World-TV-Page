@@ -1,0 +1,241 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-reviews-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .ml-review-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .ml-review-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 9. TESTIMONIOS Y RESEÑAS VERIFICADAS -->
+<section class="ml-reviews-section ml-melena-section" id="opiniones" {{ section.shopify_attributes }}>
+  <div class="ml-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="ml-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="ml-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="ml-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="ml-reviews-grid">
+    <!-- Reseña 1 -->
+    {% if section.settings.r1_author != blank %}
+      <div class="ml-review-card">
+        <div class="ml-review-stars">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.r1_title != blank %}
+          <h4 class="ml-review-title">{{ section.settings.r1_title }}</h4>
+        {% endif %}
+        {% if section.settings.r1_text != blank %}
+          <p class="ml-review-text">{{ section.settings.r1_text }}</p>
+        {% endif %}
+        <div class="ml-review-author">
+          <strong>{{ section.settings.r1_author }}</strong>
+          {% if section.settings.r1_city != blank %}
+            <span>{{ section.settings.r1_city }}</span>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+
+    <!-- Reseña 2 -->
+    {% if section.settings.r2_author != blank %}
+      <div class="ml-review-card">
+        <div class="ml-review-stars">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.r2_title != blank %}
+          <h4 class="ml-review-title">{{ section.settings.r2_title }}</h4>
+        {% endif %}
+        {% if section.settings.r2_text != blank %}
+          <p class="ml-review-text">{{ section.settings.r2_text }}</p>
+        {% endif %}
+        <div class="ml-review-author">
+          <strong>{{ section.settings.r2_author }}</strong>
+          {% if section.settings.r2_city != blank %}
+            <span>{{ section.settings.r2_city }}</span>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+
+    <!-- Reseña 3 -->
+    {% if section.settings.r3_author != blank %}
+      <div class="ml-review-card">
+        <div class="ml-review-stars">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#F2CA50"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.r3_title != blank %}
+          <h4 class="ml-review-title">{{ section.settings.r3_title }}</h4>
+        {% endif %}
+        {% if section.settings.r3_text != blank %}
+          <p class="ml-review-text">{{ section.settings.r3_text }}</p>
+        {% endif %}
+        <div class="ml-review-author">
+          <strong>{{ section.settings.r3_author }}</strong>
+          {% if section.settings.r3_city != blank %}
+            <span>{{ section.settings.r3_city }}</span>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "9. Reseñas y Testimonios",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "OPINIONES REALES VERIFICADAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Lo que dicen quienes ya despertaron su claridad mental"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Profesionales, estudiantes y emprendedores en Colombia comparten sus resultados reales con Melena de León Cappuccino."
+    },
+    {
+      "type": "header",
+      "content": "⭐ Reseña 1"
+    },
+    {
+      "type": "text",
+      "id": "r1_title",
+      "label": "Título Reseña 1",
+      "default": "“Enfoque brutal para programar sin nervios”"
+    },
+    {
+      "type": "text",
+      "id": "r1_author",
+      "label": "Autor",
+      "default": "Andrés Felipe Mejía (34 años)"
+    },
+    {
+      "type": "text",
+      "id": "r1_city",
+      "label": "Ciudad",
+      "default": "Medellín, Antioquia"
+    },
+    {
+      "type": "textarea",
+      "id": "r1_text",
+      "label": "Testimonio",
+      "default": "“Llevo 3 semanas tomándolo en las mañanas en lugar de mi segundo café. La niebla mental desapareció por completo y puedo programar 4 horas seguidas con un enfoque que no sentía hace años. El sabor a capuchino es delicioso.”"
+    },
+    {
+      "type": "header",
+      "content": "⭐ Reseña 2"
+    },
+    {
+      "type": "text",
+      "id": "r2_title",
+      "label": "Título Reseña 2",
+      "default": "“Recuperé mi agilidad mental y memoria”"
+    },
+    {
+      "type": "text",
+      "id": "r2_author",
+      "label": "Autor",
+      "default": "Dra. Claudia Santamaría (42 años)"
+    },
+    {
+      "type": "text",
+      "id": "r2_city",
+      "label": "Ciudad",
+      "default": "Bogotá D.C."
+    },
+    {
+      "type": "textarea",
+      "id": "r2_text",
+      "label": "Testimonio",
+      "default": "“Tenía problemas para recordar nombres en mis audiencias y me sentía saturada a las 3 PM. Melena de León me da una claridad serena increíble sin acelerar mi corazón. Ya pedí el paquete de 3 frascos.”"
+    },
+    {
+      "type": "header",
+      "content": "⭐ Reseña 3"
+    },
+    {
+      "type": "text",
+      "id": "r3_title",
+      "label": "Título Reseña 3",
+      "default": "“Llegó en 2 días y pagué contra entrega”"
+    },
+    {
+      "type": "text",
+      "id": "r3_author",
+      "label": "Autor",
+      "default": "Santiago Restrepo (29 años)"
+    },
+    {
+      "type": "text",
+      "id": "r3_city",
+      "label": "Ciudad",
+      "default": "Cali, Valle del Cauca"
+    },
+    {
+      "type": "textarea",
+      "id": "r3_text",
+      "label": "Testimonio",
+      "default": "“Excelente servicio. El repartidor llegó puntual y le pagué en efectivo al recibir el paquete sellado. El espumador de regalo funciona de maravilla y la textura espumosa queda igual que en una cafetería gourmet.”"
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    }
+  ],
+  "presets": [
+    {
+      "name": "9. Reseñas y Testimonios"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,274 @@
+{%- style -%}
+/* DEFAULT WHITE FRANJA STYLES */
+
+  #shopify-section-{{ section.id }} { background-color: #FFFFFF !important; }
+  #shopify-section-{{ section.id }} .cs-franja-white,
+  #shopify-section-{{ section.id }} .cs-ingredients-section { background-color: #FFFFFF !important; color: #0F172A !important; }
+  #shopify-section-{{ section.id }} .cs-section-title { color: #0F172A !important; }
+  #shopify-section-{{ section.id }} .cs-section-lead { color: #475569 !important; }
+  #shopify-section-{{ section.id }} .cs-ing-card { background: #FFFFFF !important; border: 1px solid #E2E8F0 !important; box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06) !important; color: #0F172A !important; }
+  #shopify-section-{{ section.id }} .cs-ing-card h4 { color: #0F172A !important; }
+  #shopify-section-{{ section.id }} .cs-ing-card p { color: #475569 !important; }
+
+/* END DEFAULT WHITE FRANJA STYLES */
+
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-ing-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .cs-ing-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .cs-ing-card h4 { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.desc_color != blank %}
+    #shopify-section-{{ section.id }} .cs-ing-card p { color: {{ section.settings.desc_color }} !important; }
+  {% endif %}
+
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white,
+    #shopify-section-{{ section.id }} .cs-franja-light,
+    #shopify-section-{{ section.id }} section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white,
+    #shopify-section-{{ section.id }} .cs-franja-light,
+    #shopify-section-{{ section.id }} section { background-color: {{ section.settings.wtv_bg }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-title,
+    #shopify-section-{{ section.id }} .cs-hero-title,
+    #shopify-section-{{ section.id }} h1,
+    #shopify-section-{{ section.id }} h2 { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_heading != blank %}
+    #shopify-section-{{ section.id }} .cs-section-title,
+    #shopify-section-{{ section.id }} .cs-hero-title,
+    #shopify-section-{{ section.id }} h1,
+    #shopify-section-{{ section.id }} h2,
+    #shopify-section-{{ section.id }} h3 { color: {{ section.settings.wtv_heading }} !important; }
+  {% endif %}
+  {% if section.settings.lead_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-lead,
+    #shopify-section-{{ section.id }} p { color: {{ section.settings.lead_color }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_text != blank %}
+    #shopify-section-{{ section.id }} .cs-section-lead,
+    #shopify-section-{{ section.id }} p,
+    #shopify-section-{{ section.id }} li,
+    #shopify-section-{{ section.id }} span { color: {{ section.settings.wtv_text }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 7. DESGLOSE DE LOS 5 ACTIVOS PODEROSOS (FRANJA BLANCA) -->
+<section class="cs-franja-white cs-ingredients-section" {{ section.shopify_attributes }}>
+  <div class="cs-section">
+    <div class="cs-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="cs-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cs-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="cs-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="cs-ingredients-grid">
+
+    {%- for block in section.blocks -%}
+{%- if block.type == 'item_ing' -%}
+{% if block.settings.title != blank %}
+    <div class="cs-ing-card" {{ block.shopify_attributes }} {% if block.settings.wtv_bg != blank or block.settings.wtv_color != blank %}style="{% if block.settings.wtv_bg != blank %}background:{{ block.settings.wtv_bg }} !important;{% endif %}{% if block.settings.wtv_color != blank %}color:{{ block.settings.wtv_color }} !important;{% endif %}"{% endif %}>
+      {% if block.settings.image != blank %}
+        <img class="cs-ing-img" src="{{ block.settings.image | image_url: width: 200 }}" alt="{{ block.settings.title }}" width="68" height="68" loading="lazy">
+      {% else %}
+        <img class="cs-ing-img" src="{{ block.settings.archivo_imagen | default: 'cloruro.png' | asset_url }}" alt="Cloruro de Magnesio" width="68" height="68" loading="lazy">
+      {% endif %}
+      {% if block.settings.title != blank %}
+        <h4>{{ block.settings.title }}</h4>
+      {% endif %}
+      {% if block.settings.desc != blank %}
+        <p>{{ block.settings.desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+{%- endif -%}
+{%- endfor -%}
+
+    
+
+    
+
+    
+
+    
+  </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "6. Activos e Ingredientes",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "COMPOSICIÓN DE ÉLITE"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Lo que contiene cada cucharada de Colasteel"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Una sinergia de nutrientes diseñada por expertos para restaurar tus tejidos de adentro hacia afuera."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Color Títulos Activos"
+    },
+    {
+      "type": "color",
+      "id": "desc_color",
+      "label": "Color Descripciones"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "6. Activos e Ingredientes"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item_ing",
+      "name": "Ingrediente",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Imagen Activo"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Nombre",
+          "default": "Cloruro de Magnesio"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Beneficio",
+          "default": "Mineral esencial que fija el calcio en los huesos, relaja los músculos y alivia espasmos."
+        },
+        {
+          "type": "text",
+          "id": "archivo_imagen",
+          "label": "Imagen por defecto del tema (nombre de archivo, avanzado)"
+        },
+        {
+          "type": "color",
+          "id": "wtv_bg",
+          "label": "Color de fondo de este cuadro"
+        },
+        {
+          "type": "color",
+          "id": "wtv_color",
+          "label": "Color de texto de este cuadro"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}
+{% endschema %}

@@ -1,0 +1,10 @@
+const { chromium } = require('/home/camper/.gemini/antigravity/brain/ed696706-93ca-4d5a-8306-c9119ddfef80/scratch/pw/node_modules/playwright');
+const path=require('path');
+(async()=>{const b=await chromium.launch({headless:true,args:['--no-sandbox']});
+const p=await b.newPage({viewport:{width:1440,height:900}});
+await p.goto('file://'+path.resolve('../cloruro-de-magnesio.html'),{waitUntil:'load'});
+await p.waitForTimeout(1500);
+await p.screenshot({path:'now_top.png'});
+await p.screenshot({path:'now_full.png',fullPage:true});
+console.log(await p.evaluate(()=>document.body.scrollHeight));
+await b.close()})();

@@ -1,3 +1,11 @@
+{%- style -%}
+  {% if section.settings.btn_online_bg != blank %}
+    .btn-pay-now-main, .btn-pay-now-sticky { background-color: {{ section.settings.btn_online_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_cod_bg != blank %}
+    .btn-cod-main, .btn-sticky-buy:not(.btn-pay-now-sticky) { background-color: {{ section.settings.btn_cod_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
 {% assign current_variant = product.selected_or_first_available_variant %}
 {% assign prod_handle = product.handle | downcase %}
 
@@ -36,32 +44,137 @@
   {% assign is_outlet = true %}
 {% endif %}
 
+{% assign is_vision = false %}
+{% if prod_handle contains 'relax-vision' or prod_handle contains 'gafas' or prod_handle contains 'lentes' %}
+  {% assign is_vision = true %}
+{% endif %}
+
+{% assign display_prod_title = product.title %}
+{% assign img_x1 = '' %}
+{% assign img_x2 = '' %}
+{% assign img_x3 = '' %}
+{% assign img_extra = '' %}
+
+{% case prod_key %}
+  {% when 'cloruro' %}
+    {% assign display_prod_title = 'Cloruro de Magnesio 500 ml – Fórmula Única' %}
+    {% assign img_x1 = 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url %}
+    {% assign img_x2 = 'cloruro_pkg_2.png' | asset_url %}
+    {% assign img_x3 = 'cloruro_pkg_3.png' | asset_url %}
+    {% assign img_extra = 'colasteel_back.jpeg' | asset_url %}
+  {% when 'melena' %}
+    {% assign display_prod_title = 'Melena de León en Polvo – Fórmula Única Sabor a Capuchino' %}
+    {% assign img_x1 = 'melena_x_1_IA-removebg-preview.png' | asset_url %}
+    {% assign img_x2 = 'melenaX2.png' | asset_url %}
+    {% assign img_x3 = 'melenaX3.png' | asset_url %}
+    {% assign img_extra = 'melena_back.jpeg' | asset_url %}
+  {% when 'resveratrol' %}
+    {% assign display_prod_title = 'Resveratrol 500 ml – Fórmula Única' %}
+    {% assign img_x1 = 'resveratrol_x1.png' | asset_url %}
+    {% assign img_x2 = 'resveratrol_x2_official.png' | asset_url %}
+    {% assign img_x3 = 'resveratrol_x3.png' | asset_url %}
+    {% assign img_extra = 'uso_resveratrol.jpg' | asset_url %}
+  {% when 'inositol' %}
+    {% assign display_prod_title = 'Inositol en Polvo con Biotina, Ácido Fólico y Vitamina B12' %}
+    {% assign img_x1 = 'inositol_x_1_IA-removebg-preview.png' | asset_url %}
+    {% assign img_x2 = 'inositol_x2.png' | asset_url %}
+    {% assign img_x3 = 'inositol_x3.png' | asset_url %}
+    {% assign img_extra = 'inositol_back.jpeg' | asset_url %}
+  {% when 'amalaki' %}
+    {% assign display_prod_title = 'Amalaki – Bebida funcional con extracto de té y colágeno (500 ml)' %}
+    {% assign img_x1 = 'amalaki_x_1-removebg-preview.png' | asset_url %}
+    {% assign img_x2 = 'amalaki_x2.png' | asset_url %}
+    {% assign img_x3 = 'amalaki_x3.png' | asset_url %}
+    {% assign img_extra = 'uso_amalaki.jpg' | asset_url %}
+  {% when 'colageno_marino' %}
+    {% assign display_prod_title = 'Colágeno Marino – Fórmula Única con ajonjolí, cúrcuma y jengibre' %}
+    {% assign img_x1 = 'colageno_marino_x_1_IA-removebg-preview.png' | asset_url %}
+    {% assign img_x2 = 'colageno_marino_x2.png' | asset_url %}
+    {% assign img_x3 = 'colageno_x3.png' | asset_url %}
+    {% assign img_extra = 'colageno_marino_back.jpeg' | asset_url %}
+  {% when 'citrato' %}
+    {% assign display_prod_title = 'Citrato de Magnesio – Fórmula Única con hierbas aromáticas' %}
+    {% assign img_x1 = 'citrato_x_1_IA-removebg-preview.png' | asset_url %}
+    {% assign img_x2 = 'citrato_x2.png' | asset_url %}
+    {% assign img_x3 = 'citrato_x3.png' | asset_url %}
+    {% assign img_extra = 'uso_citrato.png' | asset_url %}
+  {% when 'serum' %}
+    {% assign display_prod_title = 'Sérum facial con fórmula única – con vitamina C' %}
+    {% assign img_x1 = 'serum_x1.png' | asset_url %}
+    {% assign img_x2 = 'serum_x2.png' | asset_url %}
+    {% assign img_x3 = 'serum_x3.png' | asset_url %}
+    {% assign img_extra = 'serum_back.jpeg' | asset_url %}
+  {% when 'cannabix' %}
+    {% assign display_prod_title = 'Cannabix – Fórmula Única con árnica, vainilla, colágeno y cloruro de magnesio' %}
+    {% assign img_x1 = 'cannabix_x_1-removebg-preview.png' | asset_url %}
+    {% assign img_x2 = 'cannabix_x2.png' | asset_url %}
+    {% assign img_x3 = 'cannabix_x3.png' | asset_url %}
+    {% assign img_extra = 'canabis_back.jpeg' | asset_url %}
+{% endcase %}
+
+{% if img_x1 == blank %}
+  {% if prod_handle contains 'power-belt' %}
+    {% assign img_x1 = 'cinmarisol.webp' | asset_url %}
+  {% elsif prod_handle contains 'hot-slim-dama-pantalon' %}
+    {% assign img_x1 = 'hotapantalonsauna2.webp' | asset_url %}
+  {% elsif prod_handle contains 'hot-slim-hombre-camisilla' %}
+    {% assign img_x1 = 'camisillahombre.webp' | asset_url %}
+  {% elsif prod_handle contains 'cinturilla-sport-styliza' %}
+    {% assign img_x1 = 'cinturillastoliza2.webp' | asset_url %}
+  {% elsif prod_handle contains 'pantalon-sauna-styliza' %}
+    {% assign img_x1 = 'pantalonsaunastilyza1.webp' | asset_url %}
+  {% elsif prod_handle contains 'chaleco-hot-slim-sauna-hombre' %}
+    {% assign img_x1 = 'hotslimhombre1.webp' | asset_url %}
+  {% elsif prod_handle contains 'chaleco-slim-sauna-dama' %}
+    {% assign img_x1 = 'hotslimdama2.webp' | asset_url %}
+  {% elsif product.featured_image %}
+    {% assign img_x1 = product.featured_image | image_url: width: 900 %}
+  {% endif %}
+{% endif %}
+
 <!-- MAIN PRODUCT SECTION DINÁMICA PARA TODOS LOS PRODUCTOS DE SHOPIFY -->
 <main class="product-main-container">
   <div class="product-grid-layout">
    
     <!-- =====================================================================
          COLUMNA IZQUIERDA: GALERÍA DE IMÁGENES DEL PRODUCTO
-         (Toma automáticamente las fotos subidas al producto en Shopify Admin)
     ====================================================================== -->
     <div class="product-gallery-card">
       <div class="main-image-box">
-        {% if product.featured_image %}
-          <img id="mainProductImg" src="{{ product.featured_image | image_url: width: 900 }}" alt="{{ product.title | escape }}" width="900" height="900" loading="lazy" decoding="async">
+        {% if img_x1 != blank %}
+          <img id="mainProductImg" src="{{ img_x1 }}" alt="{{ display_prod_title | escape }}" width="900" height="900" loading="eager" fetchpriority="high" decoding="async">
+        {% elsif product.featured_image %}
+          <img id="mainProductImg" src="{{ product.featured_image | image_url: width: 900 }}" alt="{{ display_prod_title | escape }}" width="900" height="900" loading="eager" fetchpriority="high" decoding="async">
         {% else %}
-          <!-- [ESPACIO IMAGEN PRINCIPAL DEL PRODUCTO] -->
           <div class="img-placeholder-slot" style="height: 420px;">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
             <span class="slot-tag">AQUÍ IMAGEN PRINCIPAL</span>
-            <span class="slot-name">{{ product.title }}</span>
+            <span class="slot-name">{{ display_prod_title }}</span>
           </div>
         {% endif %}
       </div>
-      {% if product.images.size > 1 %}
+      {% if prod_key != 'generic' and img_x2 != blank %}
+        <div class="thumbs-row" style="grid-template-columns: repeat(4, 1fr);">
+          <div class="thumb-item active" onclick="changeImage(this, '{{ img_x1 }}')">
+            <img src="{{ img_x1 }}" alt="{{ display_prod_title | escape }} - 1 Unidad" width="240" height="240" loading="eager" decoding="async">
+          </div>
+          <div class="thumb-item" onclick="changeImage(this, '{{ img_x2 }}')">
+            <img src="{{ img_x2 }}" alt="{{ display_prod_title | escape }} - Paquete x 2" width="240" height="240" loading="eager" decoding="async">
+          </div>
+          <div class="thumb-item" onclick="changeImage(this, '{{ img_x3 }}')">
+            <img src="{{ img_x3 }}" alt="{{ display_prod_title | escape }} - Paquete x 3" width="240" height="240" loading="eager" decoding="async">
+          </div>
+          {% if img_extra != blank %}
+            <div class="thumb-item" onclick="changeImage(this, '{{ img_extra }}')">
+              <img src="{{ img_extra }}" alt="{{ display_prod_title | escape }} - Detalle" width="240" height="240" loading="eager" decoding="async">
+            </div>
+          {% endif %}
+        </div>
+      {% elsif product.images.size > 1 %}
         <div class="thumbs-row" style="grid-template-columns: repeat({{ product.images.size | at_most: 5 }}, 1fr);">
           {% for image in product.images limit: 5 %}
             <div class="thumb-item {% if forloop.first %}active{% endif %}" onclick="changeImage(this, '{{ image | image_url: width: 900 }}')">
-              <img src="{{ image | image_url: width: 240 }}" alt="{{ product.title | escape }} - Vista {{ forloop.index }}" width="240" height="240" loading="lazy" decoding="async">
+              <img src="{{ image | image_url: width: 240 }}" alt="{{ display_prod_title | escape }} - Vista {{ forloop.index }}" width="240" height="240" loading="eager" decoding="async">
             </div>
           {% endfor %}
         </div>
@@ -73,7 +186,7 @@
     ====================================================================== -->
     <div class="product-info-card">
       <span class="brand-tag">{{ product.vendor | default: 'WORLDTV COLOMBIA' | upcase }}</span>
-      <h1 class="product-title-main">{{ product.title }}</h1>
+      <h1 class="product-title-main">{{ display_prod_title }}</h1>
 
       {% case prod_key %}
         {% when 'cloruro' %}
@@ -115,6 +228,13 @@
       {% elsif prod_key == 'serum' %}
         {% assign init_price_cop = 118405 %}
         {% assign init_old_cop = 130000 %}
+      {% elsif is_outlet %}
+        {% if current_variant.taxable %}
+          {% assign init_price_cop = v_raw_init_price | times: 119 | divided_by: 100 %}
+        {% else %}
+          {% assign init_price_cop = v_raw_init_price %}
+        {% endif %}
+        {% assign init_old_cop = v_raw_init_old %}
       {% elsif current_variant.taxable %}
         {% assign init_price_cop = v_raw_init_price | times: 119 | divided_by: 100 %}
         {% if v_raw_init_old > 0 %}
@@ -138,7 +258,7 @@
           {% assign savings_cents = init_old_cents | minus: init_price_cents %}
           <span class="save-pill" id="dynamicSavePill">Ahorra {{ savings_cents | money }}</span>
         {% else %}
-          <span class="save-pill" id="dynamicSavePill">Envío Gratis</span>
+          <span class="save-pill" id="dynamicSavePill">Envío Incluido</span>
         {% endif %}
         
       </div>
@@ -149,11 +269,55 @@
         <span class="stock-text"><strong>Disponible para despacho hoy</strong> &bull; Entrega en 24-48h a toda Colombia</span>
       </div>
 
-      <!-- SELECTOR DINÁMICO DE PAQUETES (UNA UNIDAD / PAQUETE X 2 / PAQUETE X 3) -->
-      {% if product.variants.size > 1 %}
+      <!-- SELECTOR DINÁMICO DE PAQUETES O TALLAS -->
+      {% if is_outlet %}
         <div class="packages-section" id="productPackagesSection"
              data-product-handle="{{ product.handle }}"
-             data-product-title="{{ product.title | escape }}">
+             data-product-title="{{ display_prod_title | escape }}">
+          <span class="pack-label">SELECCIONA TU TALLA:</span>
+          {% if product.variants.size > 1 %}
+            <div class="packages-grid size-pills-grid">
+              {% for variant in product.variants %}
+                {% assign v_raw_price = variant.price | divided_by: 100 %}
+                {% assign v_raw_compare = variant.compare_at_price | default: 0 | divided_by: 100 %}
+                {% if variant.taxable %}
+                  {% assign var_price_cop = v_raw_price | times: 119 | divided_by: 100 %}
+                {% else %}
+                  {% assign var_price_cop = v_raw_price %}
+                {% endif %}
+                {% assign var_old_cop = v_raw_compare %}
+                <div class="pack-option size-pill-btn {% if variant.id == current_variant.id %}active{% endif %}"
+                     data-variant-id="{{ variant.id }}"
+                     data-pack-title="Talla {{ variant.title | escape }}"
+                     data-price="{{ var_price_cop }}"
+                     data-old-price="{{ var_old_cop }}"
+                     data-img="{{ img_x1 }}"
+                     onclick="selectShopifyVariant(this, '{{ variant.id }}', {{ var_price_cop }}, {{ var_old_cop }}, '{{ img_x1 }}', 'Talla {{ variant.title | escape }}')">
+                  <span class="pack-title" style="margin:0;">{{ variant.title }}</span>
+                </div>
+              {% endfor %}
+            </div>
+          {% else %}
+            {% assign default_sizes = 'S,M,L,XL' | split: ',' %}
+            <div class="packages-grid size-pills-grid">
+              {% for sz in default_sizes %}
+                <div class="pack-option size-pill-btn {% if sz == 'M' %}active{% endif %}"
+                     data-variant-id="{{ current_variant.id }}"
+                     data-pack-title="Talla {{ sz }}"
+                     data-price="{{ init_price_cop }}"
+                     data-old-price="{{ init_old_cop }}"
+                     data-img="{{ img_x1 }}"
+                     onclick="selectShopifyVariant(this, '{{ current_variant.id }}', {{ init_price_cop }}, {{ init_old_cop }}, '{{ img_x1 }}', 'Talla {{ sz }}')">
+                  <span class="pack-title" style="margin:0;">{{ sz }}</span>
+                </div>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      {% elsif product.variants.size > 1 %}
+        <div class="packages-section" id="productPackagesSection"
+             data-product-handle="{{ product.handle }}"
+             data-product-title="{{ display_prod_title | escape }}">
           <span class="pack-label">
             {% if product.options.first != 'Title' %}{{ product.options.first }}{% else %}Paquetes{% endif %}
           </span>
@@ -169,10 +333,10 @@
                   {% assign var_old_cop = 127500 %}
                 {% elsif forloop.index == 2 %}
                   {% assign var_price_cop = 179800 %}
-                  {% assign var_old_cop = 202062 %}
+                  {% assign var_old_cop = 255000 %}
                 {% elsif forloop.index == 3 %}
                   {% assign var_price_cop = 221250 %}
-                  {% assign var_old_cop = 303093 %}
+                  {% assign var_old_cop = 382500 %}
                 {% else %}
                   {% assign var_price_cop = v_raw_price | times: 119 | divided_by: 100 %}
                   {% assign var_old_cop = v_raw_compare | times: 119 | divided_by: 100 %}
@@ -183,10 +347,10 @@
                   {% assign var_old_cop = 85000 %}
                 {% elsif forloop.index == 2 %}
                   {% assign var_price_cop = 136731 %}
-                  {% assign var_old_cop = 154462 %}
+                  {% assign var_old_cop = 170000 %}
                 {% elsif forloop.index == 3 %}
                   {% assign var_price_cop = 196231 %}
-                  {% assign var_old_cop = 231693 %}
+                  {% assign var_old_cop = 255000 %}
                 {% else %}
                   {% assign var_price_cop = v_raw_price | times: 119 | divided_by: 100 %}
                   {% assign var_old_cop = v_raw_compare | times: 119 | divided_by: 100 %}
@@ -197,10 +361,10 @@
                   {% assign var_old_cop = 130000 %}
                 {% elsif forloop.index == 2 %}
                   {% assign var_price_cop = 208131 %}
-                  {% assign var_old_cop = 236810 %}
+                  {% assign var_old_cop = 260000 %}
                 {% elsif forloop.index == 3 %}
                   {% assign var_price_cop = 297381 %}
-                  {% assign var_old_cop = 355215 %}
+                  {% assign var_old_cop = 390000 %}
                 {% else %}
                   {% assign var_price_cop = v_raw_price | times: 119 | divided_by: 100 %}
                   {% assign var_old_cop = v_raw_compare | times: 119 | divided_by: 100 %}
@@ -216,7 +380,8 @@
                 {% assign var_price_cop = v_raw_price %}
                 {% assign var_old_cop = v_raw_compare %}
                 {% if product.variants.size == 3 and forloop.index > 1 %}
-                  {% assign multi_regular = product.variants.first.price | times: forloop.index | divided_by: 100 %}
+                  {% assign base_old = product.variants.first.compare_at_price | default: product.variants.first.price %}
+                  {% assign multi_regular = base_old | times: forloop.index | divided_by: 100 %}
                   {% if var_old_cop == blank or var_old_cop <= var_price_cop %}
                     {% assign var_old_cop = multi_regular %}
                   {% endif %}
@@ -226,17 +391,14 @@
               {% assign var_price_cents = var_price_cop | times: 100 %}
               {% assign var_old_cents = var_old_cop | times: 100 %}
               {% assign var_img_url = fallback_pack_img | image_url: width: 900 %}
-              {% if variant.featured_image %}
+              {% if forloop.index == 1 and img_x1 != blank %}
+                {% assign var_img_url = img_x1 %}
+              {% elsif forloop.index == 2 and img_x2 != blank %}
+                {% assign var_img_url = img_x2 %}
+              {% elsif forloop.index == 3 and img_x3 != blank %}
+                {% assign var_img_url = img_x3 %}
+              {% elsif variant.featured_image %}
                 {% assign var_img_url = variant.featured_image | image_url: width: 900 %}
-              {% endif %}
-              {% if prod_key == 'resveratrol' and forloop.index == 2 %}
-                {% assign var_img_url = 'resveratrol_x2_official.png' | asset_url %}
-              {% elsif prod_key == 'colageno_marino' and forloop.index == 2 %}
-                {% assign var_img_url = 'colageno_marino_x2.png' | asset_url %}
-              {% elsif prod_key == 'citrato' and forloop.index == 2 %}
-                {% assign var_img_url = 'citrato_x2.png' | asset_url %}
-              {% elsif prod_key == 'citrato' and forloop.index == 3 %}
-                {% assign var_img_url = 'citrato_x3.png' | asset_url %}
               {% endif %}
               <div class="pack-option {% if variant.id == current_variant.id %}active{% endif %}"
                    data-variant-id="{{ variant.id }}"
@@ -249,20 +411,8 @@
                   <span class="badge-best">MÁS VENDIDO</span>
                 {% endif %}
                 <span class="pack-title">{{ variant.title }}</span>
-                {% if product.variants.size <= 3 %}
-                  {% if prod_key == 'resveratrol' and forloop.index == 2 %}
-                    <img src="{{ 'resveratrol_x2_official.png' | asset_url }}" alt="{{ variant.title | escape }}" width="160" height="160" loading="lazy" decoding="async">
-                  {% elsif prod_key == 'colageno_marino' and forloop.index == 2 %}
-                    <img src="{{ 'colageno_marino_x2.png' | asset_url }}" alt="{{ variant.title | escape }}" width="160" height="160" loading="lazy" decoding="async">
-                  {% elsif prod_key == 'citrato' and forloop.index == 2 %}
-                    <img src="{{ 'citrato_x2.png' | asset_url }}" alt="{{ variant.title | escape }}" width="160" height="160" loading="lazy" decoding="async">
-                  {% elsif prod_key == 'citrato' and forloop.index == 3 %}
-                    <img src="{{ 'citrato_x3.png' | asset_url }}" alt="{{ variant.title | escape }}" width="160" height="160" loading="lazy" decoding="async">
-                  {% elsif variant.featured_image %}
-                    <img src="{{ variant.featured_image | image_url: width: 160 }}" alt="{{ variant.title | escape }}" width="160" height="160" loading="lazy" decoding="async">
-                  {% elsif fallback_pack_img %}
-                    <img src="{{ fallback_pack_img | image_url: width: 160 }}" alt="{{ variant.title | escape }}" width="160" height="160" loading="lazy" decoding="async">
-                  {% endif %}
+                {% if product.variants.size <= 3 and var_img_url != blank %}
+                  <img src="{{ var_img_url }}" alt="{{ variant.title | escape }}" width="160" height="160" loading="eager" decoding="async">
                 {% endif %}
                 <div class="pack-prices">
                   {% if var_old_cop > var_price_cop %}
@@ -317,16 +467,24 @@
       {% endcase %}
 
       <!-- FORMULARIO INTERACTIVO DE CARRITO Y COMPRA (SIN LLAMADAS 401 EN DEV) -->
-      {% assign init_price_cop = current_variant.price | divided_by: 100 %}
-      {% assign init_old_cop = current_variant.compare_at_price | default: 0 | divided_by: 100 %}
+      {% assign clean_init_pack_title = current_variant.title %}
+      {% if clean_init_pack_title == 'Default Title' %}
+        {% if is_outlet %}
+          {% assign clean_init_pack_title = 'Talla M' %}
+        {% else %}
+          {% assign clean_init_pack_title = 'Una Unidad' %}
+        {% endif %}
+      {% elsif is_outlet %}
+        {% assign clean_init_pack_title = 'Talla ' | append: current_variant.title %}
+      {% endif %}
       <div id="shopifyProductForm" class="product-buy-form-box">
         <input type="hidden" name="id" id="selectedVariantId" value="{{ current_variant.id }}">
-        <input type="hidden" id="selectedProductTitle" value="{{ product.title | escape }}">
+        <input type="hidden" id="selectedProductTitle" value="{{ display_prod_title | escape }}">
         <input type="hidden" id="selectedProductHandle" value="{{ product.handle }}">
-        <input type="hidden" id="selectedPackTitle" value="{{ current_variant.title | escape }}">
+        <input type="hidden" id="selectedPackTitle" value="{{ clean_init_pack_title | escape }}">
         <input type="hidden" id="selectedPackPrice" value="{{ init_price_cop }}">
         <input type="hidden" id="selectedPackOldPrice" value="{{ init_old_cop }}">
-        <input type="hidden" id="selectedPackImg" value="{% if product.featured_image %}{{ product.featured_image | image_url: width: 300 }}{% else %}{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df.webp' | asset_url }}{% endif %}">
+        <input type="hidden" id="selectedPackImg" value="{% if img_x1 != blank %}{{ img_x1 }}{% elsif product.featured_image %}{{ product.featured_image | image_url: width: 300 }}{% else %}{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df.webp' | asset_url }}{% endif %}">
         
         
 
@@ -334,11 +492,11 @@
           <div class="product-dual-pay-row">
             <button type="button" class="cart-checkout-btn btn-pay-now-main" style="border:none; cursor:pointer; width:100%; display:flex; align-items:center; justify-content:center; gap:7px;" onclick="WTVCart.addSelectedProductFromPage(true, 1, 'online');">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
-              <span>COMPRAR AHORA</span>
+              <span>{{ section.settings.btn_online_text | default: 'COMPRAR AHORA' }}</span>
             </button>
             <button type="button" class="cart-checkout-btn btn-cod-main" style="border:none; cursor:pointer; width:100%; display:flex; align-items:center; justify-content:center; gap:7px;" onclick="WTVCart.addSelectedProductFromPage(true, 1, 'cod');">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18H3c-.6 0-1-.4-1-1V9c0-.6.4-1 1-1h2m14 10h2c.6 0 1-.4 1-1v-4c0-.5-.2-1-.5-1.4l-3-4c-.3-.4-.8-.6-1.3-.6H15v6m-10 4h10m-10 0a2 2 0 1 0 4 0m6 0a2 2 0 1 0 4 0M7 8h8v6H7V8z"></path></svg>
-              <span>PAGO CONTRAENTREGA</span>
+              <span>{{ section.settings.btn_cod_text | default: 'PAGO CONTRAENTREGA' }}</span>
             </button>
           </div>
           <button type="button" class="btn-add-cart" style="cursor:pointer; width:100%;" onclick="WTVCart.addSelectedProductFromPage(false);">
@@ -544,7 +702,37 @@
             </ul>
 
           {% else %}
-            {% if product.description != blank %}
+            {% if is_outlet %}
+              <p class="lead-text">Prenda moldeadora y térmica de alta compresión diseñada para estilizar tu figura y potenciar la sudoración natural durante tus actividades diarias o entrenamientos.</p>
+              <ul class="benefits-bullet-list">
+                <li>Confeccionada con fibras térmicas inteligentes que concentran el calor corporal en la zona abdominal, cintura y espalda.</li>
+                <li>Diseño anatómico de ajuste cómodo que moldea al instante sin marcarse debajo de la ropa.</li>
+                <li>Costuras reforzadas de alta durabilidad que brindan soporte lumbar y mejoran la postura.</li>
+                <li>Ideal para usar en el gimnasio, caminatas, labores cotidianas o en casa.</li>
+              </ul>
+              <h3>¿Qué la hace diferente?</h3>
+              <ul class="benefits-bullet-list">
+                <li><strong>Efecto Sauna Localizado:</strong> Estimula la transpiración natural para ayudar a eliminar toxinas y líquidos retenidos.</li>
+                <li><strong>Control y Moldeo Inmediato:</strong> Define la silueta con compresión firme pero flexible que acompaña tus movimientos.</li>
+                <li><strong>Secado Rápido e Interior Suave:</strong> Absorbe la humedad interna manteniendo la prenda exterior seca y fresca.</li>
+                <li><strong>Calidad Colombiana de Exportación:</strong> Materiales resistentes que conservan su elasticidad lavado tras lavado.</li>
+              </ul>
+            {% elsif is_vision %}
+              <p class="lead-text">Lentes especializados de descanso y protección visual con filtro de luz azul, protección UV 400 y recubrimiento antirreflejo de alta definición.</p>
+              <ul class="benefits-bullet-list">
+                <li>Bloquean la radiación de luz azul-violeta emitida por pantallas de computador, celular, tablet y televisores LED.</li>
+                <li>Protección UV 400 certificada que cuida tu retina tanto en interiores como al aire libre.</li>
+                <li>Montura ultraliviana y ergonómica diseñada para largas jornadas de trabajo, lectura o conducción sin presión nasal.</li>
+                <li>Incluye estuche protector y paño de microfibra oficial World TV.</li>
+              </ul>
+              <h3>¿Qué los hace diferentes?</h3>
+              <ul class="benefits-bullet-list">
+                <li><strong>Alivio de Fatiga y Dolor de Cabeza:</strong> Reduce el ardor ocular, ojos rojos y visión borrosa tras horas frente a pantallas.</li>
+                <li><strong>Tecnología Antirreflejo HD:</strong> Elimina los destellos molestos de luces artificiales y mejora la nitidez visual.</li>
+                <li><strong>Mejor Descanso Nocturno:</strong> Al filtrar la luz azul en la noche, protege tu ciclo natural de melatonina y sueño.</li>
+                <li><strong>Diseño Unisex Moderno y Resistente:</strong> Materiales flexibles de alta durabilidad que se adaptan a todo tipo de rostro.</li>
+              </ul>
+            {% elsif product.description != blank %}
               {{ product.description }}
             {% endif %}
         {% endcase %}
@@ -557,7 +745,7 @@
 
 <!-- BANNER DIVISOR -->
 <div class="divider-banner">
-  Descubre por qué {{ product.title }} te conviene.
+  Descubre por qué {{ display_prod_title }} te conviene.
 </div>
 
 <!-- =========================================================================
@@ -932,6 +1120,37 @@
     </div>
   </div>
 </section>
+{% elsif is_outlet or is_vision %}
+<section class="usage-section">
+  <div class="usage-card-wrapper">
+    <div class="usage-img">
+      {% if img_x1 != blank %}
+        <img src="{{ img_x1 }}" alt="Modo de Uso {{ display_prod_title | escape }}" width="600" height="600" loading="eager" decoding="async">
+      {% elsif product.featured_image %}
+        <img src="{{ product.featured_image | image_url: width: 600 }}" alt="Modo de Uso {{ display_prod_title | escape }}" width="600" height="600" loading="eager" decoding="async">
+      {% endif %}
+    </div>
+    <div class="usage-text">
+      {% if is_outlet %}
+        <h2>MODO DE USO Y CUIDADO DE LA PRENDA</h2>
+        <ul class="benefits-bullet-list">
+          <li><strong>Uso Diario o Deportivo:</strong> Coloca la prenda ajustándola cómodamente sobre la piel limpia antes de tu rutina diaria, caminata o entrenamiento.</li>
+          <li><strong>Efecto Térmico Progresivo:</strong> Su tejido inteligente incrementa la temperatura localizada desde los primeros 15 minutos de uso.</li>
+          <li><strong>Cuidado y Lavado:</strong> Lavar a mano con agua fría y jabón suave después de cada uso. Secar a la sombra sin retorcer ni usar secadora.</li>
+          <li><strong>Recomendación:</strong> Acompaña su uso con una adecuada hidratación diaria para potenciar los resultados de moldeo.</li>
+        </ul>
+      {% else %}
+        <h2>MODO DE USO Y CUIDADO DE TUS LENTES</h2>
+        <ul class="benefits-bullet-list">
+          <li><strong>Protección Diaria Frente a Pantallas:</strong> Úsalos siempre que trabajes frente al computador, celular, tablet o televisor para bloquear la luz azul dañina.</li>
+          <li><strong>Uso Interior y Exterior:</strong> Su filtro UV 400 y capa antirreflejo protegen tu mirada tanto en oficinas iluminadas como al aire libre.</li>
+          <li><strong>Limpieza Segura:</strong> Limpia los lentes únicamente con el paño de microfibra incluido para conservar intacto el recubrimiento antirreflejo.</li>
+          <li><strong>Conservación:</strong> Guárdalos siempre en su estuche protector World TV cuando no los estés utilizando.</li>
+        </ul>
+      {% endif %}
+    </div>
+  </div>
+</section>
 {% endif %}
 
 <!-- =========================================================================
@@ -1096,18 +1315,20 @@
     {% endif %}
     {% assign shown_count = 0 %}
     {% for rec_prod in rec_col.products %}
-      {% if rec_prod.handle != product.handle and shown_count < 4 %}
+      {% assign rec_p_handle = rec_prod.handle | downcase %}
+      {% if rec_p_handle != prod_handle and shown_count < 4 %}
+        {% unless rec_p_handle contains 'prueba' or rec_p_handle contains 'test' %}
         {% assign shown_count = shown_count | plus: 1 %}
         {% assign rec_var = rec_prod.selected_or_first_available_variant %}
         {% assign rec_v_raw = rec_var.price | divided_by: 100 %}
         {% assign rec_v_old_raw = rec_var.compare_at_price | default: 0 | divided_by: 100 %}
-        {% if rec_prod.handle contains 'cannabi' or rec_prod.handle contains 'canabi' %}
+        {% if rec_p_handle contains 'cannabi' or rec_p_handle contains 'canabi' %}
           {% assign rec_price_cop = 77231 %}
           {% assign rec_old_cop = 85000 %}
-        {% elsif rec_prod.handle contains 'serum' %}
+        {% elsif rec_p_handle contains 'serum' %}
           {% assign rec_price_cop = 118405 %}
           {% assign rec_old_cop = 130000 %}
-        {% elsif rec_prod.handle contains 'cloruro' or rec_prod.handle contains 'colageno' or rec_prod.handle contains 'citrato' %}
+        {% elsif rec_p_handle contains 'cloruro' or rec_p_handle contains 'colasteel' or rec_p_handle contains 'colageno' or rec_p_handle contains 'citrato' %}
           {% assign rec_price_cop = 101031 %}
           {% assign rec_old_cop = 127500 %}
         {% elsif rec_var.taxable %}
@@ -1117,31 +1338,65 @@
           {% assign rec_price_cop = rec_v_raw %}
           {% assign rec_old_cop = rec_v_old_raw %}
         {% endif %}
+        {% assign rec_clean_title = rec_prod.title %}
+        {% assign rec_unit_img = '' %}
+        {% if rec_p_handle contains 'cloruro' or rec_p_handle contains 'colasteel' %}
+          {% assign rec_clean_title = 'Cloruro de Magnesio 500 ml – Fórmula Única' %}
+          {% assign rec_unit_img = 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url %}
+        {% elsif rec_p_handle contains 'melena' %}
+          {% assign rec_clean_title = 'Melena de León en Polvo – Fórmula Única Sabor a Capuchino' %}
+          {% assign rec_unit_img = 'melena_x_1_IA-removebg-preview.png' | asset_url %}
+        {% elsif rec_p_handle contains 'resveratrol' %}
+          {% assign rec_clean_title = 'Resveratrol 500 ml – Fórmula Única' %}
+          {% assign rec_unit_img = 'resveratrol_x1.png' | asset_url %}
+        {% elsif rec_p_handle contains 'inositol' %}
+          {% assign rec_clean_title = 'Inositol en Polvo con Biotina, Ácido Fólico y Vitamina B12' %}
+          {% assign rec_unit_img = 'inositol_x_1_IA-removebg-preview.png' | asset_url %}
+        {% elsif rec_p_handle contains 'amalaki' or rec_p_handle contains 'gamaki' %}
+          {% assign rec_clean_title = 'Amalaki – Bebida funcional con extracto de té y colágeno (500 ml)' %}
+          {% assign rec_unit_img = 'amalaki_x_1-removebg-preview.png' | asset_url %}
+        {% elsif rec_p_handle contains 'colageno' %}
+          {% assign rec_clean_title = 'Colágeno Marino – Fórmula Única con ajonjolí, cúrcuma y jengibre' %}
+          {% assign rec_unit_img = 'colageno_marino_x_1_IA-removebg-preview.png' | asset_url %}
+        {% elsif rec_p_handle contains 'citrato' %}
+          {% assign rec_clean_title = 'Citrato de Magnesio – Fórmula Única con hierbas aromáticas' %}
+          {% assign rec_unit_img = 'citrato_x_1_IA-removebg-preview.png' | asset_url %}
+        {% elsif rec_p_handle contains 'serum' %}
+          {% assign rec_clean_title = 'Sérum facial con fórmula única – con vitamina C' %}
+          {% assign rec_unit_img = 'serum_x1.png' | asset_url %}
+        {% elsif rec_p_handle contains 'cannabi' or rec_p_handle contains 'canabi' %}
+          {% assign rec_clean_title = 'Cannabix – Fórmula Única con árnica, vainilla, colágeno y magnesio' %}
+          {% assign rec_unit_img = 'cannabix_x_1-removebg-preview.png' | asset_url %}
+        {% endif %}
+        {% if rec_unit_img == blank %}
+          {% if rec_prod.featured_image %}
+            {% assign rec_unit_img = rec_prod.featured_image | image_url: width: 400 %}
+          {% else %}
+            {% assign rec_unit_img = 'melena_x_1_IA-removebg-preview.png' | asset_url %}
+          {% endif %}
+        {% endif %}
         <article class="product-card" onclick="window.location.href='{{ rec_prod.url }}'" style="cursor: pointer;">
           <div class="product-img-box">
-            {% if rec_prod.featured_image %}
-              <img src="{{ rec_prod.featured_image | image_url: width: 400 }}" alt="{{ rec_prod.title | escape }}" width="400" height="400" loading="lazy" decoding="async">
-            {% else %}
-              <img src="{{ 'melena_x_1_IA.webp' | asset_url }}" alt="{{ rec_prod.title | escape }}" width="1080" height="1080" loading="lazy" decoding="async">
-            {% endif %}
+            <img src="{{ rec_unit_img }}" alt="{{ rec_clean_title | escape }}" width="400" height="400" loading="eager" decoding="async">
           </div>
-          <h3 class="product-title">{{ rec_prod.title }}</h3>
+          <h3 class="product-title">{{ rec_clean_title }}</h3>
           <div class="product-bottom">
-            <div class="product-price">A partir de {{ rec_price_cop | times: 100 | money }}</div>
+            <div class="product-price">{{ rec_price_cop | times: 100 | money }}</div>
             <button type="button" class="add-btn"
                     onclick="event.stopPropagation(); WTVCart.addItem({
                       id: '{{ rec_prod.handle }}-{{ rec_var.id }}',
                       variantId: {{ rec_var.id }},
-                      title: {{ rec_prod.title | json | escape }},
-                      packTitle: {{ rec_var.title | json | escape }},
+                      title: {{ rec_clean_title | json | escape }},
+                      packTitle: 'Una Unidad',
                       price: {{ rec_price_cop }},
                       oldPrice: {{ rec_old_cop }},
-                      image: '{% if rec_prod.featured_image %}{{ rec_prod.featured_image | image_url: width: 300 }}{% else %}{{ 'melena_x_1_IA.webp' | asset_url }}{% endif %}'
+                      image: '{{ rec_unit_img }}'
                     }, true);">
               Añadir +
             </button>
           </div>
         </article>
+        {% endunless %}
       {% endif %}
     {% endfor %}
   </div>
@@ -1151,13 +1406,15 @@
 <div class="sticky-buy-bar" id="stickyBuyBar">
   <div class="sticky-bar-container">
     <div class="sticky-product-info">
-      {% if product.featured_image %}
-        <img id="stickyProductImg" src="{{ product.featured_image | image_url: width: 120 }}" alt="{{ product.title | escape }}" width="120" height="120" loading="lazy" decoding="async">
+      {% if img_x1 != blank %}
+        <img id="stickyProductImg" src="{{ img_x1 }}" alt="{{ display_prod_title | escape }}" width="120" height="120" loading="eager" decoding="async">
+      {% elsif product.featured_image %}
+        <img id="stickyProductImg" src="{{ product.featured_image | image_url: width: 120 }}" alt="{{ display_prod_title | escape }}" width="120" height="120" loading="eager" decoding="async">
       {% else %}
-        <img id="stickyProductImg" src="{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df.webp' | asset_url }}" alt="{{ product.title | escape }}" width="1080" height="1080" loading="lazy" decoding="async">
+        <img id="stickyProductImg" src="{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df.webp' | asset_url }}" alt="{{ display_prod_title | escape }}" width="1080" height="1080" loading="eager" decoding="async">
       {% endif %}
       <div class="sticky-product-text">
-        <span class="sticky-title">{{ product.title }} <small id="stickyPackBadge" style="color:var(--brand-red); font-weight:800;">({{ current_variant.title }})</small></span>
+        <span class="sticky-title">{{ display_prod_title }} <small id="stickyPackBadge" style="color:var(--brand-red); font-weight:800;">({{ clean_init_pack_title }})</small></span>
         <span class="sticky-price" id="stickyDynamicPrice">{{ init_price_cents | money }} <small>COP</small></span>
       </div>
     </div>
@@ -1168,10 +1425,10 @@
         <button type="button" onclick="WTVCart.changeStickyQty(1)">+</button>
       </div>
       <button type="button" class="btn-sticky-buy btn-pay-now-sticky" style="border:none; cursor:pointer;" onclick="WTVCart.addSelectedProductFromPage(true, WTVCart.getStickyQty(), 'online');">
-        COMPRAR AHORA
+        {{ section.settings.btn_online_text | default: 'COMPRAR AHORA' }}
       </button>
       <button type="button" class="btn-sticky-buy" style="border:none; cursor:pointer;" onclick="WTVCart.addSelectedProductFromPage(true, WTVCart.getStickyQty(), 'cod');">
-        PAGO CONTRAENTREGA
+        {{ section.settings.btn_cod_text | default: 'PAGO CONTRAENTREGA' }}
       </button>
     </div>
   </div>
@@ -1226,7 +1483,7 @@
         }
       } else {
         oldPriceEl.style.display = 'none';
-        if (savePillEl) savePillEl.textContent = 'Envío Gratis';
+        if (savePillEl) savePillEl.textContent = 'Envío Incluido';
       }
     }
 
@@ -1242,6 +1499,93 @@
 {% schema %}
 {
   "name": "Producto Principal",
-  "settings": []
+  "settings": [
+    {
+      "type": "header",
+      "content": "🔘 Botones de Compra"
+    },
+    {
+      "type": "text",
+      "id": "btn_online_text",
+      "label": "Texto Botón Compra Online",
+      "default": "COMPRAR AHORA"
+    },
+    {
+      "type": "text",
+      "id": "btn_cod_text",
+      "label": "Texto Botón Contraentrega",
+      "default": "PAGO CONTRAENTREGA"
+    },
+    {
+      "type": "color",
+      "id": "btn_online_bg",
+      "label": "Color Botón Compra Online"
+    },
+    {
+      "type": "color",
+      "id": "btn_cod_bg",
+      "label": "Color Botón Contraentrega"
+    },
+    {
+      "type": "header",
+      "content": "📦 Confianza y Despacho"
+    },
+    {
+      "type": "text",
+      "id": "shipping_notice",
+      "label": "Nota de Envío",
+      "default": "Despacho prioritario hoy en 24-48 horas a toda Colombia"
+    },
+    {
+      "type": "text",
+      "id": "trust_1",
+      "label": "Sello 1",
+      "default": "Registro Sanitario INVIMA"
+    },
+    {
+      "type": "text",
+      "id": "trust_2",
+      "label": "Sello 2",
+      "default": "Envío Incluido a Colombia"
+    },
+    {
+      "type": "text",
+      "id": "trust_3",
+      "label": "Sello 3",
+      "default": "Pagas en Efectivo al Recibir"
+    },
+    {
+      "type": "header",
+      "content": "💬 Asesoría WhatsApp"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_whatsapp_banner",
+      "label": "Mostrar Banner Asesoría WhatsApp",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "whatsapp_text",
+      "label": "Texto Asesoría",
+      "default": "¿Tienes dudas sobre el producto? Chatea con un asesor oficial por WhatsApp"
+    },
+    {
+      "type": "header",
+      "content": "🔄 Productos Relacionados"
+    },
+    {
+      "type": "text",
+      "id": "related_title",
+      "label": "Título Sección Relacionados",
+      "default": "PRODUCTOS RELACIONADOS"
+    },
+    {
+      "type": "textarea",
+      "id": "related_subtitle",
+      "label": "Subtítulo Sección Relacionados",
+      "default": "Completa tu rutina de salud y bienestar con nuestras fórmulas recomendadas."
+    }
+  ]
 }
 {% endschema %}

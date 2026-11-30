@@ -1,8 +1,8 @@
 <!-- SIDEBAR DEL CARRITO FLOTANTE + MODAL DE PEDIDO CONTRAENTREGA (SOLO DATOS DEL CLIENTE) -->
 <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
-<div class="cart-drawer" id="cartDrawer">
+<div class="cart-drawer" id="cartDrawer" {% if settings.cart_drawer_bg != blank %}style="background-color: {{ settings.cart_drawer_bg }} !important;"{% endif %}>
   <div class="cart-header">
-    <h3>TU CARRITO <span id="cartDrawerCount" style="font-size: 13px; color: var(--brand-red); font-family: var(--font-sans); font-weight: 800; margin-left: 4px;">(0)</span></h3>
+    <h3>{{ settings.cart_title | default: 'TU CARRITO' }} <span id="cartDrawerCount" style="font-size: 13px; color: var(--brand-red); font-family: var(--font-sans); font-weight: 800; margin-left: 4px;">(0)</span></h3>
     <div style="display: flex; align-items: center; gap: 10px;">
       <button type="button" id="cartClearBtn" onclick="WTVCart.clearCart()" style="display:none; background:none; border:none; font-size:11px; color:#888; text-decoration:underline; cursor:pointer;">Vaciar</button>
       <button class="cart-close-btn" onclick="toggleCart()">&times;</button>
@@ -15,26 +15,59 @@
 
     <!-- UPSELLS FUNCIONALES DENTRO DEL CARRITO -->
     <div class="cart-upsell-section">
-      <h5>Complementa tu rutina:</h5>
+      <h5>{{ settings.cart_upsell_heading | default: 'Complementa tu rutina:' }}</h5>
       <div class="cart-upsell-slider">
-        <div class="upsell-card">
-          <img src="{{ 'ersveratrol2_df1e54aa-1b8c-4c39-b3df-a0e8d42ff75e-removebg-preview.png' | asset_url }}" alt="Resveratrol" width="400" height="400" loading="lazy" decoding="async">
-          <p class="upsell-name">Resveratrol 500 ml - Fórmula Única</p>
-          <span class="upsell-price">$101.500 COP</span>
-          <button class="upsell-add" type="button"
-                  onclick="WTVCart.addItem({ id: 'resveratrol-1', variantId: 46782983700654, title: 'Resveratrol 500 ml – Fórmula Única', packTitle: 'Una Unidad', price: 101500, oldPrice: 125000, image: '{{ 'ersveratrol2_df1e54aa-1b8c-4c39-b3df-a0e8d42ff75e-removebg-preview.png' | asset_url }}' }, false)">
-            Añadir +
-          </button>
-        </div>
-        <div class="upsell-card">
-          <img src="{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}" alt="Melena de León" width="400" height="400" loading="lazy" decoding="async">
-          <p class="upsell-name">Melena de León en Polvo - Capuchino</p>
-          <span class="upsell-price">$94.900 COP</span>
-          <button class="upsell-add" type="button"
-                  onclick="WTVCart.addItem({ id: 'melena-1', variantId: 46764428198062, title: 'Melena de León en Polvo - Capuchino', packTitle: 'Una unidad', price: 94900, oldPrice: 127500, image: '{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}' }, false)">
-            Añadir +
-          </button>
-        </div>
+        {% if settings.cart_upsell_1 != blank %}
+          {% assign up1 = settings.cart_upsell_1 %}
+          {% assign up1_var = up1.selected_or_first_available_variant %}
+          {% assign up1_p = up1_var.price | divided_by: 100 %}
+          {% if up1_var.taxable %}{% assign up1_p = up1_p | times: 119 | divided_by: 100 %}{% endif %}
+          <div class="upsell-card">
+            <img src="{{ up1.featured_image | image_url: width: 400 }}" alt="{{ up1.title | escape }}" width="400" height="400" loading="lazy" decoding="async">
+            <p class="upsell-name">{{ up1.title }}</p>
+            <span class="upsell-price">{{ up1_p | times: 100 | money }} COP</span>
+            <button class="upsell-add" type="button"
+                    onclick="WTVCart.addItem({ id: '{{ up1.handle }}-{{ up1_var.id }}', variantId: {{ up1_var.id }}, title: {{ up1.title | json | escape }}, packTitle: {{ up1_var.title | json | escape }}, price: {{ up1_p }}, oldPrice: 0, image: '{{ up1.featured_image | image_url: width: 300 }}' }, false)">
+              Añadir +
+            </button>
+          </div>
+        {% else %}
+          <div class="upsell-card">
+            <img src="{{ 'resveratrol_x1.png' | asset_url }}" alt="Resveratrol" width="400" height="400" loading="eager" decoding="async">
+            <p class="upsell-name">Resveratrol 500 ml - Fórmula Única</p>
+            <span class="upsell-price">$101.500 COP</span>
+            <button class="upsell-add" type="button"
+                    onclick="WTVCart.addItem({ id: 'resveratrol-1', variantId: 46782983700654, title: 'Resveratrol 500 ml – Fórmula Única', packTitle: 'Una Unidad', price: 101500, oldPrice: 125000, image: '{{ 'resveratrol_x1.png' | asset_url }}' }, false)">
+              Añadir +
+            </button>
+          </div>
+        {% endif %}
+
+        {% if settings.cart_upsell_2 != blank %}
+          {% assign up2 = settings.cart_upsell_2 %}
+          {% assign up2_var = up2.selected_or_first_available_variant %}
+          {% assign up2_p = up2_var.price | divided_by: 100 %}
+          {% if up2_var.taxable %}{% assign up2_p = up2_p | times: 119 | divided_by: 100 %}{% endif %}
+          <div class="upsell-card">
+            <img src="{{ up2.featured_image | image_url: width: 400 }}" alt="{{ up2.title | escape }}" width="400" height="400" loading="lazy" decoding="async">
+            <p class="upsell-name">{{ up2.title }}</p>
+            <span class="upsell-price">{{ up2_p | times: 100 | money }} COP</span>
+            <button class="upsell-add" type="button"
+                    onclick="WTVCart.addItem({ id: '{{ up2.handle }}-{{ up2_var.id }}', variantId: {{ up2_var.id }}, title: {{ up2.title | json | escape }}, packTitle: {{ up2_var.title | json | escape }}, price: {{ up2_p }}, oldPrice: 0, image: '{{ up2.featured_image | image_url: width: 300 }}' }, false)">
+              Añadir +
+            </button>
+          </div>
+        {% else %}
+          <div class="upsell-card">
+            <img src="{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}" alt="Melena de León" width="400" height="400" loading="lazy" decoding="async">
+            <p class="upsell-name">Melena de León en Polvo - Capuchino</p>
+            <span class="upsell-price">$94.900 COP</span>
+            <button class="upsell-add" type="button"
+                    onclick="WTVCart.addItem({ id: 'melena-1', variantId: 46764428198062, title: 'Melena de León en Polvo - Capuchino', packTitle: 'Una unidad', price: 94900, oldPrice: 127500, image: '{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}' }, false)">
+              Añadir +
+            </button>
+          </div>
+        {% endif %}
       </div>
     </div>
   </div>
@@ -49,8 +82,8 @@
       <strong id="cartSavingsValue" style="color: #15803D;">-$0</strong>
     </div>
     <div class="cart-summary-row">
-      <span>Envío a toda Colombia</span>
-      <strong id="cartShippingValue" style="color: #15803D;">Gratis</strong>
+      <span>{{ settings.cart_shipping_label | default: 'Envío a toda Colombia' }}</span>
+      <strong id="cartShippingValue" style="color: #15803D;">{{ settings.cart_shipping_value | default: 'Gratis' }}</strong>
     </div>
     <div class="cart-summary-row total-row">
       <span>Total del pedido</span>
@@ -59,14 +92,14 @@
 
     <!-- DOS OPCIONES DE PAGO EN EL CARRITO: 1) PAGAR AHORA Y 2) PAGO CONTRAENTREGA -->
     <div class="cart-dual-pay-buttons">
-      <button type="button" class="cart-checkout-btn btn-pay-now-main" style="width:100%; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px;" onclick="WTVCart.proceedToCheckoutModal(event, 'online');">
+      <button type="button" class="cart-checkout-btn btn-pay-now-main" style="width:100%; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px; {% if settings.cart_btn_online_bg != blank %}background-color: {{ settings.cart_btn_online_bg }} !important;{% endif %}" onclick="WTVCart.proceedToCheckoutModal(event, 'online');">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
-        <span>COMPRAR AHORA</span>
+        <span>{{ settings.cart_btn_online_label | default: 'COMPRAR AHORA' }}</span>
       </button>
 
-      <button type="button" class="cart-checkout-btn btn-cod-main" style="width:100%; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px;" onclick="WTVCart.proceedToCheckoutModal(event, 'cod');">
+      <button type="button" class="cart-checkout-btn btn-cod-main" style="width:100%; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px; {% if settings.cart_btn_cod_bg != blank %}background-color: {{ settings.cart_btn_cod_bg }} !important;{% endif %}" onclick="WTVCart.proceedToCheckoutModal(event, 'cod');">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18H3c-.6 0-1-.4-1-1V9c0-.6.4-1 1-1h2m14 10h2c.6 0 1-.4 1-1v-4c0-.5-.2-1-.5-1.4l-3-4c-.3-.4-.8-.6-1.3-.6H15v6m-10 4h10m-10 0a2 2 0 1 0 4 0m6 0a2 2 0 1 0 4 0M7 8h8v6H7V8z"></path></svg>
-        <span>PAGO CONTRAENTREGA</span>
+        <span>{{ settings.cart_btn_cod_label | default: 'PAGO CONTRAENTREGA' }}</span>
       </button>
     </div>
   </div>
@@ -76,7 +109,7 @@
 <div class="checkout-modal-overlay" id="checkoutModalOverlay" onclick="toggleCheckoutModal()"></div>
 <div class="checkout-modal-container" id="checkoutModal">
   <div class="checkout-modal-header">
-    <h2 id="chkModalHeaderTitle"><svg class="inline-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:6px;"><path d="M5 18H3c-.6 0-1-.4-1-1V9c0-.6.4-1 1-1h2m14 10h2c.6 0 1-.4 1-1v-4c0-.5-.2-1-.5-1.4l-3-4c-.3-.4-.8-.6-1.3-.6H15v6m-10 4h10m-10 0a2 2 0 1 0 4 0m6 0a2 2 0 1 0 4 0M7 8h8v6H7V8z"></path></svg> FINALIZAR PEDIDO — ELIGE CÓMO PAGAR</h2>
+    <h2 id="chkModalHeaderTitle"><svg class="inline-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:6px;"><path d="M5 18H3c-.6 0-1-.4-1-1V9c0-.6.4-1 1-1h2m14 10h2c.6 0 1-.4 1-1v-4c0-.5-.2-1-.5-1.4l-3-4c-.3-.4-.8-.6-1.3-.6H15v6m-10 4h10m-10 0a2 2 0 1 0 4 0m6 0a2 2 0 1 0 4 0M7 8h8v6H7V8z"></path></svg> {{ settings.checkout_modal_title | default: "FINALIZAR PEDIDO — ELIGE CÓMO PAGAR" }}</h2>
     <button class="checkout-close-btn" onclick="toggleCheckoutModal()">&times;</button>
   </div>
 
@@ -88,15 +121,15 @@
         <button type="button" class="pay-mode-tab active" id="tabPayCod" onclick="WTVCart.setPaymentMode('cod')">
           <div class="pay-mode-radio"></div>
           <div class="pay-mode-info">
-            <strong>Pago Contraentrega</strong>
-            <span>Solo tus datos • Pagas al recibir en casa</span>
+            <strong>{{ settings.checkout_cod_tab_title | default: 'Pago Contraentrega' }}</strong>
+            <span>{{ settings.checkout_cod_tab_desc | default: 'Solo tus datos • Pagas al recibir en casa' }}</span>
           </div>
         </button>
         <button type="button" class="pay-mode-tab" id="tabPayOnline" onclick="WTVCart.setPaymentMode('online')">
           <div class="pay-mode-radio"></div>
           <div class="pay-mode-info">
-            <strong>Pagar Ahora al Instante</strong>
-            <span>Tarjeta Crédito/Débito, PSE, Nequi</span>
+            <strong>{{ settings.checkout_online_tab_title | default: 'Pagar Ahora al Instante' }}</strong>
+            <span>{{ settings.checkout_online_tab_desc | default: 'Tarjeta Crédito/Débito, PSE, Nequi' }}</span>
           </div>
         </button>
       </div>

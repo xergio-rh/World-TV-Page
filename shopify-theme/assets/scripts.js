@@ -82,6 +82,8 @@
     'hot-slim-hombre-camisilla-reductora': ['48001774485678'],
     'hot-slim-dama-pantalon-reductor': ['48001779269806', '48001787920558', '48001787953326'],
     'cinturilla-reductora-dama-power-belt': ['48001795555502', '48001795588270', '48001795621038', '48001795653806', '48001795686574', '48001795719342', '48001795752110', '48001795784878'],
+    'cinturilla-sport-styliza-mujer': ['48001795621038'],
+    'pantalon-sauna-styliza': ['48001779269806'],
     'chaleco-hot-slim-sauna-hombre': ['47995732295854'],
     'chaleco-slim-sauna-dama': ['48001742962862', '48001742995630', '48001743028398']
   };
@@ -453,7 +455,8 @@
   }
 
   function extractPagePackages() {
-    var pkgEls = document.querySelectorAll('.packages-grid .pack-option');
+    var scope = document.querySelector('.product-main-container') || document;
+    var pkgEls = scope.querySelectorAll('.packages-grid .pack-option');
     var packages = [];
     pkgEls.forEach(function(el) {
       var titleEl = el.querySelector('.pack-title');
@@ -695,8 +698,22 @@
       this.addItem(kitData, !openCheckout);
       if (openCheckout) {
         closeCartDrawer();
-        openCheckoutModal();
-        this.setPaymentMode(mode || 'cod');
+        var parts = [];
+        if (kitData && kitData.variantId) {
+          parts.push(encodeURIComponent(kitData.variantId) + ':1');
+        }
+        if (kitData && kitData.extraVariantId) {
+          parts.push(encodeURIComponent(kitData.extraVariantId) + ':1');
+        }
+        if (parts.length > 0) {
+          var permalink = '/cart/' + parts.join(',');
+          if (mode === 'cod') {
+            permalink += '?note=' + encodeURIComponent('Pedido Contraentrega - ' + (kitData.title || 'Kit'));
+          }
+          window.location.href = permalink;
+          return;
+        }
+        this.proceedToCheckoutModal(null, mode || 'online');
       }
     },
 
@@ -713,11 +730,12 @@
     },
 
     addSelectedProductFromPage: function(goToCheckoutModal, customQty, mode) {
-      var titleEl = document.querySelector('.product-title-main');
+      var scope = document.querySelector('.product-main-container') || document;
+      var titleEl = scope.querySelector('.product-title-main');
       var hiddenTitle = document.getElementById('selectedProductTitle');
       var title = (hiddenTitle && hiddenTitle.value) || (titleEl ? titleEl.textContent.trim() : 'Producto World TV');
 
-      var activePack = document.querySelector('.packages-grid .pack-option.active');
+      var activePack = scope.querySelector('.packages-grid .pack-option.active');
       var packTitle = 'Una Unidad';
       var price = 0;
       var oldPrice = 0;
@@ -736,10 +754,16 @@
         variantId = activePack.getAttribute('data-variant-id') || '';
         img = activePack.getAttribute('data-img') || (iEl ? iEl.src : '');
       } else {
-        var curPriceEl = document.querySelector('.current-price');
-        var oldPriceEl = document.querySelector('.old-price');
-        price = parsePrice(curPriceEl ? curPriceEl.textContent : '0');
-        oldPrice = parsePrice(oldPriceEl ? oldPriceEl.textContent : '0');
+        var hiddenPackTitle = document.getElementById('selectedPackTitle');
+        var hiddenPackPrice = document.getElementById('selectedPackPrice');
+        var hiddenPackOld = document.getElementById('selectedPackOldPrice');
+        var hiddenPackImg = document.getElementById('selectedPackImg');
+        var curPriceEl = scope.querySelector('.current-price');
+        var oldPriceEl = scope.querySelector('.old-price');
+        if (hiddenPackTitle && hiddenPackTitle.value) packTitle = hiddenPackTitle.value;
+        price = (hiddenPackPrice && Number(hiddenPackPrice.value)) || parsePrice(curPriceEl ? curPriceEl.textContent : '0');
+        oldPrice = (hiddenPackOld && Number(hiddenPackOld.value)) || parsePrice(oldPriceEl ? oldPriceEl.textContent : '0');
+        if (hiddenPackImg && hiddenPackImg.value) img = hiddenPackImg.value;
       }
 
       var hiddenVar = document.getElementById('selectedVariantId');
@@ -806,6 +830,9 @@
         var q = it.qty || 1;
         if (vId) {
           parts.push(encodeURIComponent(vId) + ':' + q);
+        }
+        if (it.extraVariantId) {
+          parts.push(encodeURIComponent(it.extraVariantId) + ':' + q);
         }
       }
 
@@ -983,6 +1010,7 @@
       var activeModel = document.querySelector('.models-box .model-item.active') || document.querySelector('.models-box .model-item');
       var title = activeModel ? (activeModel.getAttribute('data-title') || 'Relax Vision Premium') : 'Relax Vision Premium';
       var price = activeModel && activeModel.getAttribute('data-price') ? Number(activeModel.getAttribute('data-price')) : 217651;
+      var vId = activeModel ? (activeModel.getAttribute('data-variant-id') || '46426835779758') : '46426835779758';
       var img = activeModel ? (activeModel.getAttribute('data-img') || '') : '';
       if (!img) {
         var mainVisionImg = document.getElementById('mainVisionImg');
@@ -990,7 +1018,8 @@
       }
       this.addItem({
         id: 'vision-' + slugify(title),
-        title: title + ' - Gafas Filtro Azul y UV400',
+        variantId: vId,
+        title: 'Relax Vision ' + title + ' - Gafas Filtro Azul y UV400',
         packTitle: '1 Unidad + Estuche Protector',
         price: price,
         oldPrice: price + 35000,
@@ -1176,7 +1205,7 @@
             '<p>En <strong>World TV Colombia</strong> realizamos despachos diarios a todos los departamentos y municipios del país a través de transportadoras aliadas certificadas (Coordinadora, Interrapidísimo, Envía y Servientrega).</p>' +
             '<ul>' +
               '<li><strong>Tiempo de entrega:</strong> Entre 24 y 48 horas hábiles en ciudades principales (Bogotá, Medellín, Cali, Barranquilla, Bucaramanga, Eje Cafetero) y de 2 a 4 días hábiles en el resto del país.</li>' +
-              '<li><strong>Envío Gratis:</strong> Incluido en todos nuestros kits, paquetes ahorradores y pedidos contraentrega o en línea.</li>' +
+              '<li><strong>Envío Incluido:</strong> Incluido en todos nuestros kits, paquetes ahorradores y pedidos contraentrega o en línea.</li>' +
               '<li><strong>Modalidades de Pago:</strong> Puedes pagar ahora en línea (Tarjeta, PSE, Nequi) o solicitar <strong>Pago Contraentrega</strong> para pagar únicamente al recibir en tu puerta.</li>' +
             '</ul>'
         },
@@ -1281,10 +1310,12 @@
       });
 
       cards.sort(function(a, b) {
+        var paAttr = a.getAttribute('data-price');
+        var pbAttr = b.getAttribute('data-price');
         var paEl = a.querySelector('.new-p, .product-price');
         var pbEl = b.querySelector('.new-p, .product-price');
-        var pa = parsePrice(paEl ? paEl.textContent : '0');
-        var pb = parsePrice(pbEl ? pbEl.textContent : '0');
+        var pa = paAttr ? Number(paAttr) : parsePrice(paEl ? paEl.textContent : '0');
+        var pb = pbAttr ? Number(pbAttr) : parsePrice(pbEl ? pbEl.textContent : '0');
         if (val.indexOf('menor a mayor') !== -1 || val.indexOf('ascending') !== -1) {
           return pa - pb;
         }
@@ -1502,6 +1533,18 @@
       document.body.classList.add('has-sticky-bar');
     }
 
+    // Ajustar dinámicamente el padding-top del body según la altura exacta del header fijo
+    var syncHeaderPadding = function() {
+      if (document.body.className && document.body.className.indexOf('is-landing-') !== -1) return;
+      var hw = document.getElementById('headerWrapper');
+      if (hw && hw.offsetHeight > 50) {
+        document.body.style.setProperty('padding-top', (hw.offsetHeight + 4) + 'px', 'important');
+      }
+    };
+    syncHeaderPadding();
+    window.addEventListener('resize', syncHeaderPadding);
+    setTimeout(syncHeaderPadding, 250);
+
     renderCart();
   });
 })();
@@ -1551,7 +1594,7 @@ function selectPackage(element, oldPrice, currentPrice) {
     if (oldNum > curNum) {
       savePillElem.innerText = 'Ahorra ' + window.WTVCart.formatMoney(oldNum - curNum);
     } else {
-      savePillElem.innerText = 'Envío Gratis';
+      savePillElem.innerText = 'Envío Incluido';
     }
   }
   if (stickyPriceElem) {

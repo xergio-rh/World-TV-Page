@@ -1,0 +1,74 @@
+{%- style -%}
+  {% if section.settings.bar_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-sticky-bar { background: {{ section.settings.bar_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .ino-sticky-btn { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .ino-sticky-btn { color: {{ section.settings.btn_text_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 12. BARRA FLOTANTE MÓVIL (STICKY BUY BAR) -->
+<div class="ino-sticky-bar ino-inositol-section" id="inoStickyBar" {{ section.shopify_attributes }}>
+  <div class="ino-sticky-info">
+    {% if section.settings.price != blank %}
+      <strong id="inoStickyPriceText">{{ section.settings.price }}</strong>
+    {% endif %}
+    {% if section.settings.subtext != blank %}
+      <span>{{ section.settings.subtext }}</span>
+    {% endif %}
+  </div>
+  {% if section.settings.btn_text != blank %}
+    <button type="button" class="ino-sticky-btn" onclick="openInositolModal('47972060758190', 94900, '1 Frasco (450g)')">
+      {{ section.settings.btn_text }}
+    </button>
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "12. Barra Flotante",
+  "settings": [
+    {
+      "type": "text",
+      "id": "price",
+      "label": "Precio Destacado",
+      "default": "$94.900 COP"
+    },
+    {
+      "type": "text",
+      "id": "subtext",
+      "label": "Subtítulo",
+      "default": "1 Frasco (450g) · Envío Gratis"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Texto Botón Sticky",
+      "default": "PEDIR AHORA"
+    },
+    {
+      "type": "color",
+      "id": "bar_bg",
+      "label": "Color Fondo Barra"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color Fondo Botón"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Color Texto Botón"
+    }
+  ],
+  "presets": [
+    {
+      "name": "12. Barra Flotante"
+    }
+  ]
+}
+{% endschema %}

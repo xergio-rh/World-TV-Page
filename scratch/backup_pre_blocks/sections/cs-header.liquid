@@ -1,0 +1,222 @@
+{{ 'landing-colasteel.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  {% if section.settings.marquee_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-marquee-strip { background: {{ section.settings.marquee_bg }} !important; }
+  {% endif %}
+  {% if section.settings.marquee_text_color != blank %}
+    #shopify-section-{{ section.id }} .cs-marquee-strip { color: {{ section.settings.marquee_text_color }} !important; }
+  {% endif %}
+  {% if section.settings.nav_btn_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-nav-cta-btn { background: {{ section.settings.nav_btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.nav_btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .cs-nav-cta-btn { color: {{ section.settings.nav_btn_text_color }} !important; }
+  {% endif %}
+  {% if section.settings.nav_trust_color != blank %}
+    #shopify-section-{{ section.id }} .cs-nav-trust-pill { color: {{ section.settings.nav_trust_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 1. BARRA SUPERIOR MARQUEE DE URGENCIA Y BENEFICIOS -->
+{% if section.settings.show_marquee %}
+  <div class="cs-marquee-strip" {{ section.shopify_attributes }}>
+    <div class="cs-marquee-track">
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        {% if section.settings.marquee_1 != blank %}
+          <span>{{ section.settings.marquee_1 }}</span>
+        {% endif %}
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.3"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+        {% if section.settings.marquee_2 != blank %}
+          <span>{{ section.settings.marquee_2 }}</span>
+        {% endif %}
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+        {% if section.settings.marquee_3 != blank %}
+          <span>{{ section.settings.marquee_3 }}</span>
+        {% endif %}
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.3"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+        {% if section.settings.marquee_4 != blank %}
+          <span>{{ section.settings.marquee_4 }}</span>
+        {% endif %}
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.3"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        {% if section.settings.marquee_5 != blank %}
+          <span>{{ section.settings.marquee_5 }}</span>
+        {% endif %}
+      </div>
+
+      <!-- Duplicado para loop continuo fluido -->
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        {% if section.settings.marquee_1 != blank %}
+          <span>{{ section.settings.marquee_1 }}</span>
+        {% endif %}
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.3"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+        {% if section.settings.marquee_2 != blank %}
+          <span>{{ section.settings.marquee_2 }}</span>
+        {% endif %}
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+        {% if section.settings.marquee_3 != blank %}
+          <span>{{ section.settings.marquee_3 }}</span>
+        {% endif %}
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.3"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+        {% if section.settings.marquee_4 != blank %}
+          <span>{{ section.settings.marquee_4 }}</span>
+        {% endif %}
+      </div>
+      <div class="cs-marquee-item">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.3"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        {% if section.settings.marquee_5 != blank %}
+          <span>{{ section.settings.marquee_5 }}</span>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+{% endif %}
+
+<!-- 2. NAVEGACIÓN LIMPIA SIN PUNTOS DE FUGA -->
+<nav class="cs-landing-nav" {{ section.shopify_attributes }}>
+  <div class="cs-nav-logo">
+    {% if section.settings.custom_logo != blank %}
+      <img src="{{ section.settings.custom_logo | image_url: width: 400 }}" alt="{{ section.settings.custom_logo.alt | default: 'World TV Colombia' }}" style="height: {{ section.settings.logo_height }}px; width: auto;" loading="eager">
+    {% else %}
+      <img src="{{ 'logo-white-text.png' | asset_url }}" alt="World TV Colombia" width="180" height="50" style="height: {{ section.settings.logo_height }}px; width: auto;" loading="eager">
+    {% endif %}
+  </div>
+  
+  <div class="cs-nav-trust-pill">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+    {% if section.settings.nav_trust_text != blank %}
+      <span>{{ section.settings.nav_trust_text }}</span>
+    {% endif %}
+  </div>
+
+  {% if section.settings.nav_cta_text != blank %}
+    <a href="#ofertas" class="cs-nav-cta-btn" onclick="scrollToColasteelBundles(event)">
+      {{ section.settings.nav_cta_text }}
+    </a>
+  {% endif %}
+</nav>
+
+{% schema %}
+{
+  "name": "1. Cabecera y Barra",
+  "settings": [
+    {
+      "type": "header",
+      "content": "📢 Barra Superior de Anuncios"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_marquee",
+      "label": "Mostrar Barra de Anuncios",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "marquee_1",
+      "label": "Mensaje 1",
+      "default": "ENVÍO GRATIS A TODA COLOMBIA"
+    },
+    {
+      "type": "text",
+      "id": "marquee_2",
+      "label": "Mensaje 2",
+      "default": "COMPRA 100% SEGURA Y PROTEGIDA"
+    },
+    {
+      "type": "text",
+      "id": "marquee_3",
+      "label": "Mensaje 3",
+      "default": "FÓRMULA 100% LÍQUIDA DE RÁPIDA ABSORCIÓN"
+    },
+    {
+      "type": "text",
+      "id": "marquee_4",
+      "label": "Mensaje 4",
+      "default": "REGISTRO SANITARIO INVIMA OFICIAL"
+    },
+    {
+      "type": "text",
+      "id": "marquee_5",
+      "label": "Mensaje 5",
+      "default": "DESPACHO INMEDIATO EN 24-48 HORAS"
+    },
+    {
+      "type": "color",
+      "id": "marquee_bg",
+      "label": "Color Fondo Anuncios (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "marquee_text_color",
+      "label": "Color Texto Anuncios (Opcional)"
+    },
+    {
+      "type": "header",
+      "content": "🏷️ Logotipo y Navegación"
+    },
+    {
+      "type": "image_picker",
+      "id": "custom_logo",
+      "label": "Logotipo Personalizado"
+    },
+    {
+      "type": "range",
+      "id": "logo_height",
+      "min": 30,
+      "max": 80,
+      "step": 2,
+      "unit": "px",
+      "label": "Altura del Logotipo",
+      "default": 54
+    },
+    {
+      "type": "text",
+      "id": "nav_trust_text",
+      "label": "Texto Badge Confianza",
+      "default": "Fórmula Original Verificada"
+    },
+    {
+      "type": "color",
+      "id": "nav_trust_color",
+      "label": "Color Badge Confianza"
+    },
+    {
+      "type": "text",
+      "id": "nav_cta_text",
+      "label": "Texto Botón Cabecera",
+      "default": "COMPRAR AHORA"
+    },
+    {
+      "type": "color",
+      "id": "nav_btn_bg",
+      "label": "Color Fondo Botón"
+    },
+    {
+      "type": "color",
+      "id": "nav_btn_text_color",
+      "label": "Color Texto Botón"
+    }
+  ],
+  "presets": [
+    {
+      "name": "1. Cabecera y Barra"
+    }
+  ]
+}
+{% endschema %}

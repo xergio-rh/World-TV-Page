@@ -1,0 +1,305 @@
+{%- style -%}
+  {% if section.settings.hero_bg != blank %}
+    #shopify-section-{{ section.id }} .res-hero-section { background-color: {{ section.settings.hero_bg }} !important; }
+  {% endif %}
+  {% if section.settings.headline_color != blank %}
+    #shopify-section-{{ section.id }} .res-hero-headline { color: {{ section.settings.headline_color }} !important; }
+  {% endif %}
+  {% if section.settings.accent_gold_color != blank %}
+    #shopify-section-{{ section.id }} .res-hero-headline span.res-accent-gold { color: {{ section.settings.accent_gold_color }} !important; }
+  {% endif %}
+  {% if section.settings.headline_size != blank %}
+    #shopify-section-{{ section.id }} .res-hero-headline { font-size: {{ section.settings.headline_size }}px !important; }
+  {% endif %}
+  {% if section.settings.subheadline_size != blank %}
+    #shopify-section-{{ section.id }} .res-hero-subheadline { font-size: {{ section.settings.subheadline_size }}px !important; }
+  {% endif %}
+  {% if section.settings.subheadline_color != blank %}
+    #shopify-section-{{ section.id }} .res-hero-subheadline { color: {{ section.settings.subheadline_color }} !important; }
+  {% endif %}
+  {% if section.settings.price_color != blank %}
+    #shopify-section-{{ section.id }} .res-price-current { color: {{ section.settings.price_color }} !important; }
+  {% endif %}
+  {% if section.settings.hero_img_max_width != blank %}
+    #shopify-section-{{ section.id }} .res-main-product-img { max-width: {{ section.settings.hero_img_max_width }}px !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .res-btn-cta-master { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .res-btn-cta-master { color: {{ section.settings.btn_text_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 2. HERO PRINCIPAL DE ALTA CONVERSIÓN -->
+<section class="res-hero-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-hero-grid">
+    
+    <!-- COLUMNA VISUAL DEL PRODUCTO -->
+    <div class="res-hero-visual">
+      <div class="res-visual-glow"></div>
+      
+      {% if section.settings.hero_badge_left != blank %}
+        <div class="res-badge-floating top-left">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C77DFF" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+          <span>{{ section.settings.hero_badge_left }}</span>
+        </div>
+      {% endif %}
+
+      {% if section.settings.hero_image != blank %}
+        <img id="resHeroImg" class="res-main-product-img" src="{{ section.settings.hero_image | image_url: width: 900 }}" alt="{{ section.settings.hero_image.alt | default: 'Resveratrol 500 ml Fórmula Única' }}" width="823" height="823" loading="eager">
+      {% else %}
+        <img id="resHeroImg" class="res-main-product-img" src="{{ 'resveratrol_x1.png' | asset_url }}" alt="Resveratrol 500 ml Fórmula Única" width="823" height="823" loading="eager">
+      {% endif %}
+
+      {% if section.settings.hero_badge_right != blank %}
+        <div class="res-badge-floating bottom-right">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <span>{{ section.settings.hero_badge_right }}</span>
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- COLUMNA COPY PERSUASIVO -->
+    <div class="res-hero-copy">
+      <div class="res-rating-proof">
+        <div class="res-stars-svg-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C948"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.hero_rating_text != blank %}
+          <span class="res-rating-text">{{ section.settings.hero_rating_text }}</span>
+        {% endif %}
+        {% if section.settings.hero_verified_tag != blank %}
+          <span class="res-verified-pill">{{ section.settings.hero_verified_tag }}</span>
+        {% endif %}
+      </div>
+
+      {% if section.settings.hero_headline != blank %}
+        <h1 class="res-hero-headline">
+          {{ section.settings.hero_headline }}
+        </h1>
+      {% endif %}
+
+      {% if section.settings.hero_subheadline != blank %}
+        <p class="res-hero-subheadline">
+          {{ section.settings.hero_subheadline }}
+        </p>
+      {% endif %}
+
+      <!-- CAJA DE OFERTA DE LANZAMIENTO (PRECIO BASE: 1 UNIDAD $101.500) -->
+      <div class="res-offer-launch-box">
+        <div class="res-price-row">
+          <span class="res-price-current">{{ section.settings.hero_price }} <small>COP</small></span>
+          {% if section.settings.hero_old_price != blank %}
+            <span class="res-price-old">{{ section.settings.hero_old_price }}</span>
+          {% endif %}
+          {% if section.settings.hero_discount_tag != blank %}
+            <span class="res-discount-tag">{{ section.settings.hero_discount_tag }}</span>
+          {% endif %}
+        </div>
+
+        <div class="res-offer-meta-row">
+          <span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            {{ section.settings.hero_meta_shipping }}
+          </span>
+          <span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            {{ section.settings.hero_meta_cod }}
+          </span>
+        </div>
+
+        <button type="button" class="res-btn-cta-master" onclick="openResveratrolModal('{{ section.settings.default_variant_id }}', 101500, '1 Frasco (500 ml)')">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          {% if section.settings.hero_cta_text != blank %}
+            <span>{{ section.settings.hero_cta_text }}</span>
+          {% endif %}
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "2. Hero Principal",
+  "settings": [
+    {
+      "type": "header",
+      "content": "🖼️ Imagen y Badges"
+    },
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Imagen Principal del Producto"
+    },
+    {
+      "type": "range",
+      "id": "hero_img_max_width",
+      "min": 250,
+      "max": 500,
+      "step": 10,
+      "unit": "px",
+      "label": "Ancho Máximo Imagen PC",
+      "default": 380
+    },
+    {
+      "type": "text",
+      "id": "hero_badge_left",
+      "label": "Badge Flotante Izquierdo",
+      "default": "Fórmula Líquida · 500 ml"
+    },
+    {
+      "type": "text",
+      "id": "hero_badge_right",
+      "label": "Badge Flotante Derecho",
+      "default": "Pagas Solo al Recibir"
+    },
+    {
+      "type": "header",
+      "content": "✍️ Textos y Titulares"
+    },
+    {
+      "type": "text",
+      "id": "hero_rating_text",
+      "label": "Texto de Reseñas",
+      "default": "4.9/5 · Más de 8.400 clientes satisfechos"
+    },
+    {
+      "type": "text",
+      "id": "hero_verified_tag",
+      "label": "Etiqueta Verificado",
+      "default": "Verificado"
+    },
+    {
+      "type": "text",
+      "id": "hero_headline",
+      "label": "Titular Principal (HTML)",
+      "default": "Rejuvenece tus células y <span class=\"res-accent-gold\">frena la oxidación diaria</span>"
+    },
+    {
+      "type": "textarea",
+      "id": "hero_subheadline",
+      "label": "Subtitular Descriptivo",
+      "default": "Elixir antioxidante líquido con <strong>Resveratrol puro, Colágeno y Biotina</strong>. Sabor uva y ciruela, 0% azúcar añadida."
+    },
+    {
+      "type": "header",
+      "content": "🏷️ Oferta y Precios Base"
+    },
+    {
+      "type": "text",
+      "id": "hero_price",
+      "label": "Precio Actual (1 Frasco)",
+      "default": "$101.500"
+    },
+    {
+      "type": "text",
+      "id": "hero_old_price",
+      "label": "Precio Anterior Tachado",
+      "default": "$125.000"
+    },
+    {
+      "type": "text",
+      "id": "hero_discount_tag",
+      "label": "Etiqueta Descuento",
+      "default": "AHORRA $23.500 · 1 FRASCO"
+    },
+    {
+      "type": "text",
+      "id": "hero_meta_shipping",
+      "label": "Texto Envío",
+      "default": "Envío Gratis a Colombia"
+    },
+    {
+      "type": "text",
+      "id": "hero_meta_cod",
+      "label": "Texto Pago",
+      "default": "Pagas al Recibir en Casa"
+    },
+    {
+      "type": "text",
+      "id": "hero_cta_text",
+      "label": "Texto Botón Principal",
+      "default": "PEDIR AHORA · PAGO CONTRAENTREGA"
+    },
+    {
+      "type": "text",
+      "id": "default_variant_id",
+      "label": "ID Variante por Defecto (1 Frasco)",
+      "default": "46782983700654"
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores y Tamaños"
+    },
+    {
+      "type": "color",
+      "id": "hero_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "headline_color",
+      "label": "Color Titular Principal"
+    },
+    {
+      "type": "color",
+      "id": "accent_gold_color",
+      "label": "Color Resaltado Dorado"
+    },
+    {
+      "type": "range",
+      "id": "headline_size",
+      "min": 24,
+      "max": 50,
+      "step": 2,
+      "unit": "px",
+      "label": "Tamaño Titular PC",
+      "default": 34
+    },
+    {
+      "type": "color",
+      "id": "subheadline_color",
+      "label": "Color Subtitular"
+    },
+    {
+      "type": "range",
+      "id": "subheadline_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Tamaño Subtitular",
+      "default": 14
+    },
+    {
+      "type": "color",
+      "id": "price_color",
+      "label": "Color Precio Actual"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color Fondo Botón CTA"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Color Texto Botón CTA"
+    }
+  ],
+  "presets": [
+    {
+      "name": "2. Hero Principal"
+    }
+  ]
+}
+{% endschema %}
+

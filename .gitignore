@@ -1,0 +1,5 @@
+.vscode/mcp.json
+.cursor/mcp.json
+node_modules/
+.DS_Store
+

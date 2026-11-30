@@ -1,0 +1,237 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-review-card { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .cs-review-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 10. TESTIMONIOS Y RESEÑAS VERIFICADAS (FRANJA BLANCA) -->
+<section class="cs-franja-white cs-reviews-section" {{ section.shopify_attributes }}>
+  <div class="cs-section">
+    <div class="cs-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="cs-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="cs-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+  </div>
+
+  <div class="cs-reviews-grid">
+    {% if section.settings.r1_author != blank %}
+      <div class="cs-review-card">
+        <div class="cs-review-header">
+          {% if section.settings.r1_initials != blank %}
+            <div class="cs-review-avatar">{{ section.settings.r1_initials }}</div>
+          {% endif %}
+          <div class="cs-review-author">
+            <strong>{{ section.settings.r1_author }}</strong>
+            {% if section.settings.r1_city != blank %}
+              <span>{{ section.settings.r1_city }}</span>
+            {% endif %}
+          </div>
+        </div>
+        <div class="cs-stars-svg-row">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.r1_text != blank %}
+          <p>{{ section.settings.r1_text }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.r2_author != blank %}
+      <div class="cs-review-card">
+        <div class="cs-review-header">
+          {% if section.settings.r2_initials != blank %}
+            <div class="cs-review-avatar">{{ section.settings.r2_initials }}</div>
+          {% endif %}
+          <div class="cs-review-author">
+            <strong>{{ section.settings.r2_author }}</strong>
+            {% if section.settings.r2_city != blank %}
+              <span>{{ section.settings.r2_city }}</span>
+            {% endif %}
+          </div>
+        </div>
+        <div class="cs-stars-svg-row">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.r2_text != blank %}
+          <p>{{ section.settings.r2_text }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.r3_author != blank %}
+      <div class="cs-review-card">
+        <div class="cs-review-header">
+          {% if section.settings.r3_initials != blank %}
+            <div class="cs-review-avatar">{{ section.settings.r3_initials }}</div>
+          {% endif %}
+          <div class="cs-review-author">
+            <strong>{{ section.settings.r3_author }}</strong>
+            {% if section.settings.r3_city != blank %}
+              <span>{{ section.settings.r3_city }}</span>
+            {% endif %}
+          </div>
+        </div>
+        <div class="cs-stars-svg-row">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.r3_text != blank %}
+          <p>{{ section.settings.r3_text }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "9. Reseñas y Testimonios",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado de Sección"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta / Badge",
+      "default": "OPINIONES REALES"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Lo que dicen quienes ya recuperaron su movilidad"
+    },
+    {
+      "type": "header",
+      "content": "⭐ Reseña 1"
+    },
+    {
+      "type": "text",
+      "id": "r1_initials",
+      "label": "Iniciales Avatar",
+      "default": "GF"
+    },
+    {
+      "type": "text",
+      "id": "r1_author",
+      "label": "Autor",
+      "default": "Gloria Fernández (58 años)"
+    },
+    {
+      "type": "text",
+      "id": "r1_city",
+      "label": "Ciudad",
+      "default": "Medellín, Antioquia"
+    },
+    {
+      "type": "textarea",
+      "id": "r1_text",
+      "label": "Testimonio",
+      "default": "“Sufría mucho al bajar las escaleras de mi casa por el dolor en la rodilla derecha. Ya voy por mi segundo frasco de Colasteel y el cambio ha sido del cielo a la tierra. No deja mal sabor y es muy fácil de tomar.”"
+    },
+    {
+      "type": "header",
+      "content": "⭐ Reseña 2"
+    },
+    {
+      "type": "text",
+      "id": "r2_initials",
+      "label": "Iniciales Avatar",
+      "default": "CM"
+    },
+    {
+      "type": "text",
+      "id": "r2_author",
+      "label": "Autor",
+      "default": "Carlos Mario Restrepo (64 años)"
+    },
+    {
+      "type": "text",
+      "id": "r2_city",
+      "label": "Ciudad",
+      "default": "Bogotá D.C."
+    },
+    {
+      "type": "textarea",
+      "id": "r2_text",
+      "label": "Testimonio",
+      "default": "“Había probado colágenos en polvo que no se disolvían y me daban gastritis. Colasteel me quitó los calambres de las noches desde la primera semana. El pedido me llegó en 2 días y con excelente atención.”"
+    },
+    {
+      "type": "header",
+      "content": "⭐ Reseña 3"
+    },
+    {
+      "type": "text",
+      "id": "r3_initials",
+      "label": "Iniciales Avatar",
+      "default": "MT"
+    },
+    {
+      "type": "text",
+      "id": "r3_author",
+      "label": "Autor",
+      "default": "Martha Toro (51 años)"
+    },
+    {
+      "type": "text",
+      "id": "r3_city",
+      "label": "Ciudad",
+      "default": "Cali, Valle"
+    },
+    {
+      "type": "textarea",
+      "id": "r3_text",
+      "label": "Testimonio",
+      "default": "“Excelente producto. Mis dedos amanecían rígidos y me costaba abrir las manos. Con la copita diaria de Colasteel siento mis articulaciones suaves y sin inflamación. Recomiendo pedir el paquete de 3.”"
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    }
+  ],
+  "presets": [
+    {
+      "name": "9. Reseñas y Testimonios"
+    }
+  ]
+}
+{% endschema %}

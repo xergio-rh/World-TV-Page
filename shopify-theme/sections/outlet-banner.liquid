@@ -1,84 +1,170 @@
-<!-- 8. BANNER OUTLET MOLDEADORAS ROTATIVO -->
-<section class="outlet-section">
+<!-- 8. BANNER OUTLET MOLDEADORAS ROTATIVO (BLOQUES) -->
+<section class="outlet-section" {{ section.shopify_attributes }}>
   <div class="outlet-banner" id="outletBannerSlider" data-autoplay="true" data-interval="5000">
     <div class="outlet-slides-track">
-      <!-- SLIDE 1 -->
-      <div class="outlet-slide active" data-slide-index="0">
-        <div class="outlet-slide-bg"
-             data-desktop-bg="{{ 'banner_outlet_slide_1.png' | asset_url }}"
-             data-mobile-bg="{{ 'banner_outlet_slide_1_mobile.png' | asset_url }}"
-             style="background-image: url('{{ 'banner_outlet_slide_1.png' | asset_url }}');">
+      {%- if section.blocks.size > 0 -%}
+        {%- for block in section.blocks -%}
+          {% assign s_pc = block.settings.desktop_img | image_url: width: 1920 %}
+          {% assign s_mob = block.settings.mobile_img | image_url: width: 800 %}
+          {% if block.settings.desktop_img == blank %}
+            {% if forloop.index == 1 %}{% assign s_pc = 'banner_outlet_slide_1.png' | asset_url %}
+            {% else %}{% assign s_pc = 'banner_outlet_slide_2.png' | asset_url %}{% endif %}
+          {% endif %}
+          {% if block.settings.mobile_img == blank %}
+            {% if forloop.index == 1 %}{% assign s_mob = 'banner_outlet_slide_1_mobile.png' | asset_url %}
+            {% else %}{% assign s_mob = 'banner_outlet_slide_2_mobile.png' | asset_url %}{% endif %}
+          {% endif %}
+          <div class="outlet-slide{% if forloop.first %} active{% endif %}" data-slide-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+            <div class="outlet-slide-bg" data-desktop-bg="{{ s_pc }}" data-mobile-bg="{{ s_mob }}" style="background-image: url('{{ s_pc }}');"></div>
+          </div>
+        {%- endfor -%}
+      {%- else -%}
+        <div class="outlet-slide active" data-slide-index="0">
+          <div class="outlet-slide-bg" data-desktop-bg="{{ 'banner_outlet_slide_1.png' | asset_url }}" data-mobile-bg="{{ 'banner_outlet_slide_1_mobile.png' | asset_url }}" style="background-image: url('{{ 'banner_outlet_slide_1.png' | asset_url }}');"></div>
         </div>
-      </div>
-      <!-- SLIDE 2 -->
-      <div class="outlet-slide" data-slide-index="1">
-        <div class="outlet-slide-bg"
-             data-desktop-bg="{{ 'banner_outlet_slide_2.png' | asset_url }}"
-             data-mobile-bg="{{ 'banner_outlet_slide_2_mobile.png' | asset_url }}"
-             style="background-image: url('{{ 'banner_outlet_slide_2.png' | asset_url }}');">
-        </div>
-      </div>
+      {%- endif -%}
     </div>
 
     <!-- CONTENIDO SUPERPUESTO (TITULO Y BOTÓN) -->
     <div class="outlet-content-overlay">
       <div class="outlet-content-inner">
-        <h2 class="outlet-title">{{ section.settings.title | default: 'OUTLET' }}</h2>
-        <a href="{{ section.settings.button_link | default: '/collections/outlet-prendas-moldeadoras-y-termicas' }}" class="outlet-btn">
-          <span>{{ section.settings.button_text | default: 'Ver prendas' }}</span>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="5" y1="12" x2="19" y2="12"></line>
-            <polyline points="12 5 19 12 12 19"></polyline>
-          </svg>
-        </a>
+        {% if section.settings.title != blank %}
+          <h2 class="outlet-title">{{ section.settings.title }}</h2>
+        {% endif %}
+        {% if section.settings.subtitle != blank %}
+          <p style="color: #FFF; font-size: 15px; margin-bottom: 16px;">{{ section.settings.subtitle }}</p>
+        {% endif %}
+        {% if section.settings.btn_label != blank %}
+          <a href="{{ section.settings.btn_url | default: '/collections/outlet-prendas-moldeadoras-y-termicas' }}" class="outlet-btn-primary">
+            {{ section.settings.btn_label }}
+          </a>
+        {% endif %}
       </div>
     </div>
 
-    <!-- INDICADORES (DOTS) EN DESKTOP -->
-    <div class="outlet-dots" aria-label="Navegación de diapositivas">
-      <button type="button" class="outlet-dot active" data-slide="0" aria-label="Ir a diapositiva 1"></button>
-      <button type="button" class="outlet-dot" data-slide="1" aria-label="Ir a diapositiva 2"></button>
+    <div class="outlet-slider-nav">
+      <button class="outlet-slider-btn prev" id="outletPrevBtn" aria-label="Slide anterior">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+      <div class="outlet-slider-dots" id="outletDots">
+        {%- if section.blocks.size > 0 -%}
+          {%- for block in section.blocks -%}
+            <button class="outlet-dot{% if forloop.first %} active{% endif %}" data-slide-index="{{ forloop.index0 }}" aria-label="Slide {{ forloop.index }}"></button>
+          {%- endfor -%}
+        {%- else -%}
+          <button class="outlet-dot active" data-slide-index="0" aria-label="Slide 1"></button>
+          <button class="outlet-dot" data-slide-index="1" aria-label="Slide 2"></button>
+        {%- endif -%}
+      </div>
+      <button class="outlet-slider-btn next" id="outletNextBtn" aria-label="Slide siguiente">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
     </div>
-
-    <!-- FLECHAS DE NAVEGACIÓN LATERALES (SOLO MÓVIL) -->
-    <button type="button" class="outlet-arrow outlet-arrow-prev" aria-label="Ver imagen anterior">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="15 18 9 12 15 6"></polyline>
-      </svg>
-    </button>
-    <button type="button" class="outlet-arrow outlet-arrow-next" aria-label="Ver imagen siguiente">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="9 18 15 12 9 6"></polyline>
-      </svg>
-    </button>
   </div>
 </section>
 
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
 {% schema %}
 {
-  "name": "Banner Outlet Rotativo",
+  "name": "Outlet Banner Moldeadoras",
+  "max_blocks": 8,
   "settings": [
     {
       "type": "text",
       "id": "title",
-      "label": "Título",
-      "default": "OUTLET"
+      "label": "Título Principal",
+      "default": "OUTLET EN PRENDAS TÉRMICAS Y MOLDEADORAS"
     },
     {
       "type": "text",
-      "id": "button_text",
-      "label": "Texto del botón",
-      "default": "Ver prendas"
+      "id": "subtitle",
+      "label": "Subtítulo",
+      "default": "Tecnología en Neotex y compresión inteligente para estilizar y potenciar la quema calórica."
+    },
+    {
+      "type": "text",
+      "id": "btn_label",
+      "label": "Texto del Botón",
+      "default": "Ver Prendas en Outlet"
     },
     {
       "type": "url",
-      "id": "button_link",
-      "label": "Enlace del botón"
+      "id": "btn_url",
+      "label": "Enlace del Botón"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
     }
   ],
-  "presets": [
+  "blocks": [
     {
-      "name": "Banner Outlet Rotativo"
+      "type": "slide",
+      "name": "Diapositiva Banner",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "desktop_img",
+          "label": "Imagen Banner PC"
+        },
+        {
+          "type": "image_picker",
+          "id": "mobile_img",
+          "label": "Imagen Banner Móvil"
+        }
+      ]
     }
   ]
 }

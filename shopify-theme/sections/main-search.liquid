@@ -1,10 +1,10 @@
-<section class="bestsellers-section" style="padding: 50px 24px; max-width: 1200px; margin: 0 auto;">
+<section {{ section.shopify_attributes }} class="bestsellers-section" style="padding: 50px 24px; max-width: 1200px; margin: 0 auto;">
   <div class="section-header">
-    <h2>RESULTADOS DE BÚSQUEDA</h2>
+    <h2>{% if section.settings.txt_1 != blank %}{{ section.settings.txt_1 }}{% endif %}</h2>
     {% if search.performed %}
-      <p>Se encontraron <strong>{{ search.results_count }}</strong> resultados para "{{ search.terms | escape }}"</p>
+      <p>{% if section.settings.txt_2 != blank %}{{ section.settings.txt_2 }}{% endif %} <strong>{{ search.results_count }}</strong> resultados para "{{ search.terms | escape }}"</p>
     {% else %}
-      <p>Ingresa el nombre del producto o beneficio que estás buscando.</p>
+      <p>{% if section.settings.txt_3 != blank %}{{ section.settings.txt_3 }}{% endif %}</p>
     {% endif %}
   </div>
 
@@ -53,7 +53,7 @@
                         oldPrice: {{ prod_old_cop }},
                         image: '{% if item.featured_image %}{{ item.featured_image | image_url: width: 300 }}{% else %}{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}{% endif %}'
                       }, true);">
-                Añadir +
+                {% if section.settings.txt_4 != blank %}{{ section.settings.txt_4 }}{% endif %}
               </button>
             </div>
           </article>
@@ -62,20 +62,136 @@
     </div>
   {% else %}
     <div style="text-align: center; padding: 40px 20px;">
-      <p style="margin-bottom: 20px; color: var(--text-muted);">No encontramos resultados exactos para tu búsqueda. Explora nuestras colecciones principales:</p>
+      <p style="margin-bottom: 20px; color: var(--text-muted);">{% if section.settings.txt_5 != blank %}{{ section.settings.txt_5 }}{% endif %}</p>
       <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
-        <a href="{{ routes.collections_url }}/bebidas-funcionales-y-suplementos-naturales-para-el-bienestar-diario" class="btn-primary">Ver Nutrición</a>
-        <a href="{{ routes.collections_url }}/lentes-para-descanso-visual-y-proteccion-de-pantallas" class="btn-secondary">Ver Salud Visual</a>
-        <a href="{{ routes.collections_url }}/belleza-y-bienestar" class="btn-secondary">Ver Belleza y Bienestar</a>
-        <a href="{{ routes.collections_url }}/outlet-prendas-moldeadoras-y-termicas" class="btn-secondary">Ver Outlet</a>
+        <a href="{{ routes.collections_url }}/bebidas-funcionales-y-suplementos-naturales-para-el-bienestar-diario" class="btn-primary">{% if section.settings.txt_6 != blank %}{{ section.settings.txt_6 }}{% endif %}</a>
+        <a href="{{ routes.collections_url }}/lentes-para-descanso-visual-y-proteccion-de-pantallas" class="btn-secondary">{% if section.settings.txt_7 != blank %}{{ section.settings.txt_7 }}{% endif %}</a>
+        <a href="{{ routes.collections_url }}/belleza-y-bienestar" class="btn-secondary">{% if section.settings.txt_8 != blank %}{{ section.settings.txt_8 }}{% endif %}</a>
+        <a href="{{ routes.collections_url }}/outlet-prendas-moldeadoras-y-termicas" class="btn-secondary">{% if section.settings.txt_9 != blank %}{{ section.settings.txt_9 }}{% endif %}</a>
       </div>
     </div>
   {% endif %}
 </section>
 
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
 {% schema %}
 {
   "name": "Búsqueda Principal",
-  "settings": []
+  "settings": [
+    {
+      "type": "header",
+      "content": "Otros textos de la sección"
+    },
+    {
+      "type": "text",
+      "id": "txt_1",
+      "label": "Texto: RESULTADOS DE BÚSQUEDA",
+      "default": "RESULTADOS DE BÚSQUEDA"
+    },
+    {
+      "type": "text",
+      "id": "txt_2",
+      "label": "Texto: Se encontraron",
+      "default": "Se encontraron"
+    },
+    {
+      "type": "text",
+      "id": "txt_3",
+      "label": "Texto: Ingresa el nombre del producto o beneficio qu…",
+      "default": "Ingresa el nombre del producto o beneficio que estás buscando."
+    },
+    {
+      "type": "text",
+      "id": "txt_4",
+      "label": "Texto: Añadir +",
+      "default": "Añadir +"
+    },
+    {
+      "type": "textarea",
+      "id": "txt_5",
+      "label": "Texto: No encontramos resultados exactos para tu bús…",
+      "default": "No encontramos resultados exactos para tu búsqueda. Explora nuestras colecciones principales:"
+    },
+    {
+      "type": "text",
+      "id": "txt_6",
+      "label": "Texto: Ver Nutrición",
+      "default": "Ver Nutrición"
+    },
+    {
+      "type": "text",
+      "id": "txt_7",
+      "label": "Texto: Ver Salud Visual",
+      "default": "Ver Salud Visual"
+    },
+    {
+      "type": "text",
+      "id": "txt_8",
+      "label": "Texto: Ver Belleza y Bienestar",
+      "default": "Ver Belleza y Bienestar"
+    },
+    {
+      "type": "text",
+      "id": "txt_9",
+      "label": "Texto: Ver Outlet",
+      "default": "Ver Outlet"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ]
 }
 {% endschema %}

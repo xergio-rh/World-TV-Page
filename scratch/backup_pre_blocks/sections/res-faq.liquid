@@ -1,0 +1,227 @@
+{%- style -%}
+  {% if section.settings.bg_color != blank %}
+    #shopify-section-{{ section.id }} .res-faq-section { background: {{ section.settings.bg_color }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-faq-item { background: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .res-faq-item { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+  {% if section.settings.q_color != blank %}
+    #shopify-section-{{ section.id }} .res-faq-question span { color: {{ section.settings.q_color }} !important; }
+  {% endif %}
+  {% if section.settings.a_color != blank %}
+    #shopify-section-{{ section.id }} .res-faq-answer { color: {{ section.settings.a_color }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 9. PREGUNTAS FRECUENTES -->
+<section class="res-faq-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    {% if section.settings.badge != blank %}
+      <div class="res-section-badge">{{ section.settings.badge }}</div>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="res-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+  </div>
+
+  <div class="res-faq-container">
+    {% if section.settings.faq1_q != blank %}
+      <div class="res-faq-item active">
+        <div class="res-faq-question" onclick="toggleResveratrolFaq(this)">
+          <span>{{ section.settings.faq1_q }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+        {% if section.settings.faq1_a != blank %}
+          <div class="res-faq-answer">
+            {{ section.settings.faq1_a }}
+          </div>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.faq2_q != blank %}
+      <div class="res-faq-item">
+        <div class="res-faq-question" onclick="toggleResveratrolFaq(this)">
+          <span>{{ section.settings.faq2_q }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+        {% if section.settings.faq2_a != blank %}
+          <div class="res-faq-answer">
+            {{ section.settings.faq2_a }}
+          </div>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.faq3_q != blank %}
+      <div class="res-faq-item">
+        <div class="res-faq-question" onclick="toggleResveratrolFaq(this)">
+          <span>{{ section.settings.faq3_q }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+        {% if section.settings.faq3_a != blank %}
+          <div class="res-faq-answer">
+            {{ section.settings.faq3_a }}
+          </div>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.faq4_q != blank %}
+      <div class="res-faq-item">
+        <div class="res-faq-question" onclick="toggleResveratrolFaq(this)">
+          <span>{{ section.settings.faq4_q }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+        {% if section.settings.faq4_a != blank %}
+          <div class="res-faq-answer">
+            {{ section.settings.faq4_a }}
+          </div>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if section.settings.faq5_q != blank %}
+      <div class="res-faq-item">
+        <div class="res-faq-question" onclick="toggleResveratrolFaq(this)">
+          <span>{{ section.settings.faq5_q }}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+        {% if section.settings.faq5_a != blank %}
+          <div class="res-faq-answer">
+            {{ section.settings.faq5_a }}
+          </div>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "10. Preguntas Frecuentes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta",
+      "default": "RESOLVEMOS TUS DUDAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Preguntas Frecuentes"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "Todo lo que necesitas saber antes de ordenar tu Resveratrol Líquido."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 1"
+    },
+    {
+      "type": "text",
+      "id": "faq1_q",
+      "label": "Pregunta 1",
+      "default": "¿Cómo se debe tomar el Resveratrol Líquido?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq1_a",
+      "label": "Respuesta 1",
+      "default": "Toma una copa dosificadora (15 ml a 20 ml) una vez al día, preferiblemente en la mañana en ayunas o antes del almuerzo. Puedes consumirlo directamente o diluirlo en medio vaso de agua. Al ser líquido, su absorción y biodisponibilidad celular es inmediata."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 2"
+    },
+    {
+      "type": "text",
+      "id": "faq2_q",
+      "label": "Pregunta 2",
+      "default": "¿Tiene azúcar añadida o puede engordar?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq2_a",
+      "label": "Respuesta 2",
+      "default": "No tiene azúcar añadida. Su exquisito sabor proviene de extractos naturales de uvas rojas y ciruelas. Es completamente seguro para personas que cuidan sus calorías o niveles de glucosa."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 3"
+    },
+    {
+      "type": "text",
+      "id": "faq3_q",
+      "label": "Pregunta 3",
+      "default": "¿En cuánto tiempo comienzo a notar resultados?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq3_a",
+      "label": "Respuesta 3",
+      "default": "Desde la primera semana sentirás mayor vitalidad y ligereza. Entre la tercera y cuarta semana notarás mejoras visibles en la elasticidad, hidratación y luminosidad de tu piel, así como mayor fortaleza en uñas y cabello gracias al colágeno hidrolizado y la biotina."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 4"
+    },
+    {
+      "type": "text",
+      "id": "faq4_q",
+      "label": "Pregunta 4",
+      "default": "¿Cuenta con Registro Sanitario INVIMA?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq4_a",
+      "label": "Respuesta 4",
+      "default": "Sí, 100% legal y certificado en Colombia con Registro Sanitario INVIMA vigente. Es elaborado bajo estrictas normas de Buenas Prácticas de Manufactura (BPM)."
+    },
+    {
+      "type": "header",
+      "content": "❓ Pregunta 5"
+    },
+    {
+      "type": "text",
+      "id": "faq5_q",
+      "label": "Pregunta 5",
+      "default": "¿Cómo funciona el envío y el pago contraentrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq5_a",
+      "label": "Respuesta 5",
+      "default": "El envío es 100% GRATIS a cualquier ciudad o municipio de Colombia con cobertura. Despachamos en 24-48 horas con empresas oficiales (Servientrega, Coordinadora, Interrapidísimo o Envía). Pagas en efectivo directamente al repartidor cuando recibas tu paquete."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Pregunta"
+    }
+  ],
+  "presets": [
+    {
+      "name": "10. Preguntas Frecuentes"
+    }
+  ]
+}
+{% endschema %}
+
