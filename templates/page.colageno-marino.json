@@ -87,9 +87,9 @@
             "title": "1 Frasco Colágeno Marino",
             "subtitle": "Fase inicial articular y dérmica (500 ml)",
             "default_asset": "colageno_pkg_1.png",
-            "price": "$84.900",
-            "compare_price": "$110.000",
-            "savings_text": "Ahorras $25.100 (23% OFF · Envío incluido)",
+            "price": "$101.031",
+            "compare_price": "$127.500",
+            "savings_text": "Ahorras $26.469 (21% OFF · Envío incluido)",
             "btn_text": "COMPRAR AHORA →",
             "btn_style": "dark",
             "modal_title": "1 Frasco Colag-mar (500 ml)",
@@ -107,15 +107,15 @@
             "badge_bg": "#99f6e4",
             "badge_color": "#115e59",
             "title": "Paquete x 2 Frascos",
-            "subtitle": "Ideal para consolidar movilidad y firmeza ($72.450 c/u)",
+            "subtitle": "Ideal para consolidar movilidad y firmeza ($89.900 c/u)",
             "default_asset": "colageno_pkg_2.png",
-            "price": "$144.900",
-            "compare_price": "$220.000",
-            "savings_text": "Ahorras $75.100 (34% OFF · Envío incluido)",
+            "price": "$179.800",
+            "compare_price": "$255.000",
+            "savings_text": "Ahorras $75.200 (34% OFF · Envío incluido)",
             "btn_text": "COMPRAR AHORA →",
             "btn_style": "cta",
             "modal_title": "Paquete x 2 Frascos (1.000 ml)",
-            "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $75.100",
+            "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $75.200",
             "modal_sub_color": "#14b8a6"
           }
         },
@@ -129,15 +129,15 @@
             "badge_bg": "#d1fae5",
             "badge_color": "#047857",
             "title": "Paquete x 3 Frascos",
-            "subtitle": "Tratamiento intensivo de 90 días ($61.633 c/u)",
+            "subtitle": "Tratamiento intensivo de 90 días ($73.750 c/u)",
             "default_asset": "colageno_pkg_3.png",
-            "price": "$184.900",
-            "compare_price": "$330.000",
-            "savings_text": "Máximo Ahorro: $145.100 (44% OFF · Envío incluido)",
+            "price": "$221.250",
+            "compare_price": "$382.500",
+            "savings_text": "Máximo Ahorro: $161.250 (44% OFF · Envío incluido)",
             "btn_text": "COMPRAR AHORA →",
             "btn_style": "dark",
             "modal_title": "Paquete x 3 Frascos (1.500 ml)",
-            "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $145.100",
+            "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $161.250",
             "modal_sub_color": "#34d399"
           }
         },
@@ -145,11 +145,11 @@
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Marta Lucía Bernal",
+            "stars": 4.7,
+            "author": "Mariana Lucía Villegas",
             "city": "Bogotá",
             "quote": "Me dolían muchísimo las rodillas al subir las escaleras de mi casa. Con el segundo frasco de Colag-mar noté una mejoría enorme y ya camino sin esa rigidez.",
-            "avatar_preset": "person_woman1"
+            "avatar_preset": "avatar_p26"
           }
         },
         "cm_rev_2": {
@@ -157,21 +157,21 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Óscar Iván Zapata",
+            "author": "Carmen Rosa Domínguez",
             "city": "Medellín",
             "quote": "Entreno ciclismo los fines de semana y la mezcla de colágeno marino con cúrcuma y jengibre me ayudó bastante con la recuperación articular.",
-            "avatar_preset": "person_man1"
+            "avatar_preset": "avatar_p27"
           }
         },
         "cm_rev_3": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Claudia Ximena Pardo",
+            "stars": 4.8,
+            "author": "Germán Darío Serrano",
             "city": "Cali",
             "quote": "Me encantó que sea líquido porque se absorbe mucho mejor que el polvo que deja grumos. Mi piel se siente más elástica y las uñas más duras.",
-            "avatar_preset": "person_woman2"
+            "avatar_preset": "avatar_p28"
           }
         },
         "cm_rev_4": {
@@ -179,32 +179,32 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Héctor Fabio Muñoz",
+            "author": "Teresa de Jesús Molina",
             "city": "Pereira",
             "quote": "Pedí el paquete de 2 frascos con pago contraentrega y llegó súper rápido. El envío incluido sin costos ocultos da mucha confianza.",
-            "avatar_preset": "person_man2"
+            "avatar_preset": "avatar_p29"
           }
         },
         "cm_rev_5": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Beatriz Eugenia Cano",
+            "stars": 4.6,
+            "author": "Fabián Ernesto Rueda",
             "city": "Barranquilla",
             "quote": "Sufro de molestias en las manos por mi trabajo y el jengibre con cúrcuma de Colag-mar me ha desinflamado bastante.",
-            "avatar_preset": "person_woman3"
+            "avatar_preset": "avatar_p30"
           }
         },
         "cm_rev_6": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Gustavo Adolfo Ríos",
+            "stars": 4.9,
+            "author": "Rosa Elena Castellanos",
             "city": "Bucaramanga",
             "quote": "Excelente producto para mis padres mayores. Les gusta mucho que ya viene líquido y trae ajonjolí para los huesos.",
-            "avatar_preset": "person_man3"
+            "avatar_preset": "avatar_p31"
           }
         },
         "cm_rev_7": {
@@ -212,32 +212,32 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Liliana Patricia Ortiz",
+            "author": "Iván Darío Bustamante",
             "city": "Manizales",
             "quote": "Llevo 3 meses tomándolo todas las mañanas. Se me dejó de caer el cabello y las líneas alrededor de los ojos se ven más suaves.",
-            "avatar_preset": "person_woman4"
+            "avatar_preset": "avatar_p32"
           }
         },
         "cm_rev_8": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Jorge Enrique Nieto",
+            "stars": 4.5,
+            "author": "Fanny Rocío Villalobos",
             "city": "Cartagena",
             "quote": "Muy buena atención, pagué en efectivo al repartidor cuando recibí la caja sellada. Ya voy por mi segundo pedido.",
-            "avatar_preset": "person_man1"
+            "avatar_preset": "avatar_p33"
           }
         },
         "cm_rev_9": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Adriana Sofía León",
+            "stars": 4.9,
+            "author": "Pedro Nel Sarmiento",
             "city": "Ibagué",
             "quote": "Es el primer colágeno marino que no me cae pesado al estómago. El toque de plantas aromáticas y jengibre se siente muy natural.",
-            "avatar_preset": "person_woman5"
+            "avatar_preset": "avatar_p34"
           }
         },
         "cm_rev_10": {
@@ -245,32 +245,32 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Fernando José Arias",
+            "author": "Yolanda Beatriz Ibáñez",
             "city": "Villavicencio",
             "quote": "Tenía crujidos frecuentes en el hombro y después de 4 semanas con Colag-mar la movilidad mejoró muchísimo.",
-            "avatar_preset": "person_man2"
+            "avatar_preset": "avatar_p35"
           }
         },
         "cm_rev_11": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Mónica Alejandra Cruz",
+            "stars": 4.8,
+            "author": "César Augusto Álvarez",
             "city": "Pasto",
             "quote": "El kit de 3 botellas sale muy económico por frasco y rinde para todo el trimestre. Súper recomendado.",
-            "avatar_preset": "person_woman6"
+            "avatar_preset": "avatar_p36"
           }
         },
         "cm_rev_12": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Diego Alejandro Mora",
+            "stars": 4.7,
+            "author": "Olga Lucía Benavides",
             "city": "Cúcuta",
             "quote": "Producto original con su registro INVIMA y excelente empaque. Cumple totalmente con lo que promete.",
-            "avatar_preset": "person_man3"
+            "avatar_preset": "avatar_p37"
           }
         },
         "cm_row_1": {
@@ -458,7 +458,7 @@
         "show_sticky_bar": true,
         "topbar_text": "🐚 PÉPTIDOS MARINOS + CÚRCUMA CON REGISTRO INVIMA · 📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · ",
         "logo_height": 38,
-        "hero_rating": "4.9/5 · +11.400 clientes felices",
+        "hero_rating": "4.9/5",
         "hero_reviews_count": "· +11.400 clientes felices",
         "hero_invima_badge": "Registro Oficial INVIMA",
         "hero_title_highlight_pc": "Regenera tus articulaciones y rejuvenece tu piel:",
@@ -468,10 +468,10 @@
         "hero_desc_mob": "Bebida líquida funcional con péptidos de Colágeno Marino, Cúrcuma, Jengibre, Ajonjolí y Vitaminas Esenciales. 500 ml (30 porciones).",
         "hero_benefits_eyebrow": "BENEFICIOS",
         "hero_price_label": "PRECIO ESPECIAL DE HOY",
-        "hero_price_main": "$84.900",
-        "hero_price_compare": "$110.000",
-        "hero_discount_badge": "-23%",
-        "hero_savings_text": "Ahorras $25.100",
+        "hero_price_main": "$101.031",
+        "hero_price_compare": "$127.500",
+        "hero_discount_badge": "-21%",
+        "hero_savings_text": "Ahorras $26.469",
         "hero_shipping_note": "Envío prioritario incluido · Pagas en efectivo",
         "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
         "why_eyebrow": "POR QUÉ ELEGIR COLAG-MAR",

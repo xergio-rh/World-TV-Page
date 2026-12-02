@@ -815,7 +815,7 @@
  /* OUTLET BANNER ROTATIVO */  
  .outlet-section {  
   max-width: 1240px;  
-  margin: 0 auto 64px;  
+  margin: 48px auto 64px;  
   padding: 0 24px;  
  }  
    
@@ -2147,6 +2147,7 @@
    
   .outlet-section {  
   padding: 0 14px;  
+  margin-top: 36px;
   margin-bottom: 36px;  
   }  
    
@@ -2276,6 +2277,7 @@
 
   .outlet-section {
     padding: 0 14px !important;
+    margin-top: 36px !important;
     margin-bottom: 48px !important;
   }
   .outlet-banner {

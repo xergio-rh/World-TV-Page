@@ -428,14 +428,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
   {% endif %}
-  {% if is_landing_colasteel or is_landing_melena or is_landing_resveratrol or is_landing_inositol or is_landing_amalaki or is_landing_colageno or is_landing_citrato or template.name == '404' %}
+  {% if is_landing_colasteel or is_landing_melena or is_landing_resveratrol or is_landing_inositol or is_landing_amalaki or is_landing_colageno or is_landing_citrato or is_landing_serum or is_landing_cannabix or template.name == '404' %}
     <link rel="stylesheet" href="{{ 'landing-colasteel.css' | asset_url }}">
-  {% endif %}
-  {% if is_landing_serum or template.name == '404' %}
-    <link rel="stylesheet" href="{{ 'landing-serum.css' | asset_url }}">
-  {% endif %}
-  {% if is_landing_cannabix or template.name == '404' %}
-    <link rel="stylesheet" href="{{ 'landing-cannabix.css' | asset_url }}">
   {% endif %}
 
   {{ content_for_header }}
@@ -492,10 +486,14 @@
       {% endunless %}
     {% endif %}
     {% if is_landing_serum or template.name == '404' %}
-      <div id="wtv-view-serum" class="wtv-spa-view">{% render 'landing-serum' %}</div>
+      {% unless template.suffix == 'serum' or template.suffix == 'landing-serum' %}
+        <div id="wtv-view-serum" class="wtv-spa-view{% if is_landing_serum %} active{% endif %}"{% if is_landing_serum %} style="display: block !important;"{% endif %}>{% section 'landing-serum-replica' %}</div>
+      {% endunless %}
     {% endif %}
     {% if is_landing_cannabix or template.name == '404' %}
-      <div id="wtv-view-cannabix" class="wtv-spa-view">{% render 'landing-cannabix' %}</div>
+      {% unless template.suffix == 'cannabix' or template.suffix == 'landing-cannabix' %}
+        <div id="wtv-view-cannabix" class="wtv-spa-view{% if is_landing_cannabix %} active{% endif %}"{% if is_landing_cannabix %} style="display: block !important;"{% endif %}>{% section 'landing-cannabix-replica' %}</div>
+      {% endunless %}
     {% endif %}
   </div>
 

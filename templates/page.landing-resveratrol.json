@@ -146,32 +146,32 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Juliana Posada",
+            "author": "Patricia Elena Bedoya",
             "city": "Cliente verificado · Medellín",
             "quote": "“Llevo un mes tomando mi copita en ayunas y la piel del rostro se me ve mucho más hidratada y pareja. Además el sabor a uva con ciruela es riquísimo.”",
-            "avatar_preset": "person_woman1"
+            "avatar_preset": "avatar_p11"
           }
         },
         "res_rev_2": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Óscar Iván Delgado",
+            "stars": 4.7,
+            "author": "Jorge Enrique Botero",
             "city": "Cliente verificado · Bogotá",
             "quote": "“Me lo recomendaron por el tema cardiovascular y la digestión. Al ser líquido no me cae pesado como las cápsulas y la fibra prebiótica me ha sentado de maravilla.”",
-            "avatar_preset": "person_man1"
+            "avatar_preset": "avatar_p12"
           }
         },
         "res_rev_3": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Lucía Fernanda Tobón",
+            "stars": 4.9,
+            "author": "Diana Carolina Londoño",
             "city": "Cliente verificado · Cali",
             "quote": "“Se me caía muchísimo el cabello al peinarme y las uñas se me partían. Con el paquete de 2 frascos de Resveratrol y Biotina ya noto el cambio increíble.”",
-            "avatar_preset": "pet_cat1"
+            "avatar_preset": "avatar_p13"
           }
         },
         "res_rev_4": {
@@ -179,32 +179,32 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Humberto Saldarriaga",
+            "author": "Fernando José Navarro",
             "city": "Cliente verificado · Bucaramanga",
             "quote": "“Excelente presentación de 500 ml sin azúcar añadida. Pedí el combo de 3 frascos para compartir con mi esposa y nos llegó al segundo día con pago contraentrega.”",
-            "avatar_preset": "person_senior_man"
+            "avatar_preset": "avatar_p14"
           }
         },
         "res_rev_5": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Patricia Elena Yepes",
+            "stars": 4.8,
+            "author": "Adriana Lucía Agudelo",
             "city": "Cliente verificado · Pereira",
             "quote": "“A mis 56 años sentía la piel muy reseca por el sol. Combinar resveratrol con colágeno hidrolizado y biotina en una sola toma diaria me facilitó toda la rutina.”",
-            "avatar_preset": "person_senior_woman"
+            "avatar_preset": "avatar_p15"
           }
         },
         "res_rev_6": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Mateo Cifuentes",
+            "stars": 4.5,
+            "author": "Mauricio Javier Acosta",
             "city": "Cliente verificado · Manizales",
             "quote": "“Entreno al aire libre y buscaba un antioxidante real. Se siente la vitalidad desde la segunda semana y me dio confianza ver el registro INVIMA en la botella.”",
-            "avatar_preset": "landscape_mountain"
+            "avatar_preset": "avatar_p16"
           }
         },
         "res_rev_7": {
@@ -212,32 +212,32 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Adriana Marcela Cruz",
+            "author": "Silvia Lorena Bermúdez",
             "city": "Cliente verificado · Barranquilla",
             "quote": "“El calor de la costa me resecaba mucho el rostro. Desde que tomo Resveratrol todas las mañanas siento la cara más luminosa y firme.”",
-            "avatar_preset": "landscape_beach"
+            "avatar_preset": "avatar_p17"
           }
         },
         "res_rev_8": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Familia Cardona Giraldo",
+            "stars": 4.9,
+            "author": "Gustavo Adolfo Sánchez",
             "city": "Cliente verificado · Armenia",
             "quote": "“Compramos los 3 frascos en promoción. El mensajero llegó puntual, revisamos los sellos de seguridad y pagamos en efectivo en la puerta.”",
-            "avatar_preset": "family1"
+            "avatar_preset": "avatar_p18"
           }
         },
         "res_rev_9": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Valeria Botero",
+            "stars": 4.6,
+            "author": "Marcela Viviana Córdoba",
             "city": "Cliente verificado · Envigado",
             "quote": "“Me encanta que no tiene azúcar ni deja sabor amargo. Lo mezclo en agua bien fría y es mi momento favorito de autocuidado en la mañana.”",
-            "avatar_preset": "pet_dog1"
+            "avatar_preset": "avatar_p19"
           }
         },
         "res_rev_10": {
@@ -245,21 +245,21 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Héctor Fabio Quintero",
+            "author": "Rodrigo Alberto Arias",
             "city": "Cliente verificado · Ibagué",
             "quote": "“Trabajo bajo mucho estrés y notaba cansancio constante. Este elixir antioxidante me ayudó a sentirme más liviano, activo y con mejor digestión.”",
-            "avatar_preset": "person_man2"
+            "avatar_preset": "avatar_p20"
           }
         },
         "res_rev_11": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Lorena Villalobos",
+            "stars": 4.8,
+            "author": "Ximena Paola Valderrama",
             "city": "Cliente verificado · Cartagena",
             "quote": "“Había gastado fortuna en sueros tópicos y me faltaba nutrir la piel desde adentro. Con Resveratrol y Colágeno el cambio en firmeza se nota muchísimo.”",
-            "avatar_preset": "person_woman2"
+            "avatar_preset": "avatar_p21"
           }
         },
         "res_rev_12": {
@@ -267,10 +267,10 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Dora Inés Velásquez",
+            "author": "Eduardo Antonio Rojas",
             "city": "Cliente verificado · Villavicencio",
             "quote": "“Súper recomendado el paquete de 2 frascos, sale muy económico por unidad y el acompañamiento por WhatsApp con el número de guía fue excelente.”",
-            "avatar_preset": "pet_dog2"
+            "avatar_preset": "avatar_p22"
           }
         },
         "res_row_1": {

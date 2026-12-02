@@ -107,11 +107,11 @@
             "badge_bg": "#dbeafe",
             "badge_color": "#1d4ed8",
             "title": "Paquete x 2 Frascos",
-            "subtitle": "Ideal para consolidar alivio y flexibilidad ($89.900 c/u)",
+            "subtitle": "Ideal para consolidar alivio y flexibilidad ($101.031 c/u)",
             "default_asset": "cloruro_pkg_2.png",
             "price": "$179.800",
             "compare_price": "$255.000",
-            "savings_text": "Ahorras $75.200 (30% OFF · $89.900 c/u)",
+            "savings_text": "Ahorras $75.200 (30% OFF · $101.031 c/u)",
             "btn_text": "COMPRAR AHORA",
             "btn_style": "green",
             "modal_title": "Paquete x 2 Frascos",
@@ -129,15 +129,15 @@
             "badge_bg": "#dcfce7",
             "badge_color": "#166534",
             "title": "Paquete x 3 Frascos",
-            "subtitle": "Nutrición articular intensiva y duradera ($73.750 c/u)",
+            "subtitle": "Nutrición articular intensiva y duradera ($89.900 c/u)",
             "default_asset": "cloruro_pkg_3.png",
             "price": "$221.250",
             "compare_price": "$382.500",
-            "savings_text": "Máximo Ahorro: $161.250 (42% OFF · $73.750 c/u)",
+            "savings_text": "Máximo Ahorro: $179.800 (42% OFF · $89.900 c/u)",
             "btn_text": "COMPRAR AHORA",
             "btn_style": "dark",
             "modal_title": "Paquete x 3 Frascos",
-            "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $161.250",
+            "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $179.800",
             "modal_sub_color": "#34d399"
           }
         },
@@ -146,21 +146,21 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Hernando Patiño",
+            "author": "Carlos Arturo Mendoza",
             "city": "Cliente verificado · Medellín",
             "quote": "“Subir las escaleras de mi segundo piso era un suplicio para mis tobillos. Llevo un mes tomando mi copita cada mañana y ahora bajo a caminar al parque sin esa rigidez que me frenaba.”",
-            "avatar_preset": "person_man1"
+            "avatar_preset": "avatar_p01"
           }
         },
         "rev_2": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Claudia Patricia Morales",
+            "stars": 4.8,
+            "author": "Martha Lucía Restrepo",
             "city": "Cliente verificado · Bogotá",
             "quote": "“Ya puedo salir a pasear a mi perro Toby todas las mañanas sin que me traqueen las rodillas. El sabor a uva pasa súper rico con agua fría y no cae nada pesado al estómago.”",
-            "avatar_preset": "pet_dog1"
+            "avatar_preset": "avatar_p02"
           }
         },
         "rev_3": {
@@ -168,32 +168,32 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Gloria Inés Aristizábal",
+            "author": "Jairo Alonso Gómez",
             "city": "Cliente verificado · Manizales",
             "quote": "“Compré la promoción de 3 frascos para compartir con mi esposo. Nos encantó que no toca tragar cápsulas gigantes ni batir polvos que dejan grumos. Se siente la energía desde la primera semana.”",
-            "avatar_preset": "family1"
+            "avatar_preset": "avatar_p03"
           }
         },
         "rev_4": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Mauricio Valderrama",
+            "stars": 4.6,
+            "author": "Beatriz Elena Ospina",
             "city": "Cliente verificado · Bucaramanga",
             "quote": "“Trabajo manejando camión varias horas al día y terminaba con la espalda baja tiesa. Desde que empecé el tratamiento con Colasteel duermo de corrido y amanezco mucho más suelto.”",
-            "avatar_preset": "landscape_mountain"
+            "avatar_preset": "avatar_p04"
           }
         },
         "rev_5": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Esperanza Quintero",
+            "stars": 4.9,
+            "author": "Héctor Fabio Quintero",
             "city": "Cliente verificado · Pereira",
             "quote": "“A mis 64 años había probado de todo para el desgaste en las manos al tejer. Este jarabe me devolvió la agilidad en los dedos y el mensajero fue muy amable al entregármelo en la puerta.”",
-            "avatar_preset": "person_senior_woman"
+            "avatar_preset": "avatar_p05"
           }
         },
         "rev_6": {
@@ -201,21 +201,21 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Andrés Felipe Castaño",
+            "author": "Sandra Milena Vargas",
             "city": "Cliente verificado · Barranquilla",
             "quote": "“Se lo regalé a mis papás y quedaron tan encantados que ya vamos por el segundo pedido. El pago contraentrega nos dio total tranquilidad porque revisamos la caja antes de pagar.”",
-            "avatar_preset": "person_woman1"
+            "avatar_preset": "avatar_p06"
           }
         },
         "rev_7": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Yolanda Becerra",
+            "stars": 4.7,
+            "author": "Óscar Iván Salazar",
             "city": "Cliente verificado · Ibagué",
             "quote": "“Los calambres nocturnos en las pantorrillas no me dejaban descansar bien. Apenas llevaba diez días tomándolo en ayunas y el alivio muscular fue impresionante. Vale cada peso.”",
-            "avatar_preset": "pet_cat1"
+            "avatar_preset": "avatar_p07"
           }
         },
         "rev_8": {
@@ -223,32 +223,32 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Álvaro José Mejía",
+            "author": "Gloria Patricia Cárdenas",
             "city": "Cliente verificado · Armenia",
             "quote": "“Me daba desconfianza pedir por internet, pero me escribieron al WhatsApp con el número de guía y en dos días estaba en mi casa. La fórmula líquida se absorbe muchísimo mejor.”",
-            "avatar_preset": "person_senior_man"
+            "avatar_preset": "avatar_p08"
           }
         },
         "rev_9": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Sandra Milena Vargas",
+            "stars": 4.5,
+            "author": "Luis Fernando Ramírez",
             "city": "Cliente verificado · Cartagena",
             "quote": "“Hago caminatas frente al mar y sentía punzadas constantes en la cadera. Con el paquete dúo de Colasteel recuperé el ritmo y ya no siento ese cansancio pesado al terminar el día.”",
-            "avatar_preset": "landscape_beach"
+            "avatar_preset": "avatar_p09"
           }
         },
         "rev_10": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Guillermo León Henao",
+            "stars": 4.9,
+            "author": "Nubia Esperanza Torres",
             "city": "Cliente verificado · Villavicencio",
             "quote": "“Lo que más destaco es que no tiene azúcar añadida y cuenta con su registro INVIMA claro en la etiqueta. Uno siente las articulaciones lubricadas y menos inflamadas al levantarse.”",
-            "avatar_preset": "person_man2"
+            "avatar_preset": "avatar_p10"
           }
         },
         "rev_11": {
@@ -256,21 +256,21 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Beatriz Eugenia Salazar",
+            "author": "Alfonso León Vélez",
             "city": "Cliente verificado · Santa Marta",
             "quote": "“Mi traumatólogo me sugirió complementar con magnesio y colágeno. Encontrar ambos activos juntos en versión líquida fue lo máximo; ya no olvido mi toma diaria porque sabe delicioso.”",
-            "avatar_preset": "pet_dog2"
+            "avatar_preset": "avatar_p11"
           }
         },
         "rev_12": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Diana Marcela Rincón",
+            "stars": 4.8,
+            "author": "Claudia Patricia Morales",
             "city": "Cliente verificado · Cúcuta",
             "quote": "“Paso ocho horas frente al computador y el dolor de cuello y hombros era diario. Con una sola cucharada cada mañana me siento más descansada, vital y con mucha mejor movilidad.”",
-            "avatar_preset": "person_woman2"
+            "avatar_preset": "avatar_p12"
           }
         },
         "row_1": {
@@ -365,7 +365,7 @@
           "type": "faq_question",
           "settings": {
             "question": "¿Cómo funciona la forma de pago contra entrega?",
-            "answer": "Realizas tu pedido hoy sin pagar por adelantado. Despachamos tu paquete gratis y solo abonas el valor en efectivo directamente al transportador en el momento en que recibes el producto en la puerta de tu casa.",
+            "answer": "Realizas tu pedido hoy sin pagar por adelantado. Despachamos tu paquete con envío incluido y solo abonas el valor en efectivo directamente al transportador en el momento en que recibes el producto en la puerta de tu casa.",
             "open_default": false
           }
         },

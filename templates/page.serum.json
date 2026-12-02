@@ -1,239 +1,515 @@
 {
   "sections": {
-    "header": {
-      "type": "sf-header",
+    "main_replica": {
+      "type": "landing-serum-replica",
+      "blocks": {
+        "sf_hb_1": {
+          "type": "hero_benefit",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Aclara manchas y unifica el tono",
+            "subtitle": "Vitamina C estabilizada de alta pureza"
+          }
+        },
+        "sf_hb_2": {
+          "type": "hero_benefit",
+          "settings": {
+            "icon": "droplets",
+            "title": "Ácido Hialurónico y Vitamina E",
+            "subtitle": "Hidratación profunda sin sensación grasa"
+          }
+        },
+        "sf_hb_3": {
+          "type": "hero_benefit",
+          "settings": {
+            "icon": "shield",
+            "title": "Registro Sanitario INVIMA oficial",
+            "subtitle": "Protección antioxidante y reconstrucción celular"
+          }
+        },
+        "sf_hb_4": {
+          "type": "hero_benefit",
+          "settings": {
+            "icon": "heart",
+            "title": "Apto para día y noche · 20 ml",
+            "subtitle": "Base dermo-ligera para todo tipo de piel"
+          }
+        },
+        "sf_ing_1": {
+          "type": "ingredient_card",
+          "settings": {
+            "default_asset": "serum_ing_vitaminac.png",
+            "title": "Vitamina C Estabilizada",
+            "desc": "Ilumina el rostro, ayuda a atenuar manchas y estimula la producción natural de colágeno cutáneo."
+          }
+        },
+        "sf_ing_2": {
+          "type": "ingredient_card",
+          "settings": {
+            "default_asset": "serum_ing_hialuronico.png",
+            "title": "Ácido Hialurónico",
+            "desc": "Retiene la humedad en las capas profundas de la piel para una hidratación intensa y efecto relleno."
+          }
+        },
+        "sf_ing_3": {
+          "type": "ingredient_card",
+          "settings": {
+            "default_asset": "serum_ing_vitaminae.png",
+            "title": "Vitamina E",
+            "desc": "Potente antioxidante que nutre y protege la barrera cutánea frente a radicales libres y polución."
+          }
+        },
+        "sf_ing_4": {
+          "type": "ingredient_card",
+          "settings": {
+            "default_asset": "serum_ing_botanico.png",
+            "title": "Extracto Botánico",
+            "desc": "Suaviza la textura del rostro, minimiza la apariencia de los poros y aporta frescura inmediata."
+          }
+        },
+        "sf_ing_5": {
+          "type": "ingredient_card",
+          "settings": {
+            "default_asset": "serum_ing_dermoligera.png",
+            "title": "Base Dermo-Ligera",
+            "desc": "Absorción rápida sin sensación grasa ni comedogénica, ideal para usar de día y de noche."
+          }
+        },
+        "sf_kit_1": {
+          "type": "kit_package",
+          "settings": {
+            "pkg_id": 1,
+            "variant_id": "47994789134510",
+            "is_featured": false,
+            "badge_text": "OPCIÓN INDIVIDUAL · 30 DÍAS",
+            "badge_bg": "#ffedd5",
+            "badge_color": "#9a3412",
+            "title": "1 Frasco Serum LEHUXENE-C",
+            "subtitle": "Tratamiento facial inicial (Gotero 20 ml)",
+            "default_asset": "serum_pkg_1.png",
+            "price": "$118.405",
+            "compare_price": "$130.000",
+            "savings_text": "Ahorras $11.595 (9% OFF · Envío incluido)",
+            "btn_text": "COMPRAR AHORA →",
+            "btn_style": "dark",
+            "modal_title": "1 Frasco Serum LEHUXENE-C (20 ml)",
+            "modal_subtitle": "30 días de cuidado facial · Envío incluido",
+            "modal_sub_color": "#fb923c"
+          }
+        },
+        "sf_kit_2": {
+          "type": "kit_package",
+          "settings": {
+            "pkg_id": 2,
+            "variant_id": "47994789101742",
+            "is_featured": true,
+            "badge_text": "🔥 RECOMENDADO · 60 DÍAS",
+            "badge_bg": "#fed7aa",
+            "badge_color": "#9a3412",
+            "title": "Paquete x 2 Frascos",
+            "subtitle": "Dúo luminosidad continua ($104.066 c/u)",
+            "default_asset": "serum_pkg_2.png",
+            "price": "$208.131",
+            "compare_price": "$260.000",
+            "savings_text": "Ahorras $51.869 (23% OFF · Envío incluido)",
+            "btn_text": "COMPRAR AHORA →",
+            "btn_style": "cta",
+            "modal_title": "Paquete x 2 Frascos (40 ml)",
+            "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $51.869",
+            "modal_sub_color": "#f97316"
+          }
+        },
+        "sf_kit_3": {
+          "type": "kit_package",
+          "settings": {
+            "pkg_id": 3,
+            "variant_id": "47994789068974",
+            "is_featured": false,
+            "badge_text": "MÁXIMO AHORRO · 90 DÍAS",
+            "badge_bg": "#d1fae5",
+            "badge_color": "#047857",
+            "title": "Paquete x 3 Frascos",
+            "subtitle": "Tratamiento despigmentante completo ($99.127 c/u)",
+            "default_asset": "serum_pkg_3.png",
+            "price": "$297.381",
+            "compare_price": "$390.000",
+            "savings_text": "Máximo Ahorro: $92.619 (24% OFF · Envío incluido)",
+            "btn_text": "COMPRAR AHORA →",
+            "btn_style": "dark",
+            "modal_title": "Paquete x 3 Frascos (60 ml)",
+            "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $92.619",
+            "modal_sub_color": "#34d399"
+          }
+        },
+        "sf_rev_1": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "1",
+            "stars": 4.9,
+            "author": "Sofía Alejandra Bernal",
+            "city": "Medellín",
+            "quote": "Tenía manchas de sol en las mejillas que no se quitaban con nada. Con el segundo gotero de Lehuxene-C la piel se me ve muchísimo más pareja y luminosa.",
+            "avatar_preset": "avatar_p36"
+          }
+        },
+        "sf_rev_2": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "1",
+            "stars": 4.8,
+            "author": "Isabella Cristina Durán",
+            "city": "Bogotá",
+            "quote": "Lo que más me gustó es que no deja la cara grasosa ni pegajosa. Se absorbe en segundos antes del protector solar.",
+            "avatar_preset": "avatar_p37"
+          }
+        },
+        "sf_rev_3": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "1",
+            "stars": 5,
+            "author": "Manuela Alejandra Vargas",
+            "city": "Cali",
+            "quote": "Mi piel mixta suele reaccionar a las cremas pesadas, pero este sérum con vitamina C y ácido hialurónico me dejó los poros súper finos.",
+            "avatar_preset": "person_man1"
+          }
+        },
+        "sf_rev_4": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "1",
+            "stars": 4.7,
+            "author": "Catalina María Posada",
+            "city": "Pereira",
+            "quote": "Se lo regalé a mi esposa en el paquete x2 y le encantó. Llegó en 48 horas con pago contraentrega y envío incluido.",
+            "avatar_preset": "person_woman1"
+          }
+        },
+        "sf_rev_5": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "1",
+            "stars": 5,
+            "author": "Lorena Patricia Cabrera",
+            "city": "Barranquilla",
+            "quote": "Vivo en clima caliente y necesitaba algo ligero. En tres semanas noté las líneas de la frente mucho más suaves.",
+            "avatar_preset": "person_man2"
+          }
+        },
+        "sf_rev_6": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "1",
+            "stars": 4.6,
+            "author": "Alejandra María Tovar",
+            "city": "Bucaramanga",
+            "quote": "La combinación de Vitamina C, E y Ácido Hialurónico en un solo gotero ahorra pasos en la rutina y rinde bastante.",
+            "avatar_preset": "person_woman2"
+          }
+        },
+        "sf_rev_7": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "2",
+            "stars": 5,
+            "author": "Lucía Fernanda Prieto",
+            "city": "Manizales",
+            "quote": "Me ayudó muchísimo con las marquitas que dejan los brotes. El rostro amanece hidratado y con un glow natural increíble.",
+            "avatar_preset": "person_senior_woman"
+          }
+        },
+        "sf_rev_8": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "2",
+            "stars": 4.9,
+            "author": "Gina Marcela Guerrero",
+            "city": "Cartagena",
+            "quote": "Excelente atención y producto 100% original con su registro INVIMA. Ya pedí el kit de 3 frascos para mi mamá y para mí.",
+            "avatar_preset": "person_senior_man"
+          }
+        },
+        "sf_rev_9": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "2",
+            "stars": 4.5,
+            "author": "Verónica Andrea Salgado",
+            "city": "Ibagué",
+            "quote": "A diferencia de otros sueros de vitamina C, este no se oxida rápido ni mancha la ropa. Súper recomendado.",
+            "avatar_preset": "family1"
+          }
+        },
+        "sf_rev_10": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "2",
+            "stars": 5,
+            "author": "Paola Cristina Hurtado",
+            "city": "Villavicencio",
+            "quote": "Desde la primera semana sentí la piel más tersa y descansada. El envío incluido sin recargos adicionales es genial.",
+            "avatar_preset": "avatar_p01"
+          }
+        },
+        "sf_rev_11": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "2",
+            "stars": 4.8,
+            "author": "Vanessa Carolina Méndez",
+            "city": "Pasto",
+            "quote": "Con 4 goticas alcanza para todo el rostro y cuello. Me dura más del mes cada frasco.",
+            "avatar_preset": "avatar_p02"
+          }
+        },
+        "sf_rev_12": {
+          "type": "review_item",
+          "settings": {
+            "row_num": "2",
+            "stars": 5,
+            "author": "Estefanía López Ruiz",
+            "city": "Cúcuta",
+            "quote": "Muy satisfecha con los resultados en luminosidad y firmeza. Lo uso todas las mañanas y noches.",
+            "avatar_preset": "avatar_p03"
+          }
+        },
+        "sf_row_1": {
+          "type": "table_row",
+          "settings": {
+            "feature": "Vitamina C Estabilizada + Vitamina E antioxidante",
+            "colasteel_has": true,
+            "other_has": false
+          }
+        },
+        "sf_row_2": {
+          "type": "table_row",
+          "settings": {
+            "feature": "Ácido Hialurónico de hidratación profunda",
+            "colasteel_has": true,
+            "other_has": false
+          }
+        },
+        "sf_row_3": {
+          "type": "table_row",
+          "settings": {
+            "feature": "Base dermo-ligera sin sensación grasa",
+            "colasteel_has": true,
+            "other_has": false
+          }
+        },
+        "sf_row_4": {
+          "type": "table_row",
+          "settings": {
+            "feature": "Extracto botánico suavizante · Gotero ámbar 20 ml",
+            "colasteel_has": true,
+            "other_has": false
+          }
+        },
+        "sf_row_5": {
+          "type": "table_row",
+          "settings": {
+            "feature": "Registro Sanitario INVIMA oficial en Colombia",
+            "colasteel_has": true,
+            "other_has": false
+          }
+        },
+        "sf_row_6": {
+          "type": "table_row",
+          "settings": {
+            "feature": "Envío incluido + Pago contraentrega en casa",
+            "colasteel_has": true,
+            "other_has": false
+          }
+        },
+        "sf_faq_1": {
+          "type": "faq_question",
+          "settings": {
+            "question": "¿Para qué sirve el Serum Facial Vitamina C LEHUXENE-C?",
+            "answer": "Es un concentrado facial con Vitamina C estabilizada, Ácido Hialurónico, Vitamina E y extractos botánicos que ilumina el rostro, atenúa manchas y líneas de expresión, unifica el tono y protege la piel contra el daño oxidativo y los rayos UV.",
+            "open_default": true
+          }
+        },
+        "sf_faq_2": {
+          "type": "faq_question",
+          "settings": {
+            "question": "¿Cómo se aplica y cuántas gotas se usan?",
+            "answer": "Con el rostro limpio y seco, aplica de 3 a 5 gotas en frente, mejillas y cuello dando suaves toques hasta su completa absorción. Úsalo en la mañana (seguido de protector solar) y en la noche.",
+            "open_default": false
+          }
+        },
+        "sf_faq_3": {
+          "type": "faq_question",
+          "settings": {
+            "question": "¿Es apto para piel grasa o sensible?",
+            "answer": "Sí. Su base dermo-ligera no es comedogénica, se absorbe en segundos sin dejar brillo graso ni obstruir poros, y está formulada para todo tipo de piel.",
+            "open_default": false
+          }
+        },
+        "sf_faq_4": {
+          "type": "faq_question",
+          "settings": {
+            "question": "¿En cuánto tiempo se ven los resultados?",
+            "answer": "Desde los primeros días notas la piel más hidratada y luminosa. La atenuación visible de manchas y mejora en firmeza se consolida entre las 3 y 6 semanas de uso constante.",
+            "open_default": false
+          }
+        },
+        "sf_faq_5": {
+          "type": "faq_question",
+          "settings": {
+            "question": "¿Cuenta con Registro Sanitario INVIMA?",
+            "answer": "Sí, LEHUXENE-C Serum Facial cuenta con Registro Sanitario INVIMA oficial en Colombia y llega totalmente sellado.",
+            "open_default": false
+          }
+        },
+        "sf_faq_6": {
+          "type": "faq_question",
+          "settings": {
+            "question": "¿El envío tiene costo adicional?",
+            "answer": "No. Todos nuestros paquetes incluyen envío a toda Colombia y pagas en efectivo al recibir tu pedido en casa.",
+            "open_default": false
+          }
+        },
+        "sf_faq_7": {
+          "type": "faq_question",
+          "settings": {
+            "question": "¿Cuánto tarda la entrega?",
+            "answer": "Despachamos el mismo día hábil con transportadoras aliadas (Servientrega, Coordinadora o Envía) y el tiempo estimado es de 24 a 72 horas hábiles.",
+            "open_default": false
+          }
+        }
+      },
+      "block_order": [
+        "sf_hb_1",
+        "sf_hb_2",
+        "sf_hb_3",
+        "sf_hb_4",
+        "sf_ing_1",
+        "sf_ing_2",
+        "sf_ing_3",
+        "sf_ing_4",
+        "sf_ing_5",
+        "sf_kit_1",
+        "sf_kit_2",
+        "sf_kit_3",
+        "sf_rev_1",
+        "sf_rev_2",
+        "sf_rev_3",
+        "sf_rev_4",
+        "sf_rev_5",
+        "sf_rev_6",
+        "sf_rev_7",
+        "sf_rev_8",
+        "sf_rev_9",
+        "sf_rev_10",
+        "sf_rev_11",
+        "sf_rev_12",
+        "sf_row_1",
+        "sf_row_2",
+        "sf_row_3",
+        "sf_row_4",
+        "sf_row_5",
+        "sf_row_6",
+        "sf_faq_1",
+        "sf_faq_2",
+        "sf_faq_3",
+        "sf_faq_4",
+        "sf_faq_5",
+        "sf_faq_6",
+        "sf_faq_7"
+      ],
       "settings": {
-        "ticker_1": "DESPACHO PRIORITARIO HOY EN 24-48H",
-        "ticker_2": "REGISTRO SANITARIO INVIMA OFICIAL",
-        "ticker_3": "ENVÍO INCLUIDO A TODA COLOMBIA",
-        "ticker_4": "PAGAS AL RECIBIR EN EFECTIVO EN CASA",
-        "trust_badge": "Fórmula Dermo-Activa Vitamina C",
-        "cta_text": "PEDIR CONTRAENTREGA",
-        "nav_bg": "#110C06",
-        "ticker_bg": "#181108",
-        "btn_bg": "#F59E0B"
-      }
-    },
-    "hero": {
-      "type": "sf-hero",
-      "settings": {
-        "hero_badge_left": "Fórmula Dermo-Activa · 30ml",
-        "hero_badge_right": "Pagas Solo al Recibir",
-        "rating_text": "4.9/5 · Más de 14.200 pieles renovadas",
-        "verified_tag": "VERIFICADO",
-        "headline_part1": "Recupera la luminosidad de tu piel, aclara manchas y ",
-        "headline_highlight": "atenúa líneas de expresión",
-        "subheadline": "Concentrado facial de alta pureza con Vitamina C estabilizada, Ácido Hialurónico, Vitamina E y Extractos Botánicos. Absorción ultraligera no grasa con efecto antioxidante y tensor inmediato.",
-        "price_current": "$118.405",
-        "price_old": "$130.000",
-        "discount_tag": "AHORRA $11.595 · 1 FRASCO",
-        "cta_text": "PEDIR AHORA · PAGO CONTRAENTREGA",
-        "hero_bg": "#110C06",
-        "price_color": "#FBBF24",
-        "btn_bg": "#F59E0B",
-        "micro_trust_1": "Envío Incluido a Colombia",
-        "micro_trust_2": "Pagas al recibir en casa"
-      }
-    },
-    "credentials": {
-      "type": "sf-credentials",
-      "settings": {
-        "cred_1_title": "Registro Sanitario INVIMA",
-        "cred_1_desc": "Fórmula 100% legal y avalada en Colombia",
-        "cred_2_title": "Testeado Dermatológicamente",
-        "cred_2_desc": "Apto para todo tipo de piel incluso sensibles",
-        "cred_3_title": "Base Dermo-Ligera",
-        "cred_3_desc": "Rápida absorción, sin sensación grasosa",
-        "cred_4_title": "Pago Contraentrega",
-        "cred_4_desc": "Pagas en efectivo en la puerta de tu casa"
-      }
-    },
-    "benefits": {
-      "type": "sf-benefits",
-      "settings": {
-        "badge": "RESULTADOS VISIBLES DESDE LAS PRIMERAS SEMANAS",
-        "title": "Transformación integral para la juventud de tu rostro",
-        "lead": "Una fórmula cosmecéutica de alta penetración que combate los 4 signos principales del envejecimiento cutáneo sin irritar tu piel.",
-        "b1_title": "Luminosidad y Resplandor Radiante",
-        "b1_desc": "Elimina el aspecto de piel cansada y opaca. La Vitamina C neutraliza los radicales libres del ambiente, devolviendo una luz natural y saludable a tu cutis.",
-        "b2_title": "Despigmentación y Tono Uniforme",
-        "b2_desc": "Inhibe la sobreproducción de melanina para atenuar visiblemente manchas solares, manchas hormonales (melasma) e hiperpigmentación post-acné.",
-        "b3_title": "Hidratación Profunda con Ácido Hialurónico",
-        "b3_desc": "Atrae hasta 1.000 veces su peso en agua a las capas dérmicas, rellenando micro-arrugas y manteniendo el rostro jugoso y suave durante todo el día.",
-        "b4_title": "Efecto Tensor y Estímulo de Colágeno",
-        "b4_desc": "Reactiva los fibroblastos dérmicos para sintetizar nuevo colágeno natural, restaurando la firmeza, elasticidad y definición del óvalo facial."
-      }
-    },
-    "ingredients": {
-      "type": "sf-ingredients",
-      "settings": {
-        "badge": "SINERGIA COSMECÉUTICA AVANZADA",
-        "title": "5 Activos Clave en Perfecta Armonía Dérmica",
-        "lead": "Cada gota reúne concentraciones óptimas de ingredientes clínicamente comprobados para penetrar las capas profundas de tu piel sin causar descamación ni rojeces.",
-        "ing_1_title": "Vitamina C Pura",
-        "ing_1_desc": "Forma estabilizada de máxima biodisponibilidad que neutraliza el daño solar y despigmenta manchas.",
-        "ing_2_title": "Ácido Hialurónico",
-        "ing_2_desc": "Moléculas de bajo y alto peso que retienen agua y restauran la elasticidad cutánea.",
-        "ing_3_title": "Vitamina E Pura",
-        "ing_3_desc": "Potencia la acción de la Vitamina C y refuerza la barrera lipídica contra la polución urbana.",
-        "ing_4_title": "Extractos Botánicos",
-        "ing_4_desc": "Fitocomplejos vegetales que calman rojeces, suavizan la textura y reducen poros dilatados.",
-        "ing_5_title": "Base Dermo-Ligera",
-        "ing_5_desc": "Vehículo de rápida absorción que no obstruye poros ni deja brillos grasos residuales.",
-        "ing_1_role": "Iluminador & Antioxidante",
-        "ing_2_role": "Hidratación Multicapa",
-        "ing_3_role": "Escudo Dérmico",
-        "ing_4_role": "Calmante & Descongestivo",
-        "ing_5_role": "Tacto Seda No Graso"
-      }
-    },
-    "usage": {
-      "type": "sf-usage",
-      "settings": {
-        "badge": "RUTINA DERMOCÉUTICA SIMPLE",
-        "title": "Solo 60 segundos al día para transformar tu piel",
-        "lead": "Incorpora el sérum fácilmente en tu cuidado diario. Textura sedosa que se absorbe de inmediato sin dejar residuos grasos.",
-        "step_1_title": "Paso 1: Limpieza Facial",
-        "step_1_desc": "Lava tu rostro con agua tibia y tu limpiador habitual. Seca suavemente a toquecitos con una toalla limpia dejando la piel ligeramente receptiva.",
-        "step_2_title": "Paso 2: Dosificación Precisa",
-        "step_2_desc": "Deposita de 3 a 4 gotas en la yema de tus dedos o directamente sobre frente, mejillas y mentón, evitando el contacto directo del gotero con la piel.",
-        "step_3_title": "Paso 3: Masaje Ascendente",
-        "step_3_desc": "Extiende con movimientos suaves ascendentes y circulares desde el centro hacia afuera y en el cuello. En el día, sella siempre con tu protector solar favorito."
-      }
-    },
-    "pricing": {
-      "type": "sf-pricing",
-      "settings": {
-        "badge": "PROMOCIONES EXCLUSIVAS DE HOY",
-        "title": "Elige tu tratamiento de luminosidad facial",
-        "lead": "Envío prioritario incluido a toda Colombia. Pagas en efectivo únicamente cuando el repartidor te entregue en tus manos.",
-        "p1_variant": "47994789134510",
-        "p1_title": "Lleva 1 Frasco",
-        "p1_subtitle": "Tratamiento inicial de 30 días",
-        "p1_old_price": "$130.000",
-        "p1_price": "$118.405",
-        "p1_save_tag": "AHORRAS $11.595",
-        "p1_perk1": "1 Frasco Sérum Facial con Gotero (20 ml)",
-        "p1_perk2": "Envío Incluido a Toda Colombia",
-        "p1_perk3": "Pagas al recibir en efectivo en casa",
-        "p1_btn_text": "ELEGIR ESTE PAQUETE",
-        "p2_variant": "47994789101742",
-        "p2_ribbon": "★ MÁS VENDIDO · RECOMENDADO",
-        "p2_title": "Lleva 2 Frascos",
-        "p2_subtitle": "Dúo Luminosidad Continua (60 días)",
-        "p2_old_price": "$260.000",
-        "p2_price": "$199.900",
-        "p2_unit_text": "Solo $99.950 por frasco",
-        "p2_save_tag": "AHORRAS $60.100 · EL MÁS POPULAR",
-        "p2_perk1": "Tratamiento Dermo-Intensivo 40 ml",
-        "p2_perk2": "2 Frascos Sérum Facial Vitamina C",
-        "p2_perk3": "Envío Prioritario 100% Gratis",
-        "p2_perk4": "Pago Contraentrega en casa",
-        "p2_btn_text": "ELEGIR ESTE PAQUETE",
-        "p3_variant": "47994789068974",
-        "p3_ribbon": "MÁXIMO AHORRO",
-        "p3_title": "Lleva 3 Frascos",
-        "p3_subtitle": "Tratamiento Clínico Completo (90 días)",
-        "p3_old_price": "$390.000",
-        "p3_price": "$269.900",
-        "p3_unit_text": "Solo $89.966 por frasco",
-        "p3_save_tag": "AHORRAS $120.100",
-        "p3_perk1": "Máxima Despigmentación & Antiedad",
-        "p3_perk2": "3 Frascos Sérum Facial Vitamina C (60 ml)",
-        "p3_perk3": "Envío Prioritario 100% Gratis",
-        "p3_perk4": "Pago Contraentrega en casa",
-        "p3_btn_text": "ELEGIR ESTE PAQUETE"
-      }
-    },
-    "cod_steps": {
-      "type": "sf-cod-steps",
-      "settings": {
-        "badge": "PROCESO 100% SEGURO",
-        "title": "¿Cómo funciona el Pago Contraentrega?",
-        "lead": "Comprar en World TV es transparente, rápido y sin riesgos: no necesitas tarjetas de crédito ni transferencias previas.",
-        "step1_title": "1. Eliges tu Paquete",
-        "step1_desc": "Diligencias el formulario con tu dirección de entrega y seleccionas la cantidad deseada.",
-        "step2_title": "2. Despacho Prioritario",
-        "step2_desc": "Procesamos tu orden y coordinamos la entrega exprés por Servientrega, Envía o Inter Rapidísimo en 24-48 horas.",
-        "step3_title": "3. Pagas en Casa",
-        "step3_desc": "Recibes tu producto sellado en la puerta de tu hogar u oficina y le pagas en efectivo al transportador."
-      }
-    },
-    "order_form": {
-      "type": "sf-order-form",
-      "settings": {
-        "tag": "PEDIDO RÁPIDO SIN TARJETAS",
-        "title": "Diligencia tus datos de entrega",
-        "lead": "Envío prioritario incluido a toda Colombia. Pagas en efectivo al recibir."
-      }
-    },
-    "reviews": {
-      "type": "sf-reviews",
-      "settings": {
-        "badge": "EXPERIENCIAS REALES",
-        "title": "Lo que dicen quienes ya iluminaron su piel",
-        "lead": "Más de 14.200 mujeres y hombres en Colombia han transformado la textura y el brillo de su cutis con nuestra fórmula.",
-        "r1_initials": "LG",
-        "r1_author": "Lorena Gutiérrez",
-        "r1_city": "Bogotá D.C.",
-        "r1_text": "Tenía manchitas por el sol y después de 3 semanas con el sérum mi piel se ve con un brillo saludable que hace años no tenía. No deja sensación grasosa para nada, es una seda. ¡Súper recomendado!",
-        "r2_initials": "CR",
-        "r2_author": "Carolina Restrepo",
-        "r2_city": "Medellín",
-        "r2_text": "El mejor sérum con vitamina C que he probado en Colombia. Tengo piel mixta y la mayoría me sacaban brotes o me dejaban la cara brillante, pero este se absorbe en segundos y el maquillaje queda impecable encima.",
-        "r3_initials": "AM",
-        "r3_author": "Andrea Morales",
-        "r3_city": "Cali",
-        "r3_text": "Compré la promo de 2 frascos y ha sido la mejor inversión para mi rostro. Las líneas finas alrededor de los ojos se han difuminado y el pago contraentrega fue facilísimo, llegó en 48 horas exactas."
-      }
-    },
-    "faq": {
-      "type": "sf-faq",
-      "settings": {
-        "badge": "RESOLVEMOS TUS DUDAS",
-        "title": "Preguntas Frecuentes",
-        "lead": "Todo lo que necesitas saber antes de iniciar tu tratamiento de renovación dérmica.",
-        "faq1_q": "¿En cuánto tiempo se empiezan a notar los resultados?",
-        "faq1_a": "Desde la primera aplicación notarás la piel más hidratada, suave y con un resplandor inmediato gracias al ácido hialurónico y su base dermo-ligera. Los cambios en manchas, tono uniforme y firmeza suelen ser muy visibles a partir de la segunda y tercera semana de uso diario continuo.",
-        "faq2_q": "¿Es apto para pieles grasas o con tendencia a acné?",
-        "faq2_a": "¡Totalmente! Su formulación fue desarrollada sobre una base ultraligera 100% libre de aceites comedogénicos. Se absorbe en menos de 30 segundos sin obstruir poros ni generar brotes, siendo ideal para pieles mixtas, grasas, normales o secas.",
-        "faq3_q": "¿Se puede usar tanto de día como de noche?",
-        "faq3_a": "Sí, de hecho es lo recomendado para acelerar los resultados. En la mañana protege contra los radicales libres y la polución del día (recuerda sellar siempre con protector solar FPS 50+), y en la noche estimula la reparación celular y la regeneración de colágeno mientras descansas.",
-        "faq4_q": "¿Tiene registro sanitario oficial en Colombia?",
-        "faq4_a": "Sí, cuenta con Registro Sanitario Notificación Sanitaria Obligatoria expedida por el INVIMA en Colombia, fabricado bajo estrictas normas de Buenas Prácticas de Manufactura (BPM) cosmecéutica.",
-        "faq5_q": "¿Cómo se realiza el pago contraentrega?",
-        "faq5_a": "Diligencias tu formulario aquí en la página, despachamos tu pedido por transportadora oficial (Servientrega, Envía o Inter Rapidísimo) y cuando el mensajero llegue a tu casa u oficina, le pagas el valor exacto en efectivo. ¡Cero riesgo para ti!"
-      }
-    },
-    "sticky_bar": {
-      "type": "sf-sticky-bar",
-      "settings": {
-        "sticky_label": "Precio Promocional",
-        "btn_text": "PEDIR CONTRAENTREGA"
-      }
-    },
-    "footer": {
-      "type": "landing-footer",
-      "settings": {
-        "footer_text": "World TV Colombia · Tienda Oficial. Especialistas en suplementación natural, bienestar y fórmulas funcionales de alta pureza con registro INVIMA y entrega contraentrega en todo el país.",
-        "copyright_text": "© 2026 World TV Colombia. Todos los derechos reservados. Nit: 901.452.128-4.",
-        "bg_color": "#0A0A0F"
+        "color_bg_dark": "#09090b",
+        "color_bg_light": "#fff7ed",
+        "color_bg_kits": "#ffedd5",
+        "color_brand": "#ea580c",
+        "color_cyan": "#f97316",
+        "color_text_dark": "#130921",
+        "color_text_light": "#faf8ff",
+        "color_cta_start": "#10b981",
+        "color_cta_end": "#059669",
+        "color_cta_text": "#ffffff",
+        "color_btn_dark": "#130921",
+        "color_savings": "#ea580c",
+        "font_heading": "Plus Jakarta Sans",
+        "font_body": "Inter",
+        "h1_size_pc": 52,
+        "h1_size_mob": 28,
+        "h2_size_pc": 48,
+        "h2_size_mob": 30,
+        "body_size": 16,
+        "card_radius": 24,
+        "section_py": 88,
+        "enable_animations": true,
+        "show_topbar": true,
+        "show_header": true,
+        "show_hero": true,
+        "show_why": true,
+        "show_before_after": true,
+        "show_lifestyle": true,
+        "show_ingredients": true,
+        "show_steps": true,
+        "show_evolution": true,
+        "show_kits": true,
+        "show_reviews": true,
+        "show_comparison": true,
+        "show_security": true,
+        "show_faq": true,
+        "show_final_cta": true,
+        "show_sticky_bar": true,
+        "topbar_text": "🍊 VITAMINA C + ÁCIDO HIALURÓNICO CON REGISTRO INVIMA · 📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · ",
+        "logo_height": 38,
+        "hero_rating": "4.9/5",
+        "hero_reviews_count": "· +14.200 pieles renovadas",
+        "hero_invima_badge": "Registro Oficial INVIMA",
+        "hero_title_highlight_pc": "Ilumina tu rostro y aclara manchas:",
+        "hero_title_rest_pc": "el sérum facial con Vitamina C, Ácido Hialurónico y Vitamina E para un cutis firme y uniforme",
+        "hero_title_highlight_mob": "Ilumina tu piel hoy:",
+        "hero_title_rest_mob": "Serum Facial LEHUXENE-C con Ácido Hialurónico y Vitamina E",
+        "hero_desc_mob": "Concentrado facial de rápida absorción con Vitamina C estabilizada, Ácido Hialurónico, Vitamina E y Extractos Botánicos. Gotero 20 ml.",
+        "hero_benefits_eyebrow": "BENEFICIOS",
+        "hero_price_label": "PRECIO ESPECIAL DE HOY",
+        "hero_price_main": "$118.405",
+        "hero_price_compare": "$130.000",
+        "hero_discount_badge": "-9%",
+        "hero_savings_text": "Ahorras $11.595",
+        "hero_shipping_note": "Envío prioritario incluido · Pagas en efectivo",
+        "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+        "why_eyebrow": "POR QUÉ ELEGIR LEHUXENE-C",
+        "why_title": "Luminosidad y firmeza para tu",
+        "why_title_highlight": "piel cada día",
+        "why_subtitle": "Miles de personas en Colombia lucen un rostro más parejo, hidratado y protegido sin sensación grasosa.",
+        "ba_eyebrow": "¿TE IDENTIFICAS?",
+        "ba_title": "¿Notas tu piel opaca, con manchas o líneas marcadas?",
+        "ba_subtitle": "Serum Facial LEHUXENE-C combina Vitamina C antioxidante y Ácido Hialurónico de alta pureza para devolverle brillo y firmeza a tu rostro.",
+        "lifestyle_eyebrow": "ROSTRO RADIANTE",
+        "lifestyle_title": "Luce una piel luminosa",
+        "lifestyle_title_highlight": "y protegida",
+        "lifestyle_desc": "Aclarar manchas solares, suavizar líneas de expresión e hidratar profundamente tu cutis empieza con 3 a 5 gotas cada mañana.",
+        "lifestyle_cta": "QUIERO ILUMINAR MI PIEL",
+        "ing_eyebrow": "FÓRMULA DERMO-ACTIVA",
+        "ing_title": "5 activos esenciales en",
+        "ing_title_highlight": "cada gota",
+        "ing_subtitle": "Vitamina C estabilizada, Ácido Hialurónico y Vitamina E en base dermo-ligera de absorción inmediata.",
+        "steps_title": "3 sencillos pasos en tu rutina",
+        "evo_title": "Así evoluciona tu piel con",
+        "kits_eyebrow": "ELIGE TU TRATAMIENTO",
+        "kits_title": "Kits de Serum Facial con",
+        "kits_title_highlight": "Envío Incluido",
+        "kits_subtitle": "Despacho prioritario a toda Colombia · Pagas en efectivo al recibir en tu puerta",
+        "kit_img_height": 160,
+        "reviews_summary": "4.9/5 · Más de 14.200 pieles renovadas en toda Colombia",
+        "reviews_title": "Historias reales de quienes iluminaron su",
+        "comp_title": "¿Por qué Serum Facial LEHUXENE-C supera a las cremas comunes?",
+        "faq_title": "Preguntas frecuentes sobre el Serum Facial",
+        "final_cta_title": "Regálale a tu rostro",
+        "final_cta_highlight": "luminosidad, firmeza y tono uniforme",
+        "footer_legal": "Uso tópico cosmético. Evite el contacto directo con los ojos. En caso de irritación suspenda su uso. Registro Sanitario INVIMA.",
+        "whatsapp_number": "573170662156",
+        "preview_modal": false
       }
     }
   },
   "order": [
-    "header",
-    "hero",
-    "credentials",
-    "benefits",
-    "ingredients",
-    "usage",
-    "pricing",
-    "cod_steps",
-    "order_form",
-    "reviews",
-    "faq",
-    "footer",
-    "sticky_bar"
+    "main_replica"
   ]
 }

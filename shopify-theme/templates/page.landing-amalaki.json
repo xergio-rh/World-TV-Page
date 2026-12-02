@@ -146,32 +146,32 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Carolina Mendoza",
+            "author": "Hernando José Patiño",
             "city": "Bogotá",
             "quote": "Me levantaba agotada todo el tiempo y con resfriados seguidos. Desde que tomo Gamaky en ayunas tengo energía limpia toda la mañana y el sabor a frutos rojos es delicioso.",
-            "avatar_preset": "person_woman1"
+            "avatar_preset": "avatar_p21"
           }
         },
         "ama_rev_2": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Felipe Aristizábal",
+            "stars": 4.9,
+            "author": "Luz Dary Echeverri",
             "city": "Medellín",
             "quote": "Buscaba un antioxidante líquido que no tuviera pastillas difíciles de tragar. La mezcla con té verde, moringa y amalaki me ha sentado increíble para la digestión.",
-            "avatar_preset": "person_man1"
+            "avatar_preset": "avatar_p22"
           }
         },
         "ama_rev_3": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Diana Marcela Ruiz",
+            "stars": 4.5,
+            "author": "Álvaro Enrique Trujillo",
             "city": "Cali",
             "quote": "Llevo dos frascos y el cambio en mi piel y mis uñas es evidente. Además me encanta que viene con colágeno y biotina en una sola copa diaria.",
-            "avatar_preset": "person_woman2"
+            "avatar_preset": "avatar_p23"
           }
         },
         "ama_rev_4": {
@@ -179,32 +179,32 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Mauricio Giraldo",
+            "author": "Blanca Cecilia Guzmán",
             "city": "Pereira",
             "quote": "Lo pedí contraentrega para mis papás y les llegó en 48 horas sellado y con su registro INVIMA. Ya vamos por el paquete de 3 frascos.",
-            "avatar_preset": "person_man2"
+            "avatar_preset": "avatar_p24"
           }
         },
         "ama_rev_5": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Yuliana Herrera",
+            "stars": 4.7,
+            "author": "Nelson Darío Camacho",
             "city": "Barranquilla",
             "quote": "Sufro de pesadez después de almorzar y con el extracto de té verde y yacón de Gamaky me siento mucho más liviana durante el día.",
-            "avatar_preset": "person_woman3"
+            "avatar_preset": "avatar_p25"
           }
         },
         "ama_rev_6": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Esteban Salamanca",
+            "stars": 4.8,
+            "author": "Consuelo Amparo Nieto",
             "city": "Bucaramanga",
             "quote": "Excelente relación calidad-precio, sobre todo llevando el kit de 2 o 3 botellas con envío incluido. Muy recomendado.",
-            "avatar_preset": "person_man3"
+            "avatar_preset": "avatar_p26"
           }
         },
         "ama_rev_7": {
@@ -212,21 +212,21 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Sandra Milena López",
+            "author": "Orlando Javier Pedraza",
             "city": "Manizales",
             "quote": "A diferencia de otros suplementos, este no cae pesado ni sabe artificial. Me ayudó bastante con la caída del cabello y la vitalidad.",
-            "avatar_preset": "person_woman4"
+            "avatar_preset": "avatar_p27"
           }
         },
         "ama_rev_8": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Rodrigo Castellanos",
+            "stars": 4.6,
+            "author": "Esperanza del Pilar Cruz",
             "city": "Cartagena",
             "quote": "Trabajo jornadas largas frente al computador y Gamaky me quitó ese bajón de energía de las tardes sin necesidad de tomar tanto café.",
-            "avatar_preset": "person_man1"
+            "avatar_preset": "avatar_p28"
           }
         },
         "ama_rev_9": {
@@ -234,32 +234,32 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Lina María Toro",
+            "author": "Guillermo León Hoyos",
             "city": "Ibagué",
             "quote": "El pago contraentrega en la puerta de la casa da toda la seguridad. La botella viene muy bien empacada y rinde muchísimo.",
-            "avatar_preset": "person_woman5"
+            "avatar_preset": "avatar_p29"
           }
         },
         "ama_rev_10": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Camilo Andrés Páez",
+            "stars": 4.9,
+            "author": "Amparo Sofía Jiménez",
             "city": "Villavicencio",
             "quote": "Combina amalaki, açaí, chía y spirulina en formato líquido, algo súper completo que no había visto en otras marcas en Colombia.",
-            "avatar_preset": "person_man2"
+            "avatar_preset": "avatar_p30"
           }
         },
         "ama_rev_11": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Gloria Patricia Díaz",
+            "stars": 4.7,
+            "author": "Rafael Antonio Pardo",
             "city": "Pasto",
             "quote": "Mis defensas han estado impecables desde que empecé mi tratamiento de 60 días. Se nota que es un concentrado de excelente calidad.",
-            "avatar_preset": "person_woman6"
+            "avatar_preset": "avatar_p31"
           }
         },
         "ama_rev_12": {
@@ -267,10 +267,10 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Sebastián Velasco",
+            "author": "Clara Inés Sepúlveda",
             "city": "Cúcuta",
             "quote": "Muy fácil de tomar todos los días, 20 ml en la mañana y listo. Mi piel se ve mucho más hidratada y con mejor aspecto.",
-            "avatar_preset": "person_man3"
+            "avatar_preset": "avatar_p32"
           }
         },
         "ama_row_1": {
@@ -458,7 +458,7 @@
         "show_sticky_bar": true,
         "topbar_text": "🍓 CONCENTRADO ANTIOXIDANTE CON REGISTRO INVIMA · 📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · ",
         "logo_height": 38,
-        "hero_rating": "4.9/5 · +10.200 clientes felices",
+        "hero_rating": "4.9/5",
         "hero_reviews_count": "· +10.200 clientes felices",
         "hero_invima_badge": "Registro Oficial INVIMA",
         "hero_title_highlight_pc": "Blinda tus defensas y renueva tu piel:",

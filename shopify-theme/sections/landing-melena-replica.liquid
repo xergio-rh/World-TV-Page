@@ -229,6 +229,19 @@
       filter: none !important;
     }
   {% endif %}
+
+  @media (min-width: 768px) { [data-testid="hero-image"] { position: sticky !important; top: 5.5rem !important; align-self: flex-start !important; } }
+
+  @media (max-width: 420px) {
+    [id$="StickyBar"] button {
+      padding: 10px 14px !important;
+      font-size: 12px !important;
+      flex-shrink: 0 !important;
+    }
+    [id$="StickyBar"] .font-display {
+      font-size: 15px !important;
+    }
+  }
 </style>
 
 <svg class="hidden" width="0" height="0" aria-hidden="true">
@@ -271,22 +284,22 @@
       {%- if section.settings.show_hero -%}
       <section data-testid="hero" class="grain relative overflow-clip bg-noche-glow">
         <div class="relative mx-auto grid max-w-6xl items-start gap-6 px-4 pt-6 pb-16 md:py-16 md:grid-cols-2 md:gap-12 md:py-24">
-          <div data-testid="hero-image" class="min-w-0 self-start md:sticky md:top-20">
+          <div data-testid="hero-image" class="mx-auto h-auto w-full max-w-[460px] rounded-3xl shadow-glow md:max-w-none">
             {%- if section.settings.hero_image != blank -%}
-              <img src="{{ section.settings.hero_image | image_url: width: 1200 }}" alt="{{ section.settings.hero_title_highlight_pc | escape }}" width="1122" height="1402" decoding="async" loading="eager" fetchpriority="high" class="mx-auto h-auto w-full max-w-[460px] rounded-3xl object-contain shadow-glow md:max-w-none">
+              <img src="{{ section.settings.hero_image | image_url: width: 1200 }}" alt="{{ section.settings.hero_title_highlight_pc | escape }}" width="1122" height="1402" decoding="async" loading="eager" fetchpriority="high" class="mx-auto h-auto w-full max-w-[460px] rounded-3xl shadow-glow md:max-w-none">
             {%- else -%}
-              <img src="{{ 'melena_banner_hero.webp' | asset_url }}" alt="Melena de León SI100 Sabor Capuchino" width="1122" height="1402" decoding="async" loading="eager" fetchpriority="high" class="mx-auto h-auto w-full max-w-[460px] rounded-3xl object-contain shadow-glow md:max-w-none">
+              <img src="{{ 'melena_banner_hero.webp' | asset_url }}" alt="Melena de León SI100 Sabor Capuchino" width="1122" height="1402" decoding="async" loading="eager" fetchpriority="high" class="mx-auto h-auto w-full max-w-[460px] rounded-3xl shadow-glow md:max-w-none">
             {%- endif -%}
           </div>
 
           <div class="flex min-w-0 flex-col gap-5">
             <div class="flex flex-wrap items-center gap-2 text-sm">
               <span class="flex -space-x-2">
-                <img src="{% render 'colasteel-avatars', key: 'person_man1' %}" alt="Hernando Patiño" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
-                <img src="{% render 'colasteel-avatars', key: 'pet_dog1' %}" alt="Claudia Patricia Morales" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
-                <img src="{% render 'colasteel-avatars', key: 'family1' %}" alt="Gloria Inés Aristizábal" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
-                <img src="{% render 'colasteel-avatars', key: 'person_senior_woman' %}" alt="Esperanza Quintero" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
-                <img src="{% render 'colasteel-avatars', key: 'landscape_mountain' %}" alt="Mauricio Valderrama" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
+                <img src="{% render 'colasteel-avatars', key: 'avatar_p31' %}" alt="Hernando Patiño" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
+                <img src="{% render 'colasteel-avatars', key: 'avatar_p32' %}" alt="Claudia Patricia Morales" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
+                <img src="{% render 'colasteel-avatars', key: 'avatar_p33' %}" alt="Gloria Inés Aristizábal" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
+                <img src="{% render 'colasteel-avatars', key: 'avatar_p34' %}" alt="Esperanza Quintero" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
+                <img src="{% render 'colasteel-avatars', key: 'avatar_p35' %}" alt="Mauricio Valderrama" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
               </span>
               <span class="inline-flex gap-0.5" aria-label="5 estrellas">
                 {%- for s in (1..5) -%}<svg class="lucide lucide-star size-4 fill-gold text-gold" aria-hidden="true"><use href="#ml-star-ico"/></svg>{%- endfor -%}
@@ -500,9 +513,9 @@
             {%- endif -%}
           {%- endfor -%}
 
-          <div class="mx-auto mb-6 flex w-fit rounded-full bg-muted p-1 md:hidden" style="background-color: #efe5d4 !important; padding: 4px !important;">
-            <button id="mlTabBtnAntes" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-all h-9 relative rounded-full px-5 py-2 text-sm font-bold" type="button" onclick="switchMelenaTab('antes')" style="background-color: transparent !important; color: #6b533b !important; box-shadow: none !important; font-weight: 800 !important;"><span>Antes</span></button>
-            <button id="mlTabBtnCon" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-all h-9 relative rounded-full px-5 py-2 text-sm font-bold" type="button" onclick="switchMelenaTab('con')" style="background-color: var(--cs-brand) !important; color: #ffffff !important; box-shadow: 0 4px 14px rgba(217, 119, 6, 0.35) !important; font-weight: 800 !important;"><span>Con Melena SI100</span></button>
+          <div class="mx-auto mb-6 flex w-fit rounded-full bg-muted p-1 md:hidden" style="background-color: #efe5d4 !important; padding: 5px !important; gap: 6px !important; max-width: calc(100vw - 24px) !important;">
+            <button id="mlTabBtnAntes" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-all h-9 relative rounded-full px-3.5 sm:px-5 py-2 text-xs sm:text-sm font-bold" type="button" onclick="switchMelenaTab('antes')" style="background-color: transparent !important; color: #6b533b !important; box-shadow: none !important; font-weight: 800 !important; padding: 10px 20px !important; min-width: 90px !important; min-height: 42px !important; font-size: 13px !important;"><span>Antes</span></button>
+            <button id="mlTabBtnCon" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-all h-9 relative rounded-full px-3.5 sm:px-5 py-2 text-xs sm:text-sm font-bold" type="button" onclick="switchMelenaTab('con')" style="background-color: var(--cs-brand) !important; color: #ffffff !important; box-shadow: 0 4px 14px rgba(217, 119, 6, 0.35) !important; font-weight: 800 !important; padding: 10px 20px !important; min-height: 42px !important; font-size: 13px !important;"><span>Con Melena SI100</span></button>
           </div>
 
           {%- capture sin_list_html -%}
@@ -572,9 +585,9 @@
             <span class="absolute -inset-4 rounded-[2rem] bg-brand/20 blur-2xl animate-glow" aria-hidden="true"></span>
             <div class="relative overflow-hidden rounded-3xl shadow-glow">
               {%- if section.settings.lifestyle_image != blank -%}
-                <img src="{{ section.settings.lifestyle_image | image_url: width: 1122 }}" alt="{{ section.settings.lifestyle_title | escape }}" width="1122" height="1402" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <img src="{{ section.settings.lifestyle_image | image_url: width: 1122 }}" alt="{{ section.settings.lifestyle_title | escape }}" width="1122" height="1402" loading="lazy" class="aspect-[4/5] w-full object-cover" style="aspect-ratio:4/5;">
               {%- else -%}
-                <img src="{{ 'melena_lifestyle.webp' | asset_url }}" alt="Claridad y bienestar diario con Melena de León" width="1199" height="1312" loading="lazy" class="aspect-[4/5] w-full object-cover">
+                <img src="{{ 'melena_lifestyle.webp' | asset_url }}" alt="Claridad y bienestar diario con Melena de León" width="1122" height="1402" loading="lazy" class="aspect-[4/5] w-full object-cover" style="aspect-ratio:4/5;">
               {%- endif -%}
             </div>
             <span class="absolute -left-2 top-6 animate-float rounded-2xl bg-card px-3 py-2 text-xs font-bold text-navy shadow-soft sm:-left-6">✨ Claridad mental</span>
@@ -898,9 +911,14 @@
                 {%- for block in rev_blocks -%}
                   {%- if block.settings.row_num != '2' -%}
                   <figure class="glass w-72 shrink-0 rounded-2xl p-5 sm:w-80 flex flex-col justify-between" {% if pass == 1 %}{{ block.shopify_attributes }}{% endif %}>
-                    <span class="inline-flex gap-0.5" aria-label="{{ block.settings.stars }} estrellas">
-                      {%- assign st_cnt = block.settings.stars | default: 5 -%}
-                      {%- for s in (1..st_cnt) -%}<svg class="size-4 fill-gold text-gold" aria-hidden="true"><use href="#ml-star-ico"/></svg>{%- endfor -%}
+                    {%- assign st_val = block.settings.stars | default: 5 -%}
+                    {%- assign st_floor = st_val | floor -%}
+                    <span class="inline-flex items-center gap-0.5" aria-label="{{ st_val }} estrellas">
+                      {%- for s in (1..st_floor) -%}<svg class="size-4 fill-gold text-gold" aria-hidden="true"><use href="#ml-star-ico"/></svg>{%- endfor -%}
+                      {%- if st_val < 5 and st_floor < 5 -%}
+                        <svg class="size-4 text-gold" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="hs-{{ block.id }}-{{ pass }}"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="rgba(255,255,255,0.22)"/></linearGradient></defs><path fill="url(#hs-{{ block.id }}-{{ pass }})" stroke="currentColor" stroke-width="1.5" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+                      {%- endif -%}
+                      {%- if st_val < 5 -%}<span class="ml-1 text-[11px] font-bold text-gold/90">{{ st_val }}</span>{%- endif -%}
                     </span>
                     <blockquote class="mt-3 text-sm sm:text-[15px] leading-relaxed text-on-dark">{{ block.settings.quote }}</blockquote>
                     <figcaption class="mt-4 flex items-center gap-3 text-sm pt-2.5 border-t border-on-dark/10">
@@ -925,9 +943,14 @@
                 {%- for block in rev_blocks -%}
                   {%- if block.settings.row_num == '2' -%}
                   <figure class="glass w-72 shrink-0 rounded-2xl p-5 sm:w-80 flex flex-col justify-between" {% if pass == 1 %}{{ block.shopify_attributes }}{% endif %}>
-                    <span class="inline-flex gap-0.5" aria-label="{{ block.settings.stars }} estrellas">
-                      {%- assign st_cnt = block.settings.stars | default: 5 -%}
-                      {%- for s in (1..st_cnt) -%}<svg class="size-4 fill-gold text-gold" aria-hidden="true"><use href="#ml-star-ico"/></svg>{%- endfor -%}
+                    {%- assign st_val = block.settings.stars | default: 5 -%}
+                    {%- assign st_floor = st_val | floor -%}
+                    <span class="inline-flex items-center gap-0.5" aria-label="{{ st_val }} estrellas">
+                      {%- for s in (1..st_floor) -%}<svg class="size-4 fill-gold text-gold" aria-hidden="true"><use href="#ml-star-ico"/></svg>{%- endfor -%}
+                      {%- if st_val < 5 and st_floor < 5 -%}
+                        <svg class="size-4 text-gold" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="hs-{{ block.id }}-{{ pass }}"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="rgba(255,255,255,0.22)"/></linearGradient></defs><path fill="url(#hs-{{ block.id }}-{{ pass }})" stroke="currentColor" stroke-width="1.5" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+                      {%- endif -%}
+                      {%- if st_val < 5 -%}<span class="ml-1 text-[11px] font-bold text-gold/90">{{ st_val }}</span>{%- endif -%}
                     </span>
                     <blockquote class="mt-3 text-sm sm:text-[15px] leading-relaxed text-on-dark">{{ block.settings.quote }}</blockquote>
                     <figcaption class="mt-4 flex items-center gap-3 text-sm pt-2.5 border-t border-on-dark/10">
@@ -1124,16 +1147,16 @@
   <div id="mlStickyBar" class="fixed bottom-0 left-0 right-0 z-[999999] transition-transform duration-300 translate-y-full" style="will-change: transform; z-index: 999999 !important;">
     <div class="relative w-full border-t border-cyan/25 bg-[#09090b]/95 backdrop-blur-xl px-3 sm:px-6 md:px-8 py-2.5 sm:py-3 shadow-[0_-12px_40px_rgba(0,0,0,0.85)]">
       <div class="absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-cyan/50 to-transparent"></div>
-      <div class="mx-auto flex max-w-6xl items-center justify-between gap-3">
-        <div class="flex items-center gap-2.5 sm:gap-4 min-w-0">
-          <div class="relative size-12 sm:size-14 shrink-0 rounded-xl bg-gradient-to-br from-brand/30 via-[#24180e] to-noche p-1 border border-cyan/30 shadow-[0_0_15px_rgba(251,191,36,0.25)] flex items-center justify-center overflow-hidden">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-2 sm:gap-4" style="gap: 8px;">
+        <div class="flex items-center gap-2 sm:gap-4 min-w-0 flex-1 overflow-hidden" style="min-width: 0; flex: 1 1 0%; overflow: hidden;">
+          <div class="relative size-10 sm:size-14 shrink-0 rounded-xl bg-gradient-to-br from-brand/30 via-[#24180e] to-noche p-1 border border-cyan/30 shadow-[0_0_15px_rgba(251,191,36,0.25)] flex items-center justify-center overflow-hidden">
             <img src="{{ 'melena_pkg_1.png' | asset_url }}" alt="Melena de León SI100" class="h-full w-auto object-contain drop-shadow-[0_4px_8px_rgba(0,0,0,0.5)]">
           </div>
-          <div class="min-w-0 flex flex-col justify-center">
+          <div class="min-w-0 flex-1 overflow-hidden flex flex-col justify-center" style="min-width: 0; flex: 1 1 0%; overflow: hidden;">
             <div class="flex items-center gap-1.5">
-              <span class="inline-flex items-center gap-1 whitespace-nowrap text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider text-cyan" style="font-size: 9px !important; font-weight: 800 !important; letter-spacing: 0.01em !important;">
+              <span class="inline-flex items-center gap-1 max-w-full overflow-hidden text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider text-cyan" style="font-size: 9px !important; font-weight: 800 !important; letter-spacing: 0.01em !important; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;">
                 <span class="size-1.5 shrink-0 rounded-full bg-cyan animate-pulse"></span>
-                <span class="min-[480px]:hidden">CONTRA ENTREGA · ENVÍO INCLUIDO</span>
+                <span class="min-[480px]:hidden truncate" style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0;">CONTRA ENTREGA · ENVÍO INCL.</span>
                 <span class="hidden min-[480px]:inline">PAGO CONTRA ENTREGA · ENVÍO INCLUIDO</span>
               </span>
             </div>
@@ -1436,22 +1459,22 @@
     transition-delay: calc(var(--cs-stagger, 0) * 85ms);
   }
 
-  [data-cs-anim="hero-left"] { transform: translate3d(-28px, 16px, 0) scale(0.975); filter: blur(3px); }
-  [data-cs-anim="cascade-up"] { transform: translate3d(0, 22px, 0) scale(0.985); }
-  [data-cs-anim="zoom-3d"] { transform: translate3d(0, 26px, 0) scale(0.97); }
-  [data-cs-anim="spring-pop"] { transform: translate3d(0, 24px, 0) scale(0.96); }
-  [data-cs-anim="door-left"] { transform: translate3d(-28px, 16px, 0) scale(0.98); }
-  [data-cs-anim="door-right"] { transform: translate3d(28px, 16px, 0) scale(0.98); }
-  [data-cs-anim="tilt-zoom"] { transform: translate3d(-22px, 18px, 0) scale(0.97); }
-  [data-cs-anim="glide-right"] { transform: translate3d(26px, 12px, 0); }
-  [data-cs-anim="flip-card"] { transform: translate3d(0, 26px, 0) scale(0.965); }
-  [data-cs-anim="wave-step"] { transform: translate3d(0, 24px, 0) scale(0.975); }
-  [data-cs-anim="curtain-chart"] { transform: translate3d(0, 28px, 0) scale(0.98); }
-  [data-cs-anim="podium-kit"] { transform: translate3d(0, 32px, 0) scale(0.965); }
-  [data-cs-anim="table-rise"] { transform: translate3d(0, 26px, 0) scale(0.98); }
-  [data-cs-anim="shield-radar"] { transform: scale(0.88); }
-  [data-cs-anim="faq-slide"] { transform: translate3d(0, 18px, 0) scale(0.99); }
-  [data-cs-anim="finale-rise"] { transform: translate3d(0, 26px, 0) scale(0.97); }
+  [data-cs-anim="hero-left"] { transform: translate3d(-36px, 24px, 0) scale(0.95); filter: blur(3px); }
+  [data-cs-anim="cascade-up"] { transform: translate3d(0, 34px, 0) scale(0.95); }
+  [data-cs-anim="zoom-3d"] { transform: translate3d(0, 38px, 0) scale(0.93); }
+  [data-cs-anim="spring-pop"] { transform: translate3d(0, 36px, 0) scale(0.92); }
+  [data-cs-anim="door-left"] { transform: translate3d(-44px, 20px, 0) scale(0.94); }
+  [data-cs-anim="door-right"] { transform: translate3d(44px, 20px, 0) scale(0.94); }
+  [data-cs-anim="tilt-zoom"] { transform: translate3d(-34px, 24px, 0) scale(0.93); }
+  [data-cs-anim="glide-right"] { transform: translate3d(38px, 18px, 0) scale(0.96); }
+  [data-cs-anim="flip-card"] { transform: translate3d(0, 38px, 0) scale(0.92); }
+  [data-cs-anim="wave-step"] { transform: translate3d(0, 36px, 0) scale(0.94); }
+  [data-cs-anim="curtain-chart"] { transform: translate3d(0, 40px, 0) scale(0.95); }
+  [data-cs-anim="podium-kit"] { transform: translate3d(0, 44px, 0) scale(0.92); }
+  [data-cs-anim="table-rise"] { transform: translate3d(0, 36px, 0) scale(0.95); }
+  [data-cs-anim="shield-radar"] { transform: scale(0.82) rotate(-6deg); }
+  [data-cs-anim="faq-slide"] { transform: translate3d(0, 26px, 0) scale(0.97); }
+  [data-cs-anim="finale-rise"] { transform: translate3d(0, 38px, 0) scale(0.93); }
 
   #landingMelena [data-cs-anim].cs-in-view {
     opacity: 1 !important;
@@ -2267,35 +2290,34 @@
 
     function checkVisibility() {
       var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+      if (root.offsetParent === null && getComputedStyle(root).display === 'none') return;
+      function isVis(r, ratio) {
+        return (r.width > 0 || r.height > 0) && r.bottom > 0 && r.top < vh * ratio;
+      }
       wordTargets.forEach(function(h) {
         if (h.classList.contains('cs-words-in')) return;
-        var r = h.getBoundingClientRect();
-        if (r.top < vh * 0.92) h.classList.add('cs-words-in');
+        if (isVis(h.getBoundingClientRect(), 0.90)) h.classList.add('cs-words-in');
       });
       textTargets.forEach(function(t) {
         if (t.classList.contains('cs-text-in')) return;
-        var r = t.getBoundingClientRect();
-        if (r.top < vh * 0.93) t.classList.add('cs-text-in');
+        if (isVis(t.getBoundingClientRect(), 0.90)) t.classList.add('cs-text-in');
       });
       animTargets.forEach(function(el) {
         if (el.classList.contains('cs-in-view')) return;
-        var r = el.getBoundingClientRect();
-        if (r.top < vh * 0.93) el.classList.add('cs-in-view');
+        if (isVis(el.getBoundingClientRect(), 0.90)) el.classList.add('cs-in-view');
       });
       if (evoSection && !evoSection.classList.contains('cs-chart-active')) {
-        var er = evoSection.getBoundingClientRect();
-        if (er.top < vh * 0.85) evoSection.classList.add('cs-chart-active');
+        if (isVis(evoSection.getBoundingClientRect(), 0.84)) evoSection.classList.add('cs-chart-active');
       }
       if (stepsWrapper && !stepsWrapper.classList.contains('cs-steps-active')) {
-        var sr = stepsWrapper.getBoundingClientRect();
-        if (sr.top < vh * 0.86) stepsWrapper.classList.add('cs-steps-active');
+        if (isVis(stepsWrapper.getBoundingClientRect(), 0.85)) stepsWrapper.classList.add('cs-steps-active');
       }
     }
 
     if ('IntersectionObserver' in window) {
       var io = new IntersectionObserver(function(entries) {
         entries.forEach(function(entry) {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting && (entry.boundingClientRect.width > 0 || entry.boundingClientRect.height > 0)) {
             var tgt = entry.target;
             if (tgt.hasAttribute('data-cs-words-ready')) tgt.classList.add('cs-words-in');
             if (tgt.hasAttribute('data-cs-text')) tgt.classList.add('cs-text-in');
@@ -2369,6 +2391,8 @@
 
     window.addEventListener('scroll', function() {
       checkVisibility();
+    setTimeout(checkVisibility, 120);
+    setTimeout(checkVisibility, 450);
       updateFluidScrollTargets();
     }, { passive: true });
     window.addEventListener('resize', function() {
@@ -3512,7 +3536,7 @@
           "id": "stars",
           "min": 1,
           "max": 5,
-          "step": 1,
+          "step": 0.1,
           "label": "Cantidad de Estrellas",
           "default": 5
         },

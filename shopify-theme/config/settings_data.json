@@ -121,11 +121,11 @@
               "badge_bg": "#dbeafe",
               "badge_color": "#1d4ed8",
               "title": "Paquete x 2 Frascos",
-              "subtitle": "Ideal para consolidar alivio y flexibilidad ($89.900 c/u)",
+              "subtitle": "Ideal para consolidar alivio y flexibilidad ($101.031 c/u)",
               "default_asset": "cloruro_pkg_2.png",
               "price": "$179.800",
               "compare_price": "$255.000",
-              "savings_text": "Ahorras $75.200 (30% OFF · $89.900 c/u)",
+              "savings_text": "Ahorras $75.200 (30% OFF · $101.031 c/u)",
               "btn_text": "COMPRAR AHORA",
               "btn_style": "green",
               "modal_title": "Paquete x 2 Frascos",
@@ -143,15 +143,15 @@
               "badge_bg": "#dcfce7",
               "badge_color": "#166534",
               "title": "Paquete x 3 Frascos",
-              "subtitle": "Nutrición articular intensiva y duradera ($73.750 c/u)",
+              "subtitle": "Nutrición articular intensiva y duradera ($89.900 c/u)",
               "default_asset": "cloruro_pkg_3.png",
               "price": "$221.250",
               "compare_price": "$382.500",
-              "savings_text": "Máximo Ahorro: $161.250 (42% OFF · $73.750 c/u)",
+              "savings_text": "Máximo Ahorro: $179.800 (42% OFF · $89.900 c/u)",
               "btn_text": "COMPRAR AHORA",
               "btn_style": "dark",
               "modal_title": "Paquete x 3 Frascos",
-              "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $161.250",
+              "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $179.800",
               "modal_sub_color": "#34d399"
             }
           },
@@ -160,21 +160,21 @@
             "settings": {
               "row_num": "1",
               "stars": 5,
-              "author": "Hernando Patiño",
+              "author": "Carlos Arturo Mendoza",
               "city": "Cliente verificado · Medellín",
               "quote": "“Subir las escaleras de mi segundo piso era un suplicio para mis tobillos. Llevo un mes tomando mi copita cada mañana y ahora bajo a caminar al parque sin esa rigidez que me frenaba.”",
-              "avatar_preset": "person_man1"
+              "avatar_preset": "avatar_p01"
             }
           },
           "rev_2": {
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Claudia Patricia Morales",
+              "stars": 4.8,
+              "author": "Martha Lucía Restrepo",
               "city": "Cliente verificado · Bogotá",
               "quote": "“Ya puedo salir a pasear a mi perro Toby todas las mañanas sin que me traqueen las rodillas. El sabor a uva pasa súper rico con agua fría y no cae nada pesado al estómago.”",
-              "avatar_preset": "pet_dog1"
+              "avatar_preset": "avatar_p02"
             }
           },
           "rev_3": {
@@ -182,32 +182,32 @@
             "settings": {
               "row_num": "1",
               "stars": 5,
-              "author": "Gloria Inés Aristizábal",
+              "author": "Jairo Alonso Gómez",
               "city": "Cliente verificado · Manizales",
               "quote": "“Compré la promoción de 3 frascos para compartir con mi esposo. Nos encantó que no toca tragar cápsulas gigantes ni batir polvos que dejan grumos. Se siente la energía desde la primera semana.”",
-              "avatar_preset": "family1"
+              "avatar_preset": "avatar_p03"
             }
           },
           "rev_4": {
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Mauricio Valderrama",
+              "stars": 4.6,
+              "author": "Beatriz Elena Ospina",
               "city": "Cliente verificado · Bucaramanga",
               "quote": "“Trabajo manejando camión varias horas al día y terminaba con la espalda baja tiesa. Desde que empecé el tratamiento con Colasteel duermo de corrido y amanezco mucho más suelto.”",
-              "avatar_preset": "landscape_mountain"
+              "avatar_preset": "avatar_p04"
             }
           },
           "rev_5": {
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Esperanza Quintero",
+              "stars": 4.9,
+              "author": "Héctor Fabio Quintero",
               "city": "Cliente verificado · Pereira",
               "quote": "“A mis 64 años había probado de todo para el desgaste en las manos al tejer. Este jarabe me devolvió la agilidad en los dedos y el mensajero fue muy amable al entregármelo en la puerta.”",
-              "avatar_preset": "person_senior_woman"
+              "avatar_preset": "avatar_p05"
             }
           },
           "rev_6": {
@@ -215,21 +215,21 @@
             "settings": {
               "row_num": "1",
               "stars": 5,
-              "author": "Andrés Felipe Castaño",
+              "author": "Sandra Milena Vargas",
               "city": "Cliente verificado · Barranquilla",
               "quote": "“Se lo regalé a mis papás y quedaron tan encantados que ya vamos por el segundo pedido. El pago contraentrega nos dio total tranquilidad porque revisamos la caja antes de pagar.”",
-              "avatar_preset": "person_woman1"
+              "avatar_preset": "avatar_p06"
             }
           },
           "rev_7": {
             "type": "review_item",
             "settings": {
               "row_num": "2",
-              "stars": 5,
-              "author": "Yolanda Becerra",
+              "stars": 4.7,
+              "author": "Óscar Iván Salazar",
               "city": "Cliente verificado · Ibagué",
               "quote": "“Los calambres nocturnos en las pantorrillas no me dejaban descansar bien. Apenas llevaba diez días tomándolo en ayunas y el alivio muscular fue impresionante. Vale cada peso.”",
-              "avatar_preset": "pet_cat1"
+              "avatar_preset": "avatar_p07"
             }
           },
           "rev_8": {
@@ -237,32 +237,32 @@
             "settings": {
               "row_num": "2",
               "stars": 5,
-              "author": "Álvaro José Mejía",
+              "author": "Gloria Patricia Cárdenas",
               "city": "Cliente verificado · Armenia",
               "quote": "“Me daba desconfianza pedir por internet, pero me escribieron al WhatsApp con el número de guía y en dos días estaba en mi casa. La fórmula líquida se absorbe muchísimo mejor.”",
-              "avatar_preset": "person_senior_man"
+              "avatar_preset": "avatar_p08"
             }
           },
           "rev_9": {
             "type": "review_item",
             "settings": {
               "row_num": "2",
-              "stars": 5,
-              "author": "Sandra Milena Vargas",
+              "stars": 4.5,
+              "author": "Luis Fernando Ramírez",
               "city": "Cliente verificado · Cartagena",
               "quote": "“Hago caminatas frente al mar y sentía punzadas constantes en la cadera. Con el paquete dúo de Colasteel recuperé el ritmo y ya no siento ese cansancio pesado al terminar el día.”",
-              "avatar_preset": "landscape_beach"
+              "avatar_preset": "avatar_p09"
             }
           },
           "rev_10": {
             "type": "review_item",
             "settings": {
               "row_num": "2",
-              "stars": 5,
-              "author": "Guillermo León Henao",
+              "stars": 4.9,
+              "author": "Nubia Esperanza Torres",
               "city": "Cliente verificado · Villavicencio",
               "quote": "“Lo que más destaco es que no tiene azúcar añadida y cuenta con su registro INVIMA claro en la etiqueta. Uno siente las articulaciones lubricadas y menos inflamadas al levantarse.”",
-              "avatar_preset": "person_man2"
+              "avatar_preset": "avatar_p10"
             }
           },
           "rev_11": {
@@ -270,21 +270,21 @@
             "settings": {
               "row_num": "2",
               "stars": 5,
-              "author": "Beatriz Eugenia Salazar",
+              "author": "Alfonso León Vélez",
               "city": "Cliente verificado · Santa Marta",
               "quote": "“Mi traumatólogo me sugirió complementar con magnesio y colágeno. Encontrar ambos activos juntos en versión líquida fue lo máximo; ya no olvido mi toma diaria porque sabe delicioso.”",
-              "avatar_preset": "pet_dog2"
+              "avatar_preset": "avatar_p11"
             }
           },
           "rev_12": {
             "type": "review_item",
             "settings": {
               "row_num": "2",
-              "stars": 5,
-              "author": "Diana Marcela Rincón",
+              "stars": 4.8,
+              "author": "Claudia Patricia Morales",
               "city": "Cliente verificado · Cúcuta",
               "quote": "“Paso ocho horas frente al computador y el dolor de cuello y hombros era diario. Con una sola cucharada cada mañana me siento más descansada, vital y con mucha mejor movilidad.”",
-              "avatar_preset": "person_woman2"
+              "avatar_preset": "avatar_p12"
             }
           },
           "row_1": {
@@ -379,7 +379,7 @@
             "type": "faq_question",
             "settings": {
               "question": "¿Cómo funciona la forma de pago contra entrega?",
-              "answer": "Realizas tu pedido hoy sin pagar por adelantado. Despachamos tu paquete gratis y solo abonas el valor en efectivo directamente al transportador en el momento en que recibes el producto en la puerta de tu casa.",
+              "answer": "Realizas tu pedido hoy sin pagar por adelantado. Despachamos tu paquete con envío incluido y solo abonas el valor en efectivo directamente al transportador en el momento en que recibes el producto en la puerta de tu casa.",
               "open_default": false
             }
           },
@@ -667,11 +667,11 @@
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Esteban Montoya",
+              "stars": 4.9,
+              "author": "Sebastián Arango Mejía",
               "city": "Cliente verificado · Medellín",
               "quote": "“Trabajo programando todo el día y el tercer café ya me daba tembladeira. Llevo tres semanas con Melena de León en las mañanas y la claridad mental es impresionante, cero nervios.”",
-              "avatar_preset": "person_man1"
+              "avatar_preset": "avatar_p06"
             }
           },
           "ml_rev_2": {
@@ -679,21 +679,21 @@
             "settings": {
               "row_num": "1",
               "stars": 5,
-              "author": "Natalia Gómez Arango",
+              "author": "Carolina Herrera Suárez",
               "city": "Cliente verificado · Bogotá",
               "quote": "“Lo preparo con leche de almendras caliente y queda igualito a un capuchino de cafetería. Ya no me da ese sueño pesado después del almuerzo y rindo muchísimo más en la oficina.”",
-              "avatar_preset": "person_woman1"
+              "avatar_preset": "avatar_p07"
             }
           },
           "ml_rev_3": {
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Familia Rincón Parra",
+              "stars": 4.7,
+              "author": "Andrés Felipe Castaño",
               "city": "Cliente verificado · Bucaramanga",
               "quote": "“Pedimos el kit de 3 tarros para la casa. Mi esposo y yo lo tomamos antes de salir a trabajar y hasta mi hijo universitario lo usa en época de parciales para concentrarse mejor.”",
-              "avatar_preset": "family1"
+              "avatar_preset": "avatar_p08"
             }
           },
           "ml_rev_4": {
@@ -701,32 +701,32 @@
             "settings": {
               "row_num": "1",
               "stars": 5,
-              "author": "Camilo Andrés Vélez",
+              "author": "Juliana Marcela Rincón",
               "city": "Cliente verificado · Cali",
               "quote": "“Se me olvidaban las cosas más simples en las reuniones. Desde que empecé con esta fórmula de Melena, Ganoderma y Shiitake siento la mente despierta y enfocada desde temprano.”",
-              "avatar_preset": "landscape_mountain"
+              "avatar_preset": "avatar_p09"
             }
           },
           "ml_rev_5": {
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Martha Cecilia Orozco",
+              "stars": 4.5,
+              "author": "Ricardo Andrés Pineda",
               "city": "Cliente verificado · Manizales",
               "quote": "“A mis 61 años buscaba algo natural para cuidar mi memoria y mantenerme activa. El sabor a capuchino es delicioso, no tiene azúcar y me llegó en dos días con pago contraentrega.”",
-              "avatar_preset": "person_senior_woman"
+              "avatar_preset": "avatar_p10"
             }
           },
           "ml_rev_6": {
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Laura Valentina Díaz",
+              "stars": 4.8,
+              "author": "Valeria Sofía Montoya",
               "city": "Cliente verificado · Pereira",
               "quote": "“Estudio medicina y las jornadas largas de lectura me agotaban. Con una sola taza en la mañana retengo mucho mejor lo que leo sin sentir palpitaciones ni pesadez estomacal.”",
-              "avatar_preset": "pet_dog1"
+              "avatar_preset": "avatar_p11"
             }
           },
           "ml_rev_7": {
@@ -734,21 +734,21 @@
             "settings": {
               "row_num": "2",
               "stars": 5,
-              "author": "Jorge Eliécer Salamanca",
+              "author": "Daniel Esteban Correa",
               "city": "Cliente verificado · Barranquilla",
               "quote": "“Soy contador y en cierres contables terminaba con la cabeza saturada. Este suplemento me quitó la niebla mental por completo y sabe espectacular tanto frío como caliente.”",
-              "avatar_preset": "person_senior_man"
+              "avatar_preset": "avatar_p12"
             }
           },
           "ml_rev_8": {
             "type": "review_item",
             "settings": {
               "row_num": "2",
-              "stars": 5,
-              "author": "Paola Andrea Restrepo",
+              "stars": 4.6,
+              "author": "Paula Andrea Zapata",
               "city": "Cliente verificado · Envigado",
               "quote": "“Había probado cápsulas importadas y eran carísimas. Tener Melena de León con Ganoderma, Shiitake y Complejo B en un tarro grande de 450 gramos rinde todo el mes de verdad.”",
-              "avatar_preset": "pet_cat1"
+              "avatar_preset": "avatar_p13"
             }
           },
           "ml_rev_9": {
@@ -756,32 +756,32 @@
             "settings": {
               "row_num": "2",
               "stars": 5,
-              "author": "Sebastián Morales",
+              "author": "Mateo Alejandro Ortiz",
               "city": "Cliente verificado · Cartagena",
               "quote": "“Lo tomo batido con hielo antes de entrenar y entrar a trabajar. Te da una energía limpia y estable que dura horas, sin el bajón horrible que dejan las bebidas energizantes.”",
-              "avatar_preset": "landscape_beach"
+              "avatar_preset": "avatar_p14"
             }
           },
           "ml_rev_10": {
             "type": "review_item",
             "settings": {
               "row_num": "2",
-              "stars": 5,
-              "author": "Ricardo Arturo Peña",
+              "stars": 4.9,
+              "author": "Natalia Isabel Giraldo",
               "city": "Cliente verificado · Ibagué",
               "quote": "“Muy cumplidos con el despacho. Me enviaron la guía por WhatsApp y le pagué en efectivo al mensajero al revisar mis dos envases sellados con su registro INVIMA.”",
-              "avatar_preset": "person_man2"
+              "avatar_preset": "avatar_p15"
             }
           },
           "ml_rev_11": {
             "type": "review_item",
             "settings": {
               "row_num": "2",
-              "stars": 5,
-              "author": "Mónica Liliana Duarte",
+              "stars": 4.7,
+              "author": "Gabriel Eduardo Peña",
               "city": "Cliente verificado · Villavicencio",
               "quote": "“Sufría de gastritis con el tinto oscuro, pero esta mezcla sabor capuchino me cae súper liviana y me mantiene concentrada toda la mañana en mi consultorio.”",
-              "avatar_preset": "pet_dog2"
+              "avatar_preset": "avatar_p16"
             }
           },
           "ml_rev_12": {
@@ -789,10 +789,10 @@
             "settings": {
               "row_num": "2",
               "stars": 5,
-              "author": "Carolina Betancur",
+              "author": "Mónica Liliana Duarte",
               "city": "Cliente verificado · Armenia",
               "quote": "“Ya voy por mi segundo paquete x2. Es increíble cómo mejora el ánimo, la fluidez para hablar en público y el descanso en las noches porque no te deja acelerada.”",
-              "avatar_preset": "person_woman2"
+              "avatar_preset": "avatar_p17"
             }
           },
           "ml_row_1": {
@@ -1137,11 +1137,11 @@
               "badge_bg": "#f3e8ff",
               "badge_color": "#7e22ce",
               "title": "Paquete x 2 Frascos",
-              "subtitle": "Ideal para renovar piel y cabello ($72.450 c/u)",
+              "subtitle": "Ideal para renovar piel y cabello ($89.900 c/u)",
               "default_asset": "resveratrol_pkg_2.png",
-              "price": "$144.900",
+              "price": "$179.800",
               "compare_price": "$203.000",
-              "savings_text": "Ahorras $58.100 (29% OFF · $72.450 c/u)",
+              "savings_text": "Ahorras $58.100 (29% OFF · $89.900 c/u)",
               "btn_text": "COMPRAR AHORA",
               "btn_style": "green",
               "modal_title": "Paquete x 2 Frascos (1.000 ml)",
@@ -1176,32 +1176,32 @@
             "settings": {
               "row_num": "1",
               "stars": 5,
-              "author": "Juliana Posada",
+              "author": "Patricia Elena Bedoya",
               "city": "Cliente verificado · Medellín",
               "quote": "“Llevo un mes tomando mi copita en ayunas y la piel del rostro se me ve mucho más hidratada y pareja. Además el sabor a uva con ciruela es riquísimo.”",
-              "avatar_preset": "person_woman1"
+              "avatar_preset": "avatar_p11"
             }
           },
           "res_rev_2": {
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Óscar Iván Delgado",
+              "stars": 4.7,
+              "author": "Jorge Enrique Botero",
               "city": "Cliente verificado · Bogotá",
               "quote": "“Me lo recomendaron por el tema cardiovascular y la digestión. Al ser líquido no me cae pesado como las cápsulas y la fibra prebiótica me ha sentado de maravilla.”",
-              "avatar_preset": "person_man1"
+              "avatar_preset": "avatar_p12"
             }
           },
           "res_rev_3": {
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Lucía Fernanda Tobón",
+              "stars": 4.9,
+              "author": "Diana Carolina Londoño",
               "city": "Cliente verificado · Cali",
               "quote": "“Se me caía muchísimo el cabello al peinarme y las uñas se me partían. Con el paquete de 2 frascos de Resveratrol y Biotina ya noto el cambio increíble.”",
-              "avatar_preset": "pet_cat1"
+              "avatar_preset": "avatar_p13"
             }
           },
           "res_rev_4": {
@@ -1209,32 +1209,32 @@
             "settings": {
               "row_num": "1",
               "stars": 5,
-              "author": "Humberto Saldarriaga",
+              "author": "Fernando José Navarro",
               "city": "Cliente verificado · Bucaramanga",
               "quote": "“Excelente presentación de 500 ml sin azúcar añadida. Pedí el combo de 3 frascos para compartir con mi esposa y nos llegó al segundo día con pago contraentrega.”",
-              "avatar_preset": "person_senior_man"
+              "avatar_preset": "avatar_p14"
             }
           },
           "res_rev_5": {
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Patricia Elena Yepes",
+              "stars": 4.8,
+              "author": "Adriana Lucía Agudelo",
               "city": "Cliente verificado · Pereira",
               "quote": "“A mis 56 años sentía la piel muy reseca por el sol. Combinar resveratrol con colágeno hidrolizado y biotina en una sola toma diaria me facilitó toda la rutina.”",
-              "avatar_preset": "person_senior_woman"
+              "avatar_preset": "avatar_p15"
             }
           },
           "res_rev_6": {
             "type": "review_item",
             "settings": {
               "row_num": "1",
-              "stars": 5,
-              "author": "Mateo Cifuentes",
+              "stars": 4.5,
+              "author": "Mauricio Javier Acosta",
               "city": "Cliente verificado · Manizales",
               "quote": "“Entreno al aire libre y buscaba un antioxidante real. Se siente la vitalidad desde la segunda semana y me dio confianza ver el registro INVIMA en la botella.”",
-              "avatar_preset": "landscape_mountain"
+              "avatar_preset": "avatar_p16"
             }
           },
           "res_rev_7": {
@@ -1242,32 +1242,32 @@
             "settings": {
               "row_num": "2",
               "stars": 5,
-              "author": "Adriana Marcela Cruz",
+              "author": "Silvia Lorena Bermúdez",
               "city": "Cliente verificado · Barranquilla",
               "quote": "“El calor de la costa me resecaba mucho el rostro. Desde que tomo Resveratrol todas las mañanas siento la cara más luminosa y firme.”",
-              "avatar_preset": "landscape_beach"
+              "avatar_preset": "avatar_p17"
             }
           },
           "res_rev_8": {
             "type": "review_item",
             "settings": {
               "row_num": "2",
-              "stars": 5,
-              "author": "Familia Cardona Giraldo",
+              "stars": 4.9,
+              "author": "Gustavo Adolfo Sánchez",
               "city": "Cliente verificado · Armenia",
               "quote": "“Compramos los 3 frascos en promoción. El mensajero llegó puntual, revisamos los sellos de seguridad y pagamos en efectivo en la puerta.”",
-              "avatar_preset": "family1"
+              "avatar_preset": "avatar_p18"
             }
           },
           "res_rev_9": {
             "type": "review_item",
             "settings": {
               "row_num": "2",
-              "stars": 5,
-              "author": "Valeria Botero",
+              "stars": 4.6,
+              "author": "Marcela Viviana Córdoba",
               "city": "Cliente verificado · Envigado",
               "quote": "“Me encanta que no tiene azúcar ni deja sabor amargo. Lo mezclo en agua bien fría y es mi momento favorito de autocuidado en la mañana.”",
-              "avatar_preset": "pet_dog1"
+              "avatar_preset": "avatar_p19"
             }
           },
           "res_rev_10": {
@@ -1275,21 +1275,21 @@
             "settings": {
               "row_num": "2",
               "stars": 5,
-              "author": "Héctor Fabio Quintero",
+              "author": "Rodrigo Alberto Arias",
               "city": "Cliente verificado · Ibagué",
               "quote": "“Trabajo bajo mucho estrés y notaba cansancio constante. Este elixir antioxidante me ayudó a sentirme más liviano, activo y con mejor digestión.”",
-              "avatar_preset": "person_man2"
+              "avatar_preset": "avatar_p20"
             }
           },
           "res_rev_11": {
             "type": "review_item",
             "settings": {
               "row_num": "2",
-              "stars": 5,
-              "author": "Lorena Villalobos",
+              "stars": 4.8,
+              "author": "Ximena Paola Valderrama",
               "city": "Cliente verificado · Cartagena",
               "quote": "“Había gastado fortuna en sueros tópicos y me faltaba nutrir la piel desde adentro. Con Resveratrol y Colágeno el cambio en firmeza se nota muchísimo.”",
-              "avatar_preset": "person_woman2"
+              "avatar_preset": "avatar_p21"
             }
           },
           "res_rev_12": {
@@ -1297,10 +1297,10 @@
             "settings": {
               "row_num": "2",
               "stars": 5,
-              "author": "Dora Inés Velásquez",
+              "author": "Eduardo Antonio Rojas",
               "city": "Cliente verificado · Villavicencio",
               "quote": "“Súper recomendado el paquete de 2 frascos, sale muy económico por unidad y el acompañamiento por WhatsApp con el número de guía fue excelente.”",
-              "avatar_preset": "pet_dog2"
+              "avatar_preset": "avatar_p22"
             }
           },
           "res_row_1": {

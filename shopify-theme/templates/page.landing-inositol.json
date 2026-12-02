@@ -145,11 +145,11 @@
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Valeria Montoya",
+            "stars": 4.8,
+            "author": "Camila Andrea Palacio",
             "city": "Medellín",
             "quote": "Llevaba meses con antojos terribles de dulce por las tardes y el abdomen inflamado. Con el primer tarro de Orebitol noté el cambio en menos de dos semanas.",
-            "avatar_preset": "person_woman1"
+            "avatar_preset": "avatar_p16"
           }
         },
         "ino_rev_2": {
@@ -157,32 +157,32 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Camila Ospina",
+            "author": "Laura Valentina Ríos",
             "city": "Bogotá",
             "quote": "Mi ginecóloga me recomendó tomar inositol con ácido fólico y este viene completísimo. El sabor a limón es súper suave y me ayudó muchísimo con mi ciclo.",
-            "avatar_preset": "person_woman2"
+            "avatar_preset": "avatar_p17"
           }
         },
         "ino_rev_3": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Daniela Quintero",
+            "stars": 4.6,
+            "author": "María Fernanda Escobar",
             "city": "Cali",
             "quote": "Me encantó que trae biotina y complejo B en la misma fórmula. Se me dejó de caer tanto el cabello y me siento con energía estable todo el día.",
-            "avatar_preset": "person_woman3"
+            "avatar_preset": "avatar_p18"
           }
         },
         "ino_rev_4": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Paula Andrea Gómez",
+            "stars": 4.9,
+            "author": "Stefanny Paola Muñoz",
             "city": "Barranquilla",
             "quote": "Pedí el paquete x2 con pago contraentrega y llegó en 2 días. Excelente presentación de 600 gramos, rinde exacto el mes por tarro.",
-            "avatar_preset": "person_woman4"
+            "avatar_preset": "avatar_p19"
           }
         },
         "ino_rev_5": {
@@ -190,32 +190,32 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Juliana Restrepo",
+            "author": "Angélica María Beltrán",
             "city": "Pereira",
             "quote": "Sufro de SOP y siempre batallaba con brotes en el mentón. Desde que empecé mi segundo frasco la piel se me ve mucho más limpia y tranquila.",
-            "avatar_preset": "person_woman5"
+            "avatar_preset": "avatar_p20"
           }
         },
         "ino_rev_6": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Natalia Vargas",
+            "stars": 4.7,
+            "author": "Yuliana Andrea Lozano",
             "city": "Bucaramanga",
             "quote": "Lo disuelvo en agua fría después del desayuno y sabe delicioso. Ya no me da ese bajón de sueño ni ganas de comer harinas a las 4 pm.",
-            "avatar_preset": "person_woman6"
+            "avatar_preset": "avatar_p21"
           }
         },
         "ino_rev_7": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Laura Cristina Mejía",
+            "stars": 4.5,
+            "author": "Tatiana Marcela Franco",
             "city": "Manizales",
             "quote": "Muy práctico que sea en polvo porque no tengo que tomarme 4 cápsulas diarias. El envío incluido sin sorpresas es un plus enorme.",
-            "avatar_preset": "person_woman1"
+            "avatar_preset": "avatar_p22"
           }
         },
         "ino_rev_8": {
@@ -223,32 +223,32 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Sofía Castañeda",
+            "author": "Daniela Sofía Cortés",
             "city": "Cartagena",
             "quote": "Tenía mucha retención de líquidos antes del periodo y con Inositol Orebitol me siento súper desinflamada. Lo recomiendo a ojo cerrado.",
-            "avatar_preset": "person_woman2"
+            "avatar_preset": "avatar_p23"
           }
         },
         "ino_rev_9": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Alejandra Bermúdez",
+            "stars": 4.9,
+            "author": "Karen Julieth Bautista",
             "city": "Ibagué",
             "quote": "Compré el kit de 3 frascos para compartir con mi hermana y nos salió buenísimo. A ambas nos reguló el apetito y mejoró el descanso.",
-            "avatar_preset": "person_woman3"
+            "avatar_preset": "avatar_p24"
           }
         },
         "ino_rev_10": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Mariana Salazar",
+            "stars": 4.8,
+            "author": "Katherine Vanessa Mora",
             "city": "Cúcuta",
             "quote": "Me daba miedo comprar por internet pero al pagar contraentrega en efectivo quedé tranquila. El producto venía sellado con su registro INVIMA.",
-            "avatar_preset": "person_woman4"
+            "avatar_preset": "avatar_p25"
           }
         },
         "ino_rev_11": {
@@ -256,21 +256,21 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Tatiana Rodríguez",
+            "author": "Lina Marcela Pacheco",
             "city": "Villavicencio",
             "quote": "La diferencia en mi estado de ánimo y mis uñas ha sido increíble. La mezcla de inositol con B12 y biotina realmente se nota.",
-            "avatar_preset": "person_woman5"
+            "avatar_preset": "avatar_p26"
           }
         },
         "ino_rev_12": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Andrea Cárdenas",
+            "stars": 4.7,
+            "author": "Melissa Andrea Fajardo",
             "city": "Pasto",
             "quote": "Ya voy por mi tercer tarro y no lo cambio. Mi metabolismo volvió a responder y ya no sufro de ansiedad nocturna por comida.",
-            "avatar_preset": "person_woman6"
+            "avatar_preset": "avatar_p27"
           }
         },
         "ino_row_1": {
@@ -458,7 +458,7 @@
         "show_sticky_bar": true,
         "topbar_text": "🌸 FÓRMULA HORMONAL Y METABÓLICA CON REGISTRO INVIMA · 📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · ",
         "logo_height": 38,
-        "hero_rating": "4.9/5 · +8.900 clientas felices",
+        "hero_rating": "4.9/5",
         "hero_reviews_count": "· +8.900 clientas felices",
         "hero_invima_badge": "Registro Oficial INVIMA",
         "hero_title_highlight_pc": "Equilibra tus hormonas y frena los antojos:",

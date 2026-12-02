@@ -87,9 +87,9 @@
             "title": "1 Frasco Citrato de Magnesio",
             "subtitle": "Fase inicial relajante (500 ml · 25 porciones)",
             "default_asset": "citrato_pkg_1.png",
-            "price": "$84.900",
-            "compare_price": "$110.000",
-            "savings_text": "Ahorras $25.100 (23% OFF · Envío incluido)",
+            "price": "$101.031",
+            "compare_price": "$127.500",
+            "savings_text": "Ahorras $26.469 (21% OFF · Envío incluido)",
             "btn_text": "COMPRAR AHORA →",
             "btn_style": "dark",
             "modal_title": "1 Frasco N3W L1F3 Mg (500 ml)",
@@ -107,15 +107,15 @@
             "badge_bg": "#bbf7d0",
             "badge_color": "#166534",
             "title": "Paquete x 2 Frascos",
-            "subtitle": "Ideal para consolidar descanso y relajación ($72.450 c/u)",
+            "subtitle": "Ideal para consolidar descanso y relajación ($89.900 c/u)",
             "default_asset": "citrato_pkg_2.png",
-            "price": "$144.900",
-            "compare_price": "$220.000",
-            "savings_text": "Ahorras $75.100 (34% OFF · Envío incluido)",
+            "price": "$179.800",
+            "compare_price": "$255.000",
+            "savings_text": "Ahorras $75.200 (34% OFF · Envío incluido)",
             "btn_text": "COMPRAR AHORA →",
             "btn_style": "cta",
             "modal_title": "Paquete x 2 Frascos (1.000 ml)",
-            "modal_subtitle": "RECOMENDADO · 50 porciones · Ahorras $75.100",
+            "modal_subtitle": "RECOMENDADO · 50 porciones · Ahorras $75.200",
             "modal_sub_color": "#22c55e"
           }
         },
@@ -129,15 +129,15 @@
             "badge_bg": "#d1fae5",
             "badge_color": "#047857",
             "title": "Paquete x 3 Frascos",
-            "subtitle": "Tratamiento intensivo neuromuscular ($61.633 c/u)",
+            "subtitle": "Tratamiento intensivo neuromuscular ($73.750 c/u)",
             "default_asset": "citrato_pkg_3.png",
-            "price": "$184.900",
-            "compare_price": "$330.000",
-            "savings_text": "Máximo Ahorro: $145.100 (44% OFF · Envío incluido)",
+            "price": "$221.250",
+            "compare_price": "$382.500",
+            "savings_text": "Máximo Ahorro: $161.250 (44% OFF · Envío incluido)",
             "btn_text": "COMPRAR AHORA →",
             "btn_style": "dark",
             "modal_title": "Paquete x 3 Frascos (1.500 ml)",
-            "modal_subtitle": "MÁXIMO AHORRO · 75 porciones · Ahorras $145.100",
+            "modal_subtitle": "MÁXIMO AHORRO · 75 porciones · Ahorras $161.250",
             "modal_sub_color": "#34d399"
           }
         },
@@ -146,43 +146,43 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Patricia Elena Gómez",
+            "author": "Jhon Jairo Perdomo",
             "city": "Bogotá",
             "quote": "Sufría de insomnio terrible y me despertaba a las 3 am sin poder volver a dormir. Con una copa de Citrato N3W L1F3 en la noche descanso de corrido.",
-            "avatar_preset": "person_woman1"
+            "avatar_preset": "avatar_p31"
           }
         },
         "cit_rev_2": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Andrés Felipe Salgado",
+            "stars": 4.6,
+            "author": "Liliana Patricia Galvis",
             "city": "Medellín",
             "quote": "Los calambres en las pantorrillas después de entrenar desaparecieron en la primera semana. Además el sabor a naranja con menta es súper refrescante.",
-            "avatar_preset": "person_man1"
+            "avatar_preset": "avatar_p32"
           }
         },
         "cit_rev_3": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Mónica Lucía Velasco",
+            "stars": 4.9,
+            "author": "Wilson Andrés Caicedo",
             "city": "Cali",
             "quote": "Tenía mucha tensión en el cuello por el estrés del trabajo. Desde que tomo los 400 mg líquidos me siento mucho más serena y relajada.",
-            "avatar_preset": "person_woman2"
+            "avatar_preset": "avatar_p33"
           }
         },
         "cit_rev_4": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Carlos Alberto Rincón",
+            "stars": 4.8,
+            "author": "Marisol Cristina Ortega",
             "city": "Pereira",
             "quote": "Pedí el paquete x2 contraentrega y llegó en 2 días sellado. Me gustó que no cae pesado al estómago como las pastillas de magnesio.",
-            "avatar_preset": "person_man2"
+            "avatar_preset": "avatar_p34"
           }
         },
         "cit_rev_5": {
@@ -190,32 +190,32 @@
           "settings": {
             "row_num": "1",
             "stars": 5,
-            "author": "Diana Carolina Pineda",
+            "author": "Édgar Mauricio Parra",
             "city": "Barranquilla",
             "quote": "La mezcla con manzanilla y menta se siente deliciosa y también me ayudó muchísimo con la digestión pesada de las noches.",
-            "avatar_preset": "person_woman3"
+            "avatar_preset": "avatar_p35"
           }
         },
         "cit_rev_6": {
           "type": "review_item",
           "settings": {
             "row_num": "1",
-            "stars": 5,
-            "author": "Luis Fernando Quiceno",
+            "stars": 4.5,
+            "author": "Sonia Esperanza Marín",
             "city": "Bucaramanga",
             "quote": "Excelente concentración de 400 mg por porción. Ya es parte fija de mi rutina nocturna y el envío incluido es un gran punto a favor.",
-            "avatar_preset": "person_man3"
+            "avatar_preset": "avatar_p36"
           }
         },
         "cit_rev_7": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Gloria Esperanza Mora",
+            "stars": 4.9,
+            "author": "Juan Pablo Aristizábal",
             "city": "Manizales",
             "quote": "Se lo compré a mi mamá para sus piernas cansadas en las noches y quedó feliz. Duerme mucho mejor desde el quinto día.",
-            "avatar_preset": "person_woman4"
+            "avatar_preset": "avatar_p37"
           }
         },
         "cit_rev_8": {
@@ -223,7 +223,7 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Juan Sebastián Correa",
+            "author": "Rocío del Carmen Silva",
             "city": "Cartagena",
             "quote": "Muy práctico de tomar, sin sabor metálico y con entrega rápida contraentrega. El kit de 3 botellas sale súper rentable.",
             "avatar_preset": "person_man1"
@@ -233,11 +233,11 @@
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Vanessa Suárez",
+            "stars": 4.7,
+            "author": "Cristian Camilo Solano",
             "city": "Ibagué",
             "quote": "Antes me levantaba cansada incluso durmiendo 8 horas. Con el citrato de magnesio N3W L1F3 el descanso se siente de verdad reparador.",
-            "avatar_preset": "person_woman5"
+            "avatar_preset": "person_woman1"
           }
         },
         "cit_rev_10": {
@@ -245,7 +245,7 @@
           "settings": {
             "row_num": "2",
             "stars": 5,
-            "author": "Mauricio Patiño",
+            "author": "Ángela María Quiroga",
             "city": "Villavicencio",
             "quote": "Trabajo bajo mucho estrés y me daba taquicardia leve o nerviosismo. El magnesio con manzanilla me devolvió la calma.",
             "avatar_preset": "person_man2"
@@ -255,22 +255,22 @@
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Angela María Torres",
+            "stars": 4.8,
+            "author": "Víctor Hugo Sandoval",
             "city": "Pasto",
             "quote": "Producto original con registro INVIMA y excelente sabor cítrico. Lo recomiendo totalmente.",
-            "avatar_preset": "person_woman6"
+            "avatar_preset": "person_woman2"
           }
         },
         "cit_rev_12": {
           "type": "review_item",
           "settings": {
             "row_num": "2",
-            "stars": 5,
-            "author": "Ricardo León Castro",
+            "stars": 4.9,
+            "author": "Margarita Rosa León",
             "city": "Cúcuta",
             "quote": "Había probado cápsulas sin resultado; este formato líquido de 400 mg se absorbe rapidísimo y sí se nota la diferencia.",
-            "avatar_preset": "person_man3"
+            "avatar_preset": "person_senior_woman"
           }
         },
         "cit_row_1": {
@@ -458,7 +458,7 @@
         "show_sticky_bar": true,
         "topbar_text": "🌿 400 MG CITRATO DE MAGNESIO + MANZANILLA · 📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · ",
         "logo_height": 38,
-        "hero_rating": "4.9/5 · +12.800 clientes felices",
+        "hero_rating": "4.9/5",
         "hero_reviews_count": "· +12.800 clientes felices",
         "hero_invima_badge": "Registro Oficial INVIMA",
         "hero_title_highlight_pc": "Duerme profundo y relaja tus músculos:",
@@ -468,10 +468,10 @@
         "hero_desc_mob": "Fórmula líquida pura con 400 mg de Citrato de Magnesio por porción, Manzanilla, Menta y Complejo Vitamínico. Refrescante sabor a naranja.",
         "hero_benefits_eyebrow": "BENEFICIOS",
         "hero_price_label": "PRECIO ESPECIAL DE HOY",
-        "hero_price_main": "$84.900",
-        "hero_price_compare": "$110.000",
-        "hero_discount_badge": "-23%",
-        "hero_savings_text": "Ahorras $25.100",
+        "hero_price_main": "$101.031",
+        "hero_price_compare": "$127.500",
+        "hero_discount_badge": "-21%",
+        "hero_savings_text": "Ahorras $26.469",
         "hero_shipping_note": "Envío prioritario incluido · Pagas en efectivo",
         "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
         "why_eyebrow": "POR QUÉ ELEGIR N3W L1F3 MG",
