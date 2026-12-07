@@ -1,0 +1,163 @@
+<!-- 8. PASOS DE PAGO CONTRAENTREGA -->
+<section class="sf-cod-steps-section sf-serum-section" {{ section.shopify_attributes }}>
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="sf-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="sf-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="sf-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="sf-cod-grid">
+      {%- for block in section.blocks -%}
+{%- if block.type == 'item_step' -%}
+{% if block.settings.title != blank %}
+      <div class="sf-cod-step-card" {{ block.shopify_attributes }} {% if block.settings.wtv_bg != blank or block.settings.wtv_color != blank %}style="{% if block.settings.wtv_bg != blank %}background:{{ block.settings.wtv_bg }} !important;{% endif %}{% if block.settings.wtv_color != blank %}color:{{ block.settings.wtv_color }} !important;{% endif %}"{% endif %}>
+        <div class="sf-cod-icon-wrap">
+          {% if block.settings.icon_svg != blank %}{{ block.settings.icon_svg }}{% else %}<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>{% endif %}
+        </div>
+        {% if block.settings.title != blank %}
+          <h4>{{ block.settings.title }}</h4>
+        {% endif %}
+        {% if block.settings.desc != blank %}
+          <p>{{ block.settings.desc }}</p>
+        {% endif %}
+      </div>
+{% endif %}
+{%- endif -%}
+{%- endfor -%}
+
+      
+
+      
+
+    </div>
+
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "8. Pasos Contraentrega",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "PROCESO 100% SEGURO"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "¿Cómo funciona el Pago Contraentrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Lead Sección",
+      "default": "Comprar en World TV es transparente, rápido y sin riesgos: no necesitas tarjetas de crédito ni transferencias previas."
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item_step",
+      "name": "Paso",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Paso - Título",
+          "default": "1. Eliges tu Paquete"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Paso - Detalle",
+          "default": "Diligencias el formulario con tu dirección de entrega y seleccionas la cantidad deseada."
+        },
+        {
+          "type": "html",
+          "id": "icon_svg",
+          "label": "Ícono (código SVG, avanzado)"
+        },
+        {
+          "type": "color",
+          "id": "wtv_bg",
+          "label": "Color de fondo de este cuadro"
+        },
+        {
+          "type": "color",
+          "id": "wtv_color",
+          "label": "Color de texto de este cuadro"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}
+{% endschema %}
+

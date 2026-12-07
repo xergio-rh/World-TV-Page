@@ -1,0 +1,515 @@
+{
+ "sections": {
+ "main_replica": {
+ "type": "landing-inositol-replica",
+ "blocks": {
+ "ino_hb_1": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "heart",
+ "title": "Equilibrio hormonal y ciclo regular",
+ "subtitle": "Acompaña tu bienestar femenino diario"
+ }
+ },
+ "ino_hb_2": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "droplets",
+ "title": "1.000 mg de Inositol + Ácido Fólico",
+ "subtitle": "Fórmula en polvo sabor a limón · 600 g"
+ }
+ },
+ "ino_hb_3": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "shield",
+ "title": "Registro Sanitario INVIMA oficial",
+ "subtitle": "Con Biotina, B12 y Complejo B"
+ }
+ },
+ "ino_hb_4": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "sparkles",
+ "title": "Menos antojos, piel y cabello fuertes",
+ "subtitle": "30 porciones · Cero azúcar añadida"
+ }
+ },
+ "ino_ing_1": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "inositol_ing_inositol.png",
+ "title": "Inositol (1.000 mg)",
+ "desc": "Favorece la sensibilidad a la insulina, ayuda a controlar los antojos de dulce y acompaña el balance hormonal femenino."
+ }
+ },
+ "ino_ing_2": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "inositol_ing_folico.png",
+ "title": "Ácido Fólico (400 mcg)",
+ "desc": "Vitamina B9 esencial para la regeneración celular, la salud reproductiva y la estabilidad del ciclo mensual."
+ }
+ },
+ "ino_ing_3": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "inositol_ing_biotina.png",
+ "title": "Biotina",
+ "desc": "Nutriente clave para frenar la caída del cabello, fortalecer las uñas y mantener una piel más luminosa."
+ }
+ },
+ "ino_ing_4": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "inositol_ing_b12.png",
+ "title": "Vitamina B12",
+ "desc": "Apoya la producción de energía celular, reduce el cansancio y contribuye al bienestar del sistema nervioso."
+ }
+ },
+ "ino_ing_5": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "inositol_ing_complejob.png",
+ "title": "Complejo B (B1, B2, Niacina, B6)",
+ "desc": "Sinergia vitamínica que optimiza el metabolismo energético y potencia la asimilación diaria del Inositol."
+ }
+ },
+ "ino_kit_1": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 1,
+ "variant_id": "47972060758190",
+ "is_featured": false,
+ "badge_text": "OPCIÓN INDIVIDUAL · 30 DÍAS",
+ "badge_bg": "#fce7f3",
+ "badge_color": "#9d174d",
+ "title": "1 Frasco Inositol Orebitol",
+ "subtitle": "Tratamiento de inicio para 30 porciones (600 g)",
+ "default_asset": "inositol_pkg_1.png",
+ "price": "$94.900",
+ "compare_price": "$118.000",
+ "savings_text": "Ahorras $23.100 (20% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "dark",
+ "modal_title": "1 Frasco Orebitol (600 g)",
+ "modal_subtitle": "30 porciones sabor a limón · Envío incluido",
+ "modal_sub_color": "#f472b6"
+ }
+ },
+ "ino_kit_2": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 2,
+ "variant_id": "47972060790958",
+ "is_featured": true,
+ "badge_text": " RECOMENDADO · 60 DÍAS",
+ "badge_bg": "#fbcfe8",
+ "badge_color": "#9d174d",
+ "title": "Paquete x 2 Frascos",
+ "subtitle": "Ideal para consolidar tu equilibrio hormonal ($82.450 c/u)",
+ "default_asset": "inositol_pkg_2.png",
+ "price": "$164.900",
+ "compare_price": "$236.000",
+ "savings_text": "Ahorras $71.100 (30% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "cta",
+ "modal_title": "Paquete x 2 Frascos (1.200 g)",
+ "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $71.100",
+ "modal_sub_color": "#ec4899"
+ }
+ },
+ "ino_kit_3": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 3,
+ "variant_id": "47972060823726",
+ "is_featured": false,
+ "badge_text": "MÁXIMO AHORRO · 90 DÍAS",
+ "badge_bg": "#d1fae5",
+ "badge_color": "#047857",
+ "title": "Paquete x 3 Frascos",
+ "subtitle": "Tratamiento metabólico intensivo ($71.633 c/u)",
+ "default_asset": "inositol_pkg_3.png",
+ "price": "$214.900",
+ "compare_price": "$354.000",
+ "savings_text": "Máximo Ahorro: $139.100 (39% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "dark",
+ "modal_title": "Paquete x 3 Frascos (1.800 g)",
+ "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $139.100",
+ "modal_sub_color": "#34d399"
+ }
+ },
+ "ino_rev_1": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.8,
+ "author": "Camila Andrea Palacio",
+ "city": "Medellín",
+ "quote": "Llevaba meses con antojos terribles de dulce por las tardes y el abdomen inflamado. Con el primer tarro de Orebitol noté el cambio en menos de dos semanas.",
+ "avatar_preset": "avatar_p16"
+ }
+ },
+ "ino_rev_2": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Laura Valentina Ríos",
+ "city": "Bogotá",
+ "quote": "Mi ginecóloga me recomendó tomar inositol con ácido fólico y este viene completísimo. El sabor a limón es súper suave y me ayudó muchísimo con mi ciclo.",
+ "avatar_preset": "avatar_p17"
+ }
+ },
+ "ino_rev_3": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.6,
+ "author": "María Fernanda Escobar",
+ "city": "Cali",
+ "quote": "Me encantó que trae biotina y complejo B en la misma fórmula. Se me dejó de caer tanto el cabello y me siento con energía estable todo el día.",
+ "avatar_preset": "avatar_p18"
+ }
+ },
+ "ino_rev_4": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.9,
+ "author": "Stefanny Paola Muñoz",
+ "city": "Barranquilla",
+ "quote": "Pedí el paquete x2 con pago contraentrega y llegó en 2 días. Excelente presentación de 600 gramos, rinde exacto el mes por tarro.",
+ "avatar_preset": "avatar_p19"
+ }
+ },
+ "ino_rev_5": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Angélica María Beltrán",
+ "city": "Pereira",
+ "quote": "Sufro de SOP y siempre batallaba con brotes en el mentón. Desde que empecé mi segundo frasco la piel se me ve mucho más limpia y tranquila.",
+ "avatar_preset": "avatar_p20"
+ }
+ },
+ "ino_rev_6": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.7,
+ "author": "Yuliana Andrea Lozano",
+ "city": "Bucaramanga",
+ "quote": "Lo disuelvo en agua fría después del desayuno y sabe delicioso. Ya no me da ese bajón de sueño ni ganas de comer harinas a las 4 pm.",
+ "avatar_preset": "avatar_p21"
+ }
+ },
+ "ino_rev_7": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.5,
+ "author": "Tatiana Marcela Franco",
+ "city": "Manizales",
+ "quote": "Muy práctico que sea en polvo porque no tengo que tomarme 4 cápsulas diarias. El envío incluido sin sorpresas es un plus enorme.",
+ "avatar_preset": "avatar_p22"
+ }
+ },
+ "ino_rev_8": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Daniela Sofía Cortés",
+ "city": "Cartagena",
+ "quote": "Tenía mucha retención de líquidos antes del periodo y con Inositol Orebitol me siento súper desinflamada. Lo recomiendo a ojo cerrado.",
+ "avatar_preset": "avatar_p23"
+ }
+ },
+ "ino_rev_9": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.9,
+ "author": "Karen Julieth Bautista",
+ "city": "Ibagué",
+ "quote": "Compré el kit de 3 frascos para compartir con mi hermana y nos salió buenísimo. A ambas nos reguló el apetito y mejoró el descanso.",
+ "avatar_preset": "avatar_p24"
+ }
+ },
+ "ino_rev_10": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.8,
+ "author": "Katherine Vanessa Mora",
+ "city": "Cúcuta",
+ "quote": "Me daba miedo comprar por internet pero al pagar contraentrega en efectivo quedé tranquila. El producto venía sellado con su registro INVIMA.",
+ "avatar_preset": "avatar_p25"
+ }
+ },
+ "ino_rev_11": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Lina Marcela Pacheco",
+ "city": "Villavicencio",
+ "quote": "La diferencia en mi estado de ánimo y mis uñas ha sido increíble. La mezcla de inositol con B12 y biotina realmente se nota.",
+ "avatar_preset": "avatar_p26"
+ }
+ },
+ "ino_rev_12": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.7,
+ "author": "Melissa Andrea Fajardo",
+ "city": "Pasto",
+ "quote": "Ya voy por mi tercer tarro y no lo cambio. Mi metabolismo volvió a responder y ya no sufro de ansiedad nocturna por comida.",
+ "avatar_preset": "avatar_p27"
+ }
+ },
+ "ino_row_1": {
+ "type": "table_row",
+ "settings": {
+ "feature": "1.000 mg de Inositol por porción diaria",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ino_row_2": {
+ "type": "table_row",
+ "settings": {
+ "feature": "400 mcg de Ácido Fólico + Biotina incluidos",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ino_row_3": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Complejo B completo (B1, B2, Niacina, B6, B12)",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ino_row_4": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Fórmula en polvo sabor a limón · 600 g (30 tomas)",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ino_row_5": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Registro Sanitario INVIMA oficial en Colombia",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ino_row_6": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Envío incluido + Pago contraentrega en casa",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ino_faq_1": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Para qué sirve el Inositol Orebitol?",
+ "answer": "Es una mezcla nutricional en polvo con 1.000 mg de Inositol, 400 mcg de Ácido Fólico, Biotina y Vitaminas del Complejo B diseñada para apoyar el equilibrio hormonal femenino, mejorar la sensibilidad a la insulina, reducir antojos de azúcar y fortalecer piel, cabello y uñas.",
+ "open_default": true
+ }
+ },
+ "ino_faq_2": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cómo se prepara y cuál es la dosis diaria?",
+ "answer": "Disuelve 1 cucharada dosificadora (20 g) en un vaso con agua fría o a temperatura ambiente (200 ml), mezcla bien y consume una vez al día, preferiblemente en la mañana o antes de tu comida principal. Cada tarro de 600 g rinde 30 porciones.",
+ "open_default": false
+ }
+ },
+ "ino_faq_3": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿A qué sabe el Inositol Orebitol?",
+ "answer": "Tiene un refrescante y suave sabor a limón que se disuelve fácilmente sin dejar grumos ni sensación pesada en el estómago.",
+ "open_default": false
+ }
+ },
+ "ino_faq_4": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿En cuánto tiempo se empiezan a notar los cambios?",
+ "answer": "Muchas clientas reportan menor ansiedad por dulce y menos hinchazón desde las primeras 2 semanas. Los beneficios más profundos en regularidad del ciclo, piel y cabello se consolidan entre la semana 4 y la semana 8 de uso continuo.",
+ "open_default": false
+ }
+ },
+ "ino_faq_5": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Tiene Registro Sanitario INVIMA en Colombia?",
+ "answer": "Sí, Inositol Orebitol cuenta con Registro Sanitario INVIMA vigente en Colombia y se entrega totalmente sellado de fábrica.",
+ "open_default": false
+ }
+ },
+ "ino_faq_6": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿El envío tiene costo adicional o se paga por adelantado?",
+ "answer": "No. Todos nuestros kits tienen envío incluido a cualquier ciudad o municipio de Colombia y puedes pagar 100% contraentrega en efectivo cuando recibas el pedido en tu puerta.",
+ "open_default": false
+ }
+ },
+ "ino_faq_7": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuánto tarda en llegar mi pedido?",
+ "answer": "Despachamos de inmediato desde nuestra bodega en Colombia con transportadoras aliadas (Servientrega, Coordinadora o Envía). El tiempo estimado de entrega es de 24 a 72 horas hábiles según tu ciudad.",
+ "open_default": false
+ }
+ }
+ },
+ "block_order": [
+ "ino_hb_1",
+ "ino_hb_2",
+ "ino_hb_3",
+ "ino_hb_4",
+ "ino_ing_1",
+ "ino_ing_2",
+ "ino_ing_3",
+ "ino_ing_4",
+ "ino_ing_5",
+ "ino_kit_1",
+ "ino_kit_2",
+ "ino_kit_3",
+ "ino_rev_1",
+ "ino_rev_2",
+ "ino_rev_3",
+ "ino_rev_4",
+ "ino_rev_5",
+ "ino_rev_6",
+ "ino_rev_7",
+ "ino_rev_8",
+ "ino_rev_9",
+ "ino_rev_10",
+ "ino_rev_11",
+ "ino_rev_12",
+ "ino_row_1",
+ "ino_row_2",
+ "ino_row_3",
+ "ino_row_4",
+ "ino_row_5",
+ "ino_row_6",
+ "ino_faq_1",
+ "ino_faq_2",
+ "ino_faq_3",
+ "ino_faq_4",
+ "ino_faq_5",
+ "ino_faq_6",
+ "ino_faq_7"
+ ],
+ "settings": {
+ "color_bg_dark": "#09090b",
+ "color_bg_light": "#fff7fb",
+ "color_bg_kits": "#fce7f3",
+ "color_brand": "#db2777",
+ "color_cyan": "#ec4899",
+ "color_text_dark": "#130921",
+ "color_text_light": "#faf8ff",
+ "color_cta_start": "#10b981",
+ "color_cta_end": "#059669",
+ "color_cta_text": "#ffffff",
+ "color_btn_dark": "#130921",
+ "color_savings": "#16a34a",
+ "font_heading": "Plus Jakarta Sans",
+ "font_body": "Inter",
+ "h1_size_pc": 52,
+ "h1_size_mob": 28,
+ "h2_size_pc": 48,
+ "h2_size_mob": 30,
+ "body_size": 16,
+ "card_radius": 24,
+ "section_py": 88,
+ "enable_animations": true,
+ "show_topbar": true,
+ "show_header": true,
+ "show_hero": true,
+ "show_why": true,
+ "show_before_after": true,
+ "show_lifestyle": true,
+ "show_ingredients": true,
+ "show_steps": true,
+ "show_evolution": true,
+ "show_kits": true,
+ "show_reviews": true,
+ "show_comparison": true,
+ "show_security": true,
+ "show_faq": true,
+ "show_final_cta": true,
+ "show_sticky_bar": true,
+ "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · FÓRMULA HORMONAL Y METABÓLICA CON REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · ",
+ "logo_height": 38,
+ "hero_rating": "4.9/5",
+ "hero_reviews_count": "· +8.900 clientas felices",
+ "hero_invima_badge": "Registro Oficial INVIMA",
+ "hero_title_highlight_pc": "Equilibra tus hormonas y frena los antojos:",
+ "hero_title_rest_pc": "la fórmula en polvo con Inositol, Biotina y Ácido Fólico diseñada para tu bienestar diario",
+ "hero_title_highlight_mob": "Equilibra tus hormonas hoy:",
+ "hero_title_rest_mob": "Inositol Orebitol con Biotina, Ácido Fólico y B12",
+ "hero_desc_mob": "Mezcla funcional en polvo a base de harina de arroz con 1.000 mg de Inositol, 400 mcg de Ácido Fólico, Biotina y Complejo B. Refrescante sabor a limón.",
+ "hero_benefits_eyebrow": "BENEFICIOS",
+ "hero_price_label": "PRECIO ESPECIAL DE HOY",
+ "hero_price_main": "$94.900",
+ "hero_price_compare": "$118.000",
+ "hero_discount_badge": "-20%",
+ "hero_savings_text": "Ahorras $23.100",
+ "hero_shipping_note": "Envío incluido · Addi / Sistecrédito 6 cuotas",
+ "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+ "why_eyebrow": "POR QUÉ ELEGIR OREBITOL",
+ "why_title": "El aliado diario para tu",
+ "why_title_highlight": "equilibrio hormonal",
+ "why_subtitle": "Miles de mujeres en Colombia disfrutan una rutina con menos antojos, mayor ligereza y ciclos más regulares.",
+ "ba_eyebrow": "¿TE IDENTIFICAS?",
+ "ba_title": "¿Cansada de los antojos, la inflamación y el desajuste hormonal?",
+ "ba_subtitle": "Inositol Orebitol 600 g fue formulado para apoyar la sensibilidad a la insulina, nutrir tu piel y devolverle serenidad a tu organismo.",
+ "lifestyle_eyebrow": "BIENESTAR QUE SE SIENTE",
+ "lifestyle_title": "Vuelve a sentirte cómoda",
+ "lifestyle_title_highlight": "en tu propio cuerpo",
+ "lifestyle_desc": "Disfrutar de una rutina sin ansiedad por azúcar, con energía pareja y una piel más luminosa empieza por equilibrar tu nutrición cada mañana.",
+ "lifestyle_cta": "QUIERO EQUILIBRAR MI DÍA",
+ "ing_eyebrow": "FÓRMULA COMPLETA",
+ "ing_title": "5 nutrientes esenciales en",
+ "ing_title_highlight": "cada porción",
+ "ing_subtitle": "1.000 mg de Inositol y 400 mcg de Ácido Fólico potenciados con Biotina, Vitamina B12 y Complejo B en mezcla en polvo sabor a limón.",
+ "steps_title": "3 sencillos pasos en tu día",
+ "evo_title": "Así evoluciona tu bienestar con",
+ "kits_eyebrow": "ELIGE TU TRATAMIENTO",
+ "kits_title": "Kits de Inositol Orebitol con",
+ "kits_title_highlight": "Envío Incluido",
+ "kits_subtitle": "Despacho prioritario a toda Colombia · Pagas en efectivo al recibir en tu puerta",
+ "kit_img_height": 160,
+ "reviews_summary": "4.9/5 · Más de 8.900 clientas felices en toda Colombia",
+ "reviews_title": "Historias reales de quienes recuperaron su",
+ "comp_title": "¿Por qué Inositol Orebitol supera a las cápsulas comunes?",
+ "faq_title": "Preguntas frecuentes sobre Inositol Orebitol",
+ "final_cta_title": "Dale a tu cuerpo el",
+ "final_cta_highlight": "equilibrio y bienestar que merece",
+ "footer_legal": "Suplemento dietario. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. No recomendado en embarazo, lactancia ni menores de edad. Registro Sanitario INVIMA.",
+ "whatsapp_number": "573170662156",
+ "preview_modal": false
+ }
+ }
+ },
+ "order": [
+ "main_replica"
+ ]
+}

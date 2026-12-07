@@ -1,0 +1,191 @@
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .res-cod-steps-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_bg != blank %}
+    #shopify-section-{{ section.id }} .res-step-card { background-color: {{ section.settings.card_bg }} !important; }
+  {% endif %}
+  {% if section.settings.card_border != blank %}
+    #shopify-section-{{ section.id }} .res-step-card { border-color: {{ section.settings.card_border }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 7. CÓMO FUNCIONA EL PAGO CONTRAENTREGA -->
+<section class="res-cod-steps-section res-resveratrol-section" {{ section.shopify_attributes }}>
+  <div class="res-section-header">
+    {% if section.settings.tag != blank %}
+      <span class="res-section-tag">{{ section.settings.tag }}</span>
+    {% endif %}
+    {% if section.settings.title != blank %}
+      <h2 class="res-section-title">{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.lead != blank %}
+      <p class="res-section-lead">{{ section.settings.lead }}</p>
+    {% endif %}
+  </div>
+
+  <div class="res-steps-grid">
+    {%- for block in section.blocks -%}
+{%- if block.type == 'item_step' -%}
+{% if block.settings.title != blank %}
+    <div class="res-step-card" {{ block.shopify_attributes }} {% if block.settings.wtv_bg != blank or block.settings.wtv_color != blank %}style="{% if block.settings.wtv_bg != blank %}background:{{ block.settings.wtv_bg }} !important;{% endif %}{% if block.settings.wtv_color != blank %}color:{{ block.settings.wtv_color }} !important;{% endif %}"{% endif %}>
+      <div class="res-step-number">{{ forloop.index }}</div>
+      {% if block.settings.title != blank %}
+        <h3 class="res-step-title">{{ block.settings.title }}</h3>
+      {% endif %}
+      {% if block.settings.desc != blank %}
+        <p class="res-step-desc">{{ block.settings.desc }}</p>
+      {% endif %}
+    </div>
+{% endif %}
+{%- endif -%}
+{%- endfor -%}
+
+    
+
+    
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "7. Pasos Contraentrega",
+  "settings": [
+    {
+      "type": "header",
+      "content": "✍️ Encabezado"
+    },
+    {
+      "type": "text",
+      "id": "tag",
+      "label": "Etiqueta",
+      "default": "MÁXIMA SEGURIDAD Y CONFIANZA"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Comprar es fácil, rápido y 100% seguro"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Lead",
+      "default": "No necesitas tarjetas de crédito ni pagar por adelantado. Recibe en tu casa u oficina y paga en efectivo."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "card_bg",
+      "label": "Color Fondo Tarjetas"
+    },
+    {
+      "type": "color",
+      "id": "card_border",
+      "label": "Color Borde Tarjetas"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "7. Pasos Contraentrega"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item_step",
+      "name": "Paso",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Título Paso",
+          "default": "Pides en 30 Segundos"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Descripción Paso",
+          "default": "Diligencias el formulario con tu dirección de entrega y número de WhatsApp. Cero adelantos."
+        },
+        {
+          "type": "color",
+          "id": "wtv_bg",
+          "label": "Color de fondo de este cuadro"
+        },
+        {
+          "type": "color",
+          "id": "wtv_color",
+          "label": "Color de texto de este cuadro"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}
+{% endschema %}
+

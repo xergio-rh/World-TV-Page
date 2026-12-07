@@ -1,0 +1,101 @@
+{%- comment -%} Barra oficial de medios de pago (Bold, Addi, Sistecrédito 6 cuotas, Bancos) para Landings {%- endcomment -%}
+<style>
+  .wtv-lpb-wrap .product-payment-trust-bar {
+    margin: 12px 0 0 !important;
+    padding: 14px 12px !important;
+    border-radius: 16px !important;
+    text-align: center !important;
+  }
+  .wtv-lpb-wrap.wtv-lpb-dark .product-payment-trust-bar {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.5) !important;
+  }
+  .wtv-lpb-wrap.wtv-lpb-light .product-payment-trust-bar {
+    background: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: 0 10px 28px -14px rgba(15, 23, 42, 0.12) !important;
+  }
+  .wtv-lpb-wrap .p-pay-trust-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.05em !important;
+    text-transform: uppercase !important;
+    margin-bottom: 10px !important;
+    line-height: 1.3 !important;
+  }
+  .wtv-lpb-wrap.wtv-lpb-dark .p-pay-trust-header {
+    color: #f8fafc !important;
+  }
+  .wtv-lpb-wrap.wtv-lpb-light .p-pay-trust-header {
+    color: #0f172a !important;
+  }
+  .wtv-lpb-wrap .p-pay-badges-grid {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    max-width: 560px !important;
+    margin: 0 auto !important;
+  }
+  .wtv-lpb-wrap .p-pay-break-desktop,
+  .wtv-lpb-wrap .p-pay-break-mobile {
+    display: none !important;
+  }
+  .wtv-lpb-wrap .pay-logo-badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 30px !important;
+    padding: 0 8px !important;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 7px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+    box-sizing: border-box !important;
+    flex-shrink: 0 !important;
+  }
+  .wtv-lpb-wrap .pay-logo-badge svg {
+    display: block !important;
+    height: 17px !important;
+    width: auto !important;
+    max-width: 78px !important;
+    position: static !important;
+    transform: none !important;
+  }
+  .wtv-lpb-wrap .pay-logo-badge img {
+    display: block !important;
+    height: 19px !important;
+    width: auto !important;
+    max-width: 78px !important;
+    object-fit: contain !important;
+  }
+  /* Fix Bold SVG fill when multiple instances share gradient ID across hidden views */
+  .wtv-lpb-wrap .p-badge-bold svg path {
+    fill: #121E6C !important;
+  }
+  .wtv-lpb-wrap .p-badge-bold svg path:first-child,
+  .wtv-lpb-wrap .p-badge-bold svg path:nth-child(3) {
+    fill: #EE424E !important;
+  }
+  .wtv-lpb-sub {
+    margin-top: 9px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .wtv-lpb-dark .wtv-lpb-sub { color: #cbd5e1 !important; }
+  .wtv-lpb-light .wtv-lpb-sub { color: #334155 !important; }
+</style>
+
+<div class="wtv-lpb-wrap {% if theme == 'light' %}wtv-lpb-light{% else %}wtv-lpb-dark{% endif %}">
+  {% render 'product-payment-badges' %}
+  <p class="wtv-lpb-sub">
+    Paga hasta en <strong>6 cuotas</strong> con <strong>Addi</strong> o <strong>Sistecrédito</strong> · Procesado con <strong>Bold</strong> · Contraentrega disponible
+  </p>
+</div>

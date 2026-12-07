@@ -1,0 +1,515 @@
+{
+ "sections": {
+ "main_replica": {
+ "type": "landing-colageno-replica",
+ "blocks": {
+ "cm_hb_1": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "heart",
+ "title": "Nutre cartílagos y articulaciones",
+ "subtitle": "Péptidos puros de Colágeno Marino"
+ }
+ },
+ "cm_hb_2": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "sparkles",
+ "title": "Cúrcuma, Jengibre y Ajonjolí",
+ "subtitle": "Alivio antiinflamatorio y aporte de calcio"
+ }
+ },
+ "cm_hb_3": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "shield",
+ "title": "Registro Sanitario INVIMA oficial",
+ "subtitle": "Alimento líquido de rápida absorción"
+ }
+ },
+ "cm_hb_4": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "droplets",
+ "title": "Piel firme, cabello y uñas sanas",
+ "subtitle": "500 ml · Rinde aprox. 30 porciones"
+ }
+ },
+ "cm_ing_1": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "colagenomarino_ing_colageno.png",
+ "title": "Colágeno Marino",
+ "desc": "Péptidos de alta biodisponibilidad para nutrir articulaciones, cartílagos, huesos y firmeza de la piel."
+ }
+ },
+ "cm_ing_2": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "colagenomarino_ing_curcuma.png",
+ "title": "Cúrcuma",
+ "desc": "Reconocida por su acción antiinflamatoria natural que alivia molestias articulares y musculares."
+ }
+ },
+ "cm_ing_3": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "colagenomarino_ing_jengibre.png",
+ "title": "Jengibre",
+ "desc": "Raíz bioactiva que favorece la movilidad articular, la circulación y el confort digestivo diario."
+ }
+ },
+ "cm_ing_4": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "colagenomarino_ing_ajonjoli.png",
+ "title": "Ajonjolí",
+ "desc": "Aporta calcio natural y minerales esenciales para el fortalecimiento óseo y muscular."
+ }
+ },
+ "cm_ing_5": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "colagenomarino_ing_vitaminas.png",
+ "title": "Vitaminas Esenciales",
+ "desc": "Potencian la síntesis del colágeno y protegen los tejidos frente al desgaste oxidativo."
+ }
+ },
+ "cm_kit_1": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 1,
+ "variant_id": "47991856267438",
+ "is_featured": false,
+ "badge_text": "OPCIÓN INDIVIDUAL · 30 DÍAS",
+ "badge_bg": "#ccfbf1",
+ "badge_color": "#115e59",
+ "title": "1 Frasco Colágeno Marino",
+ "subtitle": "Fase inicial articular y dérmica (500 ml)",
+ "default_asset": "colageno_pkg_1.png",
+ "price": "$101.031",
+ "compare_price": "$127.500",
+ "savings_text": "Ahorras $26.469 (21% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "dark",
+ "modal_title": "1 Frasco Colag-mar (500 ml)",
+ "modal_subtitle": "30 porciones · Envío incluido",
+ "modal_sub_color": "#2dd4bf"
+ }
+ },
+ "cm_kit_2": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 2,
+ "variant_id": "47991856300206",
+ "is_featured": true,
+ "badge_text": " RECOMENDADO · 60 DÍAS",
+ "badge_bg": "#99f6e4",
+ "badge_color": "#115e59",
+ "title": "Paquete x 2 Frascos",
+ "subtitle": "Ideal para consolidar movilidad y firmeza ($89.900 c/u)",
+ "default_asset": "colageno_pkg_2.png",
+ "price": "$179.800",
+ "compare_price": "$255.000",
+ "savings_text": "Ahorras $75.200 (34% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "cta",
+ "modal_title": "Paquete x 2 Frascos (1.000 ml)",
+ "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $75.200",
+ "modal_sub_color": "#14b8a6"
+ }
+ },
+ "cm_kit_3": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 3,
+ "variant_id": "47991856332974",
+ "is_featured": false,
+ "badge_text": "MÁXIMO AHORRO · 90 DÍAS",
+ "badge_bg": "#d1fae5",
+ "badge_color": "#047857",
+ "title": "Paquete x 3 Frascos",
+ "subtitle": "Tratamiento intensivo de 90 días ($73.750 c/u)",
+ "default_asset": "colageno_pkg_3.png",
+ "price": "$221.250",
+ "compare_price": "$382.500",
+ "savings_text": "Máximo Ahorro: $161.250 (44% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "dark",
+ "modal_title": "Paquete x 3 Frascos (1.500 ml)",
+ "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $161.250",
+ "modal_sub_color": "#34d399"
+ }
+ },
+ "cm_rev_1": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.7,
+ "author": "Mariana Lucía Villegas",
+ "city": "Bogotá",
+ "quote": "Me dolían muchísimo las rodillas al subir las escaleras de mi casa. Con el segundo frasco de Colag-mar noté una mejoría enorme y ya camino sin esa rigidez.",
+ "avatar_preset": "avatar_p26"
+ }
+ },
+ "cm_rev_2": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Carmen Rosa Domínguez",
+ "city": "Medellín",
+ "quote": "Entreno ciclismo los fines de semana y la mezcla de colágeno marino con cúrcuma y jengibre me ayudó bastante con la recuperación articular.",
+ "avatar_preset": "avatar_p27"
+ }
+ },
+ "cm_rev_3": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.8,
+ "author": "Germán Darío Serrano",
+ "city": "Cali",
+ "quote": "Me encantó que sea líquido porque se absorbe mucho mejor que el polvo que deja grumos. Mi piel se siente más elástica y las uñas más duras.",
+ "avatar_preset": "avatar_p28"
+ }
+ },
+ "cm_rev_4": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Teresa de Jesús Molina",
+ "city": "Pereira",
+ "quote": "Pedí el paquete de 2 frascos con pago contraentrega y llegó súper rápido. El envío incluido sin costos ocultos da mucha confianza.",
+ "avatar_preset": "avatar_p29"
+ }
+ },
+ "cm_rev_5": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.6,
+ "author": "Fabián Ernesto Rueda",
+ "city": "Barranquilla",
+ "quote": "Sufro de molestias en las manos por mi trabajo y el jengibre con cúrcuma de Colag-mar me ha desinflamado bastante.",
+ "avatar_preset": "avatar_p30"
+ }
+ },
+ "cm_rev_6": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.9,
+ "author": "Rosa Elena Castellanos",
+ "city": "Bucaramanga",
+ "quote": "Excelente producto para mis padres mayores. Les gusta mucho que ya viene líquido y trae ajonjolí para los huesos.",
+ "avatar_preset": "avatar_p31"
+ }
+ },
+ "cm_rev_7": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Iván Darío Bustamante",
+ "city": "Manizales",
+ "quote": "Llevo 3 meses tomándolo todas las mañanas. Se me dejó de caer el cabello y las líneas alrededor de los ojos se ven más suaves.",
+ "avatar_preset": "avatar_p32"
+ }
+ },
+ "cm_rev_8": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.5,
+ "author": "Fanny Rocío Villalobos",
+ "city": "Cartagena",
+ "quote": "Muy buena atención, pagué en efectivo al repartidor cuando recibí la caja sellada. Ya voy por mi segundo pedido.",
+ "avatar_preset": "avatar_p33"
+ }
+ },
+ "cm_rev_9": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.9,
+ "author": "Pedro Nel Sarmiento",
+ "city": "Ibagué",
+ "quote": "Es el primer colágeno marino que no me cae pesado al estómago. El toque de plantas aromáticas y jengibre se siente muy natural.",
+ "avatar_preset": "avatar_p34"
+ }
+ },
+ "cm_rev_10": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Yolanda Beatriz Ibáñez",
+ "city": "Villavicencio",
+ "quote": "Tenía crujidos frecuentes en el hombro y después de 4 semanas con Colag-mar la movilidad mejoró muchísimo.",
+ "avatar_preset": "avatar_p35"
+ }
+ },
+ "cm_rev_11": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.8,
+ "author": "César Augusto Álvarez",
+ "city": "Pasto",
+ "quote": "El kit de 3 botellas sale muy económico por frasco y rinde para todo el trimestre. Súper recomendado.",
+ "avatar_preset": "avatar_p36"
+ }
+ },
+ "cm_rev_12": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.7,
+ "author": "Olga Lucía Benavides",
+ "city": "Cúcuta",
+ "quote": "Producto original con su registro INVIMA y excelente empaque. Cumple totalmente con lo que promete.",
+ "avatar_preset": "avatar_p37"
+ }
+ },
+ "cm_row_1": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Péptidos puros de Colágeno Marino líquido",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cm_row_2": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Cúrcuma + Jengibre antiinflamatorios incluidos",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cm_row_3": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Con Ajonjolí (calcio natural) y Vitaminas",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cm_row_4": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Absorción rápida en líquido · 500 ml (30 tomas)",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cm_row_5": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Registro Sanitario INVIMA oficial en Colombia",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cm_row_6": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Envío incluido + Pago contraentrega en casa",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cm_faq_1": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Qué beneficios tiene el Colágeno Marino Colag-mar?",
+ "answer": "Combina péptidos de Colágeno Marino de alta biodisponibilidad con Cúrcuma, Jengibre, Ajonjolí y Vitaminas Esenciales para nutrir cartílagos y articulaciones, reducir la inflamación, fortalecer huesos y mejorar la firmeza de la piel, cabello y uñas.",
+ "open_default": true
+ }
+ },
+ "cm_faq_2": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cómo se toma y cuánto rinde cada botella?",
+ "answer": "Agita bien antes de usar y toma 1 copa dosificadora (aprox. 15 a 20 ml) al día, sola o diluida en medio vaso con agua. Cada botella de 500 ml rinde aproximadamente 30 porciones.",
+ "open_default": false
+ }
+ },
+ "cm_faq_3": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Por qué Colágeno Marino líquido y no en polvo o pastillas?",
+ "answer": "Los péptidos de colágeno marino tienen menor peso molecular que otras fuentes y, al venir en formato líquido con plantas aromáticas, el cuerpo los asimila más rápido sin grumos ni pesadez estomacal.",
+ "open_default": false
+ }
+ },
+ "cm_faq_4": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿En cuánto tiempo se notan los resultados?",
+ "answer": "Muchos clientes sienten mayor confort en articulaciones desde las primeras 2 semanas gracias a la cúrcuma y el jengibre. La regeneración profunda de cartílago, piel y uñas se consolida entre la semana 4 y la semana 8.",
+ "open_default": false
+ }
+ },
+ "cm_faq_5": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Tiene Registro Sanitario INVIMA?",
+ "answer": "Sí, Colag-mar Colágeno Marino cuenta con Registro Sanitario INVIMA oficial en Colombia y se entrega sellado de fábrica.",
+ "open_default": false
+ }
+ },
+ "cm_faq_6": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿El envío tiene costo adicional?",
+ "answer": "No. Todos nuestros paquetes incluyen envío a toda Colombia y pagas en efectivo únicamente cuando el mensajero te entregue el pedido en casa.",
+ "open_default": false
+ }
+ },
+ "cm_faq_7": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuánto tarda la entrega?",
+ "answer": "Despachamos el mismo día hábil con transportadoras aliadas (Servientrega, Coordinadora o Envía) y llega entre 24 y 72 horas hábiles según tu ciudad.",
+ "open_default": false
+ }
+ }
+ },
+ "block_order": [
+ "cm_hb_1",
+ "cm_hb_2",
+ "cm_hb_3",
+ "cm_hb_4",
+ "cm_ing_1",
+ "cm_ing_2",
+ "cm_ing_3",
+ "cm_ing_4",
+ "cm_ing_5",
+ "cm_kit_1",
+ "cm_kit_2",
+ "cm_kit_3",
+ "cm_rev_1",
+ "cm_rev_2",
+ "cm_rev_3",
+ "cm_rev_4",
+ "cm_rev_5",
+ "cm_rev_6",
+ "cm_rev_7",
+ "cm_rev_8",
+ "cm_rev_9",
+ "cm_rev_10",
+ "cm_rev_11",
+ "cm_rev_12",
+ "cm_row_1",
+ "cm_row_2",
+ "cm_row_3",
+ "cm_row_4",
+ "cm_row_5",
+ "cm_row_6",
+ "cm_faq_1",
+ "cm_faq_2",
+ "cm_faq_3",
+ "cm_faq_4",
+ "cm_faq_5",
+ "cm_faq_6",
+ "cm_faq_7"
+ ],
+ "settings": {
+ "color_bg_dark": "#09090b",
+ "color_bg_light": "#f0fdfa",
+ "color_bg_kits": "#ccfbf1",
+ "color_brand": "#0d9488",
+ "color_cyan": "#14b8a6",
+ "color_text_dark": "#130921",
+ "color_text_light": "#faf8ff",
+ "color_cta_start": "#10b981",
+ "color_cta_end": "#059669",
+ "color_cta_text": "#ffffff",
+ "color_btn_dark": "#130921",
+ "color_savings": "#16a34a",
+ "font_heading": "Plus Jakarta Sans",
+ "font_body": "Inter",
+ "h1_size_pc": 52,
+ "h1_size_mob": 28,
+ "h2_size_pc": 48,
+ "h2_size_mob": 30,
+ "body_size": 16,
+ "card_radius": 24,
+ "section_py": 88,
+ "enable_animations": true,
+ "show_topbar": true,
+ "show_header": true,
+ "show_hero": true,
+ "show_why": true,
+ "show_before_after": true,
+ "show_lifestyle": true,
+ "show_ingredients": true,
+ "show_steps": true,
+ "show_evolution": true,
+ "show_kits": true,
+ "show_reviews": true,
+ "show_comparison": true,
+ "show_security": true,
+ "show_faq": true,
+ "show_final_cta": true,
+ "show_sticky_bar": true,
+ "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · PÉPTIDOS MARINOS + CÚRCUMA CON REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · ",
+ "logo_height": 38,
+ "hero_rating": "4.9/5",
+ "hero_reviews_count": "· +11.400 clientes felices",
+ "hero_invima_badge": "Registro Oficial INVIMA",
+ "hero_title_highlight_pc": "Regenera tus articulaciones y rejuvenece tu piel:",
+ "hero_title_rest_pc": "el alimento líquido con Colágeno Marino, Cúrcuma, Jengibre y Ajonjolí para moverte sin rigidez",
+ "hero_title_highlight_mob": "Muévete sin rigidez hoy:",
+ "hero_title_rest_mob": "Colágeno Marino Colag-mar con Cúrcuma y Jengibre",
+ "hero_desc_mob": "Bebida líquida funcional con péptidos de Colágeno Marino, Cúrcuma, Jengibre, Ajonjolí y Vitaminas Esenciales. 500 ml (30 porciones).",
+ "hero_benefits_eyebrow": "BENEFICIOS",
+ "hero_price_label": "PRECIO ESPECIAL DE HOY",
+ "hero_price_main": "$101.031",
+ "hero_price_compare": "$127.500",
+ "hero_discount_badge": "-21%",
+ "hero_savings_text": "Ahorras $26.469",
+ "hero_shipping_note": "Envío incluido · Addi / Sistecrédito 6 cuotas",
+ "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+ "why_eyebrow": "POR QUÉ ELEGIR COLAG-MAR",
+ "why_title": "El soporte marino para tus",
+ "why_title_highlight": "articulaciones y piel",
+ "why_subtitle": "Miles de personas en Colombia recuperan su agilidad al caminar y la firmeza de su piel con absorción líquida.",
+ "ba_eyebrow": "¿TE IDENTIFICAS?",
+ "ba_title": "¿Sientes rigidez al despertar, crujidos o pérdida de firmeza?",
+ "ba_subtitle": "Colágeno Marino Colag-mar 500 ml nutre cartílagos y tejidos con péptidos marinos de menor peso molecular y antiinflamatorios naturales.",
+ "lifestyle_eyebrow": "MOVILIDAD Y FIRMEZA",
+ "lifestyle_title": "Vuelve a caminar ligero",
+ "lifestyle_title_highlight": "y sin molestias",
+ "lifestyle_desc": "Subir escaleras con confianza, cuidar tus rodillas y lucir una piel más hidratada empieza por nutrir tus tejidos con colágeno marino líquido.",
+ "lifestyle_cta": "QUIERO CUIDAR MIS ARTICULACIONES",
+ "ing_eyebrow": "FÓRMULA MARINA",
+ "ing_title": "5 activos esenciales en",
+ "ing_title_highlight": "cada porción",
+ "ing_subtitle": "Péptidos de Colágeno Marino combinados con Cúrcuma, Jengibre, Ajonjolí y Vitaminas en bebida líquida de rápida asimilación.",
+ "steps_title": "3 sencillos pasos en tu mañana",
+ "evo_title": "Así evoluciona tu bienestar con",
+ "kits_eyebrow": "ELIGE TU TRATAMIENTO",
+ "kits_title": "Kits de Colágeno Marino con",
+ "kits_title_highlight": "Envío Incluido",
+ "kits_subtitle": "Despacho prioritario a toda Colombia · Pagas en efectivo al recibir en tu puerta",
+ "kit_img_height": 160,
+ "reviews_summary": "4.9/5 · Más de 11.400 clientes felices en toda Colombia",
+ "reviews_title": "Historias reales de quienes recuperaron su",
+ "comp_title": "¿Por qué Colágeno Marino Colag-mar supera a las cápsulas comunes?",
+ "faq_title": "Preguntas frecuentes sobre Colágeno Marino",
+ "final_cta_title": "Dale a tus articulaciones y piel",
+ "final_cta_highlight": "nutrición marina de rápida absorción",
+ "footer_legal": "Alimento líquido. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. Registro Sanitario INVIMA.",
+ "whatsapp_number": "573170662156",
+ "preview_modal": false
+ }
+ }
+ },
+ "order": [
+ "main_replica"
+ ]
+}

@@ -1,515 +1,515 @@
 {
-  "sections": {
-    "main_replica": {
-      "type": "landing-citrato-replica",
-      "blocks": {
-        "cit_hb_1": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "heart",
-            "title": "Favorece el sueño profundo y calma",
-            "subtitle": "Relajación del sistema nervioso"
-          }
-        },
-        "cit_hb_2": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "sparkles",
-            "title": "400 mg de Citrato de Magnesio",
-            "subtitle": "Con Manzanilla, Menta y Complejo B"
-          }
-        },
-        "cit_hb_3": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "shield",
-            "title": "Registro Sanitario INVIMA oficial",
-            "subtitle": "Alivia calambres y tensión muscular"
-          }
-        },
-        "cit_hb_4": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "droplets",
-            "title": "Delicioso sabor a Naranja · 500 ml",
-            "subtitle": "Rinde 25 porciones de rápida absorción"
-          }
-        },
-        "cit_ing_1": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "citrato_ing_magnesio.png",
-            "title": "Citrato de Magnesio (400 mg)",
-            "desc": "Aporta 400 mg por porción de alta absorción para la relajación neuromuscular y el equilibrio electrolítico."
-          }
-        },
-        "cit_ing_2": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "citrato_ing_manzanilla.png",
-            "title": "Manzanilla",
-            "desc": "Hierba aromática tradicional que promueve la calma mental, el descanso nocturno y el alivio digestivo."
-          }
-        },
-        "cit_ing_3": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "citrato_ing_menta.png",
-            "title": "Menta",
-            "desc": "Aporta frescura estomacal y ayuda a liberar la tensión física acumulada durante la jornada."
-          }
-        },
-        "cit_ing_4": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "citrato_ing_vitaminas.png",
-            "title": "Complejo Vitamínico",
-            "desc": "Respalda el funcionamiento del sistema nervioso y contribuye a disminuir el cansancio y la fatiga."
-          }
-        },
-        "cit_ing_5": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "citrato_ing_naranja.png",
-            "title": "Sabor a Naranja",
-            "desc": "Gusto cítrico suave y refrescante que facilita su consumo diario sin sabor metálico."
-          }
-        },
-        "cit_kit_1": {
-          "type": "kit_package",
-          "settings": {
-            "pkg_id": 1,
-            "variant_id": "47991926554798",
-            "is_featured": false,
-            "badge_text": "OPCIÓN INDIVIDUAL · 25 DÍAS",
-            "badge_bg": "#dcfce7",
-            "badge_color": "#166534",
-            "title": "1 Frasco Citrato de Magnesio",
-            "subtitle": "Fase inicial relajante (500 ml · 25 porciones)",
-            "default_asset": "citrato_pkg_1.png",
-            "price": "$101.031",
-            "compare_price": "$127.500",
-            "savings_text": "Ahorras $26.469 (21% OFF · Envío incluido)",
-            "btn_text": "COMPRAR AHORA →",
-            "btn_style": "dark",
-            "modal_title": "1 Frasco N3W L1F3 Mg (500 ml)",
-            "modal_subtitle": "25 porciones sabor a naranja · Envío incluido",
-            "modal_sub_color": "#4ade80"
-          }
-        },
-        "cit_kit_2": {
-          "type": "kit_package",
-          "settings": {
-            "pkg_id": 2,
-            "variant_id": "47991926522030",
-            "is_featured": true,
-            "badge_text": "🔥 RECOMENDADO · 50 DÍAS",
-            "badge_bg": "#bbf7d0",
-            "badge_color": "#166534",
-            "title": "Paquete x 2 Frascos",
-            "subtitle": "Ideal para consolidar descanso y relajación ($89.900 c/u)",
-            "default_asset": "citrato_pkg_2.png",
-            "price": "$179.800",
-            "compare_price": "$255.000",
-            "savings_text": "Ahorras $75.200 (34% OFF · Envío incluido)",
-            "btn_text": "COMPRAR AHORA →",
-            "btn_style": "cta",
-            "modal_title": "Paquete x 2 Frascos (1.000 ml)",
-            "modal_subtitle": "RECOMENDADO · 50 porciones · Ahorras $75.200",
-            "modal_sub_color": "#22c55e"
-          }
-        },
-        "cit_kit_3": {
-          "type": "kit_package",
-          "settings": {
-            "pkg_id": 3,
-            "variant_id": "47991926489262",
-            "is_featured": false,
-            "badge_text": "MÁXIMO AHORRO · 75 DÍAS",
-            "badge_bg": "#d1fae5",
-            "badge_color": "#047857",
-            "title": "Paquete x 3 Frascos",
-            "subtitle": "Tratamiento intensivo neuromuscular ($73.750 c/u)",
-            "default_asset": "citrato_pkg_3.png",
-            "price": "$221.250",
-            "compare_price": "$382.500",
-            "savings_text": "Máximo Ahorro: $161.250 (44% OFF · Envío incluido)",
-            "btn_text": "COMPRAR AHORA →",
-            "btn_style": "dark",
-            "modal_title": "Paquete x 3 Frascos (1.500 ml)",
-            "modal_subtitle": "MÁXIMO AHORRO · 75 porciones · Ahorras $161.250",
-            "modal_sub_color": "#34d399"
-          }
-        },
-        "cit_rev_1": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 5,
-            "author": "Jhon Jairo Perdomo",
-            "city": "Bogotá",
-            "quote": "Sufría de insomnio terrible y me despertaba a las 3 am sin poder volver a dormir. Con una copa de Citrato N3W L1F3 en la noche descanso de corrido.",
-            "avatar_preset": "avatar_p31"
-          }
-        },
-        "cit_rev_2": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.6,
-            "author": "Liliana Patricia Galvis",
-            "city": "Medellín",
-            "quote": "Los calambres en las pantorrillas después de entrenar desaparecieron en la primera semana. Además el sabor a naranja con menta es súper refrescante.",
-            "avatar_preset": "avatar_p32"
-          }
-        },
-        "cit_rev_3": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.9,
-            "author": "Wilson Andrés Caicedo",
-            "city": "Cali",
-            "quote": "Tenía mucha tensión en el cuello por el estrés del trabajo. Desde que tomo los 400 mg líquidos me siento mucho más serena y relajada.",
-            "avatar_preset": "avatar_p33"
-          }
-        },
-        "cit_rev_4": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.8,
-            "author": "Marisol Cristina Ortega",
-            "city": "Pereira",
-            "quote": "Pedí el paquete x2 contraentrega y llegó en 2 días sellado. Me gustó que no cae pesado al estómago como las pastillas de magnesio.",
-            "avatar_preset": "avatar_p34"
-          }
-        },
-        "cit_rev_5": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 5,
-            "author": "Édgar Mauricio Parra",
-            "city": "Barranquilla",
-            "quote": "La mezcla con manzanilla y menta se siente deliciosa y también me ayudó muchísimo con la digestión pesada de las noches.",
-            "avatar_preset": "avatar_p35"
-          }
-        },
-        "cit_rev_6": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.5,
-            "author": "Sonia Esperanza Marín",
-            "city": "Bucaramanga",
-            "quote": "Excelente concentración de 400 mg por porción. Ya es parte fija de mi rutina nocturna y el envío incluido es un gran punto a favor.",
-            "avatar_preset": "avatar_p36"
-          }
-        },
-        "cit_rev_7": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.9,
-            "author": "Juan Pablo Aristizábal",
-            "city": "Manizales",
-            "quote": "Se lo compré a mi mamá para sus piernas cansadas en las noches y quedó feliz. Duerme mucho mejor desde el quinto día.",
-            "avatar_preset": "avatar_p37"
-          }
-        },
-        "cit_rev_8": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 5,
-            "author": "Rocío del Carmen Silva",
-            "city": "Cartagena",
-            "quote": "Muy práctico de tomar, sin sabor metálico y con entrega rápida contraentrega. El kit de 3 botellas sale súper rentable.",
-            "avatar_preset": "person_man1"
-          }
-        },
-        "cit_rev_9": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.7,
-            "author": "Cristian Camilo Solano",
-            "city": "Ibagué",
-            "quote": "Antes me levantaba cansada incluso durmiendo 8 horas. Con el citrato de magnesio N3W L1F3 el descanso se siente de verdad reparador.",
-            "avatar_preset": "person_woman1"
-          }
-        },
-        "cit_rev_10": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 5,
-            "author": "Ángela María Quiroga",
-            "city": "Villavicencio",
-            "quote": "Trabajo bajo mucho estrés y me daba taquicardia leve o nerviosismo. El magnesio con manzanilla me devolvió la calma.",
-            "avatar_preset": "person_man2"
-          }
-        },
-        "cit_rev_11": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.8,
-            "author": "Víctor Hugo Sandoval",
-            "city": "Pasto",
-            "quote": "Producto original con registro INVIMA y excelente sabor cítrico. Lo recomiendo totalmente.",
-            "avatar_preset": "person_woman2"
-          }
-        },
-        "cit_rev_12": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.9,
-            "author": "Margarita Rosa León",
-            "city": "Cúcuta",
-            "quote": "Había probado cápsulas sin resultado; este formato líquido de 400 mg se absorbe rapidísimo y sí se nota la diferencia.",
-            "avatar_preset": "person_senior_woman"
-          }
-        },
-        "cit_row_1": {
-          "type": "table_row",
-          "settings": {
-            "feature": "400 mg de Citrato de Magnesio por porción",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "cit_row_2": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Extracto natural de Manzanilla y Menta incluidos",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "cit_row_3": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Con Complejo Vitamínico para el sistema nervioso",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "cit_row_4": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Formato líquido sabor naranja · 500 ml",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "cit_row_5": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Registro Sanitario INVIMA oficial en Colombia",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "cit_row_6": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Envío incluido + Pago contraentrega en casa",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "cit_faq_1": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Para qué sirve el Citrato de Magnesio N3W L1F3?",
-            "answer": "Aporta 400 mg de Citrato de Magnesio de alta biodisponibilidad por porción junto a Manzanilla, Menta y Complejo Vitamínico para relajar los músculos, aliviar calambres, calmar el estrés y favorecer un sueño profundo y reparador.",
-            "open_default": true
-          }
-        },
-        "cit_faq_2": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Cómo y a qué hora se recomienda tomarlo?",
-            "answer": "Toma 1 copa dosificadora (20 ml) al día, sola o disuelta en medio vaso con agua, preferiblemente 30 a 45 minutos antes de dormir para potenciar el descanso nocturno. Cada botella de 500 ml rinde 25 porciones.",
-            "open_default": false
-          }
-        },
-        "cit_faq_3": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿A qué sabe y cae pesado al estómago?",
-            "answer": "Tiene un refrescante sabor a naranja con notas suaves de manzanilla y menta. Al ser citrato líquido, se absorbe suavemente sin causar irritación estomacal.",
-            "open_default": false
-          }
-        },
-        "cit_faq_4": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿En cuánto tiempo se sienten los beneficios?",
-            "answer": "Muchas personas notan una relajación muscular y descanso nocturno más profundo desde los primeros 3 a 5 días. Los beneficios en energía diaria y control de calambres se consolidan entre la semana 2 y la semana 4.",
-            "open_default": false
-          }
-        },
-        "cit_faq_5": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Cuenta con Registro Sanitario INVIMA en Colombia?",
-            "answer": "Sí, Citrato de Magnesio N3W L1F3 cuenta con Registro Sanitario INVIMA vigente y se entrega sellado de fábrica.",
-            "open_default": false
-          }
-        },
-        "cit_faq_6": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿El envío tiene algún recargo adicional?",
-            "answer": "No. Todos nuestros paquetes tienen envío incluido a toda Colombia y puedes pagar en efectivo contraentrega al recibir en tu puerta.",
-            "open_default": false
-          }
-        },
-        "cit_faq_7": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Cuánto demora en llegar mi pedido?",
-            "answer": "Despachamos el mismo día hábil con transportadoras aliadas (Servientrega, Coordinadora o Envía) y el tiempo estimado de entrega es de 24 a 72 horas hábiles.",
-            "open_default": false
-          }
-        }
-      },
-      "block_order": [
-        "cit_hb_1",
-        "cit_hb_2",
-        "cit_hb_3",
-        "cit_hb_4",
-        "cit_ing_1",
-        "cit_ing_2",
-        "cit_ing_3",
-        "cit_ing_4",
-        "cit_ing_5",
-        "cit_kit_1",
-        "cit_kit_2",
-        "cit_kit_3",
-        "cit_rev_1",
-        "cit_rev_2",
-        "cit_rev_3",
-        "cit_rev_4",
-        "cit_rev_5",
-        "cit_rev_6",
-        "cit_rev_7",
-        "cit_rev_8",
-        "cit_rev_9",
-        "cit_rev_10",
-        "cit_rev_11",
-        "cit_rev_12",
-        "cit_row_1",
-        "cit_row_2",
-        "cit_row_3",
-        "cit_row_4",
-        "cit_row_5",
-        "cit_row_6",
-        "cit_faq_1",
-        "cit_faq_2",
-        "cit_faq_3",
-        "cit_faq_4",
-        "cit_faq_5",
-        "cit_faq_6",
-        "cit_faq_7"
-      ],
-      "settings": {
-        "color_bg_dark": "#09090b",
-        "color_bg_light": "#f0fdf4",
-        "color_bg_kits": "#dcfce7",
-        "color_brand": "#16a34a",
-        "color_cyan": "#22c55e",
-        "color_text_dark": "#130921",
-        "color_text_light": "#faf8ff",
-        "color_cta_start": "#10b981",
-        "color_cta_end": "#059669",
-        "color_cta_text": "#ffffff",
-        "color_btn_dark": "#130921",
-        "color_savings": "#16a34a",
-        "font_heading": "Plus Jakarta Sans",
-        "font_body": "Inter",
-        "h1_size_pc": 52,
-        "h1_size_mob": 28,
-        "h2_size_pc": 48,
-        "h2_size_mob": 30,
-        "body_size": 16,
-        "card_radius": 24,
-        "section_py": 88,
-        "enable_animations": true,
-        "show_topbar": true,
-        "show_header": true,
-        "show_hero": true,
-        "show_why": true,
-        "show_before_after": true,
-        "show_lifestyle": true,
-        "show_ingredients": true,
-        "show_steps": true,
-        "show_evolution": true,
-        "show_kits": true,
-        "show_reviews": true,
-        "show_comparison": true,
-        "show_security": true,
-        "show_faq": true,
-        "show_final_cta": true,
-        "show_sticky_bar": true,
-        "topbar_text": "🌿 400 MG CITRATO DE MAGNESIO + MANZANILLA · 📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · ",
-        "logo_height": 38,
-        "hero_rating": "4.9/5",
-        "hero_reviews_count": "· +12.800 clientes felices",
-        "hero_invima_badge": "Registro Oficial INVIMA",
-        "hero_title_highlight_pc": "Duerme profundo y relaja tus músculos:",
-        "hero_title_rest_pc": "400 mg de Citrato de Magnesio líquido con Manzanilla y Menta para acabar con el estrés y los calambres",
-        "hero_title_highlight_mob": "Duerme profundo hoy:",
-        "hero_title_rest_mob": "Citrato de Magnesio N3W L1F3 con Manzanilla y Menta",
-        "hero_desc_mob": "Fórmula líquida pura con 400 mg de Citrato de Magnesio por porción, Manzanilla, Menta y Complejo Vitamínico. Refrescante sabor a naranja.",
-        "hero_benefits_eyebrow": "BENEFICIOS",
-        "hero_price_label": "PRECIO ESPECIAL DE HOY",
-        "hero_price_main": "$101.031",
-        "hero_price_compare": "$127.500",
-        "hero_discount_badge": "-21%",
-        "hero_savings_text": "Ahorras $26.469",
-        "hero_shipping_note": "Envío prioritario incluido · Pagas en efectivo",
-        "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
-        "why_eyebrow": "POR QUÉ ELEGIR N3W L1F3 MG",
-        "why_title": "Descanso reparador y alivio para tu",
-        "why_title_highlight": "sistema nervioso",
-        "why_subtitle": "Miles de colombianos duermen de corrido y olvidan los calambres nocturnos gracias a nuestra fórmula líquida de 400 mg.",
-        "ba_eyebrow": "¿TE IDENTIFICAS?",
-        "ba_title": "¿Te despiertas cansado, con calambres o estrés acumulado?",
-        "ba_subtitle": "Citrato de Magnesio N3W L1F3 entra en tus células en minutos para soltar contracturas musculares y preparar tu mente para descansar.",
-        "lifestyle_eyebrow": "DESCANSO Y CALMA",
-        "lifestyle_title": "Despierta renovado",
-        "lifestyle_title_highlight": "cada mañana",
-        "lifestyle_desc": "Dormir profundo toda la noche, liberar la tensión de cuello y espalda y levantarte con energía limpia empieza por tu dosis nocturna de magnesio.",
-        "lifestyle_cta": "QUIERO DORMIR MEJOR",
-        "ing_eyebrow": "FÓRMULA BOTÁNICA",
-        "ing_title": "5 activos esenciales en",
-        "ing_title_highlight": "cada porción",
-        "ing_subtitle": "400 mg de Citrato de Magnesio potenciados con Manzanilla, Menta, Complejo Vitamínico y refrescante sabor a naranja.",
-        "steps_title": "3 sencillos pasos antes de dormir",
-        "evo_title": "Así evoluciona tu descanso con",
-        "kits_eyebrow": "ELIGE TU TRATAMIENTO",
-        "kits_title": "Kits de Citrato de Magnesio con",
-        "kits_title_highlight": "Envío Incluido",
-        "kits_subtitle": "Despacho prioritario a toda Colombia · Pagas en efectivo al recibir en tu puerta",
-        "kit_img_height": 160,
-        "reviews_summary": "4.9/5 · Más de 12.800 clientes felices en toda Colombia",
-        "reviews_title": "Historias reales de quienes recuperaron su",
-        "comp_title": "¿Por qué Citrato de Magnesio N3W L1F3 supera a las cápsulas comunes?",
-        "faq_title": "Preguntas frecuentes sobre Citrato de Magnesio",
-        "final_cta_title": "Regálale a tu cuerpo",
-        "final_cta_highlight": "noches de descanso profundo y calma real",
-        "footer_legal": "Bebida funcional. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. Registro Sanitario INVIMA.",
-        "whatsapp_number": "573170662156",
-        "preview_modal": false
-      }
-    }
-  },
-  "order": [
-    "main_replica"
-  ]
+ "sections": {
+ "main_replica": {
+ "type": "landing-citrato-replica",
+ "blocks": {
+ "cit_hb_1": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "heart",
+ "title": "Favorece el sueño profundo y calma",
+ "subtitle": "Relajación del sistema nervioso"
+ }
+ },
+ "cit_hb_2": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "sparkles",
+ "title": "400 mg de Citrato de Magnesio",
+ "subtitle": "Con Manzanilla, Menta y Complejo B"
+ }
+ },
+ "cit_hb_3": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "shield",
+ "title": "Registro Sanitario INVIMA oficial",
+ "subtitle": "Alivia calambres y tensión muscular"
+ }
+ },
+ "cit_hb_4": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "droplets",
+ "title": "Delicioso sabor a Naranja · 500 ml",
+ "subtitle": "Rinde 25 porciones de rápida absorción"
+ }
+ },
+ "cit_ing_1": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "citrato_ing_magnesio.png",
+ "title": "Citrato de Magnesio (400 mg)",
+ "desc": "Aporta 400 mg por porción de alta absorción para la relajación neuromuscular y el equilibrio electrolítico."
+ }
+ },
+ "cit_ing_2": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "citrato_ing_manzanilla.png",
+ "title": "Manzanilla",
+ "desc": "Hierba aromática tradicional que promueve la calma mental, el descanso nocturno y el alivio digestivo."
+ }
+ },
+ "cit_ing_3": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "citrato_ing_menta.png",
+ "title": "Menta",
+ "desc": "Aporta frescura estomacal y ayuda a liberar la tensión física acumulada durante la jornada."
+ }
+ },
+ "cit_ing_4": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "citrato_ing_vitaminas.png",
+ "title": "Complejo Vitamínico",
+ "desc": "Respalda el funcionamiento del sistema nervioso y contribuye a disminuir el cansancio y la fatiga."
+ }
+ },
+ "cit_ing_5": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "citrato_ing_naranja.png",
+ "title": "Sabor a Naranja",
+ "desc": "Gusto cítrico suave y refrescante que facilita su consumo diario sin sabor metálico."
+ }
+ },
+ "cit_kit_1": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 1,
+ "variant_id": "47991926554798",
+ "is_featured": false,
+ "badge_text": "OPCIÓN INDIVIDUAL · 25 DÍAS",
+ "badge_bg": "#dcfce7",
+ "badge_color": "#166534",
+ "title": "1 Frasco Citrato de Magnesio",
+ "subtitle": "Fase inicial relajante (500 ml · 25 porciones)",
+ "default_asset": "citrato_pkg_1.png",
+ "price": "$101.031",
+ "compare_price": "$127.500",
+ "savings_text": "Ahorras $26.469 (21% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "dark",
+ "modal_title": "1 Frasco N3W L1F3 Mg (500 ml)",
+ "modal_subtitle": "25 porciones sabor a naranja · Envío incluido",
+ "modal_sub_color": "#4ade80"
+ }
+ },
+ "cit_kit_2": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 2,
+ "variant_id": "47991926522030",
+ "is_featured": true,
+ "badge_text": " RECOMENDADO · 50 DÍAS",
+ "badge_bg": "#bbf7d0",
+ "badge_color": "#166534",
+ "title": "Paquete x 2 Frascos",
+ "subtitle": "Ideal para consolidar descanso y relajación ($89.900 c/u)",
+ "default_asset": "citrato_pkg_2.png",
+ "price": "$179.800",
+ "compare_price": "$255.000",
+ "savings_text": "Ahorras $75.200 (34% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "cta",
+ "modal_title": "Paquete x 2 Frascos (1.000 ml)",
+ "modal_subtitle": "RECOMENDADO · 50 porciones · Ahorras $75.200",
+ "modal_sub_color": "#22c55e"
+ }
+ },
+ "cit_kit_3": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 3,
+ "variant_id": "47991926489262",
+ "is_featured": false,
+ "badge_text": "MÁXIMO AHORRO · 75 DÍAS",
+ "badge_bg": "#d1fae5",
+ "badge_color": "#047857",
+ "title": "Paquete x 3 Frascos",
+ "subtitle": "Tratamiento intensivo neuromuscular ($73.750 c/u)",
+ "default_asset": "citrato_pkg_3.png",
+ "price": "$221.250",
+ "compare_price": "$382.500",
+ "savings_text": "Máximo Ahorro: $161.250 (44% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "dark",
+ "modal_title": "Paquete x 3 Frascos (1.500 ml)",
+ "modal_subtitle": "MÁXIMO AHORRO · 75 porciones · Ahorras $161.250",
+ "modal_sub_color": "#34d399"
+ }
+ },
+ "cit_rev_1": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Jhon Jairo Perdomo",
+ "city": "Bogotá",
+ "quote": "Sufría de insomnio terrible y me despertaba a las 3 am sin poder volver a dormir. Con una copa de Citrato N3W L1F3 en la noche descanso de corrido.",
+ "avatar_preset": "avatar_p31"
+ }
+ },
+ "cit_rev_2": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.6,
+ "author": "Liliana Patricia Galvis",
+ "city": "Medellín",
+ "quote": "Los calambres en las pantorrillas después de entrenar desaparecieron en la primera semana. Además el sabor a naranja con menta es súper refrescante.",
+ "avatar_preset": "avatar_p32"
+ }
+ },
+ "cit_rev_3": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.9,
+ "author": "Wilson Andrés Caicedo",
+ "city": "Cali",
+ "quote": "Tenía mucha tensión en el cuello por el estrés del trabajo. Desde que tomo los 400 mg líquidos me siento mucho más serena y relajada.",
+ "avatar_preset": "avatar_p33"
+ }
+ },
+ "cit_rev_4": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.8,
+ "author": "Marisol Cristina Ortega",
+ "city": "Pereira",
+ "quote": "Pedí el paquete x2 contraentrega y llegó en 2 días sellado. Me gustó que no cae pesado al estómago como las pastillas de magnesio.",
+ "avatar_preset": "avatar_p34"
+ }
+ },
+ "cit_rev_5": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Édgar Mauricio Parra",
+ "city": "Barranquilla",
+ "quote": "La mezcla con manzanilla y menta se siente deliciosa y también me ayudó muchísimo con la digestión pesada de las noches.",
+ "avatar_preset": "avatar_p35"
+ }
+ },
+ "cit_rev_6": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.5,
+ "author": "Sonia Esperanza Marín",
+ "city": "Bucaramanga",
+ "quote": "Excelente concentración de 400 mg por porción. Ya es parte fija de mi rutina nocturna y el envío incluido es un gran punto a favor.",
+ "avatar_preset": "avatar_p36"
+ }
+ },
+ "cit_rev_7": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.9,
+ "author": "Juan Pablo Aristizábal",
+ "city": "Manizales",
+ "quote": "Se lo compré a mi mamá para sus piernas cansadas en las noches y quedó feliz. Duerme mucho mejor desde el quinto día.",
+ "avatar_preset": "avatar_p37"
+ }
+ },
+ "cit_rev_8": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Rocío del Carmen Silva",
+ "city": "Cartagena",
+ "quote": "Muy práctico de tomar, sin sabor metálico y con entrega rápida contraentrega. El kit de 3 botellas sale súper rentable.",
+ "avatar_preset": "person_man1"
+ }
+ },
+ "cit_rev_9": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.7,
+ "author": "Cristian Camilo Solano",
+ "city": "Ibagué",
+ "quote": "Antes me levantaba cansada incluso durmiendo 8 horas. Con el citrato de magnesio N3W L1F3 el descanso se siente de verdad reparador.",
+ "avatar_preset": "person_woman1"
+ }
+ },
+ "cit_rev_10": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Ángela María Quiroga",
+ "city": "Villavicencio",
+ "quote": "Trabajo bajo mucho estrés y me daba taquicardia leve o nerviosismo. El magnesio con manzanilla me devolvió la calma.",
+ "avatar_preset": "person_man2"
+ }
+ },
+ "cit_rev_11": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.8,
+ "author": "Víctor Hugo Sandoval",
+ "city": "Pasto",
+ "quote": "Producto original con registro INVIMA y excelente sabor cítrico. Lo recomiendo totalmente.",
+ "avatar_preset": "person_woman2"
+ }
+ },
+ "cit_rev_12": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.9,
+ "author": "Margarita Rosa León",
+ "city": "Cúcuta",
+ "quote": "Había probado cápsulas sin resultado; este formato líquido de 400 mg se absorbe rapidísimo y sí se nota la diferencia.",
+ "avatar_preset": "person_senior_woman"
+ }
+ },
+ "cit_row_1": {
+ "type": "table_row",
+ "settings": {
+ "feature": "400 mg de Citrato de Magnesio por porción",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cit_row_2": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Extracto natural de Manzanilla y Menta incluidos",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cit_row_3": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Con Complejo Vitamínico para el sistema nervioso",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cit_row_4": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Formato líquido sabor naranja · 500 ml",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cit_row_5": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Registro Sanitario INVIMA oficial en Colombia",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cit_row_6": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Envío incluido + Pago contraentrega en casa",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cit_faq_1": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Para qué sirve el Citrato de Magnesio N3W L1F3?",
+ "answer": "Aporta 400 mg de Citrato de Magnesio de alta biodisponibilidad por porción junto a Manzanilla, Menta y Complejo Vitamínico para relajar los músculos, aliviar calambres, calmar el estrés y favorecer un sueño profundo y reparador.",
+ "open_default": true
+ }
+ },
+ "cit_faq_2": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cómo y a qué hora se recomienda tomarlo?",
+ "answer": "Toma 1 copa dosificadora (20 ml) al día, sola o disuelta en medio vaso con agua, preferiblemente 30 a 45 minutos antes de dormir para potenciar el descanso nocturno. Cada botella de 500 ml rinde 25 porciones.",
+ "open_default": false
+ }
+ },
+ "cit_faq_3": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿A qué sabe y cae pesado al estómago?",
+ "answer": "Tiene un refrescante sabor a naranja con notas suaves de manzanilla y menta. Al ser citrato líquido, se absorbe suavemente sin causar irritación estomacal.",
+ "open_default": false
+ }
+ },
+ "cit_faq_4": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿En cuánto tiempo se sienten los beneficios?",
+ "answer": "Muchas personas notan una relajación muscular y descanso nocturno más profundo desde los primeros 3 a 5 días. Los beneficios en energía diaria y control de calambres se consolidan entre la semana 2 y la semana 4.",
+ "open_default": false
+ }
+ },
+ "cit_faq_5": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuenta con Registro Sanitario INVIMA en Colombia?",
+ "answer": "Sí, Citrato de Magnesio N3W L1F3 cuenta con Registro Sanitario INVIMA vigente y se entrega sellado de fábrica.",
+ "open_default": false
+ }
+ },
+ "cit_faq_6": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿El envío tiene algún recargo adicional?",
+ "answer": "No. Todos nuestros paquetes tienen envío incluido a toda Colombia y puedes pagar en efectivo contraentrega al recibir en tu puerta.",
+ "open_default": false
+ }
+ },
+ "cit_faq_7": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuánto demora en llegar mi pedido?",
+ "answer": "Despachamos el mismo día hábil con transportadoras aliadas (Servientrega, Coordinadora o Envía) y el tiempo estimado de entrega es de 24 a 72 horas hábiles.",
+ "open_default": false
+ }
+ }
+ },
+ "block_order": [
+ "cit_hb_1",
+ "cit_hb_2",
+ "cit_hb_3",
+ "cit_hb_4",
+ "cit_ing_1",
+ "cit_ing_2",
+ "cit_ing_3",
+ "cit_ing_4",
+ "cit_ing_5",
+ "cit_kit_1",
+ "cit_kit_2",
+ "cit_kit_3",
+ "cit_rev_1",
+ "cit_rev_2",
+ "cit_rev_3",
+ "cit_rev_4",
+ "cit_rev_5",
+ "cit_rev_6",
+ "cit_rev_7",
+ "cit_rev_8",
+ "cit_rev_9",
+ "cit_rev_10",
+ "cit_rev_11",
+ "cit_rev_12",
+ "cit_row_1",
+ "cit_row_2",
+ "cit_row_3",
+ "cit_row_4",
+ "cit_row_5",
+ "cit_row_6",
+ "cit_faq_1",
+ "cit_faq_2",
+ "cit_faq_3",
+ "cit_faq_4",
+ "cit_faq_5",
+ "cit_faq_6",
+ "cit_faq_7"
+ ],
+ "settings": {
+ "color_bg_dark": "#09090b",
+ "color_bg_light": "#f0fdf4",
+ "color_bg_kits": "#dcfce7",
+ "color_brand": "#16a34a",
+ "color_cyan": "#22c55e",
+ "color_text_dark": "#130921",
+ "color_text_light": "#faf8ff",
+ "color_cta_start": "#10b981",
+ "color_cta_end": "#059669",
+ "color_cta_text": "#ffffff",
+ "color_btn_dark": "#130921",
+ "color_savings": "#16a34a",
+ "font_heading": "Plus Jakarta Sans",
+ "font_body": "Inter",
+ "h1_size_pc": 52,
+ "h1_size_mob": 28,
+ "h2_size_pc": 48,
+ "h2_size_mob": 30,
+ "body_size": 16,
+ "card_radius": 24,
+ "section_py": 88,
+ "enable_animations": true,
+ "show_topbar": true,
+ "show_header": true,
+ "show_hero": true,
+ "show_why": true,
+ "show_before_after": true,
+ "show_lifestyle": true,
+ "show_ingredients": true,
+ "show_steps": true,
+ "show_evolution": true,
+ "show_kits": true,
+ "show_reviews": true,
+ "show_comparison": true,
+ "show_security": true,
+ "show_faq": true,
+ "show_final_cta": true,
+ "show_sticky_bar": true,
+ "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · 400 MG CITRATO DE MAGNESIO + MANZANILLA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · ",
+ "logo_height": 38,
+ "hero_rating": "4.9/5",
+ "hero_reviews_count": "· +12.800 clientes felices",
+ "hero_invima_badge": "Registro Oficial INVIMA",
+ "hero_title_highlight_pc": "Duerme profundo y relaja tus músculos:",
+ "hero_title_rest_pc": "400 mg de Citrato de Magnesio líquido con Manzanilla y Menta para acabar con el estrés y los calambres",
+ "hero_title_highlight_mob": "Duerme profundo hoy:",
+ "hero_title_rest_mob": "Citrato de Magnesio N3W L1F3 con Manzanilla y Menta",
+ "hero_desc_mob": "Fórmula líquida pura con 400 mg de Citrato de Magnesio por porción, Manzanilla, Menta y Complejo Vitamínico. Refrescante sabor a naranja.",
+ "hero_benefits_eyebrow": "BENEFICIOS",
+ "hero_price_label": "PRECIO ESPECIAL DE HOY",
+ "hero_price_main": "$101.031",
+ "hero_price_compare": "$127.500",
+ "hero_discount_badge": "-21%",
+ "hero_savings_text": "Ahorras $26.469",
+ "hero_shipping_note": "Envío incluido · Addi / Sistecrédito 6 cuotas",
+ "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+ "why_eyebrow": "POR QUÉ ELEGIR N3W L1F3 MG",
+ "why_title": "Descanso reparador y alivio para tu",
+ "why_title_highlight": "sistema nervioso",
+ "why_subtitle": "Miles de colombianos duermen de corrido y olvidan los calambres nocturnos gracias a nuestra fórmula líquida de 400 mg.",
+ "ba_eyebrow": "¿TE IDENTIFICAS?",
+ "ba_title": "¿Te despiertas cansado, con calambres o estrés acumulado?",
+ "ba_subtitle": "Citrato de Magnesio N3W L1F3 entra en tus células en minutos para soltar contracturas musculares y preparar tu mente para descansar.",
+ "lifestyle_eyebrow": "DESCANSO Y CALMA",
+ "lifestyle_title": "Despierta renovado",
+ "lifestyle_title_highlight": "cada mañana",
+ "lifestyle_desc": "Dormir profundo toda la noche, liberar la tensión de cuello y espalda y levantarte con energía limpia empieza por tu dosis nocturna de magnesio.",
+ "lifestyle_cta": "QUIERO DORMIR MEJOR",
+ "ing_eyebrow": "FÓRMULA BOTÁNICA",
+ "ing_title": "5 activos esenciales en",
+ "ing_title_highlight": "cada porción",
+ "ing_subtitle": "400 mg de Citrato de Magnesio potenciados con Manzanilla, Menta, Complejo Vitamínico y refrescante sabor a naranja.",
+ "steps_title": "3 sencillos pasos antes de dormir",
+ "evo_title": "Así evoluciona tu descanso con",
+ "kits_eyebrow": "ELIGE TU TRATAMIENTO",
+ "kits_title": "Kits de Citrato de Magnesio con",
+ "kits_title_highlight": "Envío Incluido",
+ "kits_subtitle": "Despacho prioritario a toda Colombia · Pagas en efectivo al recibir en tu puerta",
+ "kit_img_height": 160,
+ "reviews_summary": "4.9/5 · Más de 12.800 clientes felices en toda Colombia",
+ "reviews_title": "Historias reales de quienes recuperaron su",
+ "comp_title": "¿Por qué Citrato de Magnesio N3W L1F3 supera a las cápsulas comunes?",
+ "faq_title": "Preguntas frecuentes sobre Citrato de Magnesio",
+ "final_cta_title": "Regálale a tu cuerpo",
+ "final_cta_highlight": "noches de descanso profundo y calma real",
+ "footer_legal": "Bebida funcional. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. Registro Sanitario INVIMA.",
+ "whatsapp_number": "573170662156",
+ "preview_modal": false
+ }
+ }
+ },
+ "order": [
+ "main_replica"
+ ]
 }

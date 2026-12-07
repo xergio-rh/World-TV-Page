@@ -1,0 +1,533 @@
+{%- style -%}
+  {% if section.settings.hero_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-hero-section { background-color: {{ section.settings.hero_bg }} !important; }
+  {% endif %}
+  {% if section.settings.headline_color != blank %}
+    #shopify-section-{{ section.id }} .cs-hero-headline { color: {{ section.settings.headline_color }} !important; }
+  {% endif %}
+  {% if section.settings.accent_cyan_color != blank %}
+    #shopify-section-{{ section.id }} .cs-hero-headline span.cs-accent-cyan { color: {{ section.settings.accent_cyan_color }} !important; }
+  {% endif %}
+  {% if section.settings.headline_size != blank %}
+    #shopify-section-{{ section.id }} .cs-hero-headline { font-size: {{ section.settings.headline_size }}px !important; }
+  {% endif %}
+  {% if section.settings.subheadline_size != blank %}
+    #shopify-section-{{ section.id }} .cs-hero-subheadline { font-size: {{ section.settings.subheadline_size }}px !important; }
+  {% endif %}
+  {% if section.settings.subheadline_color != blank %}
+    #shopify-section-{{ section.id }} .cs-hero-subheadline { color: {{ section.settings.subheadline_color }} !important; }
+  {% endif %}
+  {% if section.settings.rating_color != blank %}
+    #shopify-section-{{ section.id }} .cs-rating-text { color: {{ section.settings.rating_color }} !important; }
+  {% endif %}
+  {% if section.settings.price_color != blank %}
+    #shopify-section-{{ section.id }} .cs-price-current { color: {{ section.settings.price_color }} !important; }
+  {% endif %}
+  {% if section.settings.hero_img_max_width != blank %}
+    #shopify-section-{{ section.id }} .cs-main-product-img { max-width: {{ section.settings.hero_img_max_width }}px !important; }
+  {% endif %}
+  {% if section.settings.badge_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-badge-floating { background: {{ section.settings.badge_bg }} !important; }
+  {% endif %}
+  {% if section.settings.badge_border != blank %}
+    #shopify-section-{{ section.id }} .cs-badge-floating { border-color: {{ section.settings.badge_border }} !important; }
+  {% endif %}
+  {% if section.settings.badge_text_color != blank %}
+    #shopify-section-{{ section.id }} .cs-badge-floating span { color: {{ section.settings.badge_text_color }} !important; }
+  {% endif %}
+  {% if section.settings.pill_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-feature-pill { background: {{ section.settings.pill_bg }} !important; }
+  {% endif %}
+  {% if section.settings.pill_text_color != blank %}
+    #shopify-section-{{ section.id }} .cs-feature-pill span { color: {{ section.settings.pill_text_color }} !important; }
+  {% endif %}
+  {% if section.settings.price_box_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-offer-launch-box { background: {{ section.settings.price_box_bg }} !important; }
+  {% endif %}
+  {% if section.settings.price_box_border != blank %}
+    #shopify-section-{{ section.id }} .cs-offer-launch-box { border-color: {{ section.settings.price_box_border }} !important; }
+  {% endif %}
+  {% if section.settings.btn_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-btn-cta-master { background: {{ section.settings.btn_bg }} !important; }
+  {% endif %}
+  {% if section.settings.btn_text_color != blank %}
+    #shopify-section-{{ section.id }} .cs-btn-cta-master { color: {{ section.settings.btn_text_color }} !important; }
+  {% endif %}
+
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white,
+    #shopify-section-{{ section.id }} .cs-franja-light,
+    #shopify-section-{{ section.id }} section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_bg != blank %}
+    #shopify-section-{{ section.id }} .cs-franja-white,
+    #shopify-section-{{ section.id }} .cs-franja-light,
+    #shopify-section-{{ section.id }} section { background-color: {{ section.settings.wtv_bg }} !important; }
+  {% endif %}
+  {% if section.settings.title_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-title,
+    #shopify-section-{{ section.id }} .cs-hero-title,
+    #shopify-section-{{ section.id }} h1,
+    #shopify-section-{{ section.id }} h2 { color: {{ section.settings.title_color }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_heading != blank %}
+    #shopify-section-{{ section.id }} .cs-section-title,
+    #shopify-section-{{ section.id }} .cs-hero-title,
+    #shopify-section-{{ section.id }} h1,
+    #shopify-section-{{ section.id }} h2,
+    #shopify-section-{{ section.id }} h3 { color: {{ section.settings.wtv_heading }} !important; }
+  {% endif %}
+  {% if section.settings.lead_color != blank %}
+    #shopify-section-{{ section.id }} .cs-section-lead,
+    #shopify-section-{{ section.id }} p { color: {{ section.settings.lead_color }} !important; }
+  {% endif %}
+  {% if section.settings.wtv_text != blank %}
+    #shopify-section-{{ section.id }} .cs-section-lead,
+    #shopify-section-{{ section.id }} p,
+    #shopify-section-{{ section.id }} li,
+    #shopify-section-{{ section.id }} span { color: {{ section.settings.wtv_text }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<!-- 3. HERO SECTION (IMPACTO DIRECTO ABOVE THE FOLD) -->
+<section class="cs-hero-section" {{ section.shopify_attributes }}>
+  <div class="cs-hero-grid">
+    
+    <!-- COLUMNA PRODUCTO 3D + BADGES FLOTANTES -->
+    <div class="cs-hero-visual">
+      <div class="cs-visual-glow"></div>
+      
+      {% if section.settings.hero_badge_left != blank %}
+        <div class="cs-badge-floating top-left">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.5"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+          <span>{{ section.settings.hero_badge_left }}</span>
+        </div>
+      {% endif %}
+
+      {% if section.settings.hero_image != blank %}
+        <img id="csHeroImg" class="cs-main-product-img" src="{{ section.settings.hero_image | image_url: width: 900 }}" alt="{{ section.settings.hero_image.alt | default: 'Colasteel Cloruro de Magnesio' }}" width="823" height="823" loading="eager">
+      {% else %}
+        <img id="csHeroImg" class="cs-main-product-img" src="{{ 'cloruro_x_1_IA_4a08858f-a74e-4d46-a666-cbb3b61e67df-removebg-preview.png' | asset_url }}" alt="Colasteel Cloruro de Magnesio" width="823" height="823" loading="eager">
+      {% endif %}
+
+      {% if section.settings.hero_badge_right != blank %}
+        <div class="cs-badge-floating bottom-right">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <span>{{ section.settings.hero_badge_right }}</span>
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- COLUMNA COPY PERSUASIVO -->
+    <div class="cs-hero-copy">
+      <div class="cs-rating-proof">
+        <div class="cs-stars-svg-row">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#FBBF24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        {% if section.settings.hero_rating_text != blank %}
+          <span class="cs-rating-text">{{ section.settings.hero_rating_text }}</span>
+        {% endif %}
+        {% if section.settings.hero_verified_tag != blank %}
+          <span class="cs-verified-pill">{{ section.settings.hero_verified_tag }}</span>
+        {% endif %}
+      </div>
+
+      {% if section.settings.hero_headline != blank %}
+        <h1 class="cs-hero-headline">
+          {{ section.settings.hero_headline }}
+        </h1>
+      {% endif %}
+
+      {% if section.settings.hero_subheadline != blank %}
+        <p class="cs-hero-subheadline">
+          {{ section.settings.hero_subheadline }}
+        </p>
+      {% endif %}
+
+      <div class="cs-feature-pills-row">
+        {% if section.settings.hero_feature_1 != blank %}
+          <div class="cs-feature-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.hero_feature_1 }}</span>
+          </div>
+        {% endif %}
+        {% if section.settings.hero_feature_2 != blank %}
+          <div class="cs-feature-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.hero_feature_2 }}</span>
+          </div>
+        {% endif %}
+        {% if section.settings.hero_feature_3 != blank %}
+          <div class="cs-feature-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>{{ section.settings.hero_feature_3 }}</span>
+          </div>
+        {% endif %}
+      </div>
+
+      <!-- CAJA DE PRECIO Y DESCUENTO -->
+      <div class="cs-offer-launch-box">
+        {% if section.settings.hero_offer_badge != blank %}
+          <span class="cs-launch-badge">{{ section.settings.hero_offer_badge }}</span>
+        {% endif %}
+        <div class="cs-price-row">
+          <div class="cs-price-current">
+            {{ section.settings.hero_price_current }} <small>{% if section.settings.txt_1 != blank %}{{ section.settings.txt_1 }}{% endif %}</small>
+          </div>
+          {% if section.settings.hero_price_old != blank %}
+            <div class="cs-price-old">{{ section.settings.hero_price_old }}</div>
+          {% endif %}
+          {% if section.settings.hero_discount_tag != blank %}
+            <div class="cs-discount-tag">{{ section.settings.hero_discount_tag }}</div>
+          {% endif %}
+        </div>
+        <div class="cs-offer-meta-row">
+          <span class="cs-meta-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            {% if section.settings.hero_offer_meta_1 != blank %}
+              <span>{{ section.settings.hero_offer_meta_1 }}</span>
+            {% endif %}
+          </span>
+          <span class="cs-meta-divider">•</span>
+          <span class="cs-meta-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.3"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="12" cy="12" r="3"></circle><line x1="6" y1="12" x2="6" y2="12"></line><line x1="18" y1="12" x2="18" y2="12"></line></svg>
+            {% if section.settings.hero_offer_meta_2 != blank %}
+              <span>{{ section.settings.hero_offer_meta_2 }}</span>
+            {% endif %}
+          </span>
+        </div>
+      </div>
+
+      <!-- BOTÓN DE COMPRA MAESTRO -->
+      <button type="button" class="cs-btn-cta-master" onclick="openColasteelModal('46782984356014', 179800, 'Paquete x 2 (Más Vendido)')">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M5 18H3c-.6 0-1-.4-1-1V9c0-.6.4-1 1-1h2m14 10h2c.6 0 1-.4 1-1v-4c0-.5-.2-1-.5-1.4l-3-4c-.3-.4-.8-.6-1.3-.6H15v6m-10 4h10m-10 0a2 2 0 1 0 4 0m6 0a2 2 0 1 0 4 0M7 8h8v6H7V8z"></path></svg>
+        {% if section.settings.hero_cta_text != blank %}
+          <span>{{ section.settings.hero_cta_text }}</span>
+        {% endif %}
+      </button>
+      <p class="cs-cta-subtext" style="display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 8px;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.3"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+        {% if section.settings.hero_cta_subtext != blank %}
+          <span>{{ section.settings.hero_cta_subtext }}</span>
+        {% endif %}
+      </p>
+
+    </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "2. Portada Hero",
+  "settings": [
+    {
+      "type": "header",
+      "content": "📸 Imagen y Badges Flotantes"
+    },
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Imagen del Producto 3D"
+    },
+    {
+      "type": "text",
+      "id": "hero_badge_left",
+      "label": "Badge Flotante Superior",
+      "default": "Fórmula Líquida 500 ml"
+    },
+    {
+      "type": "text",
+      "id": "hero_badge_right",
+      "label": "Badge Flotante Inferior",
+      "default": "Garantía Oficial INVIMA"
+    },
+    {
+      "type": "header",
+      "content": "✍️ Textos y Titular"
+    },
+    {
+      "type": "text",
+      "id": "hero_rating_text",
+      "label": "Texto Calificación",
+      "default": "4.9/5 · Más de 12.450 clientes satisfechos"
+    },
+    {
+      "type": "text",
+      "id": "hero_verified_tag",
+      "label": "Tag Verificado",
+      "default": "Verificado"
+    },
+    {
+      "type": "textarea",
+      "id": "hero_headline",
+      "label": "Titular Principal (HTML permitido)",
+      "default": "Vuelve a moverte <span class=\"cs-accent-cyan\">sin rigidez ni dolor</span> articular todos los días"
+    },
+    {
+      "type": "textarea",
+      "id": "hero_subheadline",
+      "label": "Subtítulo Persuasivo",
+      "default": "El único tratamiento líquido que combina Cloruro de Magnesio puro con Colágeno Hidrolizado, Complejo B y Extracto de Té. Diseñado para regenerar cartílagos, lubricar articulaciones y devolverte la flexibilidad natural."
+    },
+    {
+      "type": "text",
+      "id": "hero_feature_1",
+      "label": "Beneficio 1",
+      "default": "Absorción 5X más rápida"
+    },
+    {
+      "type": "text",
+      "id": "hero_feature_2",
+      "label": "Beneficio 2",
+      "default": "Delicioso sabor a Uva"
+    },
+    {
+      "type": "text",
+      "id": "hero_feature_3",
+      "label": "Beneficio 3",
+      "default": "Sin polvos ni pastillas"
+    },
+    {
+      "type": "header",
+      "content": "💰 Cuadro de Precio y Oferta"
+    },
+    {
+      "type": "text",
+      "id": "hero_offer_badge",
+      "label": "Etiqueta Oferta",
+      "default": "OFERTA DE LANZAMIENTO"
+    },
+    {
+      "type": "text",
+      "id": "hero_price_current",
+      "label": "Precio Actual",
+      "default": "$101.031"
+    },
+    {
+      "type": "text",
+      "id": "hero_price_old",
+      "label": "Precio Tachado",
+      "default": "$127.500"
+    },
+    {
+      "type": "text",
+      "id": "hero_discount_tag",
+      "label": "Etiqueta Ahorro",
+      "default": "-21% AHORRO"
+    },
+    {
+      "type": "text",
+      "id": "hero_offer_meta_1",
+      "label": "Garantía/Envío 1",
+      "default": "Envío Incluido a Colombia"
+    },
+    {
+      "type": "text",
+      "id": "hero_offer_meta_2",
+      "label": "Garantía/Envío 2",
+      "default": "Compra 100% Protegida"
+    },
+    {
+      "type": "header",
+      "content": "🔘 Botón de Compra"
+    },
+    {
+      "type": "text",
+      "id": "hero_cta_text",
+      "label": "Texto del Botón",
+      "default": "COMPRAR AHORA"
+    },
+    {
+      "type": "text",
+      "id": "hero_cta_subtext",
+      "label": "Texto de Seguridad debajo del Botón",
+      "default": "Solicitud protegida en 30 segundos. Despacho prioritario hoy mismo."
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores Personalizados (Opcional)"
+    },
+    {
+      "type": "color",
+      "id": "hero_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "color",
+      "id": "headline_color",
+      "label": "Color Titular"
+    },
+    {
+      "type": "color",
+      "id": "accent_cyan_color",
+      "label": "Color Texto Destacado (Cian)"
+    },
+    {
+      "type": "range",
+      "id": "hero_img_max_width",
+      "label": "Ancho máximo imagen producto (PC)",
+      "min": 240,
+      "max": 600,
+      "step": 10,
+      "unit": "px",
+      "default": 440
+    },
+    {
+      "type": "range",
+      "id": "headline_size",
+      "label": "Tamaño Titular (PC)",
+      "min": 24,
+      "max": 56,
+      "step": 2,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "subheadline_size",
+      "label": "Tamaño Subtítulo",
+      "min": 12,
+      "max": 22,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "color",
+      "id": "subheadline_color",
+      "label": "Color Subtítulo"
+    },
+    {
+      "type": "color",
+      "id": "rating_color",
+      "label": "Color Texto Calificación"
+    },
+    {
+      "type": "color",
+      "id": "price_color",
+      "label": "Color Precio Actual"
+    },
+    {
+      "type": "color",
+      "id": "badge_bg",
+      "label": "Color Fondo Badges Flotantes"
+    },
+    {
+      "type": "color",
+      "id": "badge_border",
+      "label": "Color Borde Badges Flotantes"
+    },
+    {
+      "type": "color",
+      "id": "badge_text_color",
+      "label": "Color Texto Badges Flotantes"
+    },
+    {
+      "type": "color",
+      "id": "pill_bg",
+      "label": "Color Fondo Beneficios (Pills)"
+    },
+    {
+      "type": "color",
+      "id": "pill_text_color",
+      "label": "Color Texto Beneficios"
+    },
+    {
+      "type": "color",
+      "id": "price_box_bg",
+      "label": "Color Fondo Cuadro Precio"
+    },
+    {
+      "type": "color",
+      "id": "price_box_border",
+      "label": "Color Borde Cuadro Precio"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color Fondo Botón"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Color Texto Botón"
+    },
+    {
+      "type": "header",
+      "content": "Otros textos de la sección"
+    },
+    {
+      "type": "text",
+      "id": "txt_1",
+      "label": "Texto: COP",
+      "default": "COP"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "2. Portada Hero"
+    }
+  ]
+}
+{% endschema %}

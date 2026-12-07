@@ -1,0 +1,275 @@
+{%- style -%}
+  #shopify-section-{{ section.id }} .wtv-richtext-sec {
+    background-color: {{ section.settings.sec_bg | default: '#FFFFFF' }};
+    padding: {{ section.settings.padding_y | default: 48 }}px 20px;
+    text-align: {{ section.settings.align | default: 'center' }};
+  }
+  #shopify-section-{{ section.id }} .wtv-richtext-inner {
+    max-width: {{ section.settings.max_width | default: 900 }}px;
+    margin: 0 auto;
+    background: {{ section.settings.box_bg | default: 'transparent' }};
+    padding: {{ section.settings.box_padding | default: 20 }}px;
+    border-radius: {{ section.settings.box_radius | default: 12 }}px;
+  }
+  #shopify-section-{{ section.id }} .wtv-rt-heading {
+    color: {{ section.settings.title_color | default: '#1A1A1A' }};
+    font-size: {{ section.settings.title_size | default: 32 }}px;
+    margin-bottom: 12px;
+    line-height: 1.2;
+  }
+  #shopify-section-{{ section.id }} .wtv-rt-text {
+    color: {{ section.settings.text_color | default: '#555555' }};
+    font-size: {{ section.settings.text_size | default: 16 }}px;
+    line-height: 1.65;
+    margin-bottom: 20px;
+  }
+  #shopify-section-{{ section.id }} .wtv-rt-btn {
+    display: inline-block;
+    background-color: {{ section.settings.btn_bg | default: '#D90429' }};
+    color: {{ section.settings.btn_text_color | default: '#FFFFFF' }};
+    padding: 12px 28px;
+    border-radius: {{ section.settings.btn_radius | default: 8 }}px;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 14px;
+    transition: opacity 0.2s;
+  }
+  #shopify-section-{{ section.id }} .wtv-rt-btn:hover { opacity: 0.9; }
+{%- endstyle -%}
+
+<section class="wtv-richtext-sec" {{ section.shopify_attributes }}>
+  <div class="wtv-richtext-inner">
+    {% if section.settings.heading != blank %}
+      <h2 class="wtv-rt-heading">{{ section.settings.heading }}</h2>
+    {% endif %}
+    {% if section.settings.text != blank %}
+      <div class="wtv-rt-text">{{ section.settings.text }}</div>
+    {% endif %}
+    {% if section.settings.btn_label != blank %}
+      <a href="{{ section.settings.btn_url | default: '#' }}" class="wtv-rt-btn">{{ section.settings.btn_label }}</a>
+    {% endif %}
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "WTV · Bloque de Texto",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Título",
+      "default": "Título de tu sección"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "label": "Tamaño del título",
+      "min": 18,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Contenido de texto",
+      "default": "<p>Escribe aquí información, promociones o detalles importantes para tus clientes.</p>"
+    },
+    {
+      "type": "range",
+      "id": "text_size",
+      "label": "Tamaño del texto",
+      "min": 12,
+      "max": 26,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "select",
+      "id": "align",
+      "label": "Alineación",
+      "options": [
+        {
+          "value": "left",
+          "label": "Izquierda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        },
+        {
+          "value": "right",
+          "label": "Derecha"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "text",
+      "id": "btn_label",
+      "label": "Texto del botón (opcional)",
+      "default": "Ver más"
+    },
+    {
+      "type": "url",
+      "id": "btn_url",
+      "label": "Enlace del botón"
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores y Dimensiones"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Fondo de la sección",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "box_bg",
+      "label": "Fondo del cuadro interior",
+      "default": "#F7F5F0"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Color del título",
+      "default": "#1A1A1A"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Color del texto",
+      "default": "#555555"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color del botón",
+      "default": "#D90429"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Color texto botón",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "label": "Ancho máximo del cuadro",
+      "min": 500,
+      "max": 1400,
+      "step": 50,
+      "unit": "px",
+      "default": 900
+    },
+    {
+      "type": "range",
+      "id": "box_radius",
+      "label": "Redondez del cuadro",
+      "min": 0,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "box_padding",
+      "label": "Relleno interno del cuadro",
+      "min": 0,
+      "max": 60,
+      "step": 4,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "padding_y",
+      "label": "Espaciado vertical",
+      "min": 16,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "btn_radius",
+      "label": "Redondeo del botón (px)",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "default": 8
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "WTV · Bloque de Texto"
+    }
+  ]
+}
+{% endschema %}
+

@@ -21,36 +21,85 @@
       <div class="models-label">{{ section.settings.models_label | default: 'MODELOS DISPONIBLES EN LA COLECCIÓN:' }}</div>
 
       <div class="models-box">
-        {%- if section.blocks.size > 0 -%}
-          {%- for block in section.blocks -%}
-            {% assign m_img = block.settings.thumb | image_url: width: 300 %}
-            {% if block.settings.thumb == blank %}
-              {% if forloop.index == 1 %}{% assign m_img = 'gafas_premium.png' | asset_url %}
-              {% elsif forloop.index == 2 %}{% assign m_img = 'gafas_clasicas.png' | asset_url %}
-              {% elsif forloop.index == 3 %}{% assign m_img = 'gafas_chromax.png' | asset_url %}
-              {% else %}{% assign m_img = 'gafas_sky.png' | asset_url %}{% endif %}
-            {% endif %}
-            {% assign m_full = block.settings.full_img | image_url: width: 900 %}
-            {% if block.settings.full_img == blank %}
-              {% if forloop.index == 1 %}{% assign m_full = 'realx_vision_premuim_uso.webp' | asset_url %}
-              {% elsif forloop.index == 2 %}{% assign m_full = 'clasicas_en_uso.webp' | asset_url %}
-              {% elsif forloop.index == 3 %}{% assign m_full = 'cromax_uso_pareja.webp' | asset_url %}
-              {% else %}{% assign m_full = 'SKY_uso.webp' | asset_url %}{% endif %}
-            {% endif %}
-            <div class="model-item{% if forloop.first %} active{% endif %}"
-                 data-img="{{ m_full }}"
-                 data-title="{{ block.settings.name }}"
-                 data-desc="{{ block.settings.desc }}"
-                 data-price="{{ block.settings.price_val | default: 217651 }}"
-                 data-url="{{ block.settings.url | default: '#' }}"
-                 {{ block.shopify_attributes }}>
-              <div class="model-img-thumb">
-                <img src="{{ m_img }}" alt="{{ block.settings.name }}" width="500" height="500" loading="lazy" decoding="async">
-              </div>
-              <span>{{ block.settings.name }}</span>
-            </div>
-          {%- endfor -%}
-        {%- endif -%}
+        {% assign m1_title = section.settings.m1_name | default: 'Premium' %}
+        {% assign m1_img = section.settings.m1_thumb | image_url: width: 300 %}
+        {% if section.settings.m1_thumb == blank %}{% assign m1_img = 'gafas_premium.png' | asset_url %}{% endif %}
+        <div class="model-item active"
+             data-variant-id="46426835779758"
+             data-img="{% if section.settings.m1_full_img != blank %}{{ section.settings.m1_full_img | image_url: width: 900 }}{% else %}{{ 'realx_vision_premuim_uso.webp' | asset_url }}{% endif %}"
+             data-title="{{ m1_title }}"
+             data-desc="{{ section.settings.m1_desc | default: 'Filtro Luz Azul + Protección UV400 Avanzada • $217.651 COP' }}"
+             data-price="{{ section.settings.m1_price_val | default: 217651 }}"
+             data-url="{{ section.settings.m1_url | default: '/products/relax-vision-premium-gafas-con-filtro-uv-400-antirreflejo-y-proteccion-visual-world-tv-copia' }}">
+          <div class="model-img-thumb">
+            <img src="{{ m1_img }}" alt="{{ m1_title }}" width="500" height="500" loading="eager" decoding="async">
+          </div>
+          <span>{{ m1_title }}</span>
+        </div>
+
+        {% assign m2_title = section.settings.m2_name | default: 'Clásicas' %}
+        {% assign m2_img = section.settings.m2_thumb | image_url: width: 300 %}
+        {% if section.settings.m2_thumb == blank %}{% assign m2_img = 'gafas_clasicas.png' | asset_url %}{% endif %}
+        <div class="model-item"
+             data-variant-id="46410573086894"
+             data-img="{% if section.settings.m2_full_img != blank %}{{ section.settings.m2_full_img | image_url: width: 900 }}{% else %}{{ 'clasicas_en_uso.webp' | asset_url }}{% endif %}"
+             data-title="{{ m2_title }}"
+             data-desc="{{ section.settings.m2_desc | default: 'Filtro Antirreflejo + Luz Azul • $202.181 COP' }}"
+             data-price="{{ section.settings.m2_price_val | default: 202181 }}"
+             data-url="{{ section.settings.m2_url | default: '/products/relax-vision-clasicas-lentes-de-proteccion-visual' }}">
+          <div class="model-img-thumb">
+            <img src="{{ m2_img }}" alt="{{ m2_title }}" width="500" height="500" loading="eager" decoding="async">
+          </div>
+          <span>{{ m2_title }}</span>
+        </div>
+
+        {% assign m3_title = section.settings.m3_name | default: 'Chromax' %}
+        {% assign m3_img = section.settings.m3_thumb | image_url: width: 300 %}
+        {% if section.settings.m3_thumb == blank %}{% assign m3_img = 'gafas_chromax.png' | asset_url %}{% endif %}
+        <div class="model-item"
+             data-variant-id="46426867040430"
+             data-img="{% if section.settings.m3_full_img != blank %}{{ section.settings.m3_full_img | image_url: width: 900 }}{% else %}{{ 'cromax_uso_pareja.webp' | asset_url }}{% endif %}"
+             data-title="{{ m3_title }}"
+             data-desc="{{ section.settings.m3_desc | default: 'Protección UV400 y Contraste Mejorado • $231.931 COP' }}"
+             data-price="{{ section.settings.m3_price_val | default: 231931 }}"
+             data-url="{{ section.settings.m3_url | default: '/products/relax-vision-premium-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv-copia' }}">
+          <div class="model-img-thumb">
+            <img src="{{ m3_img }}" alt="{{ m3_title }}" width="500" height="500" loading="eager" decoding="async">
+          </div>
+          <span>{{ m3_title }}</span>
+        </div>
+
+        {% assign m4_title = section.settings.m4_name | default: 'Sky' %}
+        {% assign m4_img = section.settings.m4_thumb | image_url: width: 300 %}
+        {% if section.settings.m4_thumb == blank %}{% assign m4_img = 'gafas_sky.png' | asset_url %}{% endif %}
+        <div class="model-item"
+             data-variant-id="46426922549422"
+             data-img="{% if section.settings.m4_full_img != blank %}{{ section.settings.m4_full_img | image_url: width: 900 }}{% else %}{{ 'SKY_uso.webp' | asset_url }}{% endif %}"
+             data-title="{{ m4_title }}"
+             data-desc="{{ section.settings.m4_desc | default: 'Filtro Azul y Diseño Liviano • $206.900 COP' }}"
+             data-price="{{ section.settings.m4_price_val | default: 206900 }}"
+             data-url="{{ section.settings.m4_url | default: '/products/relax-vision-sky-gafas-con-filtro-azul-uv-400-y-antirreflejo-world-tv' }}">
+          <div class="model-img-thumb">
+            <img src="{{ m4_img }}" alt="{{ m4_title }}" width="500" height="500" loading="eager" decoding="async">
+          </div>
+          <span>{{ m4_title }}</span>
+        </div>
+
+        {% assign m5_title = section.settings.m5_name | default: 'Venturi' %}
+        {% assign m5_img = section.settings.m5_thumb | image_url: width: 300 %}
+        {% if section.settings.m5_thumb == blank %}{% assign m5_img = 'ventury.webp' | asset_url %}{% endif %}
+        <div class="model-item"
+             data-variant-id="46426902921390"
+             data-img="{% if section.settings.m5_full_img != blank %}{{ section.settings.m5_full_img | image_url: width: 900 }}{% else %}{{ 'ventury_uso.webp' | asset_url }}{% endif %}"
+             data-title="{{ m5_title }}"
+             data-desc="{{ section.settings.m5_desc | default: 'Filtro Azul y Máxima Ergonomía • $204.900 COP' }}"
+             data-price="{{ section.settings.m5_price_val | default: 204900 }}"
+             data-url="{{ section.settings.m5_url | default: '/products/relax-vision-venturi-gafas-con-filtro-azul-uv-400-y-tecnologia-antirreflejo-world-tv' }}">
+          <div class="model-img-thumb">
+            <img src="{{ m5_img }}" alt="{{ m5_title }}" width="500" height="500" loading="eager" decoding="async">
+          </div>
+          <span>{{ m5_title }}</span>
+        </div>
       </div>
 
       <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
@@ -79,16 +128,8 @@
   </div>
 </section>
 
-{%- style -%}
-  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
-  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
-  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
-  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
-  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
-  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
-  {{ section.settings.wtv_custom_css }}
-{%- endstyle -%}
-{% schema %}{
+{% schema %}
+{
   "name": "Colección Relax Vision",
   "settings": [
     {
@@ -120,16 +161,185 @@
       "content": "Modelo 1 (Premium)"
     },
     {
+      "type": "text",
+      "id": "m1_name",
+      "label": "Nombre Modelo 1",
+      "default": "Premium"
+    },
+    {
+      "type": "text",
+      "id": "m1_desc",
+      "label": "Descripción Modelo 1",
+      "default": "Filtro Luz Azul + Protección UV400 Avanzada • $217.651 COP"
+    },
+    {
+      "type": "text",
+      "id": "m1_price_val",
+      "label": "Precio Numérico COP Modelo 1",
+      "default": "217651"
+    },
+    {
+      "type": "image_picker",
+      "id": "m1_thumb",
+      "label": "Miniatura Modelo 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "m1_full_img",
+      "label": "Foto en Uso Modelo 1"
+    },
+    {
+      "type": "url",
+      "id": "m1_url",
+      "label": "Enlace Producto Modelo 1"
+    },
+    {
       "type": "header",
       "content": "Modelo 2 (Clásicas)"
+    },
+    {
+      "type": "text",
+      "id": "m2_name",
+      "label": "Nombre Modelo 2",
+      "default": "Clásicas"
+    },
+    {
+      "type": "text",
+      "id": "m2_desc",
+      "label": "Descripción Modelo 2",
+      "default": "Filtro Antirreflejo + Luz Azul • $202.181 COP"
+    },
+    {
+      "type": "text",
+      "id": "m2_price_val",
+      "label": "Precio Numérico COP Modelo 2",
+      "default": "202181"
+    },
+    {
+      "type": "image_picker",
+      "id": "m2_thumb",
+      "label": "Miniatura Modelo 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "m2_full_img",
+      "label": "Foto en Uso Modelo 2"
+    },
+    {
+      "type": "url",
+      "id": "m2_url",
+      "label": "Enlace Producto Modelo 2"
     },
     {
       "type": "header",
       "content": "Modelo 3 (Chromax)"
     },
     {
+      "type": "text",
+      "id": "m3_name",
+      "label": "Nombre Modelo 3",
+      "default": "Chromax"
+    },
+    {
+      "type": "text",
+      "id": "m3_desc",
+      "label": "Descripción Modelo 3",
+      "default": "Protección UV400 y Contraste Mejorado • $231.931 COP"
+    },
+    {
+      "type": "text",
+      "id": "m3_price_val",
+      "label": "Precio Numérico COP Modelo 3",
+      "default": "231931"
+    },
+    {
+      "type": "image_picker",
+      "id": "m3_thumb",
+      "label": "Miniatura Modelo 3"
+    },
+    {
+      "type": "image_picker",
+      "id": "m3_full_img",
+      "label": "Foto en Uso Modelo 3"
+    },
+    {
+      "type": "url",
+      "id": "m3_url",
+      "label": "Enlace Producto Modelo 3"
+    },
+    {
       "type": "header",
       "content": "Modelo 4 (Sky)"
+    },
+    {
+      "type": "text",
+      "id": "m4_name",
+      "label": "Nombre Modelo 4",
+      "default": "Sky"
+    },
+    {
+      "type": "text",
+      "id": "m4_desc",
+      "label": "Descripción Modelo 4",
+      "default": "Filtro Azul y Diseño Liviano • $206.900 COP"
+    },
+    {
+      "type": "text",
+      "id": "m4_price_val",
+      "label": "Precio Numérico COP Modelo 4",
+      "default": "206900"
+    },
+    {
+      "type": "image_picker",
+      "id": "m4_thumb",
+      "label": "Miniatura Modelo 4"
+    },
+    {
+      "type": "image_picker",
+      "id": "m4_full_img",
+      "label": "Foto en Uso Modelo 4"
+    },
+    {
+      "type": "url",
+      "id": "m4_url",
+      "label": "Enlace Producto Modelo 4"
+    },
+    {
+      "type": "header",
+      "content": "Modelo 5 (Venturi)"
+    },
+    {
+      "type": "text",
+      "id": "m5_name",
+      "label": "Nombre Modelo 5",
+      "default": "Venturi"
+    },
+    {
+      "type": "text",
+      "id": "m5_desc",
+      "label": "Descripción Modelo 5",
+      "default": "Filtro Azul y Máxima Ergonomía • $204.900 COP"
+    },
+    {
+      "type": "text",
+      "id": "m5_price_val",
+      "label": "Precio Numérico COP Modelo 5",
+      "default": "204900"
+    },
+    {
+      "type": "image_picker",
+      "id": "m5_thumb",
+      "label": "Miniatura Modelo 5"
+    },
+    {
+      "type": "image_picker",
+      "id": "m5_full_img",
+      "label": "Foto en Uso Modelo 5"
+    },
+    {
+      "type": "url",
+      "id": "m5_url",
+      "label": "Enlace Producto Modelo 5"
     },
     {
       "type": "header",
@@ -177,101 +387,12 @@
       "type": "color",
       "id": "sec_bg",
       "label": "Color Fondo Sección"
-    },
-    {
-      "type": "header",
-      "content": "Estilo de la sección (colores y espacios)"
-    },
-    {
-      "type": "checkbox",
-      "id": "wtv_hide",
-      "label": "Ocultar esta sección",
-      "default": false
-    },
-    {
-      "type": "color",
-      "id": "wtv_bg",
-      "label": "Color de fondo de la sección"
-    },
-    {
-      "type": "color",
-      "id": "wtv_heading",
-      "label": "Color de títulos"
-    },
-    {
-      "type": "color",
-      "id": "wtv_text",
-      "label": "Color de textos"
-    },
-    {
-      "type": "range",
-      "id": "wtv_pad_top",
-      "label": "Espacio superior extra (px)",
-      "min": 0,
-      "max": 200,
-      "step": 4,
-      "default": 0
-    },
-    {
-      "type": "range",
-      "id": "wtv_pad_bottom",
-      "label": "Espacio inferior extra (px)",
-      "min": 0,
-      "max": 200,
-      "step": 4,
-      "default": 0
-    },
-    {
-      "type": "textarea",
-      "id": "wtv_custom_css",
-      "label": "CSS personalizado (avanzado, opcional)"
     }
   ],
   "presets": [
     {
       "name": "Colección Relax Vision"
     }
-  ],
-  "max_blocks": 12,
-  "blocks": [
-    {
-      "type": "model",
-      "name": "Modelo de Lentes",
-      "settings": [
-        {
-          "type": "text",
-          "id": "name",
-          "label": "Nombre del Modelo",
-          "default": "Premium"
-        },
-        {
-          "type": "textarea",
-          "id": "desc",
-          "label": "Descripción y Precio",
-          "default": "Filtro Luz Azul + Protección UV400 Avanzada • $217.651 COP"
-        },
-        {
-          "type": "text",
-          "id": "price_val",
-          "label": "Precio Numérico (ej: 217651)",
-          "default": "217651"
-        },
-        {
-          "type": "image_picker",
-          "id": "thumb",
-          "label": "Miniatura del Lente (Selector)"
-        },
-        {
-          "type": "image_picker",
-          "id": "full_img",
-          "label": "Foto Grande en Uso (Showcase)"
-        },
-        {
-          "type": "url",
-          "id": "url",
-          "label": "Enlace a la Página del Producto"
-        }
-      ]
-    }
   ]
-}{% endschema %}
+}
+{% endschema %}

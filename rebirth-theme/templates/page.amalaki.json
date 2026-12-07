@@ -1,0 +1,515 @@
+{
+ "sections": {
+ "main_replica": {
+ "type": "landing-amalaki-replica",
+ "blocks": {
+ "ama_hb_1": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "shield",
+ "title": "Blindaje antioxidante e inmunidad",
+ "subtitle": "Extracto concentrado de Amalaki + Té Verde"
+ }
+ },
+ "ama_hb_2": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "sparkles",
+ "title": "Colágeno Hidrolizado y Biotina",
+ "subtitle": "Piel más firme, cabello fuerte y uñas sanas"
+ }
+ },
+ "ama_hb_3": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "heart",
+ "title": "Registro Sanitario INVIMA oficial",
+ "subtitle": "Fórmula líquida con Moringa, Açaí y Spirulina"
+ }
+ },
+ "ama_hb_4": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "droplets",
+ "title": "Delicioso sabor a Frutos Rojos",
+ "subtitle": "Concentrado de 500 ml de rápida absorción"
+ }
+ },
+ "ama_ing_1": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "amalaki_ing_amalaki.png",
+ "title": "Extracto de Amalaki",
+ "desc": "Superfruta milenaria rica en vitamina C natural y polifenoles que protege las células y fortalece tu sistema inmune."
+ }
+ },
+ "ama_ing_2": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "colageno.png",
+ "title": "Colágeno Hidrolizado",
+ "desc": "Péptidos bioactivos que nutren la piel desde adentro, apoyan la elasticidad y cuidan tus articulaciones."
+ }
+ },
+ "ama_ing_3": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "extractodete.png",
+ "title": "Extracto de Té Verde",
+ "desc": "Concentrado de Camellia sinensis que estimula el metabolismo ligero, aporta energía limpia y depura el organismo."
+ }
+ },
+ "ama_ing_4": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "resveratrol_ing_biotina.png",
+ "title": "Biotina",
+ "desc": "Vitamina esencial para fortalecer la raíz del cabello, endurecer las uñas y mantener un cutis saludable."
+ }
+ },
+ "ama_ing_5": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "complejoB.png",
+ "title": "Vitaminas Complejo B",
+ "desc": "Impulsan la vitalidad física diaria, reducen el agotamiento y respaldan el funcionamiento celular."
+ }
+ },
+ "ama_kit_1": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 1,
+ "variant_id": "46348453642414",
+ "is_featured": false,
+ "badge_text": "OPCIÓN INDIVIDUAL · 25-30 DÍAS",
+ "badge_bg": "#fee2e2",
+ "badge_color": "#991b1b",
+ "title": "1 Frasco Amalaki Gamaky",
+ "subtitle": "Fase inicial concentrada (500 ml · Frutos Rojos)",
+ "default_asset": "amalaki_pkg_1.png",
+ "price": "$74.900",
+ "compare_price": "$95.000",
+ "savings_text": "Ahorras $20.100 (21% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "dark",
+ "modal_title": "1 Frasco Gamaky (500 ml)",
+ "modal_subtitle": "Sabor Frutos Rojos · Envío incluido",
+ "modal_sub_color": "#f87171"
+ }
+ },
+ "ama_kit_2": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 2,
+ "variant_id": "46348451905710",
+ "is_featured": true,
+ "badge_text": " RECOMENDADO · 60 DÍAS",
+ "badge_bg": "#fecaca",
+ "badge_color": "#991b1b",
+ "title": "Paquete x 2 Frascos",
+ "subtitle": "Ideal para renovar energía, defensas y piel ($62.450 c/u)",
+ "default_asset": "amalaki_pkg_2.png",
+ "price": "$124.900",
+ "compare_price": "$190.000",
+ "savings_text": "Ahorras $65.100 (34% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "cta",
+ "modal_title": "Paquete x 2 Frascos (1.000 ml)",
+ "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $65.100",
+ "modal_sub_color": "#ef4444"
+ }
+ },
+ "ama_kit_3": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 3,
+ "variant_id": "46348451938478",
+ "is_featured": false,
+ "badge_text": "MÁXIMO AHORRO · 90 DÍAS",
+ "badge_bg": "#d1fae5",
+ "badge_color": "#047857",
+ "title": "Paquete x 3 Frascos",
+ "subtitle": "Tratamiento antioxidante completo ($54.967 c/u)",
+ "default_asset": "amalaki_pkg_3.png",
+ "price": "$164.900",
+ "compare_price": "$285.000",
+ "savings_text": "Máximo Ahorro: $120.100 (42% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "dark",
+ "modal_title": "Paquete x 3 Frascos (1.500 ml)",
+ "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $120.100",
+ "modal_sub_color": "#34d399"
+ }
+ },
+ "ama_rev_1": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Hernando José Patiño",
+ "city": "Bogotá",
+ "quote": "Me levantaba agotada todo el tiempo y con resfriados seguidos. Desde que tomo Gamaky en ayunas tengo energía limpia toda la mañana y el sabor a frutos rojos es delicioso.",
+ "avatar_preset": "avatar_p21"
+ }
+ },
+ "ama_rev_2": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.9,
+ "author": "Luz Dary Echeverri",
+ "city": "Medellín",
+ "quote": "Buscaba un antioxidante líquido que no tuviera pastillas difíciles de tragar. La mezcla con té verde, moringa y amalaki me ha sentado increíble para la digestión.",
+ "avatar_preset": "avatar_p22"
+ }
+ },
+ "ama_rev_3": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.5,
+ "author": "Álvaro Enrique Trujillo",
+ "city": "Cali",
+ "quote": "Llevo dos frascos y el cambio en mi piel y mis uñas es evidente. Además me encanta que viene con colágeno y biotina en una sola copa diaria.",
+ "avatar_preset": "avatar_p23"
+ }
+ },
+ "ama_rev_4": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Blanca Cecilia Guzmán",
+ "city": "Pereira",
+ "quote": "Lo pedí contraentrega para mis papás y les llegó en 48 horas sellado y con su registro INVIMA. Ya vamos por el paquete de 3 frascos.",
+ "avatar_preset": "avatar_p24"
+ }
+ },
+ "ama_rev_5": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.7,
+ "author": "Nelson Darío Camacho",
+ "city": "Barranquilla",
+ "quote": "Sufro de pesadez después de almorzar y con el extracto de té verde y yacón de Gamaky me siento mucho más liviana durante el día.",
+ "avatar_preset": "avatar_p25"
+ }
+ },
+ "ama_rev_6": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.8,
+ "author": "Consuelo Amparo Nieto",
+ "city": "Bucaramanga",
+ "quote": "Excelente relación calidad-precio, sobre todo llevando el kit de 2 o 3 botellas con envío incluido. Muy recomendado.",
+ "avatar_preset": "avatar_p26"
+ }
+ },
+ "ama_rev_7": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Orlando Javier Pedraza",
+ "city": "Manizales",
+ "quote": "A diferencia de otros suplementos, este no cae pesado ni sabe artificial. Me ayudó bastante con la caída del cabello y la vitalidad.",
+ "avatar_preset": "avatar_p27"
+ }
+ },
+ "ama_rev_8": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.6,
+ "author": "Esperanza del Pilar Cruz",
+ "city": "Cartagena",
+ "quote": "Trabajo jornadas largas frente al computador y Gamaky me quitó ese bajón de energía de las tardes sin necesidad de tomar tanto café.",
+ "avatar_preset": "avatar_p28"
+ }
+ },
+ "ama_rev_9": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Guillermo León Hoyos",
+ "city": "Ibagué",
+ "quote": "El pago contraentrega en la puerta de la casa da toda la seguridad. La botella viene muy bien empacada y rinde muchísimo.",
+ "avatar_preset": "avatar_p29"
+ }
+ },
+ "ama_rev_10": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.9,
+ "author": "Amparo Sofía Jiménez",
+ "city": "Villavicencio",
+ "quote": "Combina amalaki, açaí, chía y spirulina en formato líquido, algo súper completo que no había visto en otras marcas en Colombia.",
+ "avatar_preset": "avatar_p30"
+ }
+ },
+ "ama_rev_11": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.7,
+ "author": "Rafael Antonio Pardo",
+ "city": "Pasto",
+ "quote": "Mis defensas han estado impecables desde que empecé mi tratamiento de 60 días. Se nota que es un concentrado de excelente calidad.",
+ "avatar_preset": "avatar_p31"
+ }
+ },
+ "ama_rev_12": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Clara Inés Sepúlveda",
+ "city": "Cúcuta",
+ "quote": "Muy fácil de tomar todos los días, 20 ml en la mañana y listo. Mi piel se ve mucho más hidratada y con mejor aspecto.",
+ "avatar_preset": "avatar_p32"
+ }
+ },
+ "ama_row_1": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Extracto de Amalaki + Té Verde concentrados",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ama_row_2": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Colágeno Hidrolizado + Biotina + Complejo B",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ama_row_3": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Con Moringa, Açaí, Chía, Yacón y Spirulina",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ama_row_4": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Formato líquido de rápida absorción · 500 ml",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ama_row_5": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Registro Sanitario INVIMA oficial en Colombia",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ama_row_6": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Envío incluido + Pago contraentrega en casa",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ama_faq_1": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Qué es y para qué sirve Amalaki Gamaky?",
+ "answer": "Es un concentrado líquido funcional a base de extracto de Té Verde con Amalaki, Moringa, Chía, Açaí, Yacón, Spirulina, Colágeno Hidrolizado, Biotina y Vitaminas del Complejo B. Ayuda a proteger las células del daño oxidativo, fortalecer las defensas, revitalizar la piel y mejorar la energía diaria.",
+ "open_default": true
+ }
+ },
+ "ama_faq_2": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cómo se toma y cuánto dura un frasco?",
+ "answer": "Agita el frasco y toma 1 copa dosificadora (15 a 20 ml) al día, pura o disuelta en medio vaso con agua fría, preferiblemente en la mañana. Cada botella de 500 ml rinde entre 25 y 30 porciones.",
+ "open_default": false
+ }
+ },
+ "ama_faq_3": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Qué sabor tiene Amalaki Gamaky?",
+ "answer": "Tiene un agradable y refrescante sabor a Frutos Rojos, ligero para el estómago y muy fácil de incorporar en tu rutina diaria.",
+ "open_default": false
+ }
+ },
+ "ama_faq_4": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿En cuánto tiempo se notan sus beneficios?",
+ "answer": "Desde los primeros 7 a 10 días muchos clientes perciben mejor digestión y energía matutina más estable. Los efectos en defensas, firmeza de la piel y vitalidad capilar se consolidan entre la semana 4 y la semana 8 de uso constante.",
+ "open_default": false
+ }
+ },
+ "ama_faq_5": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuenta con Registro Sanitario INVIMA?",
+ "answer": "Sí, Amalaki Gamaky cuenta con Registro Sanitario INVIMA vigente en Colombia y se despacha completamente sellado de fábrica.",
+ "open_default": false
+ }
+ },
+ "ama_faq_6": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿El envío tiene algún costo extra o debo pagar por adelantado?",
+ "answer": "No. Todos los paquetes tienen envío incluido a cualquier ciudad o municipio de Colombia y pagas en efectivo al recibir tu pedido en la puerta de tu casa.",
+ "open_default": false
+ }
+ },
+ "ama_faq_7": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuánto demora en llegar mi pedido?",
+ "answer": "Despachamos el mismo día hábil con transportadoras aliadas (Servientrega, Coordinadora o Envía) y el tiempo estimado de entrega es de 24 a 72 horas hábiles.",
+ "open_default": false
+ }
+ }
+ },
+ "block_order": [
+ "ama_hb_1",
+ "ama_hb_2",
+ "ama_hb_3",
+ "ama_hb_4",
+ "ama_ing_1",
+ "ama_ing_2",
+ "ama_ing_3",
+ "ama_ing_4",
+ "ama_ing_5",
+ "ama_kit_1",
+ "ama_kit_2",
+ "ama_kit_3",
+ "ama_rev_1",
+ "ama_rev_2",
+ "ama_rev_3",
+ "ama_rev_4",
+ "ama_rev_5",
+ "ama_rev_6",
+ "ama_rev_7",
+ "ama_rev_8",
+ "ama_rev_9",
+ "ama_rev_10",
+ "ama_rev_11",
+ "ama_rev_12",
+ "ama_row_1",
+ "ama_row_2",
+ "ama_row_3",
+ "ama_row_4",
+ "ama_row_5",
+ "ama_row_6",
+ "ama_faq_1",
+ "ama_faq_2",
+ "ama_faq_3",
+ "ama_faq_4",
+ "ama_faq_5",
+ "ama_faq_6",
+ "ama_faq_7"
+ ],
+ "settings": {
+ "color_bg_dark": "#09090b",
+ "color_bg_light": "#fff7f7",
+ "color_bg_kits": "#fee2e2",
+ "color_brand": "#dc2626",
+ "color_cyan": "#ef4444",
+ "color_text_dark": "#130921",
+ "color_text_light": "#faf8ff",
+ "color_cta_start": "#10b981",
+ "color_cta_end": "#059669",
+ "color_cta_text": "#ffffff",
+ "color_btn_dark": "#130921",
+ "color_savings": "#16a34a",
+ "font_heading": "Plus Jakarta Sans",
+ "font_body": "Inter",
+ "h1_size_pc": 52,
+ "h1_size_mob": 28,
+ "h2_size_pc": 48,
+ "h2_size_mob": 30,
+ "body_size": 16,
+ "card_radius": 24,
+ "section_py": 88,
+ "enable_animations": true,
+ "show_topbar": true,
+ "show_header": true,
+ "show_hero": true,
+ "show_why": true,
+ "show_before_after": true,
+ "show_lifestyle": true,
+ "show_ingredients": true,
+ "show_steps": true,
+ "show_evolution": true,
+ "show_kits": true,
+ "show_reviews": true,
+ "show_comparison": true,
+ "show_security": true,
+ "show_faq": true,
+ "show_final_cta": true,
+ "show_sticky_bar": true,
+ "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · CONCENTRADO ANTIOXIDANTE CON REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · ",
+ "logo_height": 38,
+ "hero_rating": "4.9/5",
+ "hero_reviews_count": "· +10.200 clientes felices",
+ "hero_invima_badge": "Registro Oficial INVIMA",
+ "hero_title_highlight_pc": "Blinda tus defensas y renueva tu piel:",
+ "hero_title_rest_pc": "el concentrado líquido con Amalaki, Té Verde, Colágeno y Biotina para tu vitalidad diaria",
+ "hero_title_highlight_mob": "Blinda tus defensas hoy:",
+ "hero_title_rest_mob": "Amalaki Gamaky con Té Verde, Colágeno y Biotina",
+ "hero_desc_mob": "Concentrado líquido a base de extracto de Té Verde con Amalaki, Moringa, Chía, Açaí, Yacón, Spirulina y Colágeno Hidrolizado. Sabor Frutos Rojos.",
+ "hero_benefits_eyebrow": "BENEFICIOS",
+ "hero_price_label": "PRECIO ESPECIAL DE HOY",
+ "hero_price_main": "$74.900",
+ "hero_price_compare": "$95.000",
+ "hero_discount_badge": "-21%",
+ "hero_savings_text": "Ahorras $20.100",
+ "hero_shipping_note": "Envío incluido · Addi / Sistecrédito 6 cuotas",
+ "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+ "why_eyebrow": "POR QUÉ ELEGIR GAMAKY",
+ "why_title": "El escudo diario para tu",
+ "why_title_highlight": "inmunidad y vitalidad",
+ "why_subtitle": "Miles de personas en Colombia disfrutan más energía, mejor digestión y una piel más firme cada mañana.",
+ "ba_eyebrow": "¿TE IDENTIFICAS?",
+ "ba_title": "¿Sientes fatiga frecuente, defensas bajas o pesadez diaria?",
+ "ba_subtitle": "Amalaki Gamaky 500 ml combina superfrutas antioxidantes y colágeno líquido de rápida absorción para revitalizar tu cuerpo desde adentro.",
+ "lifestyle_eyebrow": "ENERGÍA Y LONGEVIDAD",
+ "lifestyle_title": "Despierta con más vitalidad",
+ "lifestyle_title_highlight": "y defensas activas",
+ "lifestyle_desc": "Sentirte ligero, con energía limpia durante toda la jornada y una piel radiante empieza por nutrir tus células con antioxidantes reales.",
+ "lifestyle_cta": "QUIERO ACTIVAR MI VITALIDAD",
+ "ing_eyebrow": "FÓRMULA BOTÁNICA",
+ "ing_title": "5 activos clave en",
+ "ing_title_highlight": "cada copa diaria",
+ "ing_subtitle": "Extracto de Amalaki y Té Verde potenciados con Colágeno Hidrolizado, Biotina y Vitaminas del Complejo B sabor Frutos Rojos.",
+ "steps_title": "3 sencillos pasos en tu mañana",
+ "evo_title": "Así evoluciona tu bienestar con",
+ "kits_eyebrow": "ELIGE TU TRATAMIENTO",
+ "kits_title": "Kits de Amalaki Gamaky con",
+ "kits_title_highlight": "Envío Incluido",
+ "kits_subtitle": "Despacho prioritario a toda Colombia · Pagas en efectivo al recibir en tu puerta",
+ "kit_img_height": 160,
+ "reviews_summary": "4.9/5 · Más de 10.200 clientes felices en toda Colombia",
+ "reviews_title": "Historias reales de quienes renovaron su",
+ "comp_title": "¿Por qué Amalaki Gamaky supera a las cápsulas comunes?",
+ "faq_title": "Preguntas frecuentes sobre Amalaki Gamaky",
+ "final_cta_title": "Regálale a tu cuerpo",
+ "final_cta_highlight": "defensas, colágeno y vitalidad real",
+ "footer_legal": "Suplemento dietario. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. No recomendado en embarazo, lactancia ni menores de edad. Registro Sanitario INVIMA.",
+ "whatsapp_number": "573170662156",
+ "preview_modal": false
+ }
+ }
+ },
+ "order": [
+ "main_replica"
+ ]
+}

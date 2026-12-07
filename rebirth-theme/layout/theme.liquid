@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="{{ request.locale.iso_code | default: 'es' }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ 'favicon-32x32.png' | asset_url }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ 'favicon-16x16.png' | asset_url }}">
+  <link rel="shortcut icon" href="{{ 'favicon.ico' | asset_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ 'apple-touch-icon.png' | asset_url }}">
+  {% assign current_req_path = request.path | downcase %}
+  {% if current_req_path == '/colasteel' or current_req_path == '/pages/colasteel' %}
+    <script>
+      window.location.replace('/cloruro-de-magnesio' + (window.location.search || '') + (window.location.hash || ''));
+    </script>
+  {% endif %}
+  <script>
+    (function() {
+      try {
+        var path = (window.location.pathname || '').replace(/\/+$/, '') || '/';
+        var isHome = (path === '/' || path === '/index.html' || path === '');
+        if (isHome) {
+          var returnUrl = localStorage.getItem('wtv_landing_return') || sessionStorage.getItem('wtv_landing_return') || localStorage.getItem('wtv_checkout_source') || sessionStorage.getItem('wtv_checkout_source');
+          var inCheckout = localStorage.getItem('wtv_in_checkout') || sessionStorage.getItem('wtv_in_checkout');
+          var cookies = document.cookie || '';
+          if (!returnUrl && cookies.indexOf('wtv_landing_return=') !== -1) {
+            var m = cookies.match(/wtv_landing_return=([^;]+)/);
+            if (m) returnUrl = decodeURIComponent(m[1]);
+          }
+          if (!inCheckout && cookies.indexOf('wtv_in_checkout=true') !== -1) {
+            inCheckout = 'true';
+          }
+          var ref = document.referrer || '';
+          var checkoutTime = parseInt(localStorage.getItem('wtv_checkout_time') || sessionStorage.getItem('wtv_checkout_time') || '0', 10);
+          var timeDiff = Date.now() - checkoutTime;
+          var fromCheckout = (ref.indexOf('/checkouts') !== -1) || (ref.indexOf('/cart') !== -1) || (ref.indexOf('shopify.com') !== -1) || inCheckout === 'true' || (checkoutTime > 0 && timeDiff < 7200000);
+          if (fromCheckout && returnUrl) {
+            localStorage.removeItem('wtv_in_checkout');
+            sessionStorage.removeItem('wtv_in_checkout');
+            localStorage.removeItem('wtv_checkout_time');
+            sessionStorage.removeItem('wtv_checkout_time');
+            document.cookie = 'wtv_in_checkout=; path=/; max-age=0';
+            document.cookie = 'wtv_landing_return=; path=/; max-age=0';
+            window.location.replace(returnUrl);
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+  {% assign is_landing_colasteel = false %}
+  {% assign is_landing_melena = false %}
+  {% assign is_landing_resveratrol = false %}
+  {% assign is_landing_inositol = false %}
+  {% assign is_landing_amalaki = false %}
+  {% assign is_landing_colageno = false %}
+  {% assign is_landing_citrato = false %}
+  {% assign is_landing_serum = false %}
+  {% assign is_landing_cannabix = false %}
+
+  {% unless template.name == 'product' or current_req_path contains '/products/' or template.name == 'collection' or current_req_path contains '/collections/' %}
+    {% if current_req_path == '/cannabix' or current_req_path == '/pages/cannabix' or template.suffix == 'cannabix' or template.suffix == 'landing-cannabix' %}
+      {% assign is_landing_cannabix = true %}
+    {% elsif current_req_path == '/serum' or current_req_path == '/pages/serum' or template.suffix == 'serum' or template.suffix == 'landing-serum' %}
+      {% assign is_landing_serum = true %}
+    {% elsif current_req_path == '/citrato-de-magnesio' or current_req_path == '/pages/citrato-de-magnesio' or current_req_path == '/citrato' or template.suffix == 'citrato' or template.suffix == 'landing-citrato' %}
+      {% assign is_landing_citrato = true %}
+    {% elsif current_req_path == '/colageno-marino' or current_req_path == '/pages/colageno-marino' or current_req_path == '/colageno' or template.suffix == 'colageno-marino' or template.suffix == 'landing-colageno-marino' %}
+      {% assign is_landing_colageno = true %}
+    {% elsif current_req_path == '/amalaki' or current_req_path == '/pages/amalaki' or template.suffix == 'amalaki' or template.suffix == 'landing-amalaki' %}
+      {% assign is_landing_amalaki = true %}
+    {% elsif current_req_path == '/inositol' or current_req_path == '/pages/inositol' or template.suffix == 'inositol' or template.suffix == 'landing-inositol' %}
+      {% assign is_landing_inositol = true %}
+    {% elsif current_req_path == '/resveratrol' or current_req_path == '/pages/resveratrol' or template.suffix == 'resveratrol' or template.suffix == 'landing-resveratrol' %}
+      {% assign is_landing_resveratrol = true %}
+    {% elsif current_req_path == '/melena' or current_req_path == '/pages/melena' or current_req_path == '/melena-de-leon' or current_req_path == '/pages/melena-de-leon' or template.suffix == 'melena' or template.suffix == 'melena-de-leon' or template.suffix == 'landing-melena' %}
+      {% assign is_landing_melena = true %}
+    {% elsif current_req_path == '/cloruro-de-magnesio' or current_req_path == '/pages/cloruro-de-magnesio' or template.suffix == 'cloruro-de-magnesio' or current_req_path == '/colasteel' or current_req_path == '/pages/colasteel' or template.suffix == 'colasteel' or template.suffix == 'landing-colasteel' %}
+      {% assign is_landing_colasteel = true %}
+    {% endif %}
+  {% endunless %}
+  <title>
+    {%- if is_landing_colasteel -%}
+      Cloruro de Magnesio Líquido con Colágeno | Colasteel® – World TV Colombia
+    {%- elsif is_landing_melena -%}
+      Melena de León Cappuccino | Elixir Cognitivo y Enfoque Láser – World TV Colombia
+    {%- elsif is_landing_resveratrol -%}
+      Resveratrol 500 ml | Fórmula Antioxidante y Antiedad – World TV Colombia
+    {%- elsif is_landing_inositol -%}
+      Inositol Orebitol | Equilibrio Hormonal, SOP y Bienestar – World TV Colombia
+    {%- elsif is_landing_amalaki -%}
+      Amalaki | Bebida Funcional con Colágeno y Antioxidantes – World TV Colombia
+    {%- elsif is_landing_citrato -%}
+      Citrato de Magnesio Líquido con Manzanilla y Menta | Relajación y Descanso – World TV Colombia
+    {%- elsif is_landing_colageno -%}
+      Colágeno Marino con Cúrcuma y Jengibre | Articulaciones y Piel – World TV Colombia
+    {%- elsif is_landing_serum -%}
+      Sérum Facial Vitamina C y Ácido Hialurónico | Piel Luminosa y Firme – World TV Colombia
+    {%- elsif is_landing_cannabix -%}
+      Cannabix Crema Tópica con CBD, Árnica y Magnesio | Alivio Muscular – World TV Colombia
+    {%- else -%}
+      {{ page_title }}
+      {%- if current_tags %} &ndash; etiquetado "{{ current_tags | join: ', ' }}"{% endif -%}
+      {%- if current_page != 1 %} &ndash; Página {{ current_page }}{% endif -%}
+      {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+    {%- endif -%}
+  </title>
+
+  {% if page_description %}
+    <meta name="description" content="{{ page_description | escape }}">
+  {% endif %}
+
+  <link rel="canonical" href="{{ canonical_url }}">
+
+  <!-- DNS Prefetch y Preconnect para máxima velocidad -->
+  <link rel="dns-prefetch" href="https://cdn.shopify.com">
+  <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+  <!-- Tipografías Oficiales World TV (Arsenal para Títulos + Assistant para Textos y UI) -->
+  {% # theme-check-disable RemoteAsset %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&family=Assistant:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  {% # theme-check-enable RemoteAsset %}
+
+  <!-- Hojas de estilo completas para navegación fluida sin 404 -->
+  {{ 'nutricion.css' | asset_url | stylesheet_tag }}
+  {{ 'vision.css' | asset_url | stylesheet_tag }}
+  {{ 'belleza.css' | asset_url | stylesheet_tag }}
+  {{ 'outlet.css' | asset_url | stylesheet_tag }}
+  {{ 'producto.css' | asset_url | stylesheet_tag }}
+  {{ 'styles.css' | asset_url | stylesheet_tag }}
+  {{ 'animations.css' | asset_url | stylesheet_tag }}
+
+  <style>
+    {{ settings.type_header_font | font_face: font_display: 'swap' }}
+    {{ settings.type_body_font | font_face: font_display: 'swap' }}
+
+    {% assign header_font_family = settings.type_header_font.family | default: 'Arsenal' %}
+    {% assign body_font_family = settings.type_body_font.family | default: 'Assistant' %}
+
+    :root {
+      --font-serif: '{{ header_font_family }}', {{ settings.type_header_font.fallback_families | default: 'sans-serif' }} !important;
+      --font-sans: '{{ body_font_family }}', {{ settings.type_body_font.fallback_families | default: 'sans-serif' }} !important;
+      --font-heading-family: '{{ header_font_family }}', {{ settings.type_header_font.fallback_families | default: 'sans-serif' }} !important;
+      --font-body-family: '{{ body_font_family }}', {{ settings.type_body_font.fallback_families | default: 'sans-serif' }} !important;
+      --brand-red: {{ settings.brand_red | default: '#D90429' }};
+      --brand-burgundy: {{ settings.brand_burgundy | default: '#9E2A2B' }};
+      --brand-dark: {{ settings.brand_dark | default: '#1A1A1A' }};
+      --text-main: {{ settings.brand_dark | default: '#1A1A1A' }};
+      --text-muted: {{ settings.text_muted | default: '#666666' }};
+      --bg-page: {{ settings.bg_page | default: '#FFFFFF' }};
+      --bg-cream: {{ settings.bg_cream | default: '#F7F5F0' }};
+      --card-bg: {{ settings.card_bg | default: '#FFFFFF' }};
+      --card-radius: {{ settings.card_radius | default: 12 }}px;
+      --btn-radius: {{ settings.btn_radius | default: 8 }}px;
+      --heading-scale: {{ settings.heading_scale | default: 100 | divided_by: 100.0 }};
+      --body-scale: {{ settings.body_scale | default: 100 | divided_by: 100.0 }};
+    }
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol):not([class*="is-landing-"]) {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-size: calc(15px * var(--body-scale));
+      padding-top: 206px;
+    }
+    @media (max-width: 768px) {
+      body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol):not([class*="is-landing-"]) {
+        padding-top: 118px !important;
+      }
+    }
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol),
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) button,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) input,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) select,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) textarea {
+      font-family: var(--font-body-family) !important;
+      letter-spacing: 0.025rem;
+    }
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) h1,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) h2,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) h3,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .hero-title,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .vision-title,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .outlet-title,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .product-title-main,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .section-header h2,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .section-title-center {
+      font-family: var(--font-heading-family) !important;
+      letter-spacing: 0.02rem;
+    }
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .product-card,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .trust-card,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .kit-card,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .review-card {
+      border-radius: var(--card-radius);
+      background-color: var(--card-bg);
+    }
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .btn-primary,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .add-btn,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .hero-btn-simple,
+    body:not(.is-landing-colasteel):not(.is-landing-melena):not(.is-landing-resveratrol) .outlet-btn {
+      border-radius: var(--btn-radius);
+    }
+    {% if request.design_mode %}
+    .reveal-item {
+      opacity: 1 !important;
+      transform: none !important;
+      filter: none !important;
+    }
+    {% endif %}
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    .product-img-box,
+    .beauty-card .product-img-box {
+      height: 240px !important;
+      padding: 10px !important;
+      background-color: #FFFFFF !important;
+      border-radius: 10px !important;
+      overflow: hidden !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+    }
+    .product-img-box img,
+    .beauty-card .product-img-box img,
+    .main-image-box img,
+    .thumb-item img,
+    .kit-image-box img,
+    .ingredient-circle img,
+    .model-img-thumb img {
+      width: 100% !important;
+      height: 100% !important;
+      max-width: 100% !important;
+      max-height: 100% !important;
+      object-fit: contain !important;
+      object-position: center !important;
+    }
+    .usage-img {
+      background: transparent !important;
+      padding: 0 !important;
+      border-radius: 14px !important;
+      overflow: hidden !important;
+      width: 100% !important;
+      max-width: 440px !important;
+      aspect-ratio: 1 / 1 !important;
+      height: auto !important;
+      max-height: none !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08) !important;
+      margin: 0 auto !important;
+    }
+    .usage-img img {
+      width: 100% !important;
+      height: 100% !important;
+      max-width: 100% !important;
+      max-height: 100% !important;
+      object-fit: cover !important;
+      object-position: center !important;
+      display: block !important;
+      border-radius: 14px !important;
+    }
+    .vision-image-card img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: center 20% !important;
+    }
+    .pack-option img,
+    .chk-pkg-card img,
+    .upsell-card img {
+      width: auto !important;
+      max-width: 100% !important;
+      object-fit: contain !important;
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+    }
+    .wtv-spa-view {
+      display: none;
+      animation: wtvPageFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .wtv-spa-view.active {
+      display: block;
+    }
+
+    /* ============================================================
+       SUPRESIÓN DEL HEADER Y FOOTER GENERAL DE SHOPIFY EN LANDINGS Y ELEVACIÓN DE WHATSAPP
+       ============================================================ */
+    body[class*="is-landing-"],
+    body.is-landing-colasteel,
+    body.is-landing-melena,
+    body.is-landing-resveratrol,
+    body.is-landing-inositol,
+    body.is-landing-amalaki,
+    body.is-landing-colageno,
+    body.is-landing-citrato,
+    body.is-landing-serum,
+    body.is-landing-cannabix {
+      padding-top: 0 !important;
+      margin-top: 0 !important;
+    }
+
+    body[class*="is-landing-"] #shopify-section-header,
+    body[class*="is-landing-"] #headerWrapper,
+    body[class*="is-landing-"] .header-sticky-wrapper,
+    body.is-landing-cannabix #shopify-section-header,
+    body.is-landing-serum #shopify-section-header,
+    body.is-landing-colasteel #shopify-section-header,
+    body.is-landing-colasteel #headerWrapper,
+    body.is-landing-colasteel .header-sticky-wrapper {
+      display: none !important;
+      visibility: hidden !important;
+      height: 0 !important;
+      max-height: 0 !important;
+      overflow: hidden !important;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+
+    body[class*="is-landing-"] #shopify-section-footer,
+    body[class*="is-landing-"] .site-footer,
+    body[class*="is-landing-"] #footerWrapper,
+    body.is-landing-serum #shopify-section-footer,
+    body.is-landing-serum .site-footer,
+    body.is-landing-cannabix #shopify-section-footer,
+    body.is-landing-cannabix .site-footer,
+    body.is-landing-colasteel #shopify-section-footer,
+    body.is-landing-colasteel .site-footer,
+    body.is-landing-colasteel #footerWrapper {
+      display: none !important;
+      visibility: hidden !important;
+      height: 0 !important;
+      min-height: 0 !important;
+      max-height: 0 !important;
+      overflow: hidden !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+    }
+
+    body.is-landing-colasteel .wtv-whatsapp-float,
+    body.is-landing-melena .wtv-whatsapp-float,
+    body.is-landing-resveratrol .wtv-whatsapp-float {
+      display: none !important;
+    }
+
+    body[class*="is-landing-"] .wtv-whatsapp-float,
+    body.is-landing-inositol .wtv-whatsapp-float,
+    body.is-landing-amalaki .wtv-whatsapp-float,
+    body.is-landing-colageno .wtv-whatsapp-float,
+    body.is-landing-citrato .wtv-whatsapp-float,
+    body.is-landing-serum .wtv-whatsapp-float,
+    body.is-landing-cannabix .wtv-whatsapp-float {
+      bottom: calc(108px + env(safe-area-inset-bottom)) !important;
+      right: 14px !important;
+      z-index: 990 !important;
+    }
+
+    {% if template.suffix == 'cloruro-de-magnesio' or template.suffix == 'colasteel' or template.suffix == 'landing-colasteel' or template.suffix == 'melena' or template.suffix == 'melena-de-leon' or template.suffix == 'landing-melena' or template.suffix == 'resveratrol' or template.suffix == 'landing-resveratrol' %}
+      #MainContent {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+      }
+      #wtvDynamicViews {
+        display: none !important;
+      }
+    {% elsif is_landing_colasteel %}
+      body.is-landing-colasteel #MainContent {
+        display: none !important;
+      }
+      body.is-landing-colasteel #wtvDynamicViews {
+        display: block !important;
+      }
+      body.is-landing-colasteel #wtv-view-colasteel {
+        display: block !important;
+      }
+    {% elsif is_landing_melena %}
+      body.is-landing-melena #MainContent {
+        display: none !important;
+      }
+      body.is-landing-melena #wtvDynamicViews {
+        display: block !important;
+      }
+      body.is-landing-melena #wtv-view-melena {
+        display: block !important;
+      }
+    {% elsif is_landing_resveratrol %}
+      body.is-landing-resveratrol #MainContent {
+        display: none !important;
+      }
+      body.is-landing-resveratrol #wtvDynamicViews {
+        display: block !important;
+      }
+      body.is-landing-resveratrol #wtv-view-resveratrol {
+        display: block !important;
+      }
+    {% else %}
+      body.is-landing-colasteel #MainContent,
+      body.is-landing-melena #MainContent,
+      body.is-landing-resveratrol #MainContent,
+      body.is-landing-inositol #MainContent,
+      body.is-landing-amalaki #MainContent,
+      body.is-landing-colageno #MainContent,
+      body.is-landing-citrato #MainContent,
+      body.is-landing-serum #MainContent,
+      body.is-landing-cannabix #MainContent {
+        display: none !important;
+      }
+      body.is-landing-colasteel #wtvDynamicViews { display: block !important; }
+      body.is-landing-colasteel #wtv-view-colasteel { display: block !important; }
+      body.is-landing-melena #wtv-view-melena { display: block !important; }
+      body.is-landing-resveratrol #wtv-view-resveratrol { display: block !important; }
+      body.is-landing-inositol #wtv-view-inositol { display: block !important; }
+      body.is-landing-amalaki #wtv-view-amalaki { display: block !important; }
+      body.is-landing-colageno #wtv-view-colageno-marino { display: block !important; }
+      body.is-landing-citrato #wtv-view-citrato { display: block !important; }
+      body.is-landing-serum #wtv-view-serum { display: block !important; }
+      body.is-landing-cannabix #wtv-view-cannabix { display: block !important; }
+    {% endif %}
+  </style>
+
+  <!-- TIPOGRAFÍA Y ESTILOS LANDING PAGES (AISLADOS SOLO PARA LANDINGS) -->
+  {% if is_landing_colasteel or is_landing_melena or is_landing_resveratrol or is_landing_inositol or is_landing_amalaki or is_landing_colageno or is_landing_citrato or is_landing_serum or is_landing_cannabix or template.name == '404' %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  {% endif %}
+  {% if is_landing_colasteel or is_landing_melena or is_landing_resveratrol or is_landing_inositol or is_landing_amalaki or is_landing_colageno or is_landing_citrato or is_landing_serum or is_landing_cannabix or template.name == '404' %}
+    <link rel="stylesheet" href="{{ 'landing-colasteel.css' | asset_url }}">
+  {% endif %}
+
+  {{ content_for_header }}
+</head>
+<body class="template-{{ template.name | handle }}{% if is_landing_colasteel %} is-landing-colasteel{% endif %}{% if is_landing_melena %} is-landing-melena{% endif %}{% if is_landing_resveratrol %} is-landing-resveratrol{% endif %}{% if is_landing_inositol %} is-landing-inositol{% endif %}{% if is_landing_amalaki %} is-landing-amalaki{% endif %}{% if is_landing_colageno %} is-landing-colageno{% endif %}{% if is_landing_citrato %} is-landing-citrato{% endif %}{% if is_landing_serum %} is-landing-serum{% endif %}{% if is_landing_cannabix %} is-landing-cannabix{% endif %}">
+
+  {% unless is_landing_colasteel or is_landing_melena or is_landing_resveratrol or is_landing_inositol or is_landing_amalaki or is_landing_colageno or is_landing_citrato or is_landing_serum or is_landing_cannabix %}
+    {% section 'header' %}
+  {% endunless %}
+
+  <main id="MainContent" role="main">
+    {{ content_for_layout }}
+  </main>
+
+  <!-- CONTENEDOR DE VISTAS INSTANTÁNEAS (EVITA 404 AUN SIN CREAR COLECCIONES EN SHOPIFY) -->
+  <div id="wtvDynamicViews">
+    <div id="wtv-view-nutricion" class="wtv-spa-view">{% render 'view-nutricion' %}</div>
+    <div id="wtv-view-vision" class="wtv-spa-view">{% render 'view-vision' %}</div>
+    <div id="wtv-view-belleza" class="wtv-spa-view">{% render 'view-belleza' %}</div>
+    <div id="wtv-view-outlet" class="wtv-spa-view">{% render 'view-outlet' %}</div>
+    {% if is_landing_colasteel or template.name == '404' %}
+      {% unless template.suffix == 'cloruro-de-magnesio' or template.suffix == 'colasteel' or template.suffix == 'landing-colasteel' %}
+        <div id="wtv-view-colasteel" class="wtv-spa-view{% if is_landing_colasteel %} active{% endif %}"{% if is_landing_colasteel %} style="display: block !important;"{% endif %}>{% section 'landing-colasteel-replica' %}</div>
+      {% endunless %}
+    {% endif %}
+    {% if is_landing_melena or template.name == '404' %}
+      {% unless template.suffix == 'melena' or template.suffix == 'melena-de-leon' or template.suffix == 'landing-melena' %}
+        <div id="wtv-view-melena" class="wtv-spa-view{% if is_landing_melena %} active{% endif %}"{% if is_landing_melena %} style="display: block !important;"{% endif %}>{% section 'landing-melena-replica' %}</div>
+      {% endunless %}
+    {% endif %}
+    {% if is_landing_resveratrol or template.name == '404' %}
+      {% unless template.suffix == 'resveratrol' or template.suffix == 'landing-resveratrol' %}
+        <div id="wtv-view-resveratrol" class="wtv-spa-view{% if is_landing_resveratrol %} active{% endif %}"{% if is_landing_resveratrol %} style="display: block !important;"{% endif %}>{% section 'landing-resveratrol-replica' %}</div>
+      {% endunless %}
+    {% endif %}
+    {% if is_landing_inositol or template.name == '404' %}
+      {% unless template.suffix == 'inositol' or template.suffix == 'landing-inositol' %}
+        <div id="wtv-view-inositol" class="wtv-spa-view{% if is_landing_inositol %} active{% endif %}"{% if is_landing_inositol %} style="display: block !important;"{% endif %}>{% section 'landing-inositol-replica' %}</div>
+      {% endunless %}
+    {% endif %}
+    {% if is_landing_amalaki or template.name == '404' %}
+      {% unless template.suffix == 'amalaki' or template.suffix == 'landing-amalaki' %}
+        <div id="wtv-view-amalaki" class="wtv-spa-view{% if is_landing_amalaki %} active{% endif %}"{% if is_landing_amalaki %} style="display: block !important;"{% endif %}>{% section 'landing-amalaki-replica' %}</div>
+      {% endunless %}
+    {% endif %}
+    {% if is_landing_colageno or template.name == '404' %}
+      {% unless template.suffix == 'colageno-marino' or template.suffix == 'landing-colageno-marino' %}
+        <div id="wtv-view-colageno-marino" class="wtv-spa-view{% if is_landing_colageno %} active{% endif %}"{% if is_landing_colageno %} style="display: block !important;"{% endif %}>{% section 'landing-colageno-replica' %}</div>
+      {% endunless %}
+    {% endif %}
+    {% if is_landing_citrato or template.name == '404' %}
+      {% unless template.suffix == 'citrato' or template.suffix == 'landing-citrato' or template.suffix == 'citrato-de-magnesio' %}
+        <div id="wtv-view-citrato" class="wtv-spa-view{% if is_landing_citrato %} active{% endif %}"{% if is_landing_citrato %} style="display: block !important;"{% endif %}>{% section 'landing-citrato-replica' %}</div>
+      {% endunless %}
+    {% endif %}
+    {% if is_landing_serum or template.name == '404' %}
+      {% unless template.suffix == 'serum' or template.suffix == 'landing-serum' %}
+        <div id="wtv-view-serum" class="wtv-spa-view{% if is_landing_serum %} active{% endif %}"{% if is_landing_serum %} style="display: block !important;"{% endif %}>{% section 'landing-serum-replica' %}</div>
+      {% endunless %}
+    {% endif %}
+    {% if is_landing_cannabix or template.name == '404' %}
+      {% unless template.suffix == 'cannabix' or template.suffix == 'landing-cannabix' %}
+        <div id="wtv-view-cannabix" class="wtv-spa-view{% if is_landing_cannabix %} active{% endif %}"{% if is_landing_cannabix %} style="display: block !important;"{% endif %}>{% section 'landing-cannabix-replica' %}</div>
+      {% endunless %}
+    {% endif %}
+  </div>
+
+  {% unless is_landing_colasteel or is_landing_melena or is_landing_resveratrol or is_landing_inositol or is_landing_amalaki or is_landing_colageno or is_landing_citrato or is_landing_serum or is_landing_cannabix %}
+    {% section 'footer' %}
+  {% endunless %}
+
+  {% render 'cart-and-checkout' %}
+
+  <script>
+    window.navigateToWorldTV = function(viewKey, fallbackUrl) {
+      var mainContent = document.getElementById('MainContent');
+      var viewsContainer = document.getElementById('wtvDynamicViews');
+      var allViews = document.querySelectorAll('.wtv-spa-view');
+      var navLinks = document.querySelectorAll('#navLinks a[data-wtv-nav]');
+
+      // Cerrar menú móvil si está abierto
+      var navList = document.getElementById('navLinks');
+      if (navList) {
+        navList.classList.remove('show-mobile');
+        navList.classList.remove('active');
+      }
+
+      var isHomeKey = (viewKey === 'home' || viewKey === 'index' || viewKey === 'todos');
+
+      // Actualizar estado activo del menú
+      navLinks.forEach(function(link) {
+        var linkKey = link.getAttribute('data-wtv-nav');
+        if (linkKey === viewKey || (isHomeKey && (linkKey === 'home' || linkKey === 'index' || linkKey === 'todos'))) {
+          link.style.color = 'var(--brand-red)';
+          link.style.fontWeight = '700';
+        } else {
+          link.style.color = '';
+          link.style.fontWeight = '';
+        }
+      });
+
+      if (isHomeKey) {
+        // Si no estamos en la página de inicio, redirigir a la home
+        var currentPath = window.location.pathname.replace(/\/$/, '') || '/';
+        var rootPath = ('{{ routes.root_url }}').replace(/\/$/, '') || '/';
+        if (currentPath !== rootPath && currentPath !== '') {
+          window.location.href = '{{ routes.root_url }}';
+          return;
+        }
+
+        allViews.forEach(function(v) { v.classList.remove('active'); });
+        if (mainContent) {
+          mainContent.style.display = 'block';
+          mainContent.querySelectorAll('.reveal-item').forEach(function(el) {
+            el.classList.add('revealed');
+          });
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+
+      var targetEl = document.getElementById('wtv-view-' + viewKey);
+      if (targetEl && mainContent) {
+        mainContent.style.display = 'none';
+        allViews.forEach(function(v) { v.classList.remove('active'); });
+        targetEl.classList.add('active');
+        // Revelar elementos animados dentro de la vista activa
+        targetEl.querySelectorAll('.reveal-item').forEach(function(el) {
+          el.classList.add('revealed');
+        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else if (fallbackUrl) {
+        window.location.href = fallbackUrl;
+      }
+    };
+
+    // Si la URL es estrictamente /colasteel, /melena o /resveratrol, activar su Landing Page independiente
+    document.addEventListener('DOMContentLoaded', function() {
+      {% if template.name == 'page' and template.suffix != blank %}
+        return;
+      {% endif %}
+
+      var pathname = (window.location.pathname || '').toLowerCase().replace(/\/+$/, '');
+      var hash = (window.location.hash || '').replace('#', '').toLowerCase();
+
+      {% if request.design_mode %}
+        if (pathname !== '/cloruro-de-magnesio' && pathname !== '/pages/cloruro-de-magnesio' && pathname !== '/colasteel' && pathname !== '/pages/colasteel' && pathname !== '/melena' && pathname !== '/pages/melena' && pathname !== '/melena-de-leon' && pathname !== '/pages/melena-de-leon' && pathname !== '/resveratrol' && pathname !== '/pages/resveratrol') {
+          return;
+        }
+      {% endif %}
+
+      // NUNCA interceptar fichas de productos oficiales (/products/*) ni colecciones (/collections/*)
+      if (pathname.indexOf('/products/') !== -1 || pathname.indexOf('/collections/') !== -1) {
+        return;
+      }
+
+      function activateLandingView(viewKey, bodyClass, pageTitle) {
+        document.title = pageTitle;
+        document.body.classList.add(bodyClass);
+        var headerWrapper = document.getElementById('headerWrapper');
+        if (headerWrapper) headerWrapper.style.display = 'none';
+
+        var mainContent = document.getElementById('MainContent');
+        if (mainContent) mainContent.style.display = 'none';
+
+        var storeFooter = document.getElementById('shopify-section-footer') || document.querySelector('.site-footer');
+        if (storeFooter) storeFooter.style.display = 'none';
+
+        var allViews = document.querySelectorAll('.wtv-spa-view');
+        allViews.forEach(function(v) {
+          v.classList.remove('active');
+          v.style.display = 'none';
+        });
+
+        var targetView = document.getElementById('wtv-view-' + viewKey);
+        if (targetView) {
+          targetView.classList.add('active');
+          targetView.style.display = 'block';
+        }
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      var isColasteel = (pathname === '/cloruro-de-magnesio' || pathname === '/pages/cloruro-de-magnesio' || pathname === '/colasteel' || pathname === '/pages/colasteel' || hash === 'cloruro-de-magnesio' || hash === 'colasteel' || hash === 'landing-colasteel');
+      var isMelena = (pathname === '/melena' || pathname === '/pages/melena' || pathname === '/melena-de-leon' || pathname === '/pages/melena-de-leon' || hash === 'melena' || hash === 'melena-de-leon' || hash === 'landing-melena');
+      var isResveratrol = (pathname === '/resveratrol' || pathname === '/pages/resveratrol' || hash === 'resveratrol' || hash === 'landing-resveratrol');
+      var isInositol = (pathname === '/inositol' || pathname === '/pages/inositol' || hash === 'inositol' || hash === 'landing-inositol');
+      var isAmalaki = (pathname === '/amalaki' || pathname === '/pages/amalaki' || hash === 'amalaki' || hash === 'landing-amalaki');
+      var isColageno = (pathname === '/colageno-marino' || pathname === '/pages/colageno-marino' || pathname === '/colageno' || hash === 'colageno-marino' || hash === 'colageno');
+      var isCitrato = (pathname === '/citrato-de-magnesio' || pathname === '/pages/citrato-de-magnesio' || pathname === '/citrato' || hash === 'citrato-de-magnesio' || hash === 'citrato');
+      var isSerum = (pathname === '/serum' || pathname === '/pages/serum' || hash === 'serum' || hash === 'landing-serum');
+      var isCannabix = (pathname === '/cannabix' || pathname === '/pages/cannabix' || hash === 'cannabix' || hash === 'landing-cannabix');
+
+      if (isColasteel) {
+        if (pathname === '/colasteel' || pathname === '/pages/colasteel' || hash === 'colasteel' || hash === 'landing-colasteel') {
+          if (window.history && window.history.replaceState) {
+            window.history.replaceState(null, '', '/cloruro-de-magnesio' + (window.location.search || ''));
+          }
+        }
+        activateLandingView('colasteel', 'is-landing-colasteel', 'Cloruro de Magnesio Líquido con Colágeno | Colasteel® – World TV Colombia');
+        return;
+      }
+      if (isMelena) {
+        activateLandingView('melena', 'is-landing-melena', 'Melena de León Cappuccino | Elixir Cognitivo y Enfoque Láser – World TV Colombia');
+        return;
+      }
+      if (isResveratrol) {
+        activateLandingView('resveratrol', 'is-landing-resveratrol', 'Resveratrol 500 ml | Fórmula Antioxidante y Antiedad – World TV Colombia');
+        return;
+      }
+      if (isInositol) {
+        activateLandingView('inositol', 'is-landing-inositol', 'Inositol Orebitol | Equilibrio Hormonal, SOP y Bienestar – World TV Colombia');
+        return;
+      }
+      if (isAmalaki) {
+        activateLandingView('amalaki', 'is-landing-amalaki', 'Amalaki | Bebida Funcional con Colágeno y Antioxidantes – World TV Colombia');
+        return;
+      }
+      if (isColageno) {
+        activateLandingView('colageno-marino', 'is-landing-colageno', 'Colágeno Marino con Cúrcuma y Jengibre | Articulaciones y Piel – World TV Colombia');
+        return;
+      }
+      if (isCitrato) {
+        activateLandingView('citrato', 'is-landing-citrato', 'Citrato de Magnesio Líquido con Manzanilla y Menta | Relajación y Descanso – World TV Colombia');
+        return;
+      }
+      if (isSerum) {
+        activateLandingView('serum', 'is-landing-serum', 'Sérum Facial Vitamina C y Ácido Hialurónico | Piel Luminosa y Firme – World TV Colombia');
+        return;
+      }
+      if (isCannabix) {
+        activateLandingView('cannabix', 'is-landing-cannabix', 'Cannabix Crema Tópica con CBD, Árnica y Magnesio | Alivio Muscular – World TV Colombia');
+        return;
+      }
+
+      if (['nutricion', 'vision', 'belleza', 'outlet'].indexOf(hash) !== -1) {
+        window.navigateToWorldTV(hash);
+      }
+    });
+  </script>
+
+  <script src="{{ 'scripts.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'producto.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'animations.js' | asset_url }}" defer="defer"></script>
+
+  <!-- BOTÓN FLOTANTE OFICIAL DE WHATSAPP CONVERSACIONAL (MÓVIL & ESCRITORIO) -->
+  <a href="https://wa.me/573170662156?text=Hola%20World%20TV,%20deseo%20m%C3%A1s%20informaci%C3%B3n%20y%20adquirir%20el%20Cloruro%20de%20Magnesio"
+     class="wtv-whatsapp-float"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chatear por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.19 8.19 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.24 8.24-1.44 0-2.85-.38-4.08-1.1l-.29-.17-3.04.8 1.05-2.95-.19-.31a8.19 8.19 0 0 1-1.25-4.33c0-4.54 3.7-8.24 8.24-8.24zm4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.74-.66-1.25-1.48-1.39-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29z"/>
+    </svg>
+    <span class="wtv-wa-tooltip">¿Dudas? Escríbenos</span>
+  </a>
+
+</body>
+</html>

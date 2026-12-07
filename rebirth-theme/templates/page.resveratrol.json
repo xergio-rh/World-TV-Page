@@ -1,0 +1,515 @@
+{
+ "sections": {
+ "main_replica": {
+ "type": "landing-resveratrol-replica",
+ "blocks": {
+ "res_hb_1": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "shield",
+ "title": "Protege tus células frente al estrés oxidativo",
+ "subtitle": ""
+ }
+ },
+ "res_hb_2": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "droplet",
+ "title": "Colágeno y Biotina para piel firme, cabello y uñas",
+ "subtitle": ""
+ }
+ },
+ "res_hb_3": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "badge",
+ "title": "Calidad oficial certificada con Registro INVIMA",
+ "subtitle": ""
+ }
+ },
+ "res_hb_4": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "leaf",
+ "title": "Sabor natural a uva y ciruela · 0% azúcar añadida",
+ "subtitle": ""
+ }
+ },
+ "res_ing_1": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "resveratrol_ing_resveratrol.png",
+ "title": "Resveratrol",
+ "desc": "Potente antioxidante que protege las células del daño oxidativo y apoya la salud cardiovascular."
+ }
+ },
+ "res_ing_2": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "colageno.png",
+ "title": "Colágeno Hidrolizado",
+ "desc": "Favorece la elasticidad y firmeza de la piel, fortaleciendo tejidos y articulaciones desde adentro."
+ }
+ },
+ "res_ing_3": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "resveratrol_ing_biotina.png",
+ "title": "Biotina",
+ "desc": "Nutriente esencial para el fortalecimiento capilar, la luminosidad de la piel y la resistencia de las uñas."
+ }
+ },
+ "res_ing_4": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "resveratrol_ing_fibra.png",
+ "title": "Fibra Prebiótica",
+ "desc": "Apoya el equilibrio de la flora intestinal y mejora la asimilación de los antioxidantes y vitaminas."
+ }
+ },
+ "res_ing_5": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "resveratrol_ing_frutas.png",
+ "title": "Uvas y Ciruelas",
+ "desc": "Fuente natural de polifenoles bioactivos con un sabor delicioso y libre de azúcares añadidos."
+ }
+ },
+ "res_kit_1": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 1,
+ "variant_id": "46782983700654",
+ "is_featured": false,
+ "badge_text": "OPCIÓN INDIVIDUAL · 33 DÍAS",
+ "badge_bg": "#f3e8ff",
+ "badge_color": "#6b21a8",
+ "title": "1 Frasco Resveratrol",
+ "subtitle": "Fase de inicio para 33 tomas (500 ml)",
+ "default_asset": "resveratrol_pkg_1.png",
+ "price": "$101.500",
+ "compare_price": "$125.000",
+ "savings_text": "Ahorras $23.500 (19% OFF)",
+ "btn_text": "COMPRAR AHORA",
+ "btn_style": "dark",
+ "modal_title": "1 Frasco Individual (500 ml)",
+ "modal_subtitle": "Tratamiento para 33 tomas · Envío incluido",
+ "modal_sub_color": "#c4b5fd"
+ }
+ },
+ "res_kit_2": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 2,
+ "variant_id": "46782983733422",
+ "is_featured": true,
+ "badge_text": " RECOMENDADO · 66 DÍAS",
+ "badge_bg": "#f3e8ff",
+ "badge_color": "#7e22ce",
+ "title": "Paquete x 2 Frascos",
+ "subtitle": "Ideal para renovar piel y cabello ($72.450 c/u)",
+ "default_asset": "resveratrol_pkg_2.png",
+ "price": "$144.900",
+ "compare_price": "$203.000",
+ "savings_text": "Ahorras $58.100 (29% OFF · $72.450 c/u)",
+ "btn_text": "COMPRAR AHORA",
+ "btn_style": "green",
+ "modal_title": "Paquete x 2 Frascos (1.000 ml)",
+ "modal_subtitle": "RECOMENDADO · 66 días · Ahorras $58.100",
+ "modal_sub_color": "#e879f9"
+ }
+ },
+ "res_kit_3": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 3,
+ "variant_id": "46782983766190",
+ "is_featured": false,
+ "badge_text": "MÁXIMO AHORRO · 99 DÍAS",
+ "badge_bg": "#dcfce7",
+ "badge_color": "#166534",
+ "title": "Paquete x 3 Frascos",
+ "subtitle": "Tratamiento antioxidante intensivo ($64.967 c/u)",
+ "default_asset": "resveratrol_pkg_3.png",
+ "price": "$194.900",
+ "compare_price": "$304.500",
+ "savings_text": "Máximo Ahorro: $109.600 (36% OFF · $64.967 c/u)",
+ "btn_text": "COMPRAR AHORA",
+ "btn_style": "dark",
+ "modal_title": "Paquete x 3 Frascos (1.500 ml)",
+ "modal_subtitle": "MÁXIMO AHORRO · 99 días · Ahorras $109.600",
+ "modal_sub_color": "#34d399"
+ }
+ },
+ "res_rev_1": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Patricia Elena Bedoya",
+ "city": "Cliente verificado · Medellín",
+ "quote": "“Llevo un mes tomando mi copita en ayunas y la piel del rostro se me ve mucho más hidratada y pareja. Además el sabor a uva con ciruela es riquísimo.”",
+ "avatar_preset": "avatar_p11"
+ }
+ },
+ "res_rev_2": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.7,
+ "author": "Jorge Enrique Botero",
+ "city": "Cliente verificado · Bogotá",
+ "quote": "“Me lo recomendaron por el tema cardiovascular y la digestión. Al ser líquido no me cae pesado como las cápsulas y la fibra prebiótica me ha sentado de maravilla.”",
+ "avatar_preset": "avatar_p12"
+ }
+ },
+ "res_rev_3": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.9,
+ "author": "Diana Carolina Londoño",
+ "city": "Cliente verificado · Cali",
+ "quote": "“Se me caía muchísimo el cabello al peinarme y las uñas se me partían. Con el paquete de 2 frascos de Resveratrol y Biotina ya noto el cambio increíble.”",
+ "avatar_preset": "avatar_p13"
+ }
+ },
+ "res_rev_4": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Fernando José Navarro",
+ "city": "Cliente verificado · Bucaramanga",
+ "quote": "“Excelente presentación de 500 ml sin azúcar añadida. Pedí el combo de 3 frascos para compartir con mi esposa y nos llegó al segundo día con pago contraentrega.”",
+ "avatar_preset": "avatar_p14"
+ }
+ },
+ "res_rev_5": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.8,
+ "author": "Adriana Lucía Agudelo",
+ "city": "Cliente verificado · Pereira",
+ "quote": "“A mis 56 años sentía la piel muy reseca por el sol. Combinar resveratrol con colágeno hidrolizado y biotina en una sola toma diaria me facilitó toda la rutina.”",
+ "avatar_preset": "avatar_p15"
+ }
+ },
+ "res_rev_6": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.5,
+ "author": "Mauricio Javier Acosta",
+ "city": "Cliente verificado · Manizales",
+ "quote": "“Entreno al aire libre y buscaba un antioxidante real. Se siente la vitalidad desde la segunda semana y me dio confianza ver el registro INVIMA en la botella.”",
+ "avatar_preset": "avatar_p16"
+ }
+ },
+ "res_rev_7": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Silvia Lorena Bermúdez",
+ "city": "Cliente verificado · Barranquilla",
+ "quote": "“El calor de la costa me resecaba mucho el rostro. Desde que tomo Resveratrol todas las mañanas siento la cara más luminosa y firme.”",
+ "avatar_preset": "avatar_p17"
+ }
+ },
+ "res_rev_8": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.9,
+ "author": "Gustavo Adolfo Sánchez",
+ "city": "Cliente verificado · Armenia",
+ "quote": "“Compramos los 3 frascos en promoción. El mensajero llegó puntual, revisamos los sellos de seguridad y pagamos en efectivo en la puerta.”",
+ "avatar_preset": "avatar_p18"
+ }
+ },
+ "res_rev_9": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.6,
+ "author": "Marcela Viviana Córdoba",
+ "city": "Cliente verificado · Envigado",
+ "quote": "“Me encanta que no tiene azúcar ni deja sabor amargo. Lo mezclo en agua bien fría y es mi momento favorito de autocuidado en la mañana.”",
+ "avatar_preset": "avatar_p19"
+ }
+ },
+ "res_rev_10": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Rodrigo Alberto Arias",
+ "city": "Cliente verificado · Ibagué",
+ "quote": "“Trabajo bajo mucho estrés y notaba cansancio constante. Este elixir antioxidante me ayudó a sentirme más liviano, activo y con mejor digestión.”",
+ "avatar_preset": "avatar_p20"
+ }
+ },
+ "res_rev_11": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.8,
+ "author": "Ximena Paola Valderrama",
+ "city": "Cliente verificado · Cartagena",
+ "quote": "“Había gastado fortuna en sueros tópicos y me faltaba nutrir la piel desde adentro. Con Resveratrol y Colágeno el cambio en firmeza se nota muchísimo.”",
+ "avatar_preset": "avatar_p21"
+ }
+ },
+ "res_rev_12": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Eduardo Antonio Rojas",
+ "city": "Cliente verificado · Villavicencio",
+ "quote": "“Súper recomendado el paquete de 2 frascos, sale muy económico por unidad y el acompañamiento por WhatsApp con el número de guía fue excelente.”",
+ "avatar_preset": "avatar_p22"
+ }
+ },
+ "res_row_1": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Fórmula líquida con absorción celular inmediata",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "res_row_2": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Resveratrol + Colágeno Hidrolizado + Biotina en 1 toma",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "res_row_3": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Con Fibra Prebiótica para mejor asimilación digestiva",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "res_row_4": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Sabor natural a uvas y ciruelas · 0% azúcar añadida",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "res_row_5": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Pagas en efectivo al recibir en la puerta de tu casa",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "res_row_6": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Frasco rendidor de 500 ml (33 porciones aprox.)",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "res_faq_1": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Qué beneficios aporta el Resveratrol Líquido?",
+ "answer": "Combina Resveratrol antioxidante, Colágeno Hidrolizado, Biotina, Fibra Prebiótica y polifenoles de uvas y ciruelas para proteger tus células y revitalizar piel, cabello y uñas.",
+ "open_default": true
+ }
+ },
+ "res_faq_2": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cómo se toma y cuál es la dosis diaria?",
+ "answer": "Toma 1 cucharada (15 mL) al día, preferiblemente en la mañana o con tus comidas. Agita bien el frasco antes de servir; puedes tomarlo directo o disuelto en medio vaso de agua.",
+ "open_default": false
+ }
+ },
+ "res_faq_3": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Tiene azúcar añadida o cae pesado?",
+ "answer": "No. Es una fórmula 0% azúcar añadida endulzada naturalmente con notas de uvas y ciruelas, y enriquecida con fibra prebiótica para cuidar tu flora intestinal.",
+ "open_default": false
+ }
+ },
+ "res_faq_4": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿En cuánto tiempo se notan los cambios en piel y cabello?",
+ "answer": "Desde las primeras semanas notas mayor ligereza y vitalidad; entre la tercera y cuarta semana la piel luce más hidratada y el cabello y uñas más resistentes gracias al colágeno y la biotina.",
+ "open_default": false
+ }
+ },
+ "res_faq_5": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuenta con Registro Sanitario INVIMA en Colombia?",
+ "answer": "Sí. Resveratrol 500 ml cuenta con Registro Sanitario Oficial INVIMA vigente en Colombia, garantizando calidad, pureza y respaldo en cada frasco.",
+ "open_default": false
+ }
+ },
+ "res_faq_6": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cómo funciona el pago contraentrega?",
+ "answer": "Realizas tu pedido sin tarjetas ni adelantos. Despachamos tu pedido con envío incluido y pagas en efectivo directamente al mensajero al recibir en tu casa.",
+ "open_default": false
+ }
+ },
+ "res_faq_7": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuánto tarda en llegar mi envío?",
+ "answer": "En ciudades principales tarda de 1 a 3 días hábiles y en municipios intermedios de 3 a 5 días hábiles. Te enviamos tu guía por WhatsApp.",
+ "open_default": false
+ }
+ }
+ },
+ "block_order": [
+ "res_hb_1",
+ "res_hb_2",
+ "res_hb_3",
+ "res_hb_4",
+ "res_ing_1",
+ "res_ing_2",
+ "res_ing_3",
+ "res_ing_4",
+ "res_ing_5",
+ "res_kit_1",
+ "res_kit_2",
+ "res_kit_3",
+ "res_rev_1",
+ "res_rev_2",
+ "res_rev_3",
+ "res_rev_4",
+ "res_rev_5",
+ "res_rev_6",
+ "res_rev_7",
+ "res_rev_8",
+ "res_rev_9",
+ "res_rev_10",
+ "res_rev_11",
+ "res_rev_12",
+ "res_row_1",
+ "res_row_2",
+ "res_row_3",
+ "res_row_4",
+ "res_row_5",
+ "res_row_6",
+ "res_faq_1",
+ "res_faq_2",
+ "res_faq_3",
+ "res_faq_4",
+ "res_faq_5",
+ "res_faq_6",
+ "res_faq_7"
+ ],
+ "settings": {
+ "color_bg_dark": "#09090b",
+ "color_bg_light": "#faf7ff",
+ "color_bg_kits": "#f3edff",
+ "color_brand": "#9333ea",
+ "color_cyan": "#d946ef",
+ "color_text_dark": "#130921",
+ "color_text_light": "#faf8ff",
+ "color_cta_start": "#10b981",
+ "color_cta_end": "#059669",
+ "color_cta_text": "#ffffff",
+ "color_btn_dark": "#130921",
+ "color_savings": "#16a34a",
+ "font_heading": "Plus Jakarta Sans",
+ "font_body": "Inter",
+ "h1_size_pc": 52,
+ "h1_size_mob": 28,
+ "h2_size_pc": 48,
+ "h2_size_mob": 30,
+ "body_size": 16,
+ "card_radius": 24,
+ "section_py": 88,
+ "enable_animations": true,
+ "show_topbar": true,
+ "show_header": true,
+ "show_hero": true,
+ "show_why": true,
+ "show_before_after": true,
+ "show_lifestyle": true,
+ "show_ingredients": true,
+ "show_steps": true,
+ "show_evolution": true,
+ "show_kits": true,
+ "show_reviews": true,
+ "show_comparison": true,
+ "show_security": true,
+ "show_faq": true,
+ "show_final_cta": true,
+ "show_sticky_bar": true,
+ "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · ANTIOXIDANTE CELULAR CON REGISTRO INVIMA · ",
+ "logo_height": 38,
+ "hero_rating": "4.9/5",
+ "hero_reviews_count": "· +9.600 clientes felices",
+ "hero_invima_badge": "REGISTRO OFICIAL INVIMA",
+ "hero_title_highlight_pc": "Protege tus células y rejuvenece tu piel:",
+ "hero_title_rest_pc": "el elixir líquido con Resveratrol, Colágeno Hidrolizado y Biotina diseñado para tu bienestar diario",
+ "hero_title_highlight_mob": "Protege tus células hoy:",
+ "hero_title_rest_mob": "Resveratrol Líquido con Colágeno y Biotina",
+ "hero_desc_mob": "Fórmula líquida antioxidante con Resveratrol, Colágeno Hidrolizado, Biotina y Fibra Prebiótica. Sabor natural a uvas y ciruelas, 0% azúcar añadida.",
+ "hero_benefits_eyebrow": "BENEFICIOS",
+ "hero_price_label": "Precio especial de hoy",
+ "hero_price_main": "$101.500",
+ "hero_price_compare": "$125.000",
+ "hero_discount_badge": "-19%",
+ "hero_savings_text": "Ahorras $23.500",
+ "hero_shipping_note": "Envío incluido · Addi / Sistecrédito 6 cuotas",
+ "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+ "why_eyebrow": "POR QUÉ ELEGIRNOS",
+ "why_title": "La defensa definitiva para tu",
+ "why_title_highlight": "juventud celular",
+ "why_subtitle": "Miles de colombianos cuidan su piel, cabello y corazón todos los días.",
+ "ba_eyebrow": "¿TE IDENTIFICAS?",
+ "ba_title": "¿Notas que el estrés oxidativo apaga tu vitalidad?",
+ "ba_subtitle": "Resveratrol 500 ml fue formulado para neutralizar los radicales libres, nutrir tu piel desde adentro y devolverle fuerza a tu cabello.",
+ "lifestyle_eyebrow": "BELLEZA Y LONGEVIDAD",
+ "lifestyle_title": "Refleja por fuera tu",
+ "lifestyle_title_highlight": "vitalidad interior",
+ "lifestyle_desc": "Lucir una piel más firme e hidratada, fortalecer tu cabello y cuidar tu salud cardiovascular con una fórmula líquida rica en polifenoles.",
+ "lifestyle_cta": "QUIERO PROTEGER MIS CÉLULAS",
+ "ing_eyebrow": "SINERGIA ANTIOXIDANTE",
+ "ing_title": "5 bioactivos celulares en",
+ "ing_title_highlight": "cada copa diaria",
+ "ing_subtitle": "Polifenoles de uvas y ciruelas junto a colágeno, biotina y fibra prebiótica para nutrir tu organismo con máxima absorción.",
+ "steps_title": "3 sencillos pasos en tu día",
+ "evo_title": "Así evoluciona tu experiencia con",
+ "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
+ "kits_title": "Kits de Resveratrol con",
+ "kits_title_highlight": "Envío Incluido",
+ "kits_subtitle": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta",
+ "kit_img_height": 160,
+ "reviews_summary": "4.9/5 · Más de 9.600 clientes felices en toda Colombia",
+ "reviews_title": "Historias reales de quienes renovaron su",
+ "comp_title": "¿Por qué Resveratrol Líquido supera a las cápsulas comunes?",
+ "faq_title": "Preguntas habituales sobre Resveratrol",
+ "final_cta_title": "Regálale a tus células la",
+ "final_cta_highlight": "protección y firmeza que merecen",
+ "footer_legal": "Bebida funcional líquida con Resveratrol, Colágeno y Biotina. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Registro Sanitario Oficial INVIMA vigente en Colombia.",
+ "whatsapp_number": "573170662156",
+ "preview_modal": false
+ }
+ }
+ },
+ "order": [
+ "main_replica"
+ ]
+}

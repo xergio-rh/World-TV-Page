@@ -1,0 +1,285 @@
+<!-- 7. KITS Y COMBOS -->
+{%- style -%}
+  {% if section.settings.sec_bg != blank %}
+    #shopify-section-{{ section.id }} .kits-section { background-color: {{ section.settings.sec_bg }} !important; }
+  {% endif %}
+{%- endstyle -%}
+
+<section class="kits-section" {{ section.shopify_attributes }}>
+  <div class="section-header">
+    {% if section.settings.title != blank %}
+      <h2>{{ section.settings.title }}</h2>
+    {% endif %}
+    {% if section.settings.subtitle != blank %}
+      <p>{{ section.settings.subtitle }}</p>
+    {% endif %}
+  </div>
+
+  <div class="kits-grid">
+    <!-- KIT 1 -->
+    {% if section.settings.kit_1_title != blank %}
+      <div class="kit-card" id="kitCard1" onclick="WTVCart.highlightKitCard('kitCard1')" style="cursor: pointer; position: relative;">
+        <div class="kit-image-box">
+          {% if section.settings.kit_1_image != blank %}
+            <img src="{{ section.settings.kit_1_image | image_url: width: 900 }}" alt="{{ section.settings.kit_1_title }}" width="900" height="600" loading="lazy" decoding="async">
+          {% else %}
+            <img src="{{ 'colasteel_melena.jpeg' | asset_url }}" alt="Kit Vitalidad Diaria" width="2528" height="1696" loading="lazy" decoding="async">
+          {% endif %}
+        </div>
+        <div class="kit-info">
+          {% if section.settings.kit_1_badge != blank %}
+            <span class="pill-badge">
+              <svg class="inline-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              {{ section.settings.kit_1_badge }}
+            </span>
+          {% endif %}
+          <h3>{{ section.settings.kit_1_title }}</h3>
+          <span style="display:inline-block; background:#ecfdf5; color:#047857; border:1px solid #a7f3d0; font-size:11px; font-weight:800; padding:3px 9px; border-radius:9999px; margin-bottom:8px;">Ahorras $47.200 COP</span>
+          {% if section.settings.kit_1_desc != blank %}
+            <p>{{ section.settings.kit_1_desc }}</p>
+          {% endif %}
+          <ul style="list-style:none; padding:0; margin:6px 0 12px; font-size:12.5px; color:#4b5563; display:flex; flex-direction:column; gap:3px;">
+            <li>• 1x Melena de León SI100 (30 porciones)</li>
+            <li>• 1x Colasteel Cloruro de Magnesio (500 ml)</li>
+          </ul>
+          <div class="kit-price">
+            {% if section.settings.kit_1_old_price != blank %}
+              <del>{{ section.settings.kit_1_old_price }}</del>
+            {% endif %}
+            {{ section.settings.kit_1_price | default: '$179.800 COP' }}
+          </div>
+          <div class="kit-actions">
+            <button type="button" class="btn-primary btn-pay-now-main kit-buy-btn"
+                    onclick="event.stopPropagation(); WTVCart.selectAndAddKit('kitCard1', {
+                      id: 'kit-vitalidad-diaria',
+                      variantId: 46782984323246,
+                      extraVariantId: 46764428198062,
+                      title: 'Kit Vitalidad Diaria (Colasteel + Melena de León)',
+                      packTitle: 'Pack Bienestar Total',
+                      price: 179800,
+                      oldPrice: 227000,
+                      image: '{% if section.settings.kit_1_image != blank %}{{ section.settings.kit_1_image | image_url: width: 300 }}{% else %}{{ 'colasteel_melena.jpeg' | asset_url }}{% endif %}'
+                    }, true, 'online')">
+              {{ section.settings.kit_1_btn_text | default: 'COMPRAR AHORA' }}
+            </button>
+            <button type="button" class="btn-secondary kit-cart-btn" aria-label="Agregar al carrito" title="Agregar al carrito"
+                    onclick="event.stopPropagation(); WTVCart.selectAndAddKit('kitCard1', {
+                      id: 'kit-vitalidad-diaria',
+                      variantId: 46782984323246,
+                      extraVariantId: 46764428198062,
+                      title: 'Kit Vitalidad Diaria (Colasteel + Melena de León)',
+                      packTitle: 'Pack Bienestar Total',
+                      price: 179800,
+                      oldPrice: 227000,
+                      image: '{% if section.settings.kit_1_image != blank %}{{ section.settings.kit_1_image | image_url: width: 300 }}{% else %}{{ 'colasteel_melena.jpeg' | asset_url }}{% endif %}'
+                    }, false)">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    {% endif %}
+
+    <!-- KIT 2 -->
+    {% if section.settings.kit_2_title != blank %}
+      <div class="kit-card" id="kitCard2" onclick="WTVCart.highlightKitCard('kitCard2')" style="cursor: pointer; position: relative;">
+        <div class="kit-image-box">
+          {% if section.settings.kit_2_image != blank %}
+            <img src="{{ section.settings.kit_2_image | image_url: width: 900 }}" alt="{{ section.settings.kit_2_title }}" width="900" height="600" loading="lazy" decoding="async">
+          {% else %}
+            <img src="{{ 'inositol_clasicas.jpeg' | asset_url }}" alt="Kit Descanso y Claridad" width="2528" height="1696" loading="lazy" decoding="async">
+          {% endif %}
+        </div>
+        <div class="kit-info">
+          {% if section.settings.kit_2_badge != blank %}
+            <span class="pill-badge">
+              <svg class="inline-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              {{ section.settings.kit_2_badge }}
+            </span>
+          {% endif %}
+          <h3>{{ section.settings.kit_2_title }}</h3>
+          <span style="display:inline-block; background:#ecfdf5; color:#047857; border:1px solid #a7f3d0; font-size:11px; font-weight:800; padding:3px 9px; border-radius:9999px; margin-bottom:8px;">Ahorras $45.000 COP</span>
+          {% if section.settings.kit_2_desc != blank %}
+            <p>{{ section.settings.kit_2_desc }}</p>
+          {% endif %}
+          <ul style="list-style:none; padding:0; margin:6px 0 12px; font-size:12.5px; color:#4b5563; display:flex; flex-direction:column; gap:3px;">
+            <li>• 1x Inositol en Polvo + Biotina y Ácido Fólico</li>
+            <li>• 1x Gafas Relax Vision Clásicas (UV400)</li>
+          </ul>
+          <div class="kit-price">
+            {% if section.settings.kit_2_old_price != blank %}
+              <del>{{ section.settings.kit_2_old_price }}</del>
+            {% endif %}
+            {{ section.settings.kit_2_price | default: '$219.800 COP' }}
+          </div>
+          <div class="kit-actions">
+            <button type="button" class="btn-primary btn-pay-now-main kit-buy-btn"
+                    onclick="event.stopPropagation(); WTVCart.selectAndAddKit('kitCard2', {
+                      id: 'kit-descanso-claridad',
+                      variantId: 47972060758190,
+                      extraVariantId: 46410573086894,
+                      title: 'Kit Descanso & Claridad (Inositol + Gafas Clásicas)',
+                      packTitle: 'Pack Visión y Mente',
+                      price: 219800,
+                      oldPrice: 264800,
+                      image: '{% if section.settings.kit_2_image != blank %}{{ section.settings.kit_2_image | image_url: width: 300 }}{% else %}{{ 'inositol_clasicas.jpeg' | asset_url }}{% endif %}'
+                    }, true, 'online')">
+              {{ section.settings.kit_2_btn_text | default: 'COMPRAR AHORA' }}
+            </button>
+            <button type="button" class="btn-secondary kit-cart-btn" aria-label="Agregar al carrito" title="Agregar al carrito"
+                    onclick="event.stopPropagation(); WTVCart.selectAndAddKit('kitCard2', {
+                      id: 'kit-descanso-claridad',
+                      variantId: 47972060758190,
+                      extraVariantId: 46410573086894,
+                      title: 'Kit Descanso & Claridad (Inositol + Gafas Clásicas)',
+                      packTitle: 'Pack Visión y Mente',
+                      price: 219800,
+                      oldPrice: 264800,
+                      image: '{% if section.settings.kit_2_image != blank %}{{ section.settings.kit_2_image | image_url: width: 300 }}{% else %}{{ 'inositol_clasicas.jpeg' | asset_url }}{% endif %}'
+                    }, false)">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Kits y Combos Ahorro",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "ARMA TU TRATAMIENTO Y AHORRA"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtítulo Sección",
+      "default": "Combina nuestras mejores fórmulas y asegura tu bienestar al mejor precio."
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Color Fondo Sección"
+    },
+    {
+      "type": "header",
+      "content": "Kit 1"
+    },
+    {
+      "type": "text",
+      "id": "kit_1_badge",
+      "label": "Badge Kit 1",
+      "default": "Pack Vitalidad Total • Envío Incluido"
+    },
+    {
+      "type": "text",
+      "id": "kit_1_title",
+      "label": "Título Kit 1",
+      "default": "Kit Vitalidad Diaria"
+    },
+    {
+      "type": "textarea",
+      "id": "kit_1_desc",
+      "label": "Descripción Kit 1",
+      "default": "1x Melena de León SI100 + 1x Colasteel Cloruro de Magnesio para un soporte físico y mental completo."
+    },
+    {
+      "type": "image_picker",
+      "id": "kit_1_image",
+      "label": "Imagen Kit 1"
+    },
+    {
+      "type": "text",
+      "id": "kit_1_old_price",
+      "label": "Precio Anterior Kit 1",
+      "default": "$227.000"
+    },
+    {
+      "type": "text",
+      "id": "kit_1_price",
+      "label": "Precio Actual Kit 1",
+      "default": "$179.800 COP"
+    },
+    {
+      "type": "text",
+      "id": "kit_1_btn_text",
+      "label": "Texto Botón Kit 1",
+      "default": "COMPRAR AHORA"
+    },
+    {
+      "type": "url",
+      "id": "kit_1_link",
+      "label": "Enlace Kit 1"
+    },
+    {
+      "type": "header",
+      "content": "Kit 2"
+    },
+    {
+      "type": "text",
+      "id": "kit_2_badge",
+      "label": "Badge Kit 2",
+      "default": "Pack Enfoque Total • Envío Incluido"
+    },
+    {
+      "type": "text",
+      "id": "kit_2_title",
+      "label": "Título Kit 2",
+      "default": "Kit Descanso & Claridad"
+    },
+    {
+      "type": "textarea",
+      "id": "kit_2_desc",
+      "label": "Descripción Kit 2",
+      "default": "1x Inositol en Polvo + 1x Gafas Relax Vision Clásicas para cuidar tu mente y tus ojos."
+    },
+    {
+      "type": "image_picker",
+      "id": "kit_2_image",
+      "label": "Imagen Kit 2"
+    },
+    {
+      "type": "text",
+      "id": "kit_2_old_price",
+      "label": "Precio Anterior Kit 2",
+      "default": "$264.800"
+    },
+    {
+      "type": "text",
+      "id": "kit_2_price",
+      "label": "Precio Actual Kit 2",
+      "default": "$219.800 COP"
+    },
+    {
+      "type": "text",
+      "id": "kit_2_btn_text",
+      "label": "Texto Botón Kit 2",
+      "default": "COMPRAR AHORA"
+    },
+    {
+      "type": "url",
+      "id": "kit_2_link",
+      "label": "Enlace Kit 2"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Kits y Combos Ahorro"
+    }
+  ]
+}
+{% endschema %}

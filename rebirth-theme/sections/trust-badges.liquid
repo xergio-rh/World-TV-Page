@@ -1,0 +1,121 @@
+<!-- FRANJA EDITORIAL WORLDTV (25 AÑOS EN COLOMBIA) -->
+<style>
+  .wtv-ed-trust {
+    background: #ffffff;
+    border-top: 1px solid #ece8e1;
+    border-bottom: 1px solid #ece8e1;
+    padding: 22px 20px;
+  }
+  .wtv-ed-trust-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.15fr 2.85fr;
+    gap: 28px;
+    align-items: center;
+  }
+  .wtv-ed-brand {
+    border-right: 1px solid #e5e0d8;
+    padding-right: 24px;
+  }
+  .wtv-ed-kicker {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #9a241b;
+    margin-bottom: 4px;
+  }
+  .wtv-ed-headline {
+    font-family: var(--font-heading-family, 'Arsenal', sans-serif);
+    font-size: 18px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: #16181d;
+    margin: 0;
+  }
+  .wtv-ed-items {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .wtv-ed-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding-left: 14px;
+    border-left: 2px solid #f0ece4;
+  }
+  .wtv-ed-item strong {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: #16181d;
+    letter-spacing: 0.01em;
+  }
+  .wtv-ed-item span {
+    font-size: 12px;
+    line-height: 1.35;
+    color: #5b616e;
+  }
+  @media (max-width: 960px) {
+    .wtv-ed-trust-inner {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .wtv-ed-brand {
+      border-right: none;
+      border-bottom: 1px solid #ece8e1;
+      padding-right: 0;
+      padding-bottom: 12px;
+    }
+    .wtv-ed-items {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px 16px;
+    }
+  }
+</style>
+<section class="wtv-ed-trust" {{ section.shopify_attributes }}>
+  <div class="wtv-ed-trust-inner">
+    <div class="wtv-ed-brand">
+      <span class="wtv-ed-kicker">Desde 2001 en Colombia</span>
+      <p class="wtv-ed-headline">25 años despachando bienestar directo desde Medellín.</p>
+    </div>
+    <div class="wtv-ed-items">
+      <div class="wtv-ed-item">
+        <strong>Despacho nacional 24–48 h</strong>
+        <span>Envío incluido a toda Colombia con guía de rastreo.</span>
+      </div>
+      <div class="wtv-ed-item">
+        <strong>Registro sanitario INVIMA</strong>
+        <span>Fórmulas oficiales con respaldo y control de calidad.</span>
+      </div>
+      <div class="wtv-ed-item">
+        <strong>Contraentrega o cuotas</strong>
+        <span>Paga al recibir o hasta 6 cuotas con Addi y Sistecrédito.</span>
+      </div>
+      <div class="wtv-ed-item">
+        <strong>Atención directa WorldTV</strong>
+        <span>Acompañamiento postventa real por WhatsApp y correo.</span>
+      </div>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Franja Editorial 25 Años",
+  "settings": [
+    {
+      "type": "text",
+      "id": "b1_title",
+      "label": "Bloque 1",
+      "default": "Envíos a Toda Colombia"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Franja Editorial 25 Años"
+    }
+  ]
+}
+{% endschema %}

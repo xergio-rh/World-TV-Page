@@ -1,515 +1,515 @@
 {
-  "sections": {
-    "main_replica": {
-      "type": "landing-melena-replica",
-      "blocks": {
-        "ml_hb_1": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "check",
-            "title": "Claridad mental, memoria ágil y enfoque sostenido",
-            "subtitle": ""
-          }
-        },
-        "ml_hb_2": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "utensils",
-            "title": "Energía limpia sin taquicardia ni bajón de tarde",
-            "subtitle": ""
-          }
-        },
-        "ml_hb_3": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "badge",
-            "title": "Calidad oficial certificada con Registro INVIMA",
-            "subtitle": ""
-          }
-        },
-        "ml_hb_4": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "leaf",
-            "title": "Delicioso sabor a capuchino · 0% azúcar añadida",
-            "subtitle": ""
-          }
-        },
-        "ml_ing_1": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "melena.png",
-            "title": "Melena de León (1.500 mg)",
-            "desc": "Hongo nootrópico maestro que estimula el Factor de Crecimiento Nervioso (NGF), apoyando la memoria, la neuroplasticidad y el enfoque diario."
-          }
-        },
-        "ml_ing_2": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "ganoderma.png",
-            "title": "Ganoderma Lucidum (700 mg)",
-            "desc": "Adaptógeno milenario que regula el estrés oxidativo, promueve una mente serena pero 100% despierta y fortalece tus defensas."
-          }
-        },
-        "ml_ing_3": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "complejoB.png",
-            "title": "Complejo B (B1, B2, B3, B6, B12)",
-            "desc": "Vitaminas neurotrópicas esenciales que optimizan el metabolismo energético cerebral y combaten la fatiga mental."
-          }
-        },
-        "ml_ing_4": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "image_30.png",
-            "title": "Hongo Shiitake (3.000 mg)",
-            "desc": "Concentrado rico en beta-glucanos bioactivos que favorecen la vitalidad celular, la oxigenación y el soporte inmunológico."
-          }
-        },
-        "ml_ing_5": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "vitC.png",
-            "title": "Vitamina C + Sabor Capuchino",
-            "desc": "Potente antioxidante celular en una mezcla cremosa sabor a capuchino gourmet, libre de azúcares añadidos y suave con tu digestión."
-          }
-        },
-        "ml_kit_1": {
-          "type": "kit_package",
-          "settings": {
-            "pkg_id": 1,
-            "variant_id": "46764428198062",
-            "is_featured": false,
-            "badge_text": "OPCIÓN INDIVIDUAL · 30 DÍAS",
-            "badge_bg": "#f5efe4",
-            "badge_color": "#5c4632",
-            "title": "1 Envase Melena SI100",
-            "subtitle": "Fase de inicio para 30 porciones (450 g)",
-            "default_asset": "melena_pkg_1.png",
-            "price": "$94.900",
-            "compare_price": "$118.900",
-            "savings_text": "Ahorras $24.000 (20% OFF)",
-            "btn_text": "COMPRAR AHORA",
-            "btn_style": "dark",
-            "modal_title": "1 Envase Individual (450 g)",
-            "modal_subtitle": "Tratamiento para 30 días · 30 porciones",
-            "modal_sub_color": "#cbb89d"
-          }
-        },
-        "ml_kit_2": {
-          "type": "kit_package",
-          "settings": {
-            "pkg_id": 2,
-            "variant_id": "46764428230830",
-            "is_featured": true,
-            "badge_text": "🔥 RECOMENDADO · 60 DÍAS",
-            "badge_bg": "#fef3c7",
-            "badge_color": "#b45309",
-            "title": "Paquete x 2 Envases",
-            "subtitle": "Ideal para consolidar enfoque y memoria ($82.450 c/u)",
-            "default_asset": "melena_pkg_2.png",
-            "price": "$164.900",
-            "compare_price": "$189.800",
-            "savings_text": "Ahorras $24.900 (Envío Incluido · $82.450 c/u)",
-            "btn_text": "COMPRAR AHORA",
-            "btn_style": "green",
-            "modal_title": "Paquete x 2 Envases (900 g)",
-            "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $24.900",
-            "modal_sub_color": "#fbbf24"
-          }
-        },
-        "ml_kit_3": {
-          "type": "kit_package",
-          "settings": {
-            "pkg_id": 3,
-            "variant_id": "46764428263598",
-            "is_featured": false,
-            "badge_text": "MÁXIMO AHORRO · 90 DÍAS",
-            "badge_bg": "#dcfce7",
-            "badge_color": "#166534",
-            "title": "Paquete x 3 Envases",
-            "subtitle": "Nutrición neurocognitiva completa ($71.633 c/u)",
-            "default_asset": "melena_pkg_3.png",
-            "price": "$214.900",
-            "compare_price": "$284.700",
-            "savings_text": "Máximo Ahorro: $69.800 (25% OFF · $71.633 c/u)",
-            "btn_text": "COMPRAR AHORA",
-            "btn_style": "dark",
-            "modal_title": "Paquete x 3 Envases (1.350 g)",
-            "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $69.800",
-            "modal_sub_color": "#34d399"
-          }
-        },
-        "ml_rev_1": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.9,
-            "author": "Sebastián Arango Mejía",
-            "city": "Cliente verificado · Medellín",
-            "quote": "“Trabajo programando todo el día y el tercer café ya me daba tembladeira. Llevo tres semanas con Melena de León en las mañanas y la claridad mental es impresionante, cero nervios.”",
-            "avatar_preset": "avatar_p06"
-          }
-        },
-        "ml_rev_2": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 5,
-            "author": "Carolina Herrera Suárez",
-            "city": "Cliente verificado · Bogotá",
-            "quote": "“Lo preparo con leche de almendras caliente y queda igualito a un capuchino de cafetería. Ya no me da ese sueño pesado después del almuerzo y rindo muchísimo más en la oficina.”",
-            "avatar_preset": "avatar_p07"
-          }
-        },
-        "ml_rev_3": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.7,
-            "author": "Andrés Felipe Castaño",
-            "city": "Cliente verificado · Bucaramanga",
-            "quote": "“Pedimos el kit de 3 tarros para la casa. Mi esposo y yo lo tomamos antes de salir a trabajar y hasta mi hijo universitario lo usa en época de parciales para concentrarse mejor.”",
-            "avatar_preset": "avatar_p08"
-          }
-        },
-        "ml_rev_4": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 5,
-            "author": "Juliana Marcela Rincón",
-            "city": "Cliente verificado · Cali",
-            "quote": "“Se me olvidaban las cosas más simples en las reuniones. Desde que empecé con esta fórmula de Melena, Ganoderma y Shiitake siento la mente despierta y enfocada desde temprano.”",
-            "avatar_preset": "avatar_p09"
-          }
-        },
-        "ml_rev_5": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.5,
-            "author": "Ricardo Andrés Pineda",
-            "city": "Cliente verificado · Manizales",
-            "quote": "“A mis 61 años buscaba algo natural para cuidar mi memoria y mantenerme activa. El sabor a capuchino es delicioso, no tiene azúcar y me llegó en dos días con pago contraentrega.”",
-            "avatar_preset": "avatar_p10"
-          }
-        },
-        "ml_rev_6": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.8,
-            "author": "Valeria Sofía Montoya",
-            "city": "Cliente verificado · Pereira",
-            "quote": "“Estudio medicina y las jornadas largas de lectura me agotaban. Con una sola taza en la mañana retengo mucho mejor lo que leo sin sentir palpitaciones ni pesadez estomacal.”",
-            "avatar_preset": "avatar_p11"
-          }
-        },
-        "ml_rev_7": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 5,
-            "author": "Daniel Esteban Correa",
-            "city": "Cliente verificado · Barranquilla",
-            "quote": "“Soy contador y en cierres contables terminaba con la cabeza saturada. Este suplemento me quitó la niebla mental por completo y sabe espectacular tanto frío como caliente.”",
-            "avatar_preset": "avatar_p12"
-          }
-        },
-        "ml_rev_8": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.6,
-            "author": "Paula Andrea Zapata",
-            "city": "Cliente verificado · Envigado",
-            "quote": "“Había probado cápsulas importadas y eran carísimas. Tener Melena de León con Ganoderma, Shiitake y Complejo B en un tarro grande de 450 gramos rinde todo el mes de verdad.”",
-            "avatar_preset": "avatar_p13"
-          }
-        },
-        "ml_rev_9": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 5,
-            "author": "Mateo Alejandro Ortiz",
-            "city": "Cliente verificado · Cartagena",
-            "quote": "“Lo tomo batido con hielo antes de entrenar y entrar a trabajar. Te da una energía limpia y estable que dura horas, sin el bajón horrible que dejan las bebidas energizantes.”",
-            "avatar_preset": "avatar_p14"
-          }
-        },
-        "ml_rev_10": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.9,
-            "author": "Natalia Isabel Giraldo",
-            "city": "Cliente verificado · Ibagué",
-            "quote": "“Muy cumplidos con el despacho. Me enviaron la guía por WhatsApp y le pagué en efectivo al mensajero al revisar mis dos envases sellados con su registro INVIMA.”",
-            "avatar_preset": "avatar_p15"
-          }
-        },
-        "ml_rev_11": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.7,
-            "author": "Gabriel Eduardo Peña",
-            "city": "Cliente verificado · Villavicencio",
-            "quote": "“Sufría de gastritis con el tinto oscuro, pero esta mezcla sabor capuchino me cae súper liviana y me mantiene concentrada toda la mañana en mi consultorio.”",
-            "avatar_preset": "avatar_p16"
-          }
-        },
-        "ml_rev_12": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 5,
-            "author": "Mónica Liliana Duarte",
-            "city": "Cliente verificado · Armenia",
-            "quote": "“Ya voy por mi segundo paquete x2. Es increíble cómo mejora el ánimo, la fluidez para hablar en público y el descanso en las noches porque no te deja acelerada.”",
-            "avatar_preset": "avatar_p17"
-          }
-        },
-        "ml_row_1": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Triple hongo funcional: Melena (1.500mg) + Ganoderma + Shiitake",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "ml_row_2": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Enfoque y energía limpia sin taquicardia ni bajones",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "ml_row_3": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Reforzado con Complejo B y Vitamina C antioxidante",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "ml_row_4": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Delicioso sabor a capuchino · 0% azúcar añadida",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "ml_row_5": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Pagas en efectivo al recibir en la puerta de tu casa",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "ml_row_6": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Envase rendidor de 450 g (30 porciones reales)",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "ml_faq_1": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Qué beneficios aporta la fórmula de Melena de León SI100?",
-            "answer": "Combina Melena de León (1.500 mg), Ganoderma (700 mg), Shiitake (3.000 mg), Complejo B y Vitamina C para estimular la claridad mental, la memoria, el enfoque sostenido y las defensas naturales sin causar nerviosismo.",
-            "open_default": true
-          }
-        },
-        "ml_faq_2": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Cómo se prepara y cuál es la dosis diaria recomendada?",
-            "answer": "Agrega 1 cucharada dosificadora (15 g) en un vaso o taza de agua caliente, tibia o fría (o en tu leche vegetal o tradicional favorita) y mezcla bien. Tómalo 1 vez al día, idealmente en la mañana.",
-            "open_default": false
-          }
-        },
-        "ml_faq_3": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Produce taquicardia o nervios como el café convencional?",
-            "answer": "No. A diferencia del exceso de cafeína aislada, la sinergia adaptógena con Ganoderma y Complejo B brinda energía equilibrada, enfoque sereno y cero bajones bruscos a media tarde.",
-            "open_default": false
-          }
-        },
-        "ml_faq_4": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Contiene azúcar añadida y cuántas porciones rinde cada envase?",
-            "answer": "Es una fórmula con 0% azúcar añadida y delicioso sabor a capuchino. Cada envase contiene 450 gramos netos, lo que te rinde 30 porciones completas de uso diario.",
-            "open_default": false
-          }
-        },
-        "ml_faq_5": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Cuenta con Registro Sanitario Oficial INVIMA en Colombia?",
-            "answer": "Sí. Melena de León SI100 cuenta con Registro Sanitario Oficial INVIMA vigente en Colombia, garantizando calidad, inocuidad y respaldo en cada lote.",
-            "open_default": false
-          }
-        },
-        "ml_faq_6": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Cómo funciona el pago contra entrega?",
-            "answer": "Haces tu pedido hoy sin pagar nada por adelantado. Despachamos tu paquete con envío incluido y le pagas el valor exacto al transportador cuando lo recibas en tus manos.",
-            "open_default": false
-          }
-        },
-        "ml_faq_7": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Cuánto tarda en llegar mi pedido?",
-            "answer": "En ciudades principales la entrega toma de 1 a 3 días hábiles, y en municipios intermedios de 3 a 5 días hábiles. Recibes guía de seguimiento por WhatsApp.",
-            "open_default": false
-          }
-        }
-      },
-      "block_order": [
-        "ml_hb_1",
-        "ml_hb_2",
-        "ml_hb_3",
-        "ml_hb_4",
-        "ml_ing_1",
-        "ml_ing_2",
-        "ml_ing_3",
-        "ml_ing_4",
-        "ml_ing_5",
-        "ml_kit_1",
-        "ml_kit_2",
-        "ml_kit_3",
-        "ml_rev_1",
-        "ml_rev_2",
-        "ml_rev_3",
-        "ml_rev_4",
-        "ml_rev_5",
-        "ml_rev_6",
-        "ml_rev_7",
-        "ml_rev_8",
-        "ml_rev_9",
-        "ml_rev_10",
-        "ml_rev_11",
-        "ml_rev_12",
-        "ml_row_1",
-        "ml_row_2",
-        "ml_row_3",
-        "ml_row_4",
-        "ml_row_5",
-        "ml_row_6",
-        "ml_faq_1",
-        "ml_faq_2",
-        "ml_faq_3",
-        "ml_faq_4",
-        "ml_faq_5",
-        "ml_faq_6",
-        "ml_faq_7"
-      ],
-      "settings": {
-        "color_bg_dark": "#09090b",
-        "color_bg_light": "#fffdf5",
-        "color_bg_kits": "#fef9e7",
-        "color_brand": "#eab308",
-        "color_cyan": "#fde047",
-        "color_text_dark": "#0f0f12",
-        "color_text_light": "#fefcf7",
-        "color_cta_start": "#10b981",
-        "color_cta_end": "#059669",
-        "color_cta_text": "#ffffff",
-        "color_btn_dark": "#0f0f12",
-        "color_savings": "#16a34a",
-        "font_heading": "Plus Jakarta Sans",
-        "font_body": "Inter",
-        "h1_size_pc": 52,
-        "h1_size_mob": 28,
-        "h2_size_pc": 48,
-        "h2_size_mob": 30,
-        "body_size": 16,
-        "card_radius": 24,
-        "section_py": 88,
-        "enable_animations": true,
-        "show_topbar": true,
-        "show_header": true,
-        "show_hero": true,
-        "show_why": true,
-        "show_before_after": true,
-        "show_lifestyle": true,
-        "show_ingredients": true,
-        "show_steps": true,
-        "show_evolution": true,
-        "show_kits": true,
-        "show_reviews": true,
-        "show_comparison": true,
-        "show_security": true,
-        "show_faq": true,
-        "show_final_cta": true,
-        "show_sticky_bar": true,
-        "topbar_text": "📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · 🧠 FÓRMULA ADAPTÓGENA CON REGISTRO INVIMA · ",
-        "logo_height": 38,
-        "hero_rating": "4.9/5",
-        "hero_reviews_count": "· +11.400 clientes felices",
-        "hero_invima_badge": "REGISTRO OFICIAL INVIMA",
-        "hero_title_highlight_pc": "Despierta tu enfoque y claridad mental:",
-        "hero_title_rest_pc": "la fórmula adaptógena con Melena de León, Ganoderma y Shiitake diseñada para tu día a día",
-        "hero_title_highlight_mob": "Despierta tu claridad mental:",
-        "hero_title_rest_mob": "Melena de León Adaptógena Sabor Capuchino",
-        "hero_desc_mob": "Fórmula nootrópica en polvo con Melena de León (1.500 mg), Ganoderma, Shiitake y Complejo B. Energía limpia sin taquicardia y 0% azúcar añadida.",
-        "hero_benefits_eyebrow": "BENEFICIOS",
-        "hero_price_label": "Precio especial de hoy",
-        "hero_price_main": "$94.900",
-        "hero_price_compare": "$118.900",
-        "hero_discount_badge": "-20%",
-        "hero_savings_text": "Ahorras $24.000",
-        "hero_shipping_note": "Despacho prioritario · Pagas en efectivo",
-        "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
-        "why_eyebrow": "POR QUÉ ELEGIRNOS",
-        "why_title": "El impulso definitivo para tu",
-        "why_title_highlight": "agilidad mental",
-        "why_subtitle": "Miles de profesionales, estudiantes y hogares en Colombia disfrutan su enfoque diario.",
-        "ba_eyebrow": "¿TE IDENTIFICAS?",
-        "ba_title": "¿Sientes que la niebla mental frena tus días?",
-        "ba_subtitle": "Melena de León SI100 fue formulada para ayudarte a superar el cansancio mental, las distracciones y la falta de concentración.",
-        "lifestyle_eyebrow": "MENTE EN EQUILIBRIO",
-        "lifestyle_title": "Redescubre el poder de",
-        "lifestyle_title_highlight": "enfocarte al 100%",
-        "lifestyle_desc": "Avanzar en tus proyectos con fluidez, recordar lo importante y disfrutar de energía estable de principio a fin. Nutre tu mente todos los días con hongos funcionales puros.",
-        "lifestyle_cta": "QUIERO POTENCIAR MI ENFOQUE",
-        "ing_eyebrow": "SINERGIA ADAPTÓGENA",
-        "ing_title": "5 activos nootrópicos en",
-        "ing_title_highlight": "cada taza diaria",
-        "ing_subtitle": "Una combinación magistral de hongos adaptógenos y vitaminas neurotrópicas que trabajan en sinergia para revitalizar tu mente y bienestar.",
-        "steps_title": "3 sencillos pasos en tu día",
-        "evo_title": "Así evoluciona tu experiencia con",
-        "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
-        "kits_title": "Kits de Melena de León con",
-        "kits_title_highlight": "Envío Incluido",
-        "kits_subtitle": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta",
-        "kit_img_height": 160,
-        "reviews_summary": "4.9/5 · Más de 11.400 clientes felices en toda Colombia",
-        "reviews_title": "Experiencias reales de quienes despertaron su",
-        "comp_title": "¿Por qué Melena de León SI100 supera al café y cápsulas comunes?",
-        "faq_title": "Preguntas habituales sobre Melena de León",
-        "final_cta_title": "Regálale a tu mente el",
-        "final_cta_highlight": "enfoque y la claridad que merece",
-        "footer_legal": "Alimento en polvo con hongos funcionales y vitaminas. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Registro Sanitario Oficial INVIMA vigente en Colombia.",
-        "whatsapp_number": "573170662156",
-        "preview_modal": false
-      }
-    }
-  },
-  "order": [
-    "main_replica"
-  ]
+ "sections": {
+ "main_replica": {
+ "type": "landing-melena-replica",
+ "blocks": {
+ "ml_hb_1": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "check",
+ "title": "Claridad mental, memoria ágil y enfoque sostenido",
+ "subtitle": ""
+ }
+ },
+ "ml_hb_2": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "utensils",
+ "title": "Energía limpia sin taquicardia ni bajón de tarde",
+ "subtitle": ""
+ }
+ },
+ "ml_hb_3": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "badge",
+ "title": "Calidad oficial certificada con Registro INVIMA",
+ "subtitle": ""
+ }
+ },
+ "ml_hb_4": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "leaf",
+ "title": "Delicioso sabor a capuchino · 0% azúcar añadida",
+ "subtitle": ""
+ }
+ },
+ "ml_ing_1": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "melena.png",
+ "title": "Melena de León (1.500 mg)",
+ "desc": "Hongo nootrópico maestro que estimula el Factor de Crecimiento Nervioso (NGF), apoyando la memoria, la neuroplasticidad y el enfoque diario."
+ }
+ },
+ "ml_ing_2": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "ganoderma.png",
+ "title": "Ganoderma Lucidum (700 mg)",
+ "desc": "Adaptógeno milenario que regula el estrés oxidativo, promueve una mente serena pero 100% despierta y fortalece tus defensas."
+ }
+ },
+ "ml_ing_3": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "complejoB.png",
+ "title": "Complejo B (B1, B2, B3, B6, B12)",
+ "desc": "Vitaminas neurotrópicas esenciales que optimizan el metabolismo energético cerebral y combaten la fatiga mental."
+ }
+ },
+ "ml_ing_4": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "image_30.png",
+ "title": "Hongo Shiitake (3.000 mg)",
+ "desc": "Concentrado rico en beta-glucanos bioactivos que favorecen la vitalidad celular, la oxigenación y el soporte inmunológico."
+ }
+ },
+ "ml_ing_5": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "vitC.png",
+ "title": "Vitamina C + Sabor Capuchino",
+ "desc": "Potente antioxidante celular en una mezcla cremosa sabor a capuchino gourmet, libre de azúcares añadidos y suave con tu digestión."
+ }
+ },
+ "ml_kit_1": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 1,
+ "variant_id": "46764428198062",
+ "is_featured": false,
+ "badge_text": "OPCIÓN INDIVIDUAL · 30 DÍAS",
+ "badge_bg": "#f5efe4",
+ "badge_color": "#5c4632",
+ "title": "1 Envase Melena SI100",
+ "subtitle": "Fase de inicio para 30 porciones (450 g)",
+ "default_asset": "melena_pkg_1.png",
+ "price": "$94.900",
+ "compare_price": "$118.900",
+ "savings_text": "Ahorras $24.000 (20% OFF)",
+ "btn_text": "COMPRAR AHORA",
+ "btn_style": "dark",
+ "modal_title": "1 Envase Individual (450 g)",
+ "modal_subtitle": "Tratamiento para 30 días · 30 porciones",
+ "modal_sub_color": "#cbb89d"
+ }
+ },
+ "ml_kit_2": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 2,
+ "variant_id": "46764428230830",
+ "is_featured": true,
+ "badge_text": " RECOMENDADO · 60 DÍAS",
+ "badge_bg": "#fef3c7",
+ "badge_color": "#b45309",
+ "title": "Paquete x 2 Envases",
+ "subtitle": "Ideal para consolidar enfoque y memoria ($82.450 c/u)",
+ "default_asset": "melena_pkg_2.png",
+ "price": "$164.900",
+ "compare_price": "$189.800",
+ "savings_text": "Ahorras $24.900 (Envío Incluido · $82.450 c/u)",
+ "btn_text": "COMPRAR AHORA",
+ "btn_style": "green",
+ "modal_title": "Paquete x 2 Envases (900 g)",
+ "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $24.900",
+ "modal_sub_color": "#fbbf24"
+ }
+ },
+ "ml_kit_3": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 3,
+ "variant_id": "46764428263598",
+ "is_featured": false,
+ "badge_text": "MÁXIMO AHORRO · 90 DÍAS",
+ "badge_bg": "#dcfce7",
+ "badge_color": "#166534",
+ "title": "Paquete x 3 Envases",
+ "subtitle": "Nutrición neurocognitiva completa ($71.633 c/u)",
+ "default_asset": "melena_pkg_3.png",
+ "price": "$214.900",
+ "compare_price": "$284.700",
+ "savings_text": "Máximo Ahorro: $69.800 (25% OFF · $71.633 c/u)",
+ "btn_text": "COMPRAR AHORA",
+ "btn_style": "dark",
+ "modal_title": "Paquete x 3 Envases (1.350 g)",
+ "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $69.800",
+ "modal_sub_color": "#34d399"
+ }
+ },
+ "ml_rev_1": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.9,
+ "author": "Sebastián Arango Mejía",
+ "city": "Cliente verificado · Medellín",
+ "quote": "“Trabajo programando todo el día y el tercer café ya me daba tembladeira. Llevo tres semanas con Melena de León en las mañanas y la claridad mental es impresionante, cero nervios.”",
+ "avatar_preset": "avatar_p06"
+ }
+ },
+ "ml_rev_2": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Carolina Herrera Suárez",
+ "city": "Cliente verificado · Bogotá",
+ "quote": "“Lo preparo con leche de almendras caliente y queda igualito a un capuchino de cafetería. Ya no me da ese sueño pesado después del almuerzo y rindo muchísimo más en la oficina.”",
+ "avatar_preset": "avatar_p07"
+ }
+ },
+ "ml_rev_3": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.7,
+ "author": "Andrés Felipe Castaño",
+ "city": "Cliente verificado · Bucaramanga",
+ "quote": "“Pedimos el kit de 3 tarros para la casa. Mi esposo y yo lo tomamos antes de salir a trabajar y hasta mi hijo universitario lo usa en época de parciales para concentrarse mejor.”",
+ "avatar_preset": "avatar_p08"
+ }
+ },
+ "ml_rev_4": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Juliana Marcela Rincón",
+ "city": "Cliente verificado · Cali",
+ "quote": "“Se me olvidaban las cosas más simples en las reuniones. Desde que empecé con esta fórmula de Melena, Ganoderma y Shiitake siento la mente despierta y enfocada desde temprano.”",
+ "avatar_preset": "avatar_p09"
+ }
+ },
+ "ml_rev_5": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.5,
+ "author": "Ricardo Andrés Pineda",
+ "city": "Cliente verificado · Manizales",
+ "quote": "“A mis 61 años buscaba algo natural para cuidar mi memoria y mantenerme activa. El sabor a capuchino es delicioso, no tiene azúcar y me llegó en dos días con pago contraentrega.”",
+ "avatar_preset": "avatar_p10"
+ }
+ },
+ "ml_rev_6": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.8,
+ "author": "Valeria Sofía Montoya",
+ "city": "Cliente verificado · Pereira",
+ "quote": "“Estudio medicina y las jornadas largas de lectura me agotaban. Con una sola taza en la mañana retengo mucho mejor lo que leo sin sentir palpitaciones ni pesadez estomacal.”",
+ "avatar_preset": "avatar_p11"
+ }
+ },
+ "ml_rev_7": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Daniel Esteban Correa",
+ "city": "Cliente verificado · Barranquilla",
+ "quote": "“Soy contador y en cierres contables terminaba con la cabeza saturada. Este suplemento me quitó la niebla mental por completo y sabe espectacular tanto frío como caliente.”",
+ "avatar_preset": "avatar_p12"
+ }
+ },
+ "ml_rev_8": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.6,
+ "author": "Paula Andrea Zapata",
+ "city": "Cliente verificado · Envigado",
+ "quote": "“Había probado cápsulas importadas y eran carísimas. Tener Melena de León con Ganoderma, Shiitake y Complejo B en un tarro grande de 450 gramos rinde todo el mes de verdad.”",
+ "avatar_preset": "avatar_p13"
+ }
+ },
+ "ml_rev_9": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Mateo Alejandro Ortiz",
+ "city": "Cliente verificado · Cartagena",
+ "quote": "“Lo tomo batido con hielo antes de entrenar y entrar a trabajar. Te da una energía limpia y estable que dura horas, sin el bajón horrible que dejan las bebidas energizantes.”",
+ "avatar_preset": "avatar_p14"
+ }
+ },
+ "ml_rev_10": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.9,
+ "author": "Natalia Isabel Giraldo",
+ "city": "Cliente verificado · Ibagué",
+ "quote": "“Muy cumplidos con el despacho. Me enviaron la guía por WhatsApp y le pagué en efectivo al mensajero al revisar mis dos envases sellados con su registro INVIMA.”",
+ "avatar_preset": "avatar_p15"
+ }
+ },
+ "ml_rev_11": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.7,
+ "author": "Gabriel Eduardo Peña",
+ "city": "Cliente verificado · Villavicencio",
+ "quote": "“Sufría de gastritis con el tinto oscuro, pero esta mezcla sabor capuchino me cae súper liviana y me mantiene concentrada toda la mañana en mi consultorio.”",
+ "avatar_preset": "avatar_p16"
+ }
+ },
+ "ml_rev_12": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Mónica Liliana Duarte",
+ "city": "Cliente verificado · Armenia",
+ "quote": "“Ya voy por mi segundo paquete x2. Es increíble cómo mejora el ánimo, la fluidez para hablar en público y el descanso en las noches porque no te deja acelerada.”",
+ "avatar_preset": "avatar_p17"
+ }
+ },
+ "ml_row_1": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Triple hongo funcional: Melena (1.500mg) + Ganoderma + Shiitake",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ml_row_2": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Enfoque y energía limpia sin taquicardia ni bajones",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ml_row_3": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Reforzado con Complejo B y Vitamina C antioxidante",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ml_row_4": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Delicioso sabor a capuchino · 0% azúcar añadida",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ml_row_5": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Pagas en efectivo al recibir en la puerta de tu casa",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ml_row_6": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Envase rendidor de 450 g (30 porciones reales)",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "ml_faq_1": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Qué beneficios aporta la fórmula de Melena de León SI100?",
+ "answer": "Combina Melena de León (1.500 mg), Ganoderma (700 mg), Shiitake (3.000 mg), Complejo B y Vitamina C para estimular la claridad mental, la memoria, el enfoque sostenido y las defensas naturales sin causar nerviosismo.",
+ "open_default": true
+ }
+ },
+ "ml_faq_2": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cómo se prepara y cuál es la dosis diaria recomendada?",
+ "answer": "Agrega 1 cucharada dosificadora (15 g) en un vaso o taza de agua caliente, tibia o fría (o en tu leche vegetal o tradicional favorita) y mezcla bien. Tómalo 1 vez al día, idealmente en la mañana.",
+ "open_default": false
+ }
+ },
+ "ml_faq_3": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Produce taquicardia o nervios como el café convencional?",
+ "answer": "No. A diferencia del exceso de cafeína aislada, la sinergia adaptógena con Ganoderma y Complejo B brinda energía equilibrada, enfoque sereno y cero bajones bruscos a media tarde.",
+ "open_default": false
+ }
+ },
+ "ml_faq_4": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Contiene azúcar añadida y cuántas porciones rinde cada envase?",
+ "answer": "Es una fórmula con 0% azúcar añadida y delicioso sabor a capuchino. Cada envase contiene 450 gramos netos, lo que te rinde 30 porciones completas de uso diario.",
+ "open_default": false
+ }
+ },
+ "ml_faq_5": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuenta con Registro Sanitario Oficial INVIMA en Colombia?",
+ "answer": "Sí. Melena de León SI100 cuenta con Registro Sanitario Oficial INVIMA vigente en Colombia, garantizando calidad, inocuidad y respaldo en cada lote.",
+ "open_default": false
+ }
+ },
+ "ml_faq_6": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cómo funciona el pago contra entrega?",
+ "answer": "Haces tu pedido hoy sin pagar nada por adelantado. Despachamos tu paquete con envío incluido y le pagas el valor exacto al transportador cuando lo recibas en tus manos.",
+ "open_default": false
+ }
+ },
+ "ml_faq_7": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuánto tarda en llegar mi pedido?",
+ "answer": "En ciudades principales la entrega toma de 1 a 3 días hábiles, y en municipios intermedios de 3 a 5 días hábiles. Recibes guía de seguimiento por WhatsApp.",
+ "open_default": false
+ }
+ }
+ },
+ "block_order": [
+ "ml_hb_1",
+ "ml_hb_2",
+ "ml_hb_3",
+ "ml_hb_4",
+ "ml_ing_1",
+ "ml_ing_2",
+ "ml_ing_3",
+ "ml_ing_4",
+ "ml_ing_5",
+ "ml_kit_1",
+ "ml_kit_2",
+ "ml_kit_3",
+ "ml_rev_1",
+ "ml_rev_2",
+ "ml_rev_3",
+ "ml_rev_4",
+ "ml_rev_5",
+ "ml_rev_6",
+ "ml_rev_7",
+ "ml_rev_8",
+ "ml_rev_9",
+ "ml_rev_10",
+ "ml_rev_11",
+ "ml_rev_12",
+ "ml_row_1",
+ "ml_row_2",
+ "ml_row_3",
+ "ml_row_4",
+ "ml_row_5",
+ "ml_row_6",
+ "ml_faq_1",
+ "ml_faq_2",
+ "ml_faq_3",
+ "ml_faq_4",
+ "ml_faq_5",
+ "ml_faq_6",
+ "ml_faq_7"
+ ],
+ "settings": {
+ "color_bg_dark": "#09090b",
+ "color_bg_light": "#fffdf5",
+ "color_bg_kits": "#fef9e7",
+ "color_brand": "#eab308",
+ "color_cyan": "#fde047",
+ "color_text_dark": "#0f0f12",
+ "color_text_light": "#fefcf7",
+ "color_cta_start": "#10b981",
+ "color_cta_end": "#059669",
+ "color_cta_text": "#ffffff",
+ "color_btn_dark": "#0f0f12",
+ "color_savings": "#16a34a",
+ "font_heading": "Plus Jakarta Sans",
+ "font_body": "Inter",
+ "h1_size_pc": 52,
+ "h1_size_mob": 28,
+ "h2_size_pc": 48,
+ "h2_size_mob": 30,
+ "body_size": 16,
+ "card_radius": 24,
+ "section_py": 88,
+ "enable_animations": true,
+ "show_topbar": true,
+ "show_header": true,
+ "show_hero": true,
+ "show_why": true,
+ "show_before_after": true,
+ "show_lifestyle": true,
+ "show_ingredients": true,
+ "show_steps": true,
+ "show_evolution": true,
+ "show_kits": true,
+ "show_reviews": true,
+ "show_comparison": true,
+ "show_security": true,
+ "show_faq": true,
+ "show_final_cta": true,
+ "show_sticky_bar": true,
+ "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · FÓRMULA ADAPTÓGENA CON REGISTRO INVIMA · ",
+ "logo_height": 38,
+ "hero_rating": "4.9/5",
+ "hero_reviews_count": "· +11.400 clientes felices",
+ "hero_invima_badge": "REGISTRO OFICIAL INVIMA",
+ "hero_title_highlight_pc": "Despierta tu enfoque y claridad mental:",
+ "hero_title_rest_pc": "la fórmula adaptógena con Melena de León, Ganoderma y Shiitake diseñada para tu día a día",
+ "hero_title_highlight_mob": "Despierta tu claridad mental:",
+ "hero_title_rest_mob": "Melena de León Adaptógena Sabor Capuchino",
+ "hero_desc_mob": "Fórmula nootrópica en polvo con Melena de León (1.500 mg), Ganoderma, Shiitake y Complejo B. Energía limpia sin taquicardia y 0% azúcar añadida.",
+ "hero_benefits_eyebrow": "BENEFICIOS",
+ "hero_price_label": "Precio especial de hoy",
+ "hero_price_main": "$94.900",
+ "hero_price_compare": "$118.900",
+ "hero_discount_badge": "-20%",
+ "hero_savings_text": "Ahorras $24.000",
+ "hero_shipping_note": "Envío incluido · Addi / Sistecrédito 6 cuotas",
+ "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+ "why_eyebrow": "POR QUÉ ELEGIRNOS",
+ "why_title": "El impulso definitivo para tu",
+ "why_title_highlight": "agilidad mental",
+ "why_subtitle": "Miles de profesionales, estudiantes y hogares en Colombia disfrutan su enfoque diario.",
+ "ba_eyebrow": "¿TE IDENTIFICAS?",
+ "ba_title": "¿Sientes que la niebla mental frena tus días?",
+ "ba_subtitle": "Melena de León SI100 fue formulada para ayudarte a superar el cansancio mental, las distracciones y la falta de concentración.",
+ "lifestyle_eyebrow": "MENTE EN EQUILIBRIO",
+ "lifestyle_title": "Redescubre el poder de",
+ "lifestyle_title_highlight": "enfocarte al 100%",
+ "lifestyle_desc": "Avanzar en tus proyectos con fluidez, recordar lo importante y disfrutar de energía estable de principio a fin. Nutre tu mente todos los días con hongos funcionales puros.",
+ "lifestyle_cta": "QUIERO POTENCIAR MI ENFOQUE",
+ "ing_eyebrow": "SINERGIA ADAPTÓGENA",
+ "ing_title": "5 activos nootrópicos en",
+ "ing_title_highlight": "cada taza diaria",
+ "ing_subtitle": "Una combinación magistral de hongos adaptógenos y vitaminas neurotrópicas que trabajan en sinergia para revitalizar tu mente y bienestar.",
+ "steps_title": "3 sencillos pasos en tu día",
+ "evo_title": "Así evoluciona tu experiencia con",
+ "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
+ "kits_title": "Kits de Melena de León con",
+ "kits_title_highlight": "Envío Incluido",
+ "kits_subtitle": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta",
+ "kit_img_height": 160,
+ "reviews_summary": "4.9/5 · Más de 11.400 clientes felices en toda Colombia",
+ "reviews_title": "Experiencias reales de quienes despertaron su",
+ "comp_title": "¿Por qué Melena de León SI100 supera al café y cápsulas comunes?",
+ "faq_title": "Preguntas habituales sobre Melena de León",
+ "final_cta_title": "Regálale a tu mente el",
+ "final_cta_highlight": "enfoque y la claridad que merece",
+ "footer_legal": "Alimento en polvo con hongos funcionales y vitaminas. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Registro Sanitario Oficial INVIMA vigente en Colombia.",
+ "whatsapp_number": "573170662156",
+ "preview_modal": false
+ }
+ }
+ },
+ "order": [
+ "main_replica"
+ ]
 }

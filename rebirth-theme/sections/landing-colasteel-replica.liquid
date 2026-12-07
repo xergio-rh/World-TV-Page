@@ -1,0 +1,3756 @@
+{% comment %}
+ Colasteel® - Cloruro de Magnesio Líquido con Colágeno
+ Plantilla 100% Editable Estilo Canva desde el Editor de Temas de Shopify
+{% endcomment %}
+
+{%- assign h_font = section.settings.font_heading | default: 'Plus Jakarta Sans' -%}
+{%- assign b_font = section.settings.font_body | default: 'Inter' -%}
+{%- assign h_font_url = h_font | replace: ' ', '+' -%}
+{%- assign b_font_url = b_font | replace: ' ', '+' -%}
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family={{ h_font_url }}:wght@400;500;600;700;800;900&family={{ b_font_url }}:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ 'landing-colasteel.css' | asset_url }}">
+
+{%- assign hb_blocks = section.blocks | where: 'type', 'hero_benefit' -%}
+{%- assign gc_blocks = section.blocks | where: 'type', 'guarantee_card' -%}
+{%- assign ba_blocks = section.blocks | where: 'type', 'before_after_item' -%}
+{%- assign ing_blocks = section.blocks | where: 'type', 'ingredient_card' -%}
+{%- assign step_blocks = section.blocks | where: 'type', 'step_card' -%}
+{%- assign evo_blocks = section.blocks | where: 'type', 'evo_card' -%}
+{%- assign kit_blocks = section.blocks | where: 'type', 'kit_package' -%}
+{%- assign rev_blocks = section.blocks | where: 'type', 'review_item' -%}
+{%- assign row_blocks = section.blocks | where: 'type', 'table_row' -%}
+{%- assign sec_blocks = section.blocks | where: 'type', 'security_item' -%}
+{%- assign faq_blocks = section.blocks | where: 'type', 'faq_question' -%}
+{%- assign free_blocks = section.blocks | where: 'type', 'canva_free_block' -%}
+
+<style id="cs-canva-dynamic-styles">
+ :root,
+ #landingColasteel,
+ body.is-landing-colasteel {
+ --cs-bg-dark: {{ section.settings.color_bg_dark | default: '#030712' }};
+ --cs-bg-light: {{ section.settings.color_bg_light | default: '#f0f7ff' }};
+ --cs-bg-kits: {{ section.settings.color_bg_kits | default: '#f1f5f9' }};
+ --cs-brand: {{ section.settings.color_brand | default: '#2563eb' }};
+ --cs-cyan: {{ section.settings.color_cyan | default: '#38bdf8' }};
+ --cs-text-dark: {{ section.settings.color_text_dark | default: '#0f172a' }};
+ --cs-text-light: {{ section.settings.color_text_light | default: '#f8fafc' }};
+ --cs-cta-start: {{ section.settings.color_cta_start | default: '#10b981' }};
+ --cs-cta-end: {{ section.settings.color_cta_end | default: '#059669' }};
+ --cs-cta-text: {{ section.settings.color_cta_text | default: '#ffffff' }};
+ --cs-btn-dark: {{ section.settings.color_btn_dark | default: '#0c1324' }};
+ --cs-savings: {{ section.settings.color_savings | default: '#16a34a' }};
+ --cs-font-heading: '{{ h_font }}', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+ --cs-font-body: '{{ b_font }}', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+ --cs-h1-pc: {{ section.settings.h1_size_pc | default: 52 }}px;
+ --cs-h1-mob: {{ section.settings.h1_size_mob | default: 28 }}px;
+ --cs-h2-pc: {{ section.settings.h2_size_pc | default: 48 }}px;
+ --cs-h2-mob: {{ section.settings.h2_size_mob | default: 30 }}px;
+ --cs-body-size: {{ section.settings.body_size | default: 16 }}px;
+ --cs-card-radius: {{ section.settings.card_radius | default: 24 }}px;
+ --cs-section-py: {{ section.settings.section_py | default: 88 }}px;
+ --cs-logo-h: {{ section.settings.logo_height | default: 38 }}px;
+ --cs-kit-img-h: {{ section.settings.kit_img_height | default: 160 }}px;
+ --brand: {{ section.settings.color_brand | default: '#2563eb' }};
+ --cyan: {{ section.settings.color_cyan | default: '#38bdf8' }};
+ --noche: {{ section.settings.color_bg_dark | default: '#030712' }};
+ --ice: {{ section.settings.color_bg_light | default: '#f0f7ff' }};
+ --navy: {{ section.settings.color_text_dark | default: '#0f172a' }};
+ }
+
+ body.is-landing-colasteel #landingColasteel,
+ #landingColasteel {
+ background-color: var(--cs-bg-dark) !important;
+ color: var(--cs-text-light) !important;
+ font-family: var(--cs-font-body) !important;
+ font-size: var(--cs-body-size) !important;
+ }
+
+ body.is-landing-colasteel #landingColasteel h1,
+ body.is-landing-colasteel #landingColasteel h2,
+ body.is-landing-colasteel #landingColasteel h3,
+ body.is-landing-colasteel #landingColasteel h4,
+ body.is-landing-colasteel #landingColasteel button,
+ body.is-landing-colasteel #landingColasteel .font-display,
+ body.is-landing-colasteel #csStickyBar button,
+ body.is-landing-colasteel #csOrderModal button,
+ #landingColasteel h1,
+ #landingColasteel h2,
+ #landingColasteel h3,
+ #landingColasteel h4,
+ #landingColasteel button,
+ #landingColasteel .font-display {
+ font-family: var(--cs-font-heading) !important;
+ }
+
+ body.is-landing-colasteel #landingColasteel p,
+ body.is-landing-colasteel #landingColasteel li,
+ body.is-landing-colasteel #landingColasteel blockquote,
+ #landingColasteel p,
+ #landingColasteel li,
+ #landingColasteel blockquote {
+ font-family: var(--cs-font-body) !important;
+ }
+
+ #landingColasteel h1 {
+ font-size: var(--cs-h1-mob) !important;
+ }
+ #landingColasteel h2 {
+ font-size: var(--cs-h2-mob) !important;
+ }
+ @media (min-width: 768px) {
+ #landingColasteel h1 {
+ font-size: var(--cs-h1-pc) !important;
+ }
+ #landingColasteel h2 {
+ font-size: var(--cs-h2-pc) !important;
+ }
+ #landingColasteel section.cs-sec-pad {
+ padding-top: var(--cs-section-py) !important;
+ padding-bottom: var(--cs-section-py) !important;
+ }
+ }
+
+ #landingColasteel .bg-noche,
+ #landingColasteel .bg-noche-glow {
+ background-color: var(--cs-bg-dark) !important;
+ }
+ #landingColasteel .bg-ice {
+ background-color: var(--cs-bg-light) !important;
+ }
+ #landingColasteel #seccion-paquetes {
+ background-color: var(--cs-bg-kits) !important;
+ }
+ #landingColasteel .bg-brand {
+ background-color: var(--cs-brand) !important;
+ }
+ #landingColasteel .text-brand {
+ color: var(--cs-brand) !important;
+ }
+ #landingColasteel .eyebrow {
+ background-color: var(--cs-brand) !important;
+ color: #ffffff !important;
+ font-weight: 800 !important;
+ letter-spacing: 0.12em !important;
+ text-transform: uppercase !important;
+ box-shadow: 0 4px 14px -3px rgba(37, 99, 235, 0.5) !important;
+ }
+ #landingColasteel .bg-noche .eyebrow,
+ #landingColasteel .bg-noche-glow .eyebrow {
+ background-color: var(--cs-brand) !important;
+ color: #ffffff !important;
+ }
+ #landingColasteel .text-cyan {
+ color: var(--cs-cyan) !important;
+ }
+ #landingColasteel .text-navy {
+ color: var(--cs-text-dark) !important;
+ }
+ #landingColasteel .text-on-dark {
+ color: var(--cs-text-light) !important;
+ }
+ #landingColasteel .text-gradient {
+ background: linear-gradient(90deg, var(--cs-brand) 0%, var(--cs-cyan) 100%) !important;
+ -webkit-background-clip: text !important;
+ background-clip: text !important;
+ color: transparent !important;
+ }
+ #landingColasteel .bg-cta-gradient,
+ #csStickyBar .bg-cta-gradient,
+ #csOrderModal #csModalCheckoutBtn {
+ background: linear-gradient(135deg, var(--cs-cta-start) 0%, var(--cs-cta-end) 100%) !important;
+ color: var(--cs-cta-text) !important;
+ }
+ #landingColasteel .rounded-3xl,
+ #landingColasteel .rounded-2xl {
+ border-radius: var(--cs-card-radius) !important;
+ }
+
+ {% if request.design_mode or section.settings.enable_animations == false %}
+ #landingColasteel [data-cs-anim],
+ #landingColasteel [data-cs-text],
+ #landingColasteel .cs-word {
+ opacity: 1 !important;
+ transform: none !important;
+ filter: none !important;
+ }
+ {% endif %}
+
+ @media (min-width: 768px) { [data-testid="hero-image"] { position: sticky !important; top: 5.5rem !important; align-self: flex-start !important; } }
+
+ @media (max-width: 420px) {
+ [id$="StickyBar"] button {
+ padding: 10px 14px !important;
+ font-size: 12px !important;
+ flex-shrink: 0 !important;
+ }
+ [id$="StickyBar"] .font-display {
+ font-size: 15px !important;
+ }
+ }
+</style>
+
+<svg class="hidden" width="0" height="0" aria-hidden="true">
+ <defs>
+ <symbol id="cs-star-ico" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+ <symbol id="cs-shield-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+ </defs>
+</svg>
+
+<div id="landingColasteel" class="overflow-x-clip font-sans text-foreground antialiased selection:bg-brand selection:text-white">
+ <div class="overflow-x-clip">
+
+ {%- if section.settings.show_topbar -%}
+ <div class="cs-topbar overflow-hidden bg-brand py-2 text-xs font-bold tracking-wide text-primary-foreground sm:text-sm">
+ <div class="flex w-max animate-marquee pause-hover whitespace-nowrap [--marquee-dur:65s]">
+ {%- for i in (1..6) -%}
+ <span class="cs-topbar-item px-1">{% render 'landing-topbar-items', text: section.settings.topbar_text %}</span>
+ {%- endfor -%}
+ </div>
+ </div>
+ {%- endif -%}
+
+ {%- if section.settings.show_header -%}
+ <header id="csMainHeader" class="sticky top-0 z-40 h-14 border-b transition-all duration-500 md:h-16" style="background-color: #ffffff !important; border-bottom-color: rgba(15,23,42,0.08) !important;">
+ <div class="mx-auto flex h-full max-w-6xl items-center justify-center gap-3 sm:gap-4 px-3">
+ {%- if section.settings.logo_img != blank -%}
+ <img src="{{ section.settings.logo_img | image_url: width: 640 }}" style="max-height: 42px !important; width: auto !important;" alt="{{ shop.name }}" width="640" height="280" class="cs-brand-logo w-auto object-contain h-8 md:h-10">
+ {%- else -%}
+ <img src="{{ 'worldtv-logo-25.png' | asset_url }}" style="max-height: 44px !important; width: auto !important; max-width: min(88vw, 310px) !important;" alt="World TV Colombia · 25 Años de Trayectoria" width="1404" height="239" class="cs-brand-logo w-auto object-contain h-8 sm:h-10">
+ {%- endif -%}
+ </div>
+ <div style="position:absolute;left:0;right:0;bottom:0;height:2.5px;overflow:hidden;background:rgba(15,23,42,0.06);pointer-events:none;" aria-hidden="true">
+ <div id="csScrollProgress"></div>
+ </div>
+ </header>
+ {%- endif -%}
+
+ <main>
+ {%- comment -%} ==================== SECCIÓN 1: HERO PRINCIPAL ==================== {%- endcomment -%}
+ {%- if section.settings.show_hero -%}
+ <section data-testid="hero" class="grain relative overflow-clip bg-noche-glow">
+ <div class="relative mx-auto grid max-w-6xl items-start gap-6 px-4 pt-6 pb-16 md:py-16 md:grid-cols-2 md:gap-12 md:py-24">
+ <div data-testid="hero-image" class="mx-auto aspect-square w-full max-w-[460px] rounded-3xl object-cover shadow-glow md:max-w-none" style="aspect-ratio:1/1;">
+ {%- if section.settings.hero_image != blank -%}
+ <img src="{{ section.settings.hero_image | image_url: width: 1200 }}" alt="{{ section.settings.hero_title_highlight_pc | escape }}" width="1200" height="1200" decoding="async" loading="eager" fetchpriority="high" class="mx-auto aspect-square w-full max-w-[460px] rounded-3xl object-cover shadow-glow md:max-w-none" style="aspect-ratio:1/1;">
+ {%- else -%}
+ <img src="{{ 'colasteel_banner_hero.png' | asset_url }}" alt="Colasteel Cloruro de Magnesio con Colágeno" width="1200" height="1200" decoding="async" loading="eager" fetchpriority="high" class="mx-auto aspect-square w-full max-w-[460px] rounded-3xl object-cover shadow-glow md:max-w-none" style="aspect-ratio:1/1;">
+ {%- endif -%}
+ </div>
+
+ <div class="flex min-w-0 flex-col gap-5">
+ <div class="flex flex-wrap items-center gap-2 text-sm">
+ <span class="flex -space-x-2">
+ <img src="{% render 'colasteel-avatars', key: 'avatar_p21' %}" alt="Hernando Patiño" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
+ <img src="{% render 'colasteel-avatars', key: 'avatar_p22' %}" alt="Claudia Patricia Morales" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
+ <img src="{% render 'colasteel-avatars', key: 'avatar_p23' %}" alt="Gloria Inés Aristizábal" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
+ <img src="{% render 'colasteel-avatars', key: 'avatar_p24' %}" alt="Esperanza Quintero" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
+ <img src="{% render 'colasteel-avatars', key: 'avatar_p25' %}" alt="Mauricio Valderrama" width="28" height="28" decoding="async" class="size-7 rounded-full border-2 border-noche object-cover">
+ </span>
+ <span class="inline-flex gap-0.5" aria-label="5 estrellas">
+ {%- for s in (1..5) -%}<svg class="lucide lucide-star size-4 fill-gold text-gold" aria-hidden="true"><use href="#cs-star-ico"/></svg>{%- endfor -%}
+ </span>
+ <span class="text-on-dark"><strong>{{ section.settings.hero_rating }}</strong> <span class="text-on-dark-muted">{{ section.settings.hero_reviews_count }}</span></span>
+ {%- if section.settings.hero_invima_badge != blank -%}
+ <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-extrabold tracking-wide shadow-sm" style="background: rgba(16, 185, 129, 0.18) !important; border: 1px solid rgba(52, 211, 153, 0.55) !important; color: #ecfdf5 !important;">
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check size-4 text-emerald-300" style="color: #6ee7b7 !important;" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m9 12 2 2 4-4"></path></svg>
+ <span>{{ section.settings.hero_invima_badge | upcase }}</span>
+ </span>
+ {%- endif -%}
+ <span class="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold" style="background: rgba(255, 255, 255, 0.10) !important; border: 1px solid rgba(255, 255, 255, 0.20) !important; color: #f8fafc !important;">
+ <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/></svg><span>+50.000 envíos en Colombia</span>
+ </span>
+ </div>
+
+ <h1 class="text-[28px] sm:text-[32px] font-extrabold leading-[1.15] text-on-dark md:text-4xl lg:text-[52px]">
+ <span class="md:hidden"><span class="text-gradient">{{ section.settings.hero_title_highlight_mob }}</span> {{ section.settings.hero_title_rest_mob }}</span>
+ <span class="hidden md:inline"><span class="text-gradient">{{ section.settings.hero_title_highlight_pc }}</span> {{ section.settings.hero_title_rest_pc }}</span>
+ </h1>
+
+ {%- if section.settings.hero_desc_mob != blank -%}
+ <p class="text-on-dark-muted md:hidden">{{ section.settings.hero_desc_mob }}</p>
+ {%- endif -%}
+
+ {%- if section.settings.hero_benefits_eyebrow != blank -%}
+ <p class="eyebrow self-start">{{ section.settings.hero_benefits_eyebrow }}</p>
+ {%- endif -%}
+
+ <ul class="grid gap-2 sm:grid-cols-2">
+ {%- if hb_blocks.size > 0 -%}
+ {%- for block in hb_blocks -%}
+ <li class="glass flex gap-3 rounded-2xl p-3 text-sm" {{ block.shopify_attributes }}>
+ <span class="flex size-9 shrink-0 items-center justify-center rounded-xl bg-brand/30">
+ {%- case block.settings.icon -%}
+ {%- when 'utensils' -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-utensils size-4 text-cyan" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg>
+ {%- when 'badge' -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check size-4 text-cyan" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m9 12 2 2 4-4"></path></svg>
+ {%- when 'leaf' -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-leaf size-4 text-cyan" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg>
+ {%- when 'shield' -%}
+ <svg class="size-4 text-cyan" aria-hidden="true"><use href="#cs-shield-ico"/></svg>
+ {%- when 'droplet' -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-droplet size-4 text-cyan"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"></path></svg>
+ {%- else -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bone size-4 text-cyan" aria-hidden="true"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"></path></svg>
+ {%- endcase -%}
+ </span>
+ <span class="text-on-dark-muted">
+ <strong class="block text-on-dark">{{ block.settings.title }}</strong>
+ {%- if block.settings.subtitle != blank -%}<span class="text-xs text-on-dark-muted">{{ block.settings.subtitle }}</span>{%- endif -%}
+ </span>
+ </li>
+ {%- endfor -%}
+ {%- else -%}
+ <li class="glass flex gap-3 rounded-2xl p-3 text-sm"><span class="flex size-9 shrink-0 items-center justify-center rounded-xl bg-brand/30"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bone size-4 text-cyan"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"></path></svg></span><span class="text-on-dark-muted"><strong class="block text-on-dark">Protege y flexibiliza tus articulaciones</strong></span></li>
+ <li class="glass flex gap-3 rounded-2xl p-3 text-sm"><span class="flex size-9 shrink-0 items-center justify-center rounded-xl bg-brand/30"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-utensils size-4 text-cyan"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg></span><span class="text-on-dark-muted"><strong class="block text-on-dark">Solo 1 dosis diaria, cero pastillas duras</strong></span></li>
+ <li class="glass flex gap-3 rounded-2xl p-3 text-sm"><span class="flex size-9 shrink-0 items-center justify-center rounded-xl bg-brand/30"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check size-4 text-cyan"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m9 12 2 2 4-4"></path></svg></span><span class="text-on-dark-muted"><strong class="block text-on-dark">Aval oficial INVIMA RSA-0012879-2021</strong></span></li>
+ <li class="glass flex gap-3 rounded-2xl p-3 text-sm"><span class="flex size-9 shrink-0 items-center justify-center rounded-xl bg-brand/30"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-leaf size-4 text-cyan"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg></span><span class="text-on-dark-muted"><strong class="block text-on-dark">Sabor a uva natural · 0% azúcar añadida</strong></span></li>
+ {%- endif -%}
+ </ul>
+
+ <div data-testid="hero-price" class="rounded-2xl border border-on-dark/10 bg-on-dark/[0.04] p-4 md:p-5">
+ <div class="flex items-center justify-between gap-2">
+ <p class="text-[11px] font-semibold uppercase tracking-[0.12em] text-cyan">{{ section.settings.hero_price_label }}</p>
+ <span class="flex shrink-0 items-center gap-1.5 text-[11px] text-on-dark-muted"><span class="size-1.5 rounded-full bg-cta"></span>Hoy</span>
+ </div>
+ <div class="mt-2 flex min-w-0 flex-wrap items-baseline gap-x-2.5 gap-y-1 min-[380px]:flex-nowrap">
+ <p class="whitespace-nowrap font-display text-[38px] font-extrabold leading-none tracking-[-0.02em] text-on-dark tabular-nums lg:text-[44px]">{{ section.settings.hero_price_main }}</p>
+ <span class="flex min-w-0 flex-nowrap items-center gap-2">
+ {%- if section.settings.hero_price_compare != blank -%}
+ <span class="whitespace-nowrap text-lg font-medium text-gray-soft line-through decoration-2">{{ section.settings.hero_price_compare }}</span>
+ {%- endif -%}
+ {%- if section.settings.hero_discount_badge != blank -%}
+ <span class="rounded-md bg-sale/15 px-2 py-0.5 text-[13px] font-bold leading-tight text-sale-soft">{{ section.settings.hero_discount_badge }}</span>
+ {%- endif -%}
+ </span>
+ </div>
+ <p class="mt-2 text-sm leading-snug">
+ <span class="block whitespace-nowrap font-semibold text-green-soft sm:inline">{{ section.settings.hero_savings_text }}</span>
+ <span class="hidden whitespace-nowrap text-on-dark-muted sm:inline"> · </span>
+ <span class="block whitespace-nowrap text-on-dark-muted sm:inline">{{ section.settings.hero_shipping_note }}</span>
+ </p>
+ </div>
+
+ <div>
+ <button class="cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 inline-flex h-auto min-h-14 w-full items-center justify-center gap-2 whitespace-nowrap rounded-2xl bg-cta-gradient px-3 py-4 text-center font-display text-[14px] font-extrabold uppercase text-cta-foreground shadow-cta transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-70 sm:text-lg shine cs-btn-shine md:max-w-none" onclick="openOrderModal(2)">
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart size-5 shrink-0" aria-hidden="true"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>
+ <span>{{ section.settings.hero_cta_text }}</span>
+ </button>
+ </div>
+
+ <div class="grid grid-cols-3 gap-2 text-center text-xs text-on-dark-muted">
+ <span class="flex flex-col items-center gap-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-truck size-5 text-cyan"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path><path d="M15 18H9"></path><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path><circle cx="17" cy="18" r="2"></circle><circle cx="7" cy="18" r="2"></circle></svg><strong class="text-on-dark">Envío incluido</strong><span>+50.000 envíos</span></span>
+ <span class="flex flex-col items-center gap-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check size-5 text-cyan"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><strong class="text-on-dark">Registro INVIMA</strong><span>Calidad oficial</span></span>
+ <span class="flex flex-col items-center gap-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-hand-coins size-5 text-cyan"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17"></path><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"></path><path d="m2 16 6 6"></path><circle cx="16" cy="9" r="2.9"></circle><circle cx="6" cy="5" r="3"></circle></svg><strong class="text-on-dark">Paga en cuotas</strong><span>Addi · Sistecrédito</span></span>
+ </div>
+ {% render 'landing-payment-badges', theme: 'dark' %}
+ </div>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} Bloques Libres Canva: after_hero {%- endcomment -%}
+ {%- for block in free_blocks -%}
+ {%- if block.settings.position == 'after_hero' -%}
+ <section class="cs-sec-pad py-14 md:py-20" style="background-color: {{ block.settings.bg_color }}; color: {{ block.settings.text_color }};" {{ block.shopify_attributes }}>
+ <div class="mx-auto max-w-5xl px-4 text-center">
+ {%- if block.settings.eyebrow != blank -%}<p class="eyebrow mb-3">{{ block.settings.eyebrow }}</p>{%- endif -%}
+ {%- if block.settings.title != blank -%}<h2 class="font-extrabold leading-tight mb-4" style="color: {{ block.settings.text_color }} !important;">{{ block.settings.title }}</h2>{%- endif -%}
+ {%- if block.settings.text != blank -%}<p class="mx-auto max-w-2xl text-base md:text-lg opacity-90 mb-6" style="color: {{ block.settings.text_color }} !important;">{{ block.settings.text }}</p>{%- endif -%}
+ {%- if block.settings.image != blank -%}<div class="my-6"><img src="{{ block.settings.image | image_url: width: 1000 }}" alt="{{ block.settings.title | escape }}" class="mx-auto rounded-3xl max-h-96 w-auto object-contain shadow-glow"></div>{%- endif -%}
+ {%- if block.settings.btn_text != blank -%}<button type="button" onclick="openOrderModal(2)" class="cursor-pointer inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-cta-gradient px-8 py-4 font-display text-base font-extrabold uppercase text-cta-foreground shadow-cta shine cs-btn-shine">{{ block.settings.btn_text }}</button>{%- endif -%}
+ </div>
+ </section>
+ {%- endif -%}
+ {%- endfor -%}
+
+ {%- comment -%} ==================== SECCIÓN 2: POR QUÉ ELEGIRNOS ==================== {%- endcomment -%}
+ {%- if section.settings.show_why -%}
+ <section class="bg-ice cs-sec-pad py-16 md:py-24">
+ <div class="mx-auto max-w-6xl px-4">
+ <div class="mx-auto mb-10 max-w-3xl text-center">
+ <p class="eyebrow mb-4">{{ section.settings.why_eyebrow }}</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-navy">{{ section.settings.why_title }} <span class="text-gradient">{{ section.settings.why_title_highlight }}</span></h2>
+ <p class="mx-auto mt-3 max-w-xl text-base md:text-lg text-muted-foreground">{{ section.settings.why_subtitle }}</p>
+ </div>
+
+ <div class="relative mx-auto mb-10 max-w-4xl overflow-hidden rounded-3xl bg-noche-glow p-6 text-on-dark shadow-glow md:p-8">
+ <span class="absolute -right-10 -top-10 size-40 rounded-full bg-cyan/20 blur-3xl animate-glow" aria-hidden="true"></span>
+ <div class="relative grid items-center gap-6 md:grid-cols-[1.2fr_1fr]">
+ <div>
+ <span class="inline-flex items-center gap-2 rounded-full bg-cyan/15 px-3 py-1 text-xs font-bold uppercase tracking-wider text-cyan">
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-droplet size-3.5" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"></path></svg>Colágeno 100% líquido
+ </span>
+ <h3 class="mt-3 font-display text-2xl font-extrabold leading-tight md:text-3xl">Colasteel es <span class="text-gradient">fórmula líquida avanzada</span>: máxima absorción y cuidado articular diario.</h3>
+ <p class="mt-2 text-on-dark-muted">Una sola toma al día: lista para disfrutar pura o combinada con tu bebida predilecta.</p>
+ </div>
+ <ul class="flex flex-col gap-3">
+ <li class="glass flex items-center gap-3 rounded-2xl p-3"><span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-sale/20"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x size-4 text-sale-soft"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span><span class="min-w-0 text-sm"><strong class="block text-on-dark">Nada de colágeno en polvo</strong><span class="text-on-dark-muted">Forma grumos molestos y deja residuos</span></span></li>
+ <li class="glass flex items-center gap-3 rounded-2xl p-3"><span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-sale/20"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x size-4 text-sale-soft"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span><span class="min-w-0 text-sm"><strong class="block text-on-dark">Nada de cápsulas</strong><span class="text-on-dark-muted">Lentas de absorber y pesadas de digerir</span></span></li>
+ <li class="flex items-center gap-3 rounded-2xl bg-cta/20 p-3"><span class="flex size-8 shrink-0 items-center justify-center rounded-full bg-cta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4 text-cta-foreground"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-sm"><strong class="block text-on-dark">Sinergia líquida Colasteel</strong><span class="text-on-dark-muted">Máxima absorción, digestión ligera y rico sabor</span></span></li>
+ </ul>
+ </div>
+ </div>
+
+ <div class="mx-auto grid max-w-4xl grid-cols-2 gap-3 md:grid-cols-4 md:gap-5">
+ {%- if gc_blocks.size > 0 -%}
+ {%- for block in gc_blocks -%}
+ <div {{ block.shopify_attributes }}>
+ <div class="group flex h-full min-w-0 flex-col items-center gap-3 rounded-3xl bg-card p-4 text-center shadow-soft transition-shadow hover:shadow-glow md:p-6">
+ <span class="relative flex size-14 shrink-0 items-center justify-center md:size-16">
+ <span class="relative flex size-full items-center justify-center rounded-2xl bg-noche shadow-glow">
+ {%- case block.settings.icon -%}
+ {%- when 'banknote' -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-banknote size-6 text-cyan transition-transform group-hover:scale-110 md:size-7"><rect width="20" height="12" x="2" y="6" rx="2"></rect><circle cx="12" cy="12" r="2"></circle><path d="M6 12h.01M18 12h.01"></path></svg>
+ {%- when 'shield' -%}
+ <svg class="size-6 text-cyan transition-transform group-hover:scale-110 md:size-7"><use href="#cs-shield-ico"/></svg>
+ {%- when 'message' -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle size-6 text-cyan transition-transform group-hover:scale-110 md:size-7"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg>
+ {%- else -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-truck size-6 text-cyan transition-transform group-hover:scale-110 md:size-7"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path><path d="M15 18H9"></path><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path><circle cx="17" cy="18" r="2"></circle><circle cx="7" cy="18" r="2"></circle></svg>
+ {%- endcase -%}
+ </span>
+ </span>
+ <span class="w-full min-w-0 break-words text-[13px] font-bold leading-tight text-navy md:text-base">{{ block.settings.title }}</span>
+ <span class="w-full min-w-0 break-words text-[11px] leading-tight text-muted-foreground md:text-xs">{{ block.settings.desc }}</span>
+ </div>
+ </div>
+ {%- endfor -%}
+ {%- else -%}
+ <div><div class="group flex h-full min-w-0 flex-col items-center gap-3 rounded-3xl bg-card p-4 text-center shadow-soft transition-shadow hover:shadow-glow md:p-6"><span class="relative flex size-14 shrink-0 items-center justify-center md:size-16"><span class="relative flex size-full items-center justify-center rounded-2xl bg-noche shadow-glow"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-truck size-6 text-cyan transition-transform group-hover:scale-110 md:size-7"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path><path d="M15 18H9"></path><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path><circle cx="17" cy="18" r="2"></circle><circle cx="7" cy="18" r="2"></circle></svg></span></span><span class="w-full min-w-0 break-words text-[13px] font-bold leading-tight text-navy md:text-base">Cobertura total</span><span class="w-full min-w-0 break-words text-[11px] leading-tight text-muted-foreground md:text-xs">Despacho con número de guía</span></div></div>
+ <div><div class="group flex h-full min-w-0 flex-col items-center gap-3 rounded-3xl bg-card p-4 text-center shadow-soft transition-shadow hover:shadow-glow md:p-6"><span class="relative flex size-14 shrink-0 items-center justify-center md:size-16"><span class="relative flex size-full items-center justify-center rounded-2xl bg-noche shadow-glow"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-banknote size-6 text-cyan transition-transform group-hover:scale-110 md:size-7"><rect width="20" height="12" x="2" y="6" rx="2"></rect><circle cx="12" cy="12" r="2"></circle><path d="M6 12h.01M18 12h.01"></path></svg></span></span><span class="w-full min-w-0 break-words text-[13px] font-bold leading-tight text-navy md:text-base">Pagas en efectivo</span><span class="w-full min-w-0 break-words text-[11px] leading-tight text-muted-foreground md:text-xs">Abonas cuando recibes tu producto</span></div></div>
+ <div><div class="group flex h-full min-w-0 flex-col items-center gap-3 rounded-3xl bg-card p-4 text-center shadow-soft transition-shadow hover:shadow-glow md:p-6"><span class="relative flex size-14 shrink-0 items-center justify-center md:size-16"><span class="relative flex size-full items-center justify-center rounded-2xl bg-noche shadow-glow"><svg class="size-6 text-cyan transition-transform group-hover:scale-110 md:size-7"><use href="#cs-shield-ico"/></svg></span></span><span class="w-full min-w-0 break-words text-[13px] font-bold leading-tight text-navy md:text-base">Calidad oficial</span><span class="w-full min-w-0 break-words text-[11px] leading-tight text-muted-foreground md:text-xs">INVIMA RSA-0012879-2021</span></div></div>
+ <div><div class="group flex h-full min-w-0 flex-col items-center gap-3 rounded-3xl bg-card p-4 text-center shadow-soft transition-shadow hover:shadow-glow md:p-6"><span class="relative flex size-14 shrink-0 items-center justify-center md:size-16"><span class="relative flex size-full items-center justify-center rounded-2xl bg-noche shadow-glow"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle size-6 text-cyan transition-transform group-hover:scale-110 md:size-7"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg></span></span><span class="w-full min-w-0 break-words text-[13px] font-bold leading-tight text-navy md:text-base">Acompañamiento VIP</span><span class="w-full min-w-0 break-words text-[11px] leading-tight text-muted-foreground md:text-xs">Asesoría cercana por WhatsApp</span></div></div>
+ {%- endif -%}
+ </div>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} Bloques Libres Canva: after_why {%- endcomment -%}
+ {%- for block in free_blocks -%}
+ {%- if block.settings.position == 'after_why' -%}
+ <section class="cs-sec-pad py-14 md:py-20" style="background-color: {{ block.settings.bg_color }}; color: {{ block.settings.text_color }};" {{ block.shopify_attributes }}>
+ <div class="mx-auto max-w-5xl px-4 text-center">
+ {%- if block.settings.eyebrow != blank -%}<p class="eyebrow mb-3">{{ block.settings.eyebrow }}</p>{%- endif -%}
+ {%- if block.settings.title != blank -%}<h2 class="font-extrabold leading-tight mb-4" style="color: {{ block.settings.text_color }} !important;">{{ block.settings.title }}</h2>{%- endif -%}
+ {%- if block.settings.text != blank -%}<p class="mx-auto max-w-2xl text-base md:text-lg opacity-90 mb-6" style="color: {{ block.settings.text_color }} !important;">{{ block.settings.text }}</p>{%- endif -%}
+ {%- if block.settings.image != blank -%}<div class="my-6"><img src="{{ block.settings.image | image_url: width: 1000 }}" alt="{{ block.settings.title | escape }}" class="mx-auto rounded-3xl max-h-96 w-auto object-contain shadow-glow"></div>{%- endif -%}
+ {%- if block.settings.btn_text != blank -%}<button type="button" onclick="openOrderModal(2)" class="cursor-pointer inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-cta-gradient px-8 py-4 font-display text-base font-extrabold uppercase text-cta-foreground shadow-cta shine cs-btn-shine">{{ block.settings.btn_text }}</button>{%- endif -%}
+ </div>
+ </section>
+ {%- endif -%}
+ {%- endfor -%}
+
+ {%- comment -%} ==================== SECCIÓN 3: ¿TE IDENTIFICAS? (SIN VS CON COLASTEEL) ==================== {%- endcomment -%}
+ {%- if section.settings.show_before_after -%}
+ <section class="bg-ice cs-sec-pad py-16 md:py-24">
+ <div class="mx-auto max-w-6xl px-4">
+ <div class="mx-auto mb-10 max-w-3xl text-center">
+ <p class="eyebrow mb-4">{{ section.settings.ba_eyebrow }}</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-navy">{{ section.settings.ba_title }}</h2>
+ <p class="mx-auto mt-3 max-w-xl text-base md:text-lg text-muted-foreground">{{ section.settings.ba_subtitle }}</p>
+ </div>
+
+ {%- assign sin_count = 0 -%}
+ {%- assign con_count = 0 -%}
+ {%- for block in ba_blocks -%}
+ {%- if block.settings.side == 'sin' -%}
+ {%- assign sin_count = sin_count | plus: 1 -%}
+ {%- else -%}
+ {%- assign con_count = con_count | plus: 1 -%}
+ {%- endif -%}
+ {%- endfor -%}
+
+ <div class="mx-auto mb-6 flex w-fit rounded-full bg-muted p-1 md:hidden" style="background-color: #e2e8f0 !important; padding: 5px !important; gap: 6px !important; max-width: calc(100vw - 24px) !important;">
+ <button id="csTabBtnAntes" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-all h-9 relative rounded-full px-3.5 sm:px-5 py-2 text-xs sm:text-sm font-bold" type="button" onclick="switchColasteelTab('antes')" style="background-color: transparent !important; color: #475569 !important; box-shadow: none !important; font-weight: 800 !important; padding: 10px 20px !important; min-width: 90px !important; min-height: 42px !important; font-size: 13px !important;"><span>Antes</span></button>
+ <button id="csTabBtnCon" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-all h-9 relative rounded-full px-3.5 sm:px-5 py-2 text-xs sm:text-sm font-bold" type="button" onclick="switchColasteelTab('con')" style="background-color: var(--cs-brand) !important; color: #ffffff !important; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35) !important; font-weight: 800 !important; padding: 10px 20px !important; min-height: 42px !important; font-size: 13px !important;"><span>Con Colasteel</span></button>
+ </div>
+
+ {%- capture sin_list_html -%}
+ {%- if sin_count > 0 -%}
+ {%- for block in ba_blocks -%}
+ {%- if block.settings.side == 'sin' -%}
+ <li class="flex items-start gap-3" {{ block.shopify_attributes }}><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-muted-foreground/20"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x size-3.5 text-muted-foreground"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span><span class="text-muted-foreground">{{ block.settings.text }}</span></li>
+ {%- endif -%}
+ {%- endfor -%}
+ {%- else -%}
+ <li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-muted-foreground/20"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x size-3.5 text-muted-foreground"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span><span class="text-muted-foreground">Crujidos y pesadez en articulaciones al salir de la cama</span></li>
+ <li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-muted-foreground/20"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x size-3.5 text-muted-foreground"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span><span class="text-muted-foreground">Incomodidad o punzadas al agacharte, caminar o subir gradas</span></li>
+ <li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-muted-foreground/20"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x size-3.5 text-muted-foreground"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span><span class="text-muted-foreground">Pausar tus caminatas y planes favoritos por temor a resentirte</span></li>
+ <li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-muted-foreground/20"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x size-3.5 text-muted-foreground"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span><span class="text-muted-foreground">Frustración con pomadas temporales o calmantes pesados</span></li>
+ {%- endif -%}
+ {%- endcapture -%}
+
+ {%- capture con_list_html -%}
+ {%- if con_count > 0 -%}
+ {%- for block in ba_blocks -%}
+ {%- if block.settings.side != 'sin' -%}
+ <li class="flex items-start gap-3" {{ block.shopify_attributes }}><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-cta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-3.5 text-cta-foreground"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="font-medium">{{ block.settings.text }}</span></li>
+ {%- endif -%}
+ {%- endfor -%}
+ {%- else -%}
+ <li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-cta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-3.5 text-cta-foreground"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="font-medium">Mañanas ágiles, sin articulaciones tensas ni malestar al despertar</span></li>
+ <li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-cta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-3.5 text-cta-foreground"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="font-medium">Paso seguro y firme para caminar distancias largas sin frenarte</span></li>
+ <li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-cta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-3.5 text-cta-foreground"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="font-medium">Retomas tus paseos, deporte suave y tiempo de calidad en familia</span></li>
+ <li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-cta"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-3.5 text-cta-foreground"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="font-medium">Un hábito diario sencillo, delicioso y 100% natural</span></li>
+ {%- endif -%}
+ {%- endcapture -%}
+
+ <div class="md:hidden">
+ <div id="csMobilePanelAntes" style="display: none;">
+ <div class="rounded-3xl p-6 border border-border bg-muted">
+ <h3 class="mb-4 font-display text-xl font-extrabold text-muted-foreground">Sin Colasteel</h3>
+ <ul class="flex flex-col gap-3">{{ sin_list_html }}</ul>
+ </div>
+ </div>
+ <div id="csMobilePanelCon" style="display: block;">
+ <div class="rounded-3xl p-6 bg-noche-glow text-on-dark shadow-glow">
+ <h3 class="mb-4 font-display text-xl font-extrabold text-on-dark">Con <span class="text-gradient">Colasteel</span></h3>
+ <ul class="flex flex-col gap-3">{{ con_list_html }}</ul>
+ </div>
+ </div>
+ </div>
+
+ <div class="hidden gap-6 md:grid md:grid-cols-2">
+ <div class="rounded-3xl p-6 border border-border bg-muted">
+ <h3 class="mb-4 font-display text-xl font-extrabold text-muted-foreground">Sin Colasteel</h3>
+ <ul class="flex flex-col gap-3">{{ sin_list_html }}</ul>
+ </div>
+ <div class="rounded-3xl p-6 bg-noche-glow text-on-dark shadow-glow">
+ <h3 class="mb-4 font-display text-xl font-extrabold text-on-dark">Con <span class="text-gradient">Colasteel</span></h3>
+ <ul class="flex flex-col gap-3">{{ con_list_html }}</ul>
+ </div>
+ </div>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} ==================== SECCIÓN 4: VIDA EN MOVIMIENTO ==================== {%- endcomment -%}
+ {%- if section.settings.show_lifestyle -%}
+ <section data-testid="lifestyle" class="bg-background cs-sec-pad py-16 md:py-24">
+ <div class="mx-auto grid max-w-6xl items-center gap-8 px-4 md:grid-cols-2 md:gap-16">
+ <div class="relative mx-auto w-full max-w-[420px]">
+ <span class="absolute -inset-4 rounded-[2rem] bg-brand/20 blur-2xl animate-glow" aria-hidden="true"></span>
+ <div class="relative overflow-hidden rounded-3xl shadow-glow">
+ {%- if section.settings.lifestyle_image != blank -%}
+ <img src="{{ section.settings.lifestyle_image | image_url: width: 1122 }}" alt="{{ section.settings.lifestyle_title | escape }}" width="1122" height="1402" loading="lazy" class="aspect-[4/5] w-full object-cover" style="aspect-ratio:4/5;">
+ {%- else -%}
+ <img src="{{ 'colasteel_lifestyle.png' | asset_url }}" alt="Disfruta cada paso con Colasteel" width="1122" height="1402" loading="lazy" class="aspect-[4/5] w-full object-cover" style="aspect-ratio:4/5;">
+ {%- endif -%}
+ </div>
+ <span class="absolute -left-2 top-6 animate-float rounded-2xl bg-card px-3 py-2 text-xs font-bold text-navy shadow-soft sm:-left-6"> Mayor soltura</span>
+ <span class="absolute -right-2 bottom-8 animate-float rounded-2xl bg-card px-3 py-2 text-xs font-bold text-navy shadow-soft [animation-delay:1.5s] sm:-right-6"> Nutrición articular</span>
+ </div>
+ <div>
+ <div class="mx-auto mb-10 max-w-3xl text-left">
+ <p class="eyebrow mb-4">{{ section.settings.lifestyle_eyebrow }}</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-navy">{{ section.settings.lifestyle_title }} <span class="text-gradient">{{ section.settings.lifestyle_title_highlight }}</span></h2>
+ </div>
+ <div>
+ <p class="mb-8 max-w-md text-lg leading-relaxed text-muted-foreground">{{ section.settings.lifestyle_desc }}</p>
+ </div>
+ <button class="cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 inline-flex h-auto min-h-14 w-full items-center justify-center gap-2 whitespace-nowrap rounded-2xl bg-cta-gradient px-3 py-4 text-center font-display text-[14px] font-extrabold uppercase text-cta-foreground shadow-cta transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-70 sm:text-lg shine cs-btn-shine md:max-w-md" onclick="openOrderModal(2)">
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart size-5 shrink-0" aria-hidden="true"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>
+ {{ section.settings.lifestyle_cta }}
+ </button>
+ </div>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} ==================== SECCIÓN 5: 5 INGREDIENTES ACTIVOS ==================== {%- endcomment -%}
+ {%- if section.settings.show_ingredients -%}
+ <section data-testid="ingredients" class="bg-noche cs-sec-pad py-16 md:py-24">
+ <div class="mx-auto max-w-6xl px-4">
+ <div class="mx-auto mb-10 max-w-3xl text-center">
+ <p class="eyebrow mb-4">{{ section.settings.ing_eyebrow }}</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-on-dark">
+ {{ section.settings.ing_title }} <span class="text-gradient">{{ section.settings.ing_title_highlight }}</span>
+ </h2>
+ <p class="mx-auto mt-3 max-w-xl text-base md:text-lg text-on-dark-muted">
+ {{ section.settings.ing_subtitle }}
+ </p>
+ </div>
+ <div class="grid grid-cols-2 gap-4 lg:grid-cols-5">
+ {%- if ing_blocks.size > 0 -%}
+ {%- for block in ing_blocks -%}
+ <div class="flex flex-col text-left {% if forloop.last and forloop.length == 5 %}sm:col-span-2 lg:col-span-1{% endif %}" {{ block.shopify_attributes }}>
+ <div class="mb-3 flex w-full items-center justify-center aspect-square" style="aspect-ratio:1/1;border-radius:1rem;padding:18%;background:radial-gradient(circle at 50% 40%,rgba(37,99,235,.45),rgba(7,11,20,.9));border:1px solid rgba(255,255,255,.08)">
+ {%- if block.settings.image != blank -%}
+ <img src="{{ block.settings.image | image_url: width: 400 }}" alt="{{ block.settings.title | escape }}" class="w-full h-full object-contain">
+ {%- else -%}
+ {%- assign asset_name = block.settings.default_asset | default: 'cloruro.png' -%}
+ <img src="{{ asset_name | asset_url }}" alt="{{ block.settings.title | escape }}" class="w-full h-full object-contain">
+ {%- endif -%}
+ </div>
+ <h3 class="font-display text-sm font-bold text-on-dark">{{ block.settings.title }}</h3>
+ <p class="mt-1 text-xs text-on-dark-muted leading-relaxed">{{ block.settings.desc }}</p>
+ </div>
+ {%- endfor -%}
+ {%- else -%}
+ <div class="flex flex-col text-left"><div class="mb-3 flex w-full items-center justify-center aspect-square" style="aspect-ratio:1/1;border-radius:1rem;padding:18%;background:radial-gradient(circle at 50% 40%,rgba(37,99,235,.45),rgba(7,11,20,.9));border:1px solid rgba(255,255,255,.08)"><img src="{{ 'cloruro.png' | asset_url }}" alt="Cloruro de Magnesio" class="w-full h-full object-contain"></div><h3 class="font-display text-sm font-bold text-on-dark">Cloruro de Magnesio</h3><p class="mt-1 text-xs text-on-dark-muted leading-relaxed">Mineral maestro que fija el calcio óseo, previene calambres nocturnos y disuelve la sobrecarga muscular acumulada.</p></div>
+ <div class="flex flex-col text-left"><div class="mb-3 flex w-full items-center justify-center aspect-square" style="aspect-ratio:1/1;border-radius:1rem;padding:18%;background:radial-gradient(circle at 50% 40%,rgba(37,99,235,.45),rgba(7,11,20,.9));border:1px solid rgba(255,255,255,.08)"><img src="{{ 'colageno.png' | asset_url }}" alt="Colágeno Hidrolizado" class="w-full h-full object-contain"></div><h3 class="font-display text-sm font-bold text-on-dark">Colágeno Hidrolizado</h3><p class="mt-1 text-xs text-on-dark-muted leading-relaxed">Aporta los componentes estructurales para lubricar articulaciones, amortiguar impactos y restaurar cartílagos desgastados.</p></div>
+ <div class="flex flex-col text-left"><div class="mb-3 flex w-full items-center justify-center aspect-square" style="aspect-ratio:1/1;border-radius:1rem;padding:18%;background:radial-gradient(circle at 50% 40%,rgba(37,99,235,.45),rgba(7,11,20,.9));border:1px solid rgba(255,255,255,.08)"><img src="{{ 'complejoB.png' | asset_url }}" alt="Complejo B" class="w-full h-full object-contain"></div><h3 class="font-display text-sm font-bold text-on-dark">Complejo B (B1, B2, B6, B12)</h3><p class="mt-1 text-xs text-on-dark-muted leading-relaxed">Complejo neuroprotector que reduce la fatiga física, protege las terminaciones nerviosas y apoya la recuperación motriz.</p></div>
+ <div class="flex flex-col text-left"><div class="mb-3 flex w-full items-center justify-center aspect-square" style="aspect-ratio:1/1;border-radius:1rem;padding:18%;background:radial-gradient(circle at 50% 40%,rgba(37,99,235,.45),rgba(7,11,20,.9));border:1px solid rgba(255,255,255,.08)"><img src="{{ 'extractodete.png' | asset_url }}" alt="Extracto de Té Verde" class="w-full h-full object-contain"></div><h3 class="font-display text-sm font-bold text-on-dark">Extracto de Té Verde</h3><p class="mt-1 text-xs text-on-dark-muted leading-relaxed">Elevada concentración de polifenoles antioxidantes que combaten el daño oxidativo y previenen el deterioro articular prematuro.</p></div>
+ <div class="flex flex-col text-left sm:col-span-2 lg:col-span-1"><div class="mb-3 flex w-full items-center justify-center aspect-square" style="aspect-ratio:1/1;border-radius:1rem;padding:18%;background:radial-gradient(circle at 50% 40%,rgba(37,99,235,.45),rgba(7,11,20,.9));border:1px solid rgba(255,255,255,.08)"><img src="{{ 'uba.png' | asset_url }}" alt="Delicioso Sabor a Uva Natural" class="w-full h-full object-contain"></div><h3 class="font-display text-sm font-bold text-on-dark">Delicioso Sabor a Uva Natural</h3><p class="mt-1 text-xs text-on-dark-muted leading-relaxed">Sabor agradable y refrescante. Cero regusto químico amargo, 100% amigable con tu digestión y libre de azúcares.</p></div>
+ {%- endif -%}
+ </div>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} Bloques Libres Canva: after_ingredients {%- endcomment -%}
+ {%- for block in free_blocks -%}
+ {%- if block.settings.position == 'after_ingredients' -%}
+ <section class="cs-sec-pad py-14 md:py-20" style="background-color: {{ block.settings.bg_color }}; color: {{ block.settings.text_color }};" {{ block.shopify_attributes }}>
+ <div class="mx-auto max-w-5xl px-4 text-center">
+ {%- if block.settings.eyebrow != blank -%}<p class="eyebrow mb-3">{{ block.settings.eyebrow }}</p>{%- endif -%}
+ {%- if block.settings.title != blank -%}<h2 class="font-extrabold leading-tight mb-4" style="color: {{ block.settings.text_color }} !important;">{{ block.settings.title }}</h2>{%- endif -%}
+ {%- if block.settings.text != blank -%}<p class="mx-auto max-w-2xl text-base md:text-lg opacity-90 mb-6" style="color: {{ block.settings.text_color }} !important;">{{ block.settings.text }}</p>{%- endif -%}
+ {%- if block.settings.image != blank -%}<div class="my-6"><img src="{{ block.settings.image | image_url: width: 1000 }}" alt="{{ block.settings.title | escape }}" class="mx-auto rounded-3xl max-h-96 w-auto object-contain shadow-glow"></div>{%- endif -%}
+ {%- if block.settings.btn_text != blank -%}<button type="button" onclick="openOrderModal(2)" class="cursor-pointer inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-cta-gradient px-8 py-4 font-display text-base font-extrabold uppercase text-cta-foreground shadow-cta shine cs-btn-shine">{{ block.settings.btn_text }}</button>{%- endif -%}
+ </div>
+ </section>
+ {%- endif -%}
+ {%- endfor -%}
+
+ {%- comment -%} ==================== SECCIÓN 6: 3 SENCILLOS PASOS ==================== {%- endcomment -%}
+ {%- if section.settings.show_steps -%}
+ <section class="bg-ice cs-sec-pad py-16 md:py-24">
+ <div class="mx-auto max-w-6xl px-4">
+ <div class="mx-auto mb-10 max-w-3xl text-center">
+ <p class="eyebrow mb-4">FÁCIL CONSUMO</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-navy">{{ section.settings.steps_title }}</h2>
+ </div>
+ <div class="relative cs-steps-wrapper">
+ <div class="absolute left-[calc(1.5rem+31px)] top-10 bottom-10 w-1 rounded-full bg-border md:left-[16.66%] md:right-[16.66%] md:top-[3.75rem] md:bottom-auto md:h-1 md:w-auto overflow-hidden" aria-hidden="true">
+ <div class="cs-steps-bar-pc hidden h-full rounded-full bg-gradient-to-r from-brand to-cyan md:block"></div>
+ <div class="cs-steps-bar-mob w-full rounded-full bg-gradient-to-b from-brand to-cyan md:hidden"></div>
+ </div>
+ <div class="relative grid gap-4 md:grid-cols-3 md:gap-6">
+ {%- if step_blocks.size > 0 -%}
+ {%- for block in step_blocks -%}
+ <div {{ block.shopify_attributes }}>
+ <div class="flex h-full items-center gap-5 rounded-3xl bg-card p-6 shadow-soft transition-shadow hover:shadow-glow md:flex-col md:text-center">
+ <span class="relative flex size-16 shrink-0 items-center justify-center">
+ <span class="relative flex size-16 items-center justify-center rounded-2xl bg-noche shadow-glow">
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-check size-7 text-cyan"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="m9 16 2 2 4-4"></path></svg>
+ </span>
+ <span class="absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-gold p-0 text-[11px] font-extrabold leading-none text-noche">{{ block.settings.step_number }}</span>
+ </span>
+ <div class="min-w-0">
+ <p class="text-xs font-bold uppercase tracking-wider text-brand">{{ block.settings.step_label }}</p>
+ <p class="mt-1 font-medium text-navy md:max-w-[220px]">{{ block.settings.desc }}</p>
+ </div>
+ </div>
+ </div>
+ {%- endfor -%}
+ {%- else -%}
+ <div><div class="flex h-full items-center gap-5 rounded-3xl bg-card p-6 shadow-soft transition-shadow hover:shadow-glow md:flex-col md:text-center"><span class="relative flex size-16 shrink-0 items-center justify-center"><span class="relative flex size-16 items-center justify-center rounded-2xl bg-noche shadow-glow"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-utensils size-7 text-cyan"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg></span><span class="absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-gold p-0 text-[11px] font-extrabold leading-none text-noche">1</span></span><div class="min-w-0"><p class="text-xs font-bold uppercase tracking-wider text-brand">Paso 1</p><p class="mt-1 font-medium text-navy md:max-w-[220px]">Dosis diaria: 1 cucharada (15 ml) por la mañana.</p></div></div></div>
+ <div><div class="flex h-full items-center gap-5 rounded-3xl bg-card p-6 shadow-soft transition-shadow hover:shadow-glow md:flex-col md:text-center"><span class="relative flex size-16 shrink-0 items-center justify-center"><span class="relative flex size-16 items-center justify-center rounded-2xl bg-noche shadow-glow"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-glass-water size-7 text-cyan"><path d="M5.116 4.104A1 1 0 0 1 6.11 3h11.78a1 1 0 0 1 .994 1.105L17.19 20.21A2 2 0 0 1 15.2 22H8.8a2 2 0 0 1-2-1.79z"></path><path d="M6 12a5 5 0 0 1 6 0 5 5 0 0 0 6 0"></path></svg></span><span class="absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-gold p-0 text-[11px] font-extrabold leading-none text-noche">2</span></span><div class="min-w-0"><p class="text-xs font-bold uppercase tracking-wider text-brand">Paso 2</p><p class="mt-1 font-medium text-navy md:max-w-[220px]">Modo de toma: Consúmelo directo o diluido en medio vaso de agua o jugo.</p></div></div></div>
+ <div><div class="flex h-full items-center gap-5 rounded-3xl bg-card p-6 shadow-soft transition-shadow hover:shadow-glow md:flex-col md:text-center"><span class="relative flex size-16 shrink-0 items-center justify-center"><span class="relative flex size-16 items-center justify-center rounded-2xl bg-noche shadow-glow"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-check size-7 text-cyan"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="m9 16 2 2 4-4"></path></svg></span><span class="absolute -right-2 -top-2 flex size-6 items-center justify-center rounded-full bg-gold p-0 text-[11px] font-extrabold leading-none text-noche">3</span></span><div class="min-w-0"><p class="text-xs font-bold uppercase tracking-wider text-brand">Paso 3</p><p class="mt-1 font-medium text-navy md:max-w-[220px]">Constancia recomendada: Mantén el tratamiento continuo por 60 a 90 días.</p></div></div></div>
+ {%- endif -%}
+ </div>
+ </div>
+ <div><p class="mt-8 text-center text-muted-foreground"> Al ser <strong class="text-navy">colágeno líquido</strong> se mezcla fácil, sin grumos. Por eso el paquete de 2 y el de 3 frascos son los más recomendados y pedidos.</p></div>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} ==================== SECCIÓN 7: GRÁFICO DE EVOLUCIÓN ==================== {%- endcomment -%}
+ {%- if section.settings.show_evolution -%}
+ <section data-testid="evolution" class="bg-noche cs-sec-pad py-16 md:py-24">
+ <div class="mx-auto max-w-6xl px-4">
+ <div class="mx-auto mb-10 max-w-3xl text-center">
+ <p class="eyebrow mb-4">PROCESO DE CAMBIO</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-on-dark">{{ section.settings.evo_title }} <span class="text-gradient">Colasteel</span></h2>
+ </div>
+ <div class="glass rounded-lg px-3 pb-6 pt-8 md:px-8">
+ <div class="mb-4 text-right"><span class="inline-block rounded bg-cta px-3 py-1 text-xs font-bold text-cta-foreground">Recomendado: 2 a 3 meses</span></div>
+ <div class="evolution-chart relative md:mt-20">
+ <div class="relative h-full">
+ <svg viewBox="0 0 1054 380" preserveAspectRatio="none" class="absolute inset-0 h-full w-full" style="width: 100% !important; height: 100% !important;" role="img" aria-label="Evolución cualitativa de la experiencia">
+ <defs>
+ <linearGradient id="evolution-fill" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0%" stop-color="var(--brand)" stop-opacity="0.6"></stop>
+ <stop offset="45%" stop-color="var(--cyan)" stop-opacity="0.25"></stop>
+ <stop offset="100%" stop-color="var(--cyan)" stop-opacity="0"></stop>
+ </linearGradient>
+ </defs>
+ <line x1="199.18" x2="1026" y1="300.2" y2="300.2" class="chart-grid"></line>
+ <line x1="199.18" x2="1026" y1="233.7" y2="233.7" class="chart-grid"></line>
+ <line x1="199.18" x2="1026" y1="152" y2="152" class="chart-grid"></line>
+ <line x1="199.18" x2="1026" y1="66.5" y2="66.5" class="chart-grid"></line>
+ <path d="M199.18 300.2 C336.98333333333335 300.2 336.98333333333335 233.7 474.78666666666663 233.7 C612.5899999999999 233.7 612.5899999999999 152 750.3933333333332 152 C888.1966666666666 152 888.1966666666666 66.5 1026 66.5 L1026 352 L199.18 352 Z" fill="url(#evolution-fill)" class="chart-area"></path>
+ <path d="M199.18 300.2 C336.98333333333335 300.2 336.98333333333335 233.7 474.78666666666663 233.7 C612.5899999999999 233.7 612.5899999999999 152 750.3933333333332 152 C888.1966666666666 152 888.1966666666666 66.5 1026 66.5" fill="none" stroke-width="3" class="chart-line" pathLength="1"></path>
+ </svg>
+ <span data-testid="evolution-point" class="absolute flex size-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center" style="left: 18.8975%; top: 79%;"><span class="absolute inset-0 rounded-full bg-cyan/15 animate-glow"></span><span class="relative size-2 rounded-full bg-cyan"></span></span>
+ <span data-testid="evolution-point" class="absolute flex size-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center" style="left: 45.0462%; top: 61.5%;"><span class="absolute inset-0 rounded-full bg-cyan/15 animate-glow"></span><span class="relative size-2 rounded-full bg-cyan"></span></span>
+ <span data-testid="evolution-point" class="absolute flex size-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center" style="left: 71.1948%; top: 40%;"><span class="absolute inset-0 rounded-full bg-cyan/15 animate-glow"></span><span class="relative size-2 rounded-full bg-cyan"></span></span>
+ <span data-testid="evolution-point" class="absolute flex size-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center" style="left: 97.3435%; top: 17.5%;"><span class="absolute inset-0 rounded-full bg-cyan/15 animate-glow"></span><span class="relative size-2 rounded-full bg-cyan"></span></span>
+ <div class="absolute inset-y-0 left-0 w-[17%] break-words text-[10px] leading-tight text-on-dark-muted md:w-[17%] md:text-xs" style="font-size: 9.5px; line-height: 1.15;">
+ <span class="absolute top-[14%]" style="top: 7%;">Te mueves con más libertad</span>
+ <span class="absolute top-[37%]">Parte de tu rutina</span>
+ <span class="absolute top-[59%]">Primeros cambios</span>
+ <span class="absolute top-[77%]">Inicio</span>
+ </div>
+ <span data-testid="evolution-xlabel" class="absolute bottom-0 -translate-x-1/2 whitespace-nowrap text-[10px] text-on-dark-muted md:text-sm" style="left: 18.8975%;">Día 1</span>
+ <span data-testid="evolution-xlabel" class="absolute bottom-0 -translate-x-1/2 whitespace-nowrap text-[10px] text-on-dark-muted md:text-sm" style="left: 45.0462%;">Semana 1</span>
+ <span data-testid="evolution-xlabel" class="absolute bottom-0 -translate-x-1/2 whitespace-nowrap text-[10px] text-on-dark-muted md:text-sm" style="left: 71.1948%;">Mes 1</span>
+ <span data-testid="evolution-xlabel" class="absolute bottom-0 -translate-x-1/2 whitespace-nowrap text-[10px] text-on-dark-muted md:text-sm" style="left: 97.3435%;">Mes 3</span>
+
+ <div class="absolute left-[25%] right-0 -top-12 hidden grid-cols-3 gap-3 md:grid">
+ {%- if evo_blocks.size > 0 -%}
+ {%- for block in evo_blocks -%}
+ <div class="rounded-lg border border-on-dark/10 bg-noche/90 p-3" {{ block.shopify_attributes }}><h3 class="text-sm font-bold text-cyan">{{ block.settings.time_label }}</h3><p class="mt-1 text-xs text-on-dark-muted">{{ block.settings.desc }}</p></div>
+ {%- endfor -%}
+ {%- else -%}
+ <div class="rounded-lg border border-on-dark/10 bg-noche/90 p-3"><h3 class="text-sm font-bold text-cyan">Semana 1</h3><p class="mt-1 text-xs text-on-dark-muted">Sientes alivio en la tensión muscular y articulaciones más descansadas</p></div>
+ <div class="rounded-lg border border-on-dark/10 bg-noche/90 p-3"><h3 class="text-sm font-bold text-cyan">Mes 1</h3><p class="mt-1 text-xs text-on-dark-muted">Mayor elasticidad y firmeza al caminar, agacharte y subir gradas</p></div>
+ <div class="rounded-lg border border-on-dark/10 bg-noche/90 p-3"><h3 class="text-sm font-bold text-cyan">Mes 3</h3><p class="mt-1 text-xs text-on-dark-muted">Articulaciones nutridas y regeneradas: libertad de movimiento total</p></div>
+ {%- endif -%}
+ </div>
+ </div>
+ </div>
+ <div class="mt-6 grid gap-3 md:hidden">
+ {%- if evo_blocks.size > 0 -%}
+ {%- for block in evo_blocks -%}
+ <div class="flex gap-3 border-t border-on-dark/10 pt-3"><span class="w-16 shrink-0 text-xs font-bold text-cyan">{{ block.settings.time_label }}</span><p class="text-[13px] text-on-dark-muted">{{ block.settings.desc }}</p></div>
+ {%- endfor -%}
+ {%- else -%}
+ <div class="flex gap-3 border-t border-on-dark/10 pt-3"><span class="w-16 shrink-0 text-xs font-bold text-cyan">Semana 1</span><p class="text-[13px] text-on-dark-muted">Sientes alivio en la tensión muscular y articulaciones más descansadas</p></div>
+ <div class="flex gap-3 border-t border-on-dark/10 pt-3"><span class="w-16 shrink-0 text-xs font-bold text-cyan">Mes 1</span><p class="text-[13px] text-on-dark-muted">Mayor elasticidad y firmeza al caminar, agacharte y subir gradas</p></div>
+ <div class="flex gap-3 border-t border-on-dark/10 pt-3"><span class="w-16 shrink-0 text-xs font-bold text-cyan">Mes 3</span><p class="text-[13px] text-on-dark-muted">Articulaciones nutridas y regeneradas: libertad de movimiento total</p></div>
+ {%- endif -%}
+ </div>
+ </div>
+ <div class="mx-auto mt-8 max-w-md">
+ <button class="cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 inline-flex h-auto min-h-14 w-full items-center justify-center gap-2 whitespace-nowrap rounded-2xl bg-cta-gradient px-3 py-4 text-center font-display font-extrabold uppercase text-cta-foreground shadow-cta transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-70 shine cs-btn-shine md:max-w-md text-[12px] sm:text-[15px]" onclick="openOrderModal(2)">
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart size-5 shrink-0" aria-hidden="true"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>
+ QUIERO INICIAR MI TRATAMIENTO DE 3 MESES
+ </button>
+ </div>
+ <p class="mx-auto mt-5 max-w-2xl text-center text-xs leading-relaxed text-on-dark-muted">*Resultados basados en la experiencia y testimonios de usuarios. Suplemento dietario. No reemplaza una alimentación balanceada.</p>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} ==================== SECCIÓN 8: KITS DE TRATAMIENTO ==================== {%- endcomment -%}
+ {%- if section.settings.show_kits -%}
+ <section id="seccion-paquetes" class="cs-sec-pad py-14 md:py-20">
+ <div class="mx-auto max-w-6xl px-4">
+ <div class="mx-auto mb-10 max-w-3xl text-center">
+ <span class="inline-block rounded-full px-3.5 py-1 text-xs uppercase tracking-wider mb-2.5" style="background-color: #e2e8f0; color: var(--cs-text-dark); font-weight: 900;">
+ {{ section.settings.kits_eyebrow }}
+ </span>
+ <h2 class="break-words text-3xl sm:text-4xl md:text-5xl tracking-tight leading-tight" style="color: var(--cs-text-dark) !important; font-weight: 900 !important;">
+ {{ section.settings.kits_title }} <span style="color: var(--cs-brand);">{{ section.settings.kits_title_highlight }}</span>
+ </h2>
+ <p class="mx-auto mt-2.5 max-w-xl text-sm sm:text-base" style="color: #334155 !important; font-weight: 700 !important;">
+ {{ section.settings.kits_subtitle }}
+ </p>
+ </div>
+
+ <div class="grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-7 items-stretch max-w-6xl mx-auto">
+ {%- if kit_blocks.size > 0 -%}
+ {%- for block in kit_blocks -%}
+ {%- assign p_id = block.settings.pkg_id | default: forloop.index -%}
+ <div class="relative flex flex-col justify-between rounded-3xl p-6 sm:p-7 {% if block.settings.is_featured %}shadow-xl md:-translate-y-1.5{% else %}shadow-sm hover:shadow-lg{% endif %} transition-all duration-300" style="background-color: #ffffff !important; border: {% if block.settings.is_featured %}2.5px solid var(--cs-brand){% else %}1.5px solid #cbd5e1{% endif %} !important;" {{ block.shopify_attributes }}>
+ <div>
+ {%- if block.settings.badge_text != blank -%}
+ <div class="mb-3">
+ <span class="inline-block rounded-full px-3 py-1 text-xs uppercase tracking-wider" style="background-color: {{ block.settings.badge_bg | default: '#f1f5f9' }}; color: {{ block.settings.badge_color | default: '#334155' }}; font-weight: 900;">
+ {{ block.settings.badge_text }}
+ </span>
+ </div>
+ {%- endif -%}
+
+ <div class="text-2xl sm:text-3xl leading-tight" style="color: var(--cs-text-dark) !important; font-weight: 900 !important;">
+ {{ block.settings.title }}
+ </div>
+ <p class="text-xs sm:text-sm mt-1" style="color: #475569 !important; font-weight: 700;">
+ {{ block.settings.subtitle }}
+ </p>
+
+ <div class="my-4 flex items-center justify-center" style="height: calc(var(--cs-kit-img-h) + 16px);">
+ {%- if block.settings.image != blank -%}
+ <img src="{{ block.settings.image | image_url: width: 600 }}" alt="{{ block.settings.title | escape }}" class="w-auto object-contain" style="max-height: var(--cs-kit-img-h);">
+ {%- else -%}
+ {%- assign k_asset = block.settings.default_asset | default: 'cloruro_pkg_1.png' -%}
+ <img src="{{ k_asset | asset_url }}" alt="{{ block.settings.title | escape }}" class="w-auto object-contain" style="max-height: var(--cs-kit-img-h);">
+ {%- endif -%}
+ </div>
+ </div>
+
+ <div class="mt-auto pt-4" style="border-top: 1px solid #e2e8f0 !important;">
+ <div class="flex items-baseline gap-2">
+ <span class="text-3xl sm:text-4xl" style="color: {% if block.settings.is_featured %}var(--cs-brand){% else %}var(--cs-text-dark){% endif %} !important; font-weight: 900 !important;">
+ {{ block.settings.price }}
+ </span>
+ {%- if block.settings.compare_price != blank -%}
+ <span class="text-base line-through" style="color: #64748b !important; font-weight: 700;">
+ {{ block.settings.compare_price }}
+ </span>
+ {%- endif -%}
+ </div>
+
+ {%- if block.settings.savings_text != blank -%}
+ <div class="mt-1 text-xs sm:text-sm" style="color: var(--cs-savings) !important; font-weight: 900 !important;">
+ {{ block.settings.savings_text }}
+ </div>
+ {%- endif -%}
+
+ {%- if block.settings.btn_style == 'green' -%}
+ <button type="button" onclick="openOrderModal({{ p_id }})" class="cursor-pointer mt-5 w-full rounded-2xl py-3.5 sm:py-4 px-6 text-center text-sm sm:text-base font-black uppercase text-white shadow-cta transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] cs-btn-shine flex items-center justify-center gap-2 bg-cta-gradient" style="display: flex !important; width: 100% !important; min-height: 52px !important; font-weight: 900 !important;">
+ <span>{{ block.settings.btn_text }}</span>
+ <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+ </button>
+ {%- else -%}
+ <button type="button" onclick="openOrderModal({{ p_id }})" class="cs-btn-shine cursor-pointer mt-5 w-full rounded-2xl py-3.5 sm:py-4 px-6 text-center text-sm sm:text-base font-black uppercase shadow-md transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2" style="background-color: var(--cs-btn-dark) !important; color: #ffffff !important; display: flex !important; width: 100% !important; min-height: 52px !important; font-weight: 900 !important; border: 1px solid #1e293b !important;">
+ <span>{{ block.settings.btn_text }}</span>
+ <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+ </button>
+ {%- endif -%}
+ </div>
+ </div>
+ {%- endfor -%}
+ {%- endif -%}
+ </div>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} Bloques Libres Canva: after_kits {%- endcomment -%}
+ {%- for block in free_blocks -%}
+ {%- if block.settings.position == 'after_kits' -%}
+ <section class="cs-sec-pad py-14 md:py-20" style="background-color: {{ block.settings.bg_color }}; color: {{ block.settings.text_color }};" {{ block.shopify_attributes }}>
+ <div class="mx-auto max-w-5xl px-4 text-center">
+ {%- if block.settings.eyebrow != blank -%}<p class="eyebrow mb-3">{{ block.settings.eyebrow }}</p>{%- endif -%}
+ {%- if block.settings.title != blank -%}<h2 class="font-extrabold leading-tight mb-4" style="color: {{ block.settings.text_color }} !important;">{{ block.settings.title }}</h2>{%- endif -%}
+ {%- if block.settings.text != blank -%}<p class="mx-auto max-w-2xl text-base md:text-lg opacity-90 mb-6" style="color: {{ block.settings.text_color }} !important;">{{ block.settings.text }}</p>{%- endif -%}
+ {%- if block.settings.image != blank -%}<div class="my-6"><img src="{{ block.settings.image | image_url: width: 1000 }}" alt="{{ block.settings.title | escape }}" class="mx-auto rounded-3xl max-h-96 w-auto object-contain shadow-glow"></div>{%- endif -%}
+ {%- if block.settings.btn_text != blank -%}<button type="button" onclick="openOrderModal(2)" class="cursor-pointer inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-cta-gradient px-8 py-4 font-display text-base font-extrabold uppercase text-cta-foreground shadow-cta shine cs-btn-shine">{{ block.settings.btn_text }}</button>{%- endif -%}
+ </div>
+ </section>
+ {%- endif -%}
+ {%- endfor -%}
+
+ {%- comment -%} ==================== SECCIÓN 9: TESTIMONIOS DE CLIENTES ==================== {%- endcomment -%}
+ {%- if section.settings.show_reviews -%}
+ <section id="seccion-testimonios" class="grain overflow-hidden bg-noche-glow">
+ <div class="cs-sec-pad py-16 md:py-24">
+ <div class="mx-auto max-w-6xl px-4">
+ <div class="mb-3 flex flex-wrap items-center justify-center gap-2 text-center text-sm text-on-dark-muted">
+ <span class="inline-flex gap-0.5" aria-label="5 estrellas">
+ {%- for s in (1..5) -%}<svg class="size-4 fill-gold text-gold" aria-hidden="true"><use href="#cs-star-ico"/></svg>{%- endfor -%}
+ </span>
+ {{ section.settings.reviews_summary }}
+ </div>
+ <div class="mx-auto mb-10 max-w-3xl text-center">
+ <p class="eyebrow mb-4">RESEÑAS DE COMPRADORES</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-on-dark">{{ section.settings.reviews_title }} <span class="text-gradient">bienestar</span></h2>
+ </div>
+ </div>
+
+ <div class="flex flex-col gap-4 overflow-hidden">
+ {%- if rev_blocks.size > 0 -%}
+ <div class="flex w-max animate-marquee pause-hover gap-4 [--marquee-dur:55s]">
+ {%- for pass in (1..2) -%}
+ {%- for block in rev_blocks -%}
+ {%- if block.settings.row_num != '2' -%}
+ <figure class="glass w-72 shrink-0 rounded-2xl p-5 sm:w-80 flex flex-col justify-between" {% if pass == 1 %}{{ block.shopify_attributes }}{% endif %}>
+ {%- assign st_val = block.settings.stars | default: 5 -%}
+ {%- assign st_floor = st_val | floor -%}
+ <span class="inline-flex items-center gap-0.5" aria-label="{{ st_val }} estrellas">
+ {%- for s in (1..st_floor) -%}<svg class="size-4 fill-gold text-gold" aria-hidden="true"><use href="#cs-star-ico"/></svg>{%- endfor -%}
+ {%- if st_val < 5 and st_floor < 5 -%}
+ <svg class="size-4 text-gold" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="hs-{{ block.id }}-{{ pass }}"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="rgba(255,255,255,0.22)"/></linearGradient></defs><path fill="url(#hs-{{ block.id }}-{{ pass }})" stroke="currentColor" stroke-width="1.5" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+ {%- endif -%}
+ {%- if st_val < 5 -%}<span class="ml-1 text-[11px] font-bold text-gold/90">{{ st_val }}</span>{%- endif -%}
+ </span>
+ <blockquote class="mt-3 text-sm sm:text-[15px] leading-relaxed text-on-dark">{{ block.settings.quote }}</blockquote>
+ <figcaption class="mt-4 flex items-center gap-3 text-sm pt-2.5 border-t border-on-dark/10">
+ {%- if block.settings.avatar != blank -%}
+ <img src="{{ block.settings.avatar | image_url: width: 96 }}" alt="{{ block.settings.author | escape }}" width="44" height="44" class="size-11 shrink-0 rounded-full object-cover border-2 border-cyan/50 shadow-md" style="width:44px!important;height:44px!important;border-radius:9999px!important;object-fit:cover!important;">
+ {%- else -%}
+ <img src="{% render 'colasteel-avatars', key: block.settings.avatar_preset %}" alt="{{ block.settings.author | escape }}" width="44" height="44" class="size-11 shrink-0 rounded-full object-cover border-2 border-cyan/50 shadow-md" style="width:44px!important;height:44px!important;border-radius:9999px!important;object-fit:cover!important;">
+ {%- endif -%}
+ <span class="min-w-0">
+ <span class="block truncate font-bold text-on-dark">{{ block.settings.author }}</span>
+ <span class="inline-flex items-center gap-1 text-xs font-semibold text-cta whitespace-nowrap"><svg class="size-3.5 shrink-0" aria-hidden="true"><use href="#cs-shield-ico"/></svg>{{ block.settings.city }}</span>
+ </span>
+ </figcaption>
+ </figure>
+ {%- endif -%}
+ {%- endfor -%}
+ {%- endfor -%}
+ </div>
+
+ <div class="flex w-max animate-marquee-rev pause-hover gap-4 [--marquee-dur:60s]">
+ {%- for pass in (1..2) -%}
+ {%- for block in rev_blocks -%}
+ {%- if block.settings.row_num == '2' -%}
+ <figure class="glass w-72 shrink-0 rounded-2xl p-5 sm:w-80 flex flex-col justify-between" {% if pass == 1 %}{{ block.shopify_attributes }}{% endif %}>
+ {%- assign st_val = block.settings.stars | default: 5 -%}
+ {%- assign st_floor = st_val | floor -%}
+ <span class="inline-flex items-center gap-0.5" aria-label="{{ st_val }} estrellas">
+ {%- for s in (1..st_floor) -%}<svg class="size-4 fill-gold text-gold" aria-hidden="true"><use href="#cs-star-ico"/></svg>{%- endfor -%}
+ {%- if st_val < 5 and st_floor < 5 -%}
+ <svg class="size-4 text-gold" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="hs-{{ block.id }}-{{ pass }}"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="rgba(255,255,255,0.22)"/></linearGradient></defs><path fill="url(#hs-{{ block.id }}-{{ pass }})" stroke="currentColor" stroke-width="1.5" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+ {%- endif -%}
+ {%- if st_val < 5 -%}<span class="ml-1 text-[11px] font-bold text-gold/90">{{ st_val }}</span>{%- endif -%}
+ </span>
+ <blockquote class="mt-3 text-sm sm:text-[15px] leading-relaxed text-on-dark">{{ block.settings.quote }}</blockquote>
+ <figcaption class="mt-4 flex items-center gap-3 text-sm pt-2.5 border-t border-on-dark/10">
+ {%- if block.settings.avatar != blank -%}
+ <img src="{{ block.settings.avatar | image_url: width: 96 }}" alt="{{ block.settings.author | escape }}" width="44" height="44" class="size-11 shrink-0 rounded-full object-cover border-2 border-cyan/50 shadow-md" style="width:44px!important;height:44px!important;border-radius:9999px!important;object-fit:cover!important;">
+ {%- else -%}
+ <img src="{% render 'colasteel-avatars', key: block.settings.avatar_preset %}" alt="{{ block.settings.author | escape }}" width="44" height="44" class="size-11 shrink-0 rounded-full object-cover border-2 border-cyan/50 shadow-md" style="width:44px!important;height:44px!important;border-radius:9999px!important;object-fit:cover!important;">
+ {%- endif -%}
+ <span class="min-w-0">
+ <span class="block truncate font-bold text-on-dark">{{ block.settings.author }}</span>
+ <span class="inline-flex items-center gap-1 text-xs font-semibold text-cta whitespace-nowrap"><svg class="size-3.5 shrink-0" aria-hidden="true"><use href="#cs-shield-ico"/></svg>{{ block.settings.city }}</span>
+ </span>
+ </figcaption>
+ </figure>
+ {%- endif -%}
+ {%- endfor -%}
+ {%- endfor -%}
+ </div>
+ {%- endif -%}
+ </div>
+ <p class="mt-8 px-4 text-center text-xs text-on-dark-muted">*Testimonios verificados de pedidos entregados en Colombia. Los resultados dependen de la constancia de cada persona.</p>
+ 
+</div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} ==================== SECCIÓN 10: TABLA COMPARATIVA ==================== {%- endcomment -%}
+ {%- if section.settings.show_comparison -%}
+ <section data-testid="comparison" class="bg-ice">
+ <div class="cs-sec-pad py-16 md:py-24">
+ <div class="mx-auto max-w-6xl px-4">
+ <div class="mx-auto mb-10 max-w-3xl text-center">
+ <p class="eyebrow mb-4">COMPARATIVA</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-navy">{{ section.settings.comp_title }}</h2>
+ </div>
+ <div class="mx-auto max-w-2xl overflow-hidden rounded-3xl bg-card p-2 shadow-soft sm:p-6">
+ <div class="relative grid overflow-hidden rounded-xl grid-cols-[60%_20%_20%] text-[13px] sm:grid-cols-[1fr_150px_120px] sm:text-sm">
+ <div class="pointer-events-none absolute inset-y-0 right-[20%] w-[20%] rounded-xl bg-noche-glow sm:right-[120px] sm:w-[150px]" aria-hidden="true"></div>
+ <div class="p-3"></div>
+ <div class="relative flex items-center justify-center px-1 py-3 text-center font-display font-extrabold text-on-dark"><span class="break-words text-[11px] leading-tight tracking-tight sm:text-sm">Colasteel</span></div>
+ <div class="px-0.5 py-3 text-center font-bold text-muted-foreground"><span class="break-words text-[11px] leading-tight tracking-tight sm:px-0.5 sm:text-sm">Cápsulas comunes</span></div>
+
+ {%- if row_blocks.size > 0 -%}
+ {%- for block in row_blocks -%}
+ <div class="contents" {{ block.shopify_attributes }}>
+ <div class="min-w-0 break-words border-t px-2 py-3 font-medium text-navy sm:p-3">{{ block.settings.feature }}</div>
+ <div class="relative flex items-center justify-center">
+ {%- if block.settings.colasteel_has -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check size-6 text-cta-light"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+ {%- else -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x size-5 text-sale/60"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg>
+ {%- endif -%}
+ </div>
+ <div class="flex items-center justify-center border-t">
+ {%- if block.settings.other_has -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check size-6 text-cta-light"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+ {%- else -%}
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x size-5 text-sale/60"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg>
+ {%- endif -%}
+ </div>
+ </div>
+ {%- endfor -%}
+ {%- endif -%}
+ </div>
+ </div>
+ </div>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} ==================== SECCIÓN 11: RESPALDO Y SEGURIDAD ==================== {%- endcomment -%}
+ {%- if section.settings.show_security -%}
+ <section class="bg-ice cs-sec-pad py-16 md:py-24">
+ <div class="mx-auto max-w-6xl px-4">
+ <div class="mx-auto mb-10 max-w-3xl text-center">
+ <p class="eyebrow mb-4">RESPALDO Y SEGURIDAD</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-navy">Tu pedido seguro de principio a fin</h2>
+ </div>
+ <div class="mx-auto mb-10 flex size-32 items-center justify-center">
+ <span class="absolute size-32 animate-spin-slow rounded-full border-2 border-dashed border-brand/50"></span>
+ <span class="absolute size-24 rounded-full bg-brand/20 blur-xl animate-glow"></span>
+ <svg class="lucide lucide-shield-check relative size-16 text-brand" aria-hidden="true"><use href="#cs-shield-ico"/></svg>
+ </div>
+ <div class="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
+ {%- if sec_blocks.size > 0 -%}
+ {%- for block in sec_blocks -%}
+ <div class="flex gap-4 rounded-3xl bg-card p-6 shadow-soft" {{ block.shopify_attributes }}>
+ <span class="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-sky">
+ <svg class="size-6 text-brand" aria-hidden="true"><use href="#cs-shield-ico"/></svg>
+ </span>
+ <div>
+ <h3 class="font-bold text-navy">{{ block.settings.title }}</h3>
+ <p class="text-sm text-muted-foreground">{{ block.settings.desc }}</p>
+ </div>
+ </div>
+ {%- endfor -%}
+ {%- else -%}
+ <div class="flex gap-4 rounded-3xl bg-card p-6 shadow-soft"><span class="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-sky"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-package size-6 text-brand"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path><path d="M12 22V12"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><path d="m7.5 4.27 9 5.15"></path></svg></span><div><h3 class="font-bold text-navy">+50.000 envíos con envío incluido</h3><p class="text-sm text-muted-foreground">Despacho prioritario y envío incluido a toda Colombia con guía de seguimiento.</p></div></div>
+ <div class="flex gap-4 rounded-3xl bg-card p-6 shadow-soft"><span class="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-sky"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-credit-card size-6 text-brand"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg></span><div><h3 class="font-bold text-navy">Addi, Sistecrédito a 6 cuotas y todos los pagos</h3><p class="text-sm text-muted-foreground">Paga fácil hasta en 6 cuotas con Addi o Sistecrédito, PSE, Nequi, tarjetas o contraentrega.</p></div></div>
+ <div class="flex gap-4 rounded-3xl bg-card p-6 shadow-soft"><span class="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-sky"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check size-6 text-brand"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m9 12 2 2 4-4"></path></svg></span><div><h3 class="font-bold text-navy">Registro Sanitario INVIMA Oficial</h3><p class="text-sm text-muted-foreground">Fórmula 100% original y certificada ante el INVIMA en Colombia.</p></div></div>
+ <div class="flex gap-4 rounded-3xl bg-card p-6 shadow-soft"><span class="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-sky"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award size-6 text-brand"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span><div><h3 class="font-bold text-navy">25 Años de Trayectoria en Colombia</h3><p class="text-sm text-muted-foreground">Respaldo garantizado de World TV Colombia con atención directa postventa.</p></div></div>
+ {%- endif -%}
+ </div>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} ==================== SECCIÓN 12: PREGUNTAS FRECUENTES (FAQ) ==================== {%- endcomment -%}
+ {%- if section.settings.show_faq -%}
+ <section id="seccion-faq" class="bg-ice cs-sec-pad py-16 md:py-24">
+ <div class="mx-auto max-w-3xl px-4">
+ <div class="mx-auto mb-10 max-w-3xl text-center">
+ <p class="eyebrow mb-4">RESOLVEMOS TUS DUDAS</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-navy">{{ section.settings.faq_title }}</h2>
+ </div>
+ <div class="flex flex-col gap-3.5">
+ {%- if faq_blocks.size > 0 -%}
+ {%- for block in faq_blocks -%}
+ {%- assign is_open = block.settings.open_default -%}
+ <div class="cs-faq-item rounded-2xl border bg-card transition-all duration-300 {% if is_open %}border-brand/40 shadow-glow is-open{% else %}shadow-soft{% endif %}" data-faq-idx="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+ <button class="cs-faq-btn rounded-2xl text-sm font-medium cursor-pointer transition-colors focus-visible:outline-none flex h-auto w-full items-center justify-between gap-4 whitespace-normal p-5 text-left" type="button" aria-expanded="{% if is_open %}true{% else %}false{% endif %}" onclick="toggleColasteelFaq(this)">
+ <span class="font-display font-bold text-navy text-base">{{ block.settings.question }}</span>
+ <span class="cs-faq-icon flex size-8 shrink-0 items-center justify-center rounded-full transition-all duration-300 {% if is_open %}bg-brand text-primary-foreground{% else %}bg-sky text-brand{% endif %}" style="transform: rotate({% if is_open %}45deg{% else %}0deg{% endif %});">
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus size-4" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+ </span>
+ </button>
+ <div class="cs-faq-answer overflow-hidden" style="max-height: {% if is_open %}260px{% else %}0px{% endif %};">
+ <p class="px-5 pb-5 text-sm sm:text-base leading-relaxed text-muted-foreground">{{ block.settings.answer }}</p>
+ </div>
+ </div>
+ {%- endfor -%}
+ {%- endif -%}
+ </div>
+ </div>
+ </section>
+ {%- endif -%}
+
+ {%- comment -%} Bloques Libres Canva: before_final_cta {%- endcomment -%}
+ {%- for block in free_blocks -%}
+ {%- if block.settings.position == 'before_final_cta' -%}
+ <section class="cs-sec-pad py-14 md:py-20" style="background-color: {{ block.settings.bg_color }}; color: {{ block.settings.text_color }};" {{ block.shopify_attributes }}>
+ <div class="mx-auto max-w-5xl px-4 text-center">
+ {%- if block.settings.eyebrow != blank -%}<p class="eyebrow mb-3">{{ block.settings.eyebrow }}</p>{%- endif -%}
+ {%- if block.settings.title != blank -%}<h2 class="font-extrabold leading-tight mb-4" style="color: {{ block.settings.text_color }} !important;">{{ block.settings.title }}</h2>{%- endif -%}
+ {%- if block.settings.text != blank -%}<p class="mx-auto max-w-2xl text-base md:text-lg opacity-90 mb-6" style="color: {{ block.settings.text_color }} !important;">{{ block.settings.text }}</p>{%- endif -%}
+ {%- if block.settings.image != blank -%}<div class="my-6"><img src="{{ block.settings.image | image_url: width: 1000 }}" alt="{{ block.settings.title | escape }}" class="mx-auto rounded-3xl max-h-96 w-auto object-contain shadow-glow"></div>{%- endif -%}
+ {%- if block.settings.btn_text != blank -%}<button type="button" onclick="openOrderModal(2)" class="cursor-pointer inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-cta-gradient px-8 py-4 font-display text-base font-extrabold uppercase text-cta-foreground shadow-cta shine cs-btn-shine">{{ block.settings.btn_text }}</button>{%- endif -%}
+ </div>
+ </section>
+ {%- endif -%}
+ {%- endfor -%}
+
+ {%- comment -%} ==================== SECCIÓN 13: LLAMADO A LA ACCIÓN FINAL ==================== {%- endcomment -%}
+ {%- if section.settings.show_final_cta -%}
+ <section data-testid="final-cta" class="grain bg-noche-glow">
+ <div class="pointer-events-none relative h-8 w-full overflow-hidden leading-none md:h-12 bg-ice text-noche" aria-hidden="true">
+ <svg viewBox="0 0 1440 80" preserveAspectRatio="none" class="absolute inset-0 h-full w-full"><path fill="currentColor" d="M0,40 C240,90 480,0 720,30 C960,60 1200,10 1440,40 L1440,80 L0,80 Z"></path></svg>
+ </div>
+ <div class="mx-auto grid max-w-6xl items-center gap-8 px-4 py-16 md:grid-cols-2 md:py-24">
+ <div class="relative mx-auto w-full max-w-[260px] pt-4 md:max-w-sm">
+ {%- if section.settings.final_cta_image != blank -%}
+ <img src="{{ section.settings.final_cta_image | image_url: width: 700 }}" alt="Colasteel" loading="lazy" class="relative h-auto w-full rounded-3xl object-contain">
+ {%- else -%}
+ <img src="{{ 'cloruro_pkg_3.png' | asset_url }}" alt="Paquete x 3 Frascos Colasteel" loading="lazy" class="relative h-auto w-full rounded-3xl object-contain">
+ {%- endif -%}
+ </div>
+ <div>
+ <div class="mx-auto mb-10 max-w-3xl text-center md:text-left">
+ <p class="eyebrow mb-4">DA EL SIGUIENTE PASO</p>
+ <h2 class="break-words text-[30px] font-extrabold leading-[1.15] md:text-5xl text-on-dark">{{ section.settings.final_cta_title }} <span class="text-gradient">{{ section.settings.final_cta_highlight }}</span></h2>
+ </div>
+ <div class="flex flex-col gap-4">
+ <button class="cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 inline-flex h-auto min-h-14 w-full items-center justify-center gap-2 whitespace-nowrap rounded-2xl bg-cta-gradient px-3 py-4 text-center font-display text-[14px] font-extrabold uppercase text-cta-foreground shadow-cta transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-70 sm:text-lg shine cs-btn-shine md:max-w-none" onclick="openOrderModal(2)">
+ <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart size-5 shrink-0" aria-hidden="true"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>
+ <span>{{ section.settings.hero_cta_text }}</span>
+ </button>
+ </div>
+ </div>
+ </div>
+ </section>
+ {%- endif -%}
+ </main>
+
+ <footer class="border-t px-4 pt-12 pb-28 md:pb-32 text-center" style="background-color: #ffffff !important; border-top-color: #e2e8f0 !important; padding-bottom: 120px !important;">
+ <div class="mx-auto inline-flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+ {%- if section.settings.logo_img != blank -%}
+ <img src="{{ section.settings.logo_img | image_url: width: 640 }}" style="max-height: var(--cs-logo-h) !important; width: auto !important;" alt="{{ shop.name }}" width="640" height="280" class="w-auto object-contain h-12">
+ {%- else -%}
+ <img src="{{ 'worldtv-logo-25.png' | asset_url }}" style="max-height: 48px !important; width: auto !important; max-width: min(88vw, 330px) !important;" alt="World TV Colombia · 25 Años de Trayectoria" width="1404" height="239" class="w-auto object-contain h-9 sm:h-12">
+ {%- endif -%}
+ </div>
+ <p class="mx-auto mt-6 max-w-2xl text-xs leading-relaxed" style="color: #475569 !important;">{{ section.settings.footer_legal }}</p>
+ <p class="mt-4 text-xs font-medium" style="color: #64748b !important;">© {{ 'now' | date: '%Y' }} World TV Colombia · Cloruro de Magnesio. Todos los derechos reservados.</p>
+ </footer>
+ </div>
+
+ {%- comment -%} ==================== BARRA FLOTANTE INFERIOR ==================== {%- endcomment -%}
+ {%- if section.settings.show_sticky_bar -%}
+ <div id="csStickyBar" class="fixed bottom-0 left-0 right-0 z-[999999] transition-transform duration-300 translate-y-full" style="will-change: transform; z-index: 999999 !important;">
+ <div class="relative w-full border-t border-cyan/25 bg-[#070b14]/95 backdrop-blur-xl px-3 sm:px-6 md:px-8 py-2.5 sm:py-3 shadow-[0_-12px_40px_rgba(0,0,0,0.85)]">
+ <div class="absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-cyan/50 to-transparent"></div>
+ <div class="mx-auto flex max-w-6xl items-center justify-between gap-2 sm:gap-4" style="gap: 8px;">
+ <div class="flex items-center gap-2 sm:gap-4 min-w-0 flex-1 overflow-hidden" style="min-width: 0; flex: 1 1 0%; overflow: hidden;">
+ <div class="relative size-10 sm:size-14 shrink-0 rounded-xl bg-gradient-to-br from-brand/30 via-slate-800 to-noche p-1 border border-cyan/30 shadow-[0_0_15px_rgba(56,189,248,0.25)] flex items-center justify-center overflow-hidden">
+ <img src="{{ 'cloruro_pkg_1.png' | asset_url }}" alt="Colasteel Frasco" class="h-full w-auto object-contain drop-shadow-[0_4px_8px_rgba(0,0,0,0.5)]">
+ </div>
+ <div class="min-w-0 flex-1 overflow-hidden flex flex-col justify-center" style="min-width: 0; flex: 1 1 0%; overflow: hidden;">
+ <div class="flex items-center gap-1.5">
+ <span class="inline-flex items-center gap-1 max-w-full overflow-hidden text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider text-cyan" style="font-size: 9px !important; font-weight: 800 !important; letter-spacing: 0.01em !important; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;">
+ <span class="size-1.5 shrink-0 rounded-full bg-cyan animate-pulse"></span>
+ <span class="min-[480px]:hidden truncate" style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0;">CONTRA ENTREGA · ENVÍO INCL.</span>
+ <span class="hidden min-[480px]:inline">PAGO CONTRA ENTREGA · ENVÍO INCLUIDO</span>
+ </span>
+ </div>
+ <div class="truncate text-xs sm:text-sm font-bold text-slate-200">
+ Colasteel® <span class="text-slate-400 font-normal hidden md:inline">· Cloruro de Magnesio Líquido con Colágeno (500 ml)</span>
+ </div>
+ <div class="flex items-baseline gap-2 mt-0.5">
+ <span class="font-display text-base sm:text-xl font-extrabold text-white tabular-nums tracking-tight" style="font-weight: 800 !important;">
+ {{ section.settings.hero_price_main }} <span class="text-[11px] font-semibold text-slate-300">COP</span>
+ </span>
+ {%- if section.settings.hero_price_compare != blank -%}
+ <span class="text-[11px] sm:text-xs text-slate-400 line-through decoration-slate-500 hidden min-[480px]:inline tabular-nums">
+ {{ section.settings.hero_price_compare }}
+ </span>
+ {%- endif -%}
+ {%- if section.settings.hero_discount_badge != blank -%}
+ <span class="rounded bg-rose-500/20 px-1.5 py-0.2 text-[10px] font-extrabold text-rose-400 border border-rose-500/30 hidden min-[360px]:inline" style="font-weight: 800 !important;">
+ {{ section.settings.hero_discount_badge }}
+ </span>
+ {%- endif -%}
+ </div>
+ </div>
+ </div>
+ <div class="shrink-0">
+ <button type="button" onclick="openOrderModal(1)" class="cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none inline-flex h-auto items-center justify-center gap-2 whitespace-nowrap rounded-2xl bg-cta-gradient px-4 sm:px-7 py-3 sm:py-3.5 text-center font-display text-xs sm:text-base font-extrabold uppercase text-cta-foreground shadow-cta transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] shine cs-btn-shine" style="font-weight: 800 !important;">
+ <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart size-4 sm:size-5 shrink-0"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>
+ <span class="hidden min-[420px]:inline">COMPRAR AHORA </span>
+ <span class="min-[420px]:hidden">COMPRAR </span>
+ </button>
+ </div>
+ </div>
+ </div>
+ </div>
+ {%- endif -%}
+
+ {%- comment -%} ==================== VENTANA MODAL DE SELECCIÓN DE KIT ==================== {%- endcomment -%}
+ <div id="csOrderModal" class="{% unless request.design_mode and section.settings.preview_modal %}hidden{% endunless %} fixed inset-0 flex items-center justify-center p-4 z-[9999999] overflow-y-auto" style="background-color: rgba(0, 0, 0, 0.85) !important;" onclick="if(event.target===this)closeOrderModal()">
+ <div class="relative w-full max-w-md my-auto rounded-3xl p-5 sm:p-6 md:p-8 text-white shadow-2xl max-h-[92vh] overflow-y-auto" style="background-color: #0b1120 !important; background: #0b1120 !important; opacity: 1 !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; border: 1.5px solid #23304b !important; box-shadow: 0 25px 60px -5px rgba(0, 0, 0, 0.95) !important;">
+ <button type="button" onclick="closeOrderModal()" class="cursor-pointer absolute top-4 right-4 text-gray-400 hover:text-white text-3xl font-bold leading-none p-2">&times;</button>
+
+ <div class="text-center mb-6">
+ <div class="inline-flex items-center justify-center gap-2.5 rounded-2xl bg-white px-4 py-1.5 mb-3 shadow-sm">
+ {%- if section.settings.logo_img != blank -%}
+ <img src="{{ section.settings.logo_img | image_url: width: 320 }}" alt="{{ shop.name }}" class="h-7 object-contain" style="max-height: 28px !important;">
+ {%- else -%}
+ <img src="{{ 'worldtv-logo-25.png' | asset_url }}" alt="World TV · 25 Años de Trayectoria" width="1404" height="239" class="h-7 sm:h-8 w-auto object-contain" style="max-height: 32px !important; max-width: 72vw !important;">
+ {%- endif -%}
+ </div>
+ <div class="font-display text-xl sm:text-2xl font-extrabold text-white" style="font-weight: 900 !important; color: #ffffff !important;">Selecciona tu Kit de Colasteel</div>
+ <p class="text-xs text-cyan mt-1.5 font-semibold" style="font-weight: 600 !important;">Envío incluido (+50.000 entregas) · Addi y Sistecrédito hasta 6 cuotas</p>
+ </div>
+
+ <div class="space-y-3 mb-6">
+ {%- if kit_blocks.size > 0 -%}
+ {%- for block in kit_blocks -%}
+ {%- assign p_id = block.settings.pkg_id | default: forloop.index -%}
+ {%- assign is_sel = block.settings.is_featured -%}
+ <div class="cs-mod-pkg {% if is_sel %}selected{% endif %} flex items-center justify-between gap-3 p-3.5 rounded-2xl cursor-pointer transition-all" data-pkg="{{ p_id }}" data-variant="{{ block.settings.variant_id }}" onclick="modalSelectPkg({{ p_id }})" style="background-color: {% if is_sel %}#182542{% else %}#131b2e{% endif %} !important; border: {% if is_sel %}2px solid #3b82f6{% else %}1.5px solid #23304b{% endif %} !important; opacity: 1 !important;">
+ <div class="flex items-center gap-3 min-w-0 flex-1 pr-2">
+ <span class="cs-mod-radio {% if is_sel %}checked{% endif %} size-5 shrink-0 rounded-full flex items-center justify-center" style="border: 2px solid {% if is_sel %}#3b82f6{% else %}rgba(255, 255, 255, 0.4){% endif %}; background-color: {% if is_sel %}#3b82f6{% else %}transparent{% endif %};">
+ {%- if is_sel -%}<span style="display:block;width:8px;height:8px;border-radius:9999px;background-color:#ffffff;"></span>{%- endif -%}
+ </span>
+ <div class="min-w-0">
+ <span class="text-sm font-bold block text-white" style="font-weight: 800 !important;">{{ block.settings.modal_title | default: block.settings.title }}</span>
+ <span class="text-[11px] font-bold block leading-snug" style="color: {{ block.settings.modal_sub_color | default: '#94a3b8' }} !important;">{{ block.settings.modal_subtitle | default: block.settings.savings_text }}</span>
+ </div>
+ </div>
+ <span class="font-display text-sm sm:text-base font-extrabold shrink-0 ml-1 tabular-nums" style="color: {% if is_sel %}#38bdf8{% else %}#ffffff{% endif %} !important; font-weight: 800 !important;">{{ block.settings.price }}</span>
+ </div>
+ {%- endfor -%}
+ {%- endif -%}
+ </div>
+
+ <div class="space-y-3">
+ <button type="button" id="csModalCheckoutBtn" onclick="goToOfficialCheckout()" class="cs-btn-shine cursor-pointer w-full rounded-2xl py-4 px-5 text-center font-display text-sm sm:text-base font-extrabold uppercase text-white shadow-cta transition-transform hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2 whitespace-nowrap" style="font-weight: 800 !important; min-height: 52px !important;">
+ <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="shrink-0"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+ <span>COMPRAR AHORA </span>
+ </button>
+
+ <a href="https://wa.me/{{ section.settings.whatsapp_number | default: '573170662156' }}?text=Hola!%20Quiero%20saber%20sobre%20el%20Cloruro%20de%20Magnesio%20-%20Colasteel." target="_blank" rel="noopener noreferrer" class="cursor-pointer w-full rounded-2xl border-2 border-[#25D366] py-3.5 px-4 text-center font-display text-xs sm:text-sm font-extrabold uppercase text-[#25D366] transition-transform hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2 whitespace-nowrap" style="background-color: rgba(37, 211, 102, 0.15) !important; color: #25D366 !important; font-weight: 800 !important; min-height: 50px !important;">
+ <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="shrink-0"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.19 8.19 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.24 8.24-1.44 0-2.85-.38-4.08-1.1l-.29-.17-3.04.8 1.05-2.95-.19-.31a8.19 8.19 0 0 1-1.25-4.33c0-4.54 3.7-8.24 8.24-8.24zm4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.74-.66-1.25-1.48-1.39-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+ <span>Pedir Asesoría por WhatsApp</span>
+ </a>
+ </div>
+ </div>
+ </div>
+</div>
+
+<style id="cs-pro-animations">
+ :root {
+ --cs-ease-fluid: cubic-bezier(0.16, 1, 0.3, 1);
+ --cs-ease-soft: cubic-bezier(0.25, 1, 0.5, 1);
+ }
+
+ .animate-wiggle {
+ animation: none !important;
+ }
+
+ /* ==========================================================================
+ 1. BARRA DE PROGRESO Y HEADER DE CRISTAL ESMERILADO
+ ========================================================================== */
+ #csScrollProgress {
+ height: 100% !important;
+ width: 100% !important;
+ transform-origin: 0% 50% !important;
+ transform: scaleX(0);
+ background: linear-gradient(90deg, var(--cs-brand) 0%, var(--cs-cyan) 55%, var(--cs-cta-start) 100%) !important;
+ will-change: transform;
+ box-shadow: 0 0 12px rgba(56, 189, 248, 0.65);
+ }
+
+ #csMainHeader {
+ transition: background-color 0.45s var(--cs-ease-fluid), border-color 0.45s var(--cs-ease-fluid), box-shadow 0.45s var(--cs-ease-fluid), backdrop-filter 0.45s var(--cs-ease-fluid) !important;
+ }
+
+ #csMainHeader.cs-header-scrolled {
+ background-color: rgba(255, 255, 255, 0.96) !important;
+ backdrop-filter: blur(18px) saturate(165%) !important;
+ -webkit-backdrop-filter: blur(18px) saturate(165%) !important;
+ border-bottom-color: rgba(15, 23, 42, 0.1) !important;
+ box-shadow: 0 8px 26px -10px rgba(15, 23, 42, 0.16) !important;
+ }
+
+ .cs-brand-logo,
+ #landingColasteel footer img {
+ transition: transform 0.45s var(--cs-ease-fluid), filter 0.45s var(--cs-ease-fluid) !important;
+ }
+
+ .cs-brand-logo:hover,
+ #landingColasteel footer img:hover {
+ transform: scale(1.04) translateY(-1px) !important;
+ filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.42)) !important;
+ }
+
+ .cs-topbar-item {
+ display: inline-block;
+ transition: opacity 0.3s ease, text-shadow 0.3s ease, transform 0.3s var(--cs-ease-fluid);
+ }
+ .cs-topbar:hover .cs-topbar-item {
+ text-shadow: 0 0 12px rgba(255, 255, 255, 0.45);
+ }
+
+ /* ==========================================================================
+ 2. BOTONES CTA PREMIUM: BRILLO DE SEDA, AURA SUTIL Y MICRO-ELEVACIÓN
+ ========================================================================== */
+ @keyframes csMirrorSweep {
+ 0% { transform: translateX(-150%) skewX(-22deg); }
+ 32%, 100% { transform: translateX(280%) skewX(-22deg); }
+ }
+
+ @keyframes csCtaGlowPulse {
+ 0%, 100% {
+ box-shadow: 0 10px 26px -6px rgba(16, 185, 129, 0.46), 0 0 0 1px rgba(255, 255, 255, 0.12) inset;
+ }
+ 50% {
+ box-shadow: 0 14px 34px -2px rgba(16, 185, 129, 0.68), 0 0 22px 2px rgba(56, 189, 248, 0.28), 0 0 0 1px rgba(255, 255, 255, 0.22) inset;
+ }
+ }
+
+ @keyframes csDarkBtnGlow {
+ 0%, 100% {
+ box-shadow: 0 8px 20px -6px rgba(15, 23, 42, 0.42), 0 0 0 1px rgba(56, 189, 248, 0.16);
+ }
+ 50% {
+ box-shadow: 0 12px 28px -4px rgba(37, 99, 235, 0.38), 0 0 16px 1px rgba(56, 189, 248, 0.26);
+ }
+ }
+
+ .cs-btn-shine,
+ .shine {
+ position: relative !important;
+ overflow: hidden !important;
+ isolation: isolate;
+ transform: translate3d(var(--mag-x, 0px), var(--mag-y, 0px), 0);
+ transition:
+ transform 0.42s var(--cs-ease-fluid),
+ box-shadow 0.42s var(--cs-ease-fluid),
+ filter 0.42s var(--cs-ease-fluid) !important;
+ }
+
+ .bg-cta-gradient.cs-btn-shine,
+ #csModalCheckoutBtn.cs-btn-shine {
+ animation: csCtaGlowPulse 3.4s ease-in-out infinite !important;
+ }
+
+ #seccion-paquetes button:not(.bg-cta-gradient) {
+ animation: csDarkBtnGlow 3.8s ease-in-out infinite !important;
+ }
+
+ .cs-btn-shine::after,
+ .shine::after {
+ content: "" !important;
+ position: absolute !important;
+ top: -15% !important;
+ bottom: -15% !important;
+ left: 0 !important;
+ width: 44% !important;
+ background: linear-gradient(
+ 90deg,
+ rgba(255, 255, 255, 0) 0%,
+ rgba(255, 255, 255, 0.16) 35%,
+ rgba(255, 255, 255, 0.58) 50%,
+ rgba(255, 255, 255, 0.16) 65%,
+ rgba(255, 255, 255, 0) 100%
+ ) !important;
+ transform: translateX(-150%) skewX(-22deg);
+ animation: csMirrorSweep 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite !important;
+ pointer-events: none !important;
+ z-index: 2 !important;
+ }
+
+ .cs-btn-shine:hover,
+ .shine:hover {
+ transform: translate3d(var(--mag-x, 0px), calc(var(--mag-y, 0px) - 2.5px), 0) scale(1.016) !important;
+ filter: brightness(1.06) !important;
+ }
+
+ .cs-btn-shine:active,
+ .shine:active {
+ transform: translate3d(0, 0, 0) scale(0.985) !important;
+ }
+
+ .cs-btn-shine svg,
+ .shine svg {
+ transition: transform 0.38s var(--cs-ease-fluid) !important;
+ }
+
+ .cs-btn-shine:hover svg:last-child {
+ transform: translateX(4px) !important;
+ }
+
+ .cs-btn-shine:hover svg:first-child:not(:last-child) {
+ transform: translateX(2px) scale(1.08) !important;
+ }
+
+ /* ==========================================================================
+ 3. REVELADO FLUIDO E INTERACTIVO DE TEXTOS Y SECCIONES AL HACER SCROLL
+ ========================================================================== */
+ @keyframes csGradientFlow {
+ 0%, 100% { background-position: 0% 50%; }
+ 50% { background-position: 100% 50%; }
+ }
+
+ #landingColasteel .text-gradient {
+ background: linear-gradient(90deg, var(--cs-brand) 0%, var(--cs-cyan) 50%, var(--cs-brand) 100%) !important;
+ background-size: 200% auto !important;
+ -webkit-background-clip: text !important;
+ background-clip: text !important;
+ color: transparent !important;
+ animation: csGradientFlow 6s ease-in-out infinite;
+ }
+
+ .cs-word {
+ display: inline-block;
+ opacity: 0;
+ transform: translate3d(0, 18px, 0) scale(0.975);
+ filter: blur(3.5px);
+ transition:
+ opacity 0.72s var(--cs-ease-fluid),
+ transform 0.78s var(--cs-ease-fluid),
+ filter 0.68s var(--cs-ease-fluid);
+ transition-delay: calc(var(--w-idx, 0) * 28ms);
+ will-change: transform, opacity, filter;
+ }
+
+ .cs-words-in .cs-word {
+ opacity: 1 !important;
+ transform: translate3d(0, 0, 0) scale(1) !important;
+ filter: blur(0px) !important;
+ }
+
+ #landingColasteel h1:hover .text-gradient,
+ #landingColasteel h2:hover .text-gradient {
+ filter: brightness(1.14) drop-shadow(0 0 14px rgba(56, 189, 248, 0.22));
+ transition: filter 0.4s var(--cs-ease-fluid);
+ }
+
+ /* Subtítulos, eyebrows, párrafos e ítems interactivos en scroll */
+ [data-cs-text] {
+ opacity: 0;
+ transform: translate3d(0, 15px, 0);
+ transition:
+ opacity 0.72s var(--cs-ease-fluid),
+ transform 0.78s var(--cs-ease-fluid);
+ transition-delay: calc(var(--cs-t-delay, 0) * 65ms);
+ will-change: transform, opacity;
+ }
+
+ [data-cs-text].cs-text-in {
+ opacity: 1 !important;
+ transform: translate3d(0, 0, 0) !important;
+ }
+
+ /* Contenedores y tarjetas con entrada sedosa */
+ [data-cs-anim] {
+ opacity: 0;
+ will-change: transform, opacity;
+ transition:
+ opacity 0.85s var(--cs-ease-fluid),
+ transform 0.92s var(--cs-ease-fluid),
+ filter 0.75s var(--cs-ease-fluid);
+ transition-delay: calc(var(--cs-stagger, 0) * 85ms);
+ }
+
+ [data-cs-anim="hero-left"] { transform: translate3d(-36px, 24px, 0) scale(0.95); filter: blur(3px); }
+ [data-cs-anim="cascade-up"] { transform: translate3d(0, 34px, 0) scale(0.95); }
+ [data-cs-anim="zoom-3d"] { transform: translate3d(0, 38px, 0) scale(0.93); }
+ [data-cs-anim="spring-pop"] { transform: translate3d(0, 36px, 0) scale(0.92); }
+ [data-cs-anim="door-left"] { transform: translate3d(-44px, 20px, 0) scale(0.94); }
+ [data-cs-anim="door-right"] { transform: translate3d(44px, 20px, 0) scale(0.94); }
+ [data-cs-anim="tilt-zoom"] { transform: translate3d(-34px, 24px, 0) scale(0.93); }
+ [data-cs-anim="glide-right"] { transform: translate3d(38px, 18px, 0) scale(0.96); }
+ [data-cs-anim="flip-card"] { transform: translate3d(0, 38px, 0) scale(0.92); }
+ [data-cs-anim="wave-step"] { transform: translate3d(0, 36px, 0) scale(0.94); }
+ [data-cs-anim="curtain-chart"] { transform: translate3d(0, 40px, 0) scale(0.95); }
+ [data-cs-anim="podium-kit"] { transform: translate3d(0, 44px, 0) scale(0.92); }
+ [data-cs-anim="table-rise"] { transform: translate3d(0, 36px, 0) scale(0.95); }
+ [data-cs-anim="shield-radar"] { transform: scale(0.82) rotate(-6deg); }
+ [data-cs-anim="faq-slide"] { transform: translate3d(0, 26px, 0) scale(0.97); }
+ [data-cs-anim="finale-rise"] { transform: translate3d(0, 38px, 0) scale(0.93); }
+
+ [data-cs-anim].cs-in-view {
+ opacity: 1 !important;
+ transform: translate3d(0, var(--cs-py, 0px), 0) scale(1) !important;
+ filter: blur(0px) !important;
+ }
+
+ /* ==========================================================================
+ 4. LÍNEA DE PASOS Y GRÁFICO DE EVOLUCIÓN ANIMADOS EN VIVO
+ ========================================================================== */
+ .cs-steps-bar-pc {
+ width: 100%;
+ transform-origin: left center;
+ transform: scaleX(0);
+ transition: transform 1.35s var(--cs-ease-fluid) 0.18s;
+ }
+ .cs-steps-bar-mob {
+ height: 100%;
+ transform-origin: top center;
+ transform: scaleY(0);
+ transition: transform 1.35s var(--cs-ease-fluid) 0.18s;
+ }
+ .cs-steps-wrapper.cs-steps-active .cs-steps-bar-pc {
+ transform: scaleX(1) !important;
+ }
+ .cs-steps-wrapper.cs-steps-active .cs-steps-bar-mob {
+ transform: scaleY(1) !important;
+ }
+
+ [data-testid="evolution"] .chart-line {
+ stroke-dasharray: 1;
+ stroke-dashoffset: 1;
+ transition: stroke-dashoffset 1.95s var(--cs-ease-fluid) 0.2s;
+ }
+ [data-testid="evolution"] .chart-area {
+ opacity: 0;
+ transition: opacity 1.4s var(--cs-ease-fluid) 0.55s;
+ }
+ [data-testid="evolution"] [data-testid="evolution-point"] {
+ opacity: 0;
+ transform: translate(-50%, -50%) scale(0.4);
+ transition: opacity 0.55s var(--cs-ease-fluid), transform 0.55s var(--cs-ease-fluid);
+ }
+ [data-testid="evolution"] [data-testid="evolution-point"]:nth-of-type(1) { transition-delay: 0.25s; }
+ [data-testid="evolution"] [data-testid="evolution-point"]:nth-of-type(2) { transition-delay: 0.6s; }
+ [data-testid="evolution"] [data-testid="evolution-point"]:nth-of-type(3) { transition-delay: 0.95s; }
+ [data-testid="evolution"] [data-testid="evolution-point"]:nth-of-type(4) { transition-delay: 1.3s; }
+
+ [data-testid="evolution"].cs-chart-active .chart-line {
+ stroke-dashoffset: 0 !important;
+ }
+ [data-testid="evolution"].cs-chart-active .chart-area {
+ opacity: 1 !important;
+ }
+ [data-testid="evolution"].cs-chart-active [data-testid="evolution-point"] {
+ opacity: 1 !important;
+ transform: translate(-50%, -50%) scale(1) !important;
+ }
+ [data-testid="evolution"].cs-chart-active [data-testid="evolution-point"]:hover {
+ transform: translate(-50%, -50%) scale(1.45) !important;
+ transition-delay: 0s !important;
+ }
+
+ /* ==========================================================================
+ 5. SPOTLIGHT LUMINOSO DE CURSOR Y MICRO-HOVERS SUTILES EN TODO EL SITIO
+ ========================================================================== */
+ [data-cs-spot] {
+ position: relative;
+ overflow: hidden;
+ }
+ [data-cs-spot]::before {
+ content: "";
+ position: absolute;
+ inset: 0;
+ border-radius: inherit;
+ pointer-events: none;
+ opacity: 0;
+ transition: opacity 0.45s var(--cs-ease-fluid);
+ background: radial-gradient(
+ 300px circle at var(--mx, 50%) var(--my, 50%),
+ var(--cs-spot-color, rgba(56, 189, 248, 0.11)),
+ transparent 72%
+ );
+ z-index: 1;
+ }
+ [data-cs-spot]:hover::before {
+ opacity: 1;
+ }
+
+ /* Pastillas Eyebrow y Badges */
+ #landingColasteel .eyebrow,
+ #seccion-paquetes .mx-auto.mb-10 > span.inline-block {
+ position: relative;
+ overflow: hidden;
+ transition: transform 0.38s var(--cs-ease-fluid), box-shadow 0.38s var(--cs-ease-fluid), filter 0.38s var(--cs-ease-fluid) !important;
+ }
+ #landingColasteel .eyebrow::after {
+ content: "";
+ position: absolute;
+ inset: 0;
+ background: linear-gradient(110deg, transparent 20%, rgba(255, 255, 255, 0.28) 50%, transparent 80%);
+ transform: translateX(-130%);
+ transition: transform 0.65s var(--cs-ease-fluid);
+ pointer-events: none;
+ }
+ #landingColasteel .eyebrow:hover,
+ #seccion-paquetes .mx-auto.mb-10 > span.inline-block:hover {
+ transform: translateY(-2px) !important;
+ box-shadow: 0 8px 20px -4px rgba(37, 99, 235, 0.58) !important;
+ }
+ #landingColasteel .eyebrow:hover::after {
+ transform: translateX(130%);
+ }
+
+ /* Imagen Principal Hero + Avatares + Estrellas + Sello INVIMA */
+ [data-testid="hero-image"] img {
+ transition: transform 0.75s var(--cs-ease-fluid), box-shadow 0.55s var(--cs-ease-fluid), filter 0.55s var(--cs-ease-fluid) !important;
+ }
+ [data-testid="hero-image"]:hover img {
+ transform: translateY(-3px) scale(1.018) !important;
+ box-shadow: 0 26px 56px -12px rgba(37, 99, 235, 0.5), 0 0 32px -6px rgba(56, 189, 248, 0.28) !important;
+ }
+
+ [data-testid="hero"] .-space-x-2 img {
+ transition: transform 0.36s var(--cs-ease-fluid), margin 0.36s var(--cs-ease-fluid), border-color 0.36s ease !important;
+ }
+ [data-testid="hero"] .-space-x-2:hover img {
+ margin-right: 2px;
+ }
+ [data-testid="hero"] .-space-x-2 img:hover {
+ transform: translateY(-3px) scale(1.15) !important;
+ border-color: var(--cs-cyan) !important;
+ z-index: 5;
+ }
+
+ [data-testid="hero"] [aria-label="5 estrellas"] svg,
+ #seccion-testimonios svg.fill-gold {
+ transition: transform 0.35s var(--cs-ease-fluid), filter 0.35s ease;
+ }
+ [data-testid="hero"] [aria-label="5 estrellas"]:hover svg {
+ transform: translateY(-1.5px) scale(1.1);
+ filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.55));
+ }
+ [data-testid="hero"] [aria-label="5 estrellas"]:hover svg:nth-child(2) { transition-delay: 25ms; }
+ [data-testid="hero"] [aria-label="5 estrellas"]:hover svg:nth-child(3) { transition-delay: 50ms; }
+ [data-testid="hero"] [aria-label="5 estrellas"]:hover svg:nth-child(4) { transition-delay: 75ms; }
+ [data-testid="hero"] [aria-label="5 estrellas"]:hover svg:nth-child(5) { transition-delay: 100ms; }
+
+ [data-testid="hero"] span.glass.rounded-full {
+ transition: transform 0.36s var(--cs-ease-fluid), border-color 0.36s ease, box-shadow 0.36s ease, background-color 0.36s ease !important;
+ }
+ [data-testid="hero"] span.glass.rounded-full:hover {
+ transform: translateY(-2px) !important;
+ border-color: rgba(56, 189, 248, 0.5) !important;
+ background-color: rgba(56, 189, 248, 0.1) !important;
+ box-shadow: 0 8px 20px -6px rgba(56, 189, 248, 0.32) !important;
+ }
+
+ /* Beneficios Hero (li.glass) */
+ [data-testid="hero"] li.glass {
+ transition: transform 0.4s var(--cs-ease-fluid), box-shadow 0.4s var(--cs-ease-fluid), border-color 0.4s ease, background-color 0.4s ease !important;
+ }
+ [data-testid="hero"] li.glass:hover {
+ transform: translateY(-3px) !important;
+ border-color: rgba(56, 189, 248, 0.45) !important;
+ background-color: rgba(255, 255, 255, 0.095) !important;
+ box-shadow: 0 14px 28px -10px rgba(37, 99, 235, 0.38) !important;
+ }
+ [data-testid="hero"] li.glass > span:first-child {
+ transition: transform 0.4s var(--cs-ease-fluid), background-color 0.4s ease, box-shadow 0.4s ease !important;
+ }
+ [data-testid="hero"] li.glass:hover > span:first-child {
+ transform: scale(1.08) translateY(-1px);
+ background-color: rgba(37, 99, 235, 0.48) !important;
+ box-shadow: 0 0 16px rgba(56, 189, 248, 0.32);
+ }
+
+ /* Caja de Precio Hero */
+ [data-testid="hero-price"] {
+ transition: transform 0.42s var(--cs-ease-fluid), border-color 0.42s ease, background-color 0.42s ease, box-shadow 0.42s var(--cs-ease-fluid) !important;
+ }
+ [data-testid="hero-price"]:hover {
+ transform: translateY(-3px) !important;
+ border-color: rgba(56, 189, 248, 0.38) !important;
+ background-color: rgba(255, 255, 255, 0.06) !important;
+ box-shadow: 0 16px 36px -14px rgba(37, 99, 235, 0.36) !important;
+ }
+ [data-testid="hero-price"] .rounded-md {
+ transition: transform 0.35s var(--cs-ease-fluid) !important;
+ display: inline-block;
+ }
+ [data-testid="hero-price"]:hover .rounded-md {
+ transform: scale(1.06);
+ }
+
+ /* 3 Íconos de Confianza debajo del CTA en Hero */
+ [data-testid="hero"] .grid-cols-3 > span {
+ padding: 6px 4px;
+ border-radius: 12px;
+ transition: transform 0.36s var(--cs-ease-fluid), color 0.36s ease, background-color 0.36s ease !important;
+ }
+ [data-testid="hero"] .grid-cols-3 > span svg {
+ transition: transform 0.38s var(--cs-ease-fluid), filter 0.38s ease !important;
+ }
+ [data-testid="hero"] .grid-cols-3 > span:hover {
+ transform: translateY(-2.5px) !important;
+ color: var(--cs-text-light) !important;
+ background-color: rgba(255, 255, 255, 0.04);
+ }
+ [data-testid="hero"] .grid-cols-3 > span:hover svg {
+ transform: translateY(-2px) scale(1.1) !important;
+ filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.45));
+ }
+
+ /* Tarjetas Globales Claras y Oscuras (Sutiles y Refinadas) */
+ .bg-card.rounded-3xl,
+ .bg-noche-glow.rounded-3xl,
+ .bg-muted.rounded-3xl {
+ transition: transform 0.45s var(--cs-ease-fluid), box-shadow 0.45s var(--cs-ease-fluid), border-color 0.45s ease !important;
+ }
+ .bg-card.rounded-3xl:hover {
+ transform: translateY(-5px) !important;
+ box-shadow: 0 20px 42px -14px rgba(37, 99, 235, 0.18), 0 0 0 1px rgba(37, 99, 235, 0.14) !important;
+ }
+ .bg-noche-glow.rounded-3xl:hover {
+ transform: translateY(-4px) !important;
+ box-shadow: 0 24px 48px -14px rgba(37, 99, 235, 0.34), 0 0 0 1px rgba(56, 189, 248, 0.25) !important;
+ }
+ .bg-muted.rounded-3xl:hover {
+ transform: translateY(-4px) !important;
+ border-color: rgba(100, 116, 139, 0.35) !important;
+ box-shadow: 0 18px 36px -14px rgba(15, 23, 42, 0.12) !important;
+ }
+
+ /* Ítems internos de la caja oscura "Por qué elegirnos" y listas "Sin vs Con" */
+ .bg-noche-glow.rounded-3xl ul > li,
+ .bg-muted.rounded-3xl ul > li {
+ transition: transform 0.36s var(--cs-ease-fluid), background-color 0.36s ease, border-color 0.36s ease !important;
+ }
+ .bg-noche-glow.rounded-3xl ul > li:hover,
+ .bg-muted.rounded-3xl ul > li:hover {
+ transform: translateX(5px) !important;
+ }
+ .bg-noche-glow.rounded-3xl ul > li > span:first-child,
+ .bg-muted.rounded-3xl ul > li > span:first-child {
+ transition: transform 0.36s var(--cs-ease-fluid), box-shadow 0.36s ease !important;
+ }
+ .bg-noche-glow.rounded-3xl ul > li:hover > span:first-child,
+ .bg-muted.rounded-3xl ul > li:hover > span:first-child {
+ transform: scale(1.12) !important;
+ }
+
+ /* Iconos en Tarjetas de Garantías y 3 Pasos */
+ .bg-card.rounded-3xl .rounded-2xl.bg-noche {
+ transition: transform 0.42s var(--cs-ease-fluid), box-shadow 0.42s ease !important;
+ }
+ .bg-card.rounded-3xl:hover .rounded-2xl.bg-noche {
+ transform: translateY(-2px) scale(1.05) !important;
+ box-shadow: 0 10px 24px -6px rgba(56, 189, 248, 0.42) !important;
+ }
+ .cs-steps-wrapper .rounded-full.bg-gold {
+ transition: transform 0.38s var(--cs-ease-fluid), box-shadow 0.38s ease !important;
+ }
+ .cs-steps-wrapper .bg-card.rounded-3xl:hover .rounded-full.bg-gold {
+ transform: scale(1.15) !important;
+ box-shadow: 0 0 12px rgba(250, 204, 21, 0.6) !important;
+ }
+
+ /* Sección Lifestyle (Vida en movimiento) */
+ [data-testid="lifestyle"] .overflow-hidden.rounded-3xl img {
+ transition: transform 0.85s var(--cs-ease-fluid), filter 0.6s ease !important;
+ }
+ [data-testid="lifestyle"] .overflow-hidden.rounded-3xl:hover img {
+ transform: scale(1.04) !important;
+ }
+ [data-testid="lifestyle"] span.animate-float {
+ transition: box-shadow 0.38s var(--cs-ease-fluid), border-color 0.38s ease, background-color 0.38s ease !important;
+ border: 1px solid rgba(37, 99, 235, 0.12);
+ }
+ [data-testid="lifestyle"] span.animate-float:hover {
+ box-shadow: 0 14px 28px -8px rgba(37, 99, 235, 0.28) !important;
+ border-color: rgba(37, 99, 235, 0.35);
+ }
+
+ /* Flotación Orgánica e Ingredientes Activos */
+ @keyframes csFloatGentle {
+ 0%, 100% { transform: translateY(0px); }
+ 50% { transform: translateY(-6px); }
+ }
+
+ [data-testid="final-cta"] img,
+ [data-testid="ingredients"] img {
+ animation: csFloatGentle 4.8s ease-in-out infinite;
+ transition: filter 0.45s var(--cs-ease-fluid), transform 0.45s var(--cs-ease-fluid) !important;
+ }
+ [data-testid="ingredients"] .grid > div:nth-child(2) img { animation-delay: 0.7s; }
+ [data-testid="ingredients"] .grid > div:nth-child(3) img { animation-delay: 1.4s; }
+ [data-testid="ingredients"] .grid > div:nth-child(4) img { animation-delay: 2.1s; }
+ [data-testid="ingredients"] .grid > div:nth-child(5) img { animation-delay: 2.8s; }
+
+ [data-testid="ingredients"] .grid > div {
+ transition: transform 0.42s var(--cs-ease-fluid) !important;
+ }
+ [data-testid="ingredients"] .aspect-square {
+ transition: transform 0.45s var(--cs-ease-fluid), box-shadow 0.45s var(--cs-ease-fluid), border-color 0.45s ease !important;
+ }
+ [data-testid="ingredients"] .grid > div h3 {
+ transition: color 0.35s ease, transform 0.35s var(--cs-ease-fluid) !important;
+ }
+ [data-testid="ingredients"] .grid > div:hover .aspect-square {
+ transform: translateY(-5px) scale(1.025) !important;
+ border-color: rgba(56, 189, 248, 0.55) !important;
+ box-shadow: 0 18px 36px -10px rgba(56, 189, 248, 0.32) !important;
+ }
+ [data-testid="ingredients"] .grid > div:hover img {
+ filter: drop-shadow(0 10px 18px rgba(56, 189, 248, 0.35)) !important;
+ }
+ [data-testid="ingredients"] .grid > div:hover h3 {
+ color: var(--cs-cyan) !important;
+ }
+
+ /* Tarjetas de Hitos en Gráfico de Evolución */
+ [data-testid="evolution"] .rounded-lg.border {
+ transition: transform 0.38s var(--cs-ease-fluid), border-color 0.38s ease, box-shadow 0.38s ease, background-color 0.38s ease !important;
+ }
+ [data-testid="evolution"] .rounded-lg.border:hover {
+ transform: translateY(-3.5px) !important;
+ border-color: rgba(56, 189, 248, 0.45) !important;
+ background-color: rgba(12, 19, 36, 0.96) !important;
+ box-shadow: 0 12px 26px -8px rgba(56, 189, 248, 0.24) !important;
+ }
+
+ /* Kits de Tratamiento (#seccion-paquetes) */
+ #seccion-paquetes .grid > div {
+ transition: transform 0.48s var(--cs-ease-fluid), box-shadow 0.48s var(--cs-ease-fluid), border-color 0.42s ease !important;
+ }
+ #seccion-paquetes .grid > div:hover {
+ transform: translateY(-7px) !important;
+ box-shadow: 0 26px 50px -14px rgba(37, 99, 235, 0.22) !important;
+ }
+ #seccion-paquetes .grid > div img {
+ transition: transform 0.52s var(--cs-ease-fluid), filter 0.52s var(--cs-ease-fluid) !important;
+ }
+ #seccion-paquetes .grid > div:hover img {
+ transform: scale(1.06) translateY(-5px) !important;
+ filter: drop-shadow(0 16px 22px rgba(15, 23, 42, 0.22)) !important;
+ }
+
+ /* Reseñas / Testimonios (Marquee) */
+ figure.glass {
+ transition: transform 0.42s var(--cs-ease-fluid), border-color 0.42s ease, box-shadow 0.42s var(--cs-ease-fluid), background-color 0.42s ease !important;
+ }
+ figure.glass:hover {
+ transform: translateY(-5px) !important;
+ border-color: rgba(56, 189, 248, 0.48) !important;
+ background-color: rgba(255, 255, 255, 0.095) !important;
+ box-shadow: 0 18px 36px -10px rgba(37, 99, 235, 0.32) !important;
+ }
+ figure.glass figcaption img {
+ transition: transform 0.38s var(--cs-ease-fluid), border-color 0.38s ease !important;
+ }
+ figure.glass:hover figcaption img {
+ transform: scale(1.08) !important;
+ border-color: var(--cs-cyan) !important;
+ }
+
+ /* Tabla Comparativa Interactiva */
+ [data-testid="comparison"] .contents > div {
+ transition: background-color 0.3s ease, padding-left 0.32s var(--cs-ease-fluid), color 0.3s ease !important;
+ }
+ [data-testid="comparison"] .contents > div svg {
+ transition: transform 0.35s var(--cs-ease-fluid), filter 0.35s ease !important;
+ }
+ [data-testid="comparison"] .contents:hover > div:first-child {
+ background-color: rgba(37, 99, 235, 0.055) !important;
+ padding-left: 16px !important;
+ color: var(--cs-brand) !important;
+ }
+ [data-testid="comparison"] .contents:hover > div:nth-child(2) svg {
+ transform: scale(1.15) !important;
+ filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.55));
+ }
+ [data-testid="comparison"] .contents:hover > div:nth-child(3) {
+ background-color: rgba(15, 23, 42, 0.025) !important;
+ }
+
+ /* Sección Respaldo y Seguridad */
+ section .size-32 svg.lucide-shield-check {
+ transition: transform 0.45s var(--cs-ease-fluid), filter 0.45s ease !important;
+ }
+ section .size-32:hover svg.lucide-shield-check {
+ transform: scale(1.08) !important;
+ filter: drop-shadow(0 0 16px rgba(37, 99, 235, 0.45));
+ }
+ section .flex.gap-4.rounded-3xl.bg-card {
+ transition: transform 0.42s var(--cs-ease-fluid), box-shadow 0.42s var(--cs-ease-fluid), border-color 0.42s ease !important;
+ border: 1px solid transparent;
+ }
+ section .flex.gap-4.rounded-3xl.bg-card > span:first-child {
+ transition: transform 0.4s var(--cs-ease-fluid), background-color 0.4s ease, color 0.4s ease !important;
+ }
+ section .flex.gap-4.rounded-3xl.bg-card > span:first-child svg {
+ transition: color 0.4s ease, stroke 0.4s ease, transform 0.4s var(--cs-ease-fluid) !important;
+ }
+ section .flex.gap-4.rounded-3xl.bg-card:hover {
+ transform: translateY(-4px) !important;
+ border-color: rgba(37, 99, 235, 0.18) !important;
+ box-shadow: 0 18px 38px -12px rgba(37, 99, 235, 0.18) !important;
+ }
+ section .flex.gap-4.rounded-3xl.bg-card:hover > span:first-child {
+ background-color: var(--cs-brand) !important;
+ transform: scale(1.06) !important;
+ }
+ section .flex.gap-4.rounded-3xl.bg-card:hover > span:first-child svg {
+ color: #ffffff !important;
+ }
+
+ /* Preguntas Frecuentes (FAQ) Ultra Fluido */
+ .cs-faq-item {
+ transition: transform 0.38s var(--cs-ease-fluid), box-shadow 0.38s var(--cs-ease-fluid), border-color 0.38s ease !important;
+ }
+ .cs-faq-item:hover {
+ transform: translateY(-2.5px) !important;
+ border-color: rgba(37, 99, 235, 0.38) !important;
+ box-shadow: 0 14px 30px -10px rgba(37, 99, 235, 0.16) !important;
+ }
+ .cs-faq-btn span:first-child {
+ transition: color 0.3s ease !important;
+ }
+ .cs-faq-item:hover .cs-faq-btn span:first-child {
+ color: var(--cs-brand) !important;
+ }
+ .cs-faq-icon {
+ transition: transform 0.42s var(--cs-ease-fluid), background-color 0.32s ease, color 0.32s ease !important;
+ }
+ .cs-faq-item:hover .cs-faq-icon {
+ transform: scale(1.08);
+ }
+ .cs-faq-item.is-open:hover .cs-faq-icon {
+ transform: rotate(45deg) scale(1.08) !important;
+ }
+ .cs-faq-answer {
+ opacity: 0;
+ transition: max-height 0.44s var(--cs-ease-fluid), opacity 0.36s var(--cs-ease-soft) !important;
+ }
+ .cs-faq-item.is-open .cs-faq-answer {
+ opacity: 1 !important;
+ }
+
+ /* Final CTA + Sticky Bar + Modal de Pedido */
+ [data-testid="final-cta"] img:hover {
+ filter: drop-shadow(0 20px 34px rgba(56, 189, 248, 0.32)) !important;
+ }
+
+ #csStickyBar {
+ transition: transform 0.52s var(--cs-ease-fluid) !important;
+ }
+ #csStickyBar img {
+ transition: transform 0.38s var(--cs-ease-fluid) !important;
+ }
+ #csStickyBar:hover img {
+ transform: scale(1.08) translateY(-1px) !important;
+ }
+
+ @keyframes csModalFadeIn {
+ from { opacity: 0; }
+ to { opacity: 1; }
+ }
+ @keyframes csModalCardIn {
+ from { opacity: 0; transform: translate3d(0, 18px, 0) scale(0.96); }
+ to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+ }
+ #csOrderModal:not(.hidden) {
+ animation: csModalFadeIn 0.28s var(--cs-ease-soft) forwards;
+ }
+ #csOrderModal:not(.hidden) > div {
+ animation: csModalCardIn 0.38s var(--cs-ease-fluid) forwards;
+ }
+ .cs-mod-pkg {
+ transition: transform 0.32s var(--cs-ease-fluid), border-color 0.32s ease, background-color 0.32s ease, box-shadow 0.32s ease !important;
+ }
+ .cs-mod-pkg:hover {
+ transform: translateY(-2px) !important;
+ border-color: #60a5fa !important;
+ box-shadow: 0 10px 24px -8px rgba(59, 130, 246, 0.35) !important;
+ }
+
+ /* Transición suave en pestañas móviles Sin vs Con */
+ @keyframes csTabFadeSlide {
+ from { opacity: 0; transform: translateY(8px); }
+ to { opacity: 1; transform: translateY(0); }
+ }
+ #csMobilePanelAntes,
+ #csMobilePanelCon {
+ animation: csTabFadeSlide 0.38s var(--cs-ease-fluid);
+ }
+
+ @media (prefers-reduced-motion: reduce) {
+ #landingColasteel [data-cs-anim],
+ #landingColasteel [data-cs-text],
+ #landingColasteel .cs-word {
+ opacity: 1 !important;
+ transform: none !important;
+ filter: none !important;
+ transition: none !important;
+ }
+ }
+</style>
+
+<script>
+(function() {
+ var packageVariants = {
+ {%- if kit_blocks.size > 0 -%}
+ {%- for block in kit_blocks -%}
+ {%- assign p_id = block.settings.pkg_id | default: forloop.index -%}
+ {{ p_id }}: '{{ block.settings.variant_id | default: "46782984356014" }}'{% unless forloop.last %},{% endunless %}
+ {%- endfor -%}
+ {%- else -%}
+ 1: '46782984323246',
+ 2: '46782984356014',
+ 3: '46782984388782'
+ {%- endif -%}
+ };
+
+ var selectedPackage = 2;
+
+ try {
+ sessionStorage.setItem('wtv_landing_return', '/cloruro-de-magnesio');
+ localStorage.setItem('wtv_landing_return', '/cloruro-de-magnesio');
+ sessionStorage.setItem('wtv_checkout_source', '/cloruro-de-magnesio');
+ localStorage.setItem('wtv_checkout_source', '/cloruro-de-magnesio');
+ document.cookie = 'wtv_landing_return=/cloruro-de-magnesio; path=/; max-age=3600';
+ } catch (e) {}
+
+ window.toggleColasteelFaq = function(btn) {
+ if (!btn) return;
+ var item = btn.closest('.cs-faq-item');
+ if (!item) return;
+ var answer = item.querySelector('.cs-faq-answer');
+ var icon = item.querySelector('.cs-faq-icon');
+ var isOpen = item.classList.contains('is-open');
+
+ document.querySelectorAll('.cs-faq-item.is-open').forEach(function(other) {
+ if (other !== item) {
+ other.classList.remove('is-open', 'border-brand/40', 'shadow-glow');
+ other.classList.add('shadow-soft');
+ var ob = other.querySelector('.cs-faq-btn');
+ var oa = other.querySelector('.cs-faq-answer');
+ var oi = other.querySelector('.cs-faq-icon');
+ if (ob) ob.setAttribute('aria-expanded', 'false');
+ if (oa) oa.style.maxHeight = '0px';
+ if (oi) {
+ oi.style.transform = 'rotate(0deg)';
+ oi.classList.remove('bg-brand', 'text-primary-foreground');
+ oi.classList.add('bg-sky', 'text-brand');
+ }
+ }
+ });
+
+ if (isOpen) {
+ item.classList.remove('is-open', 'border-brand/40', 'shadow-glow');
+ item.classList.add('shadow-soft');
+ btn.setAttribute('aria-expanded', 'false');
+ if (answer) answer.style.maxHeight = '0px';
+ if (icon) {
+ icon.style.transform = 'rotate(0deg)';
+ icon.classList.remove('bg-brand', 'text-primary-foreground');
+ icon.classList.add('bg-sky', 'text-brand');
+ }
+ } else {
+ item.classList.add('is-open', 'border-brand/40', 'shadow-glow');
+ item.classList.remove('shadow-soft');
+ btn.setAttribute('aria-expanded', 'true');
+ if (answer) answer.style.maxHeight = (answer.scrollHeight + 36) + 'px';
+ if (icon) {
+ icon.style.transform = 'rotate(45deg)';
+ icon.classList.remove('bg-sky', 'text-brand');
+ icon.classList.add('bg-brand', 'text-primary-foreground');
+ }
+ }
+ };
+
+ window.switchColasteelTab = function(tab) {
+ var pAntes = document.getElementById('csMobilePanelAntes');
+ var pCon = document.getElementById('csMobilePanelCon');
+ var btnAntes = document.getElementById('csTabBtnAntes');
+ var btnCon = document.getElementById('csTabBtnCon');
+ if (!pAntes || !pCon) return;
+
+ if (tab === 'antes') {
+ pAntes.style.display = 'block';
+ pCon.style.display = 'none';
+ if (btnAntes) {
+ btnAntes.style.setProperty('background-color', 'var(--cs-brand)', 'important');
+ btnAntes.style.setProperty('color', '#ffffff', 'important');
+ btnAntes.style.setProperty('box-shadow', '0 4px 14px rgba(37, 99, 235, 0.35)', 'important');
+ }
+ if (btnCon) {
+ btnCon.style.setProperty('background-color', 'transparent', 'important');
+ btnCon.style.setProperty('color', '#475569', 'important');
+ btnCon.style.setProperty('box-shadow', 'none', 'important');
+ }
+ } else {
+ pAntes.style.display = 'none';
+ pCon.style.display = 'block';
+ if (btnAntes) {
+ btnAntes.style.setProperty('background-color', 'transparent', 'important');
+ btnAntes.style.setProperty('color', '#475569', 'important');
+ btnAntes.style.setProperty('box-shadow', 'none', 'important');
+ }
+ if (btnCon) {
+ btnCon.style.setProperty('background-color', 'var(--cs-brand)', 'important');
+ btnCon.style.setProperty('color', '#ffffff', 'important');
+ btnCon.style.setProperty('box-shadow', '0 4px 14px rgba(37, 99, 235, 0.35)', 'important');
+ }
+ }
+ };
+
+ function initColasteelScrollAnimations() {
+ var root = document.getElementById('landingColasteel');
+ if (!root) return;
+
+ /* 1. Dividir títulos H1 y H2 en palabras interactivas respetando variantes PC/Móvil */
+ var headings = root.querySelectorAll('h1, h2');
+ headings.forEach(function(h) {
+ if (h.getAttribute('data-cs-words-ready') === '1') return;
+ h.setAttribute('data-cs-words-ready', '1');
+ var wordIndex = 0;
+
+ function processNode(node, inheritedGradient, inheritedColor) {
+ if (node.nodeType === 3) {
+ var text = node.nodeValue;
+ if (!text || !text.trim()) return;
+ var parts = text.split(/(\s+)/);
+ var frag = document.createDocumentFragment();
+ parts.forEach(function(part) {
+ if (!part) return;
+ if (/^\s+$/.test(part)) {
+ frag.appendChild(document.createTextNode(part));
+ } else {
+ var span = document.createElement('span');
+ span.className = 'cs-word' + (inheritedGradient ? ' text-gradient' : '');
+ span.style.setProperty('--w-idx', String(wordIndex++));
+ if (inheritedColor && !inheritedGradient) {
+ span.style.color = inheritedColor;
+ }
+ span.textContent = part;
+ frag.appendChild(span);
+ }
+ });
+ node.parentNode.replaceChild(frag, node);
+ } else if (node.nodeType === 1) {
+ if (node.classList.contains('md:hidden') || (node.classList.contains('hidden') && node.classList.contains('md:inline'))) {
+ wordIndex = 0;
+ }
+ var isGrad = inheritedGradient || node.classList.contains('text-gradient');
+ var col = node.style && node.style.color ? node.style.color : inheritedColor;
+ var children = Array.prototype.slice.call(node.childNodes);
+ children.forEach(function(child) {
+ processNode(child, isGrad, col);
+ });
+ }
+ }
+
+ processNode(h, false, '');
+ });
+
+ function setAnim(el, type, stagger) {
+ if (!el || el.hasAttribute('data-cs-anim')) return;
+ el.style.opacity = '';
+ el.style.transform = '';
+ el.setAttribute('data-cs-anim', type);
+ if (stagger !== undefined) {
+ el.style.setProperty('--cs-stagger', String(stagger));
+ }
+ }
+
+ function setTextAnim(el, delayIdx) {
+ if (!el || el.hasAttribute('data-cs-text') || el.hasAttribute('data-cs-words-ready')) return;
+ if (el.closest('.cs-faq-answer') || el.closest('#csOrderModal') || el.closest('#csStickyBar')) return;
+ el.setAttribute('data-cs-text', '1');
+ el.style.setProperty('--cs-t-delay', String(delayIdx || 0));
+ }
+
+ /* 2. Asignar coreografía fluida por sección (Tarjetas + Textos + Subtítulos) */
+ var sections = Array.prototype.slice.call(root.querySelectorAll('section'));
+ sections.forEach(function(sec) {
+ /* Eyebrows y subtítulos de cabecera de cada sección */
+ sec.querySelectorAll('.eyebrow, #seccion-paquetes .mx-auto.mb-10 > span.inline-block').forEach(function(eb) {
+ setTextAnim(eb, 0);
+ });
+ sec.querySelectorAll('.mx-auto.mb-10 > p:not(.eyebrow), [data-testid="lifestyle"] p.mb-8').forEach(function(sub) {
+ setTextAnim(sub, 2);
+ });
+
+ if (sec.getAttribute('data-testid') === 'hero') {
+ var heroGrid = sec.querySelector('.grid');
+ if (heroGrid && heroGrid.children.length >= 2) {
+ setAnim(heroGrid.children[0], 'hero-left', 0);
+ var rightCol = heroGrid.children[1];
+ setTextAnim(rightCol.children[0], 0);
+ var rightItems = rightCol.querySelectorAll('li.glass, [data-testid="hero-price"]');
+ rightItems.forEach(function(el, i) { setAnim(el, 'cascade-up', i); });
+ var trustGrid = rightCol.querySelector('.grid-cols-3');
+ if (trustGrid) setTextAnim(trustGrid, 3);
+ }
+ } else if (sec.getAttribute('data-testid') === 'lifestyle') {
+ var lGrid = sec.querySelector('.grid');
+ if (lGrid && lGrid.children.length >= 2) {
+ setAnim(lGrid.children[0], 'tilt-zoom', 0);
+ setAnim(lGrid.children[1], 'glide-right', 1);
+ }
+ } else if (sec.getAttribute('data-testid') === 'ingredients') {
+ sec.querySelectorAll('.grid > div').forEach(function(el, i) { setAnim(el, 'flip-card', i); });
+ } else if (sec.getAttribute('data-testid') === 'evolution') {
+ setAnim(sec.querySelector('.glass'), 'curtain-chart', 0);
+ sec.querySelectorAll('.rounded-lg.border').forEach(function(el, i) { setTextAnim(el, i + 2); });
+ } else if (sec.id === 'seccion-paquetes') {
+ var kits = sec.querySelectorAll('.grid > div');
+ var order = [1, 0, 2];
+ kits.forEach(function(el, i) { setAnim(el, 'podium-kit', order[i] !== undefined ? order[i] : i); });
+ } else if (sec.id === 'seccion-testimonios') {
+ setAnim(sec.querySelector('.flex.flex-col.gap-4'), 'cascade-up', 0);
+ } else if (sec.getAttribute('data-testid') === 'comparison') {
+ setAnim(sec.querySelector('.max-w-2xl.rounded-3xl'), 'table-rise', 0);
+ sec.querySelectorAll('.contents > div:first-child').forEach(function(row, i) {
+ setTextAnim(row, Math.min(i, 6));
+ });
+ } else if (sec.id === 'seccion-faq') {
+ sec.querySelectorAll('.cs-faq-item').forEach(function(el, i) { setAnim(el, 'faq-slide', Math.min(i, 6)); });
+ } else if (sec.getAttribute('data-testid') === 'final-cta') {
+ var fGrid = sec.querySelector('.grid');
+ if (fGrid && fGrid.children.length >= 2) {
+ setAnim(fGrid.children[0], 'finale-rise', 0);
+ setAnim(fGrid.children[1], 'glide-right', 1);
+ }
+ } else {
+ /* Por qué elegirnos, Sin vs Con Colasteel, 3 Sencillos Pasos, Respaldo y Seguridad */
+ var darkBox = sec.querySelector('.bg-noche-glow.rounded-3xl');
+ var baGrid = sec.querySelector('.md\\:grid.md\\:grid-cols-2');
+ var secShield = sec.querySelector('.size-32');
+
+ if (baGrid && baGrid.children.length >= 2) {
+ setAnim(baGrid.children[0], 'door-left', 0);
+ setAnim(baGrid.children[1], 'door-right', 1);
+ baGrid.querySelectorAll('li').forEach(function(li, idx) { setTextAnim(li, (idx % 4) + 1); });
+ } else if (darkBox) {
+ setAnim(darkBox, 'zoom-3d', 0);
+ darkBox.querySelectorAll('ul > li').forEach(function(li, idx) { setTextAnim(li, idx + 1); });
+ }
+
+ if (secShield) {
+ setAnim(secShield, 'shield-radar', 0);
+ sec.querySelectorAll('.grid.md\\:grid-cols-2 > div').forEach(function(el, i) { setAnim(el, 'cascade-up', i + 1); });
+ }
+
+ sec.querySelectorAll('.grid.grid-cols-2 > div').forEach(function(el, i) { setAnim(el, 'spring-pop', i); });
+ sec.querySelectorAll('.grid.md\\:grid-cols-3 > div').forEach(function(el, i) { setAnim(el, 'wave-step', i); });
+ var stepNote = sec.querySelector('p.mt-8.text-center');
+ if (stepNote) setTextAnim(stepNote, 3);
+ }
+ });
+
+ /* 3. Spotlight sutil que sigue al cursor en tarjetas y bloques */
+ var darkSpotTargets = root.querySelectorAll(
+ '[data-testid="hero"] li.glass, [data-testid="hero-price"], .bg-noche-glow.rounded-3xl, [data-testid="ingredients"] .aspect-square, figure.glass, [data-testid="evolution"] .rounded-lg.border'
+ );
+ darkSpotTargets.forEach(function(el) {
+ el.setAttribute('data-cs-spot', 'dark');
+ el.style.setProperty('--cs-spot-color', 'rgba(56, 189, 248, 0.12)');
+ });
+
+ var lightSpotTargets = root.querySelectorAll(
+ '.bg-card.rounded-3xl, #seccion-paquetes .grid > div, .cs-faq-item'
+ );
+ lightSpotTargets.forEach(function(el) {
+ el.setAttribute('data-cs-spot', 'light');
+ el.style.setProperty('--cs-spot-color', 'rgba(37, 99, 235, 0.065)');
+ });
+
+ if (!window.__csPointerBound && window.matchMedia && window.matchMedia('(pointer: fine)').matches) {
+ window.__csPointerBound = true;
+ document.addEventListener('pointermove', function(e) {
+ var card = e.target && e.target.closest ? e.target.closest('[data-cs-spot]') : null;
+ if (card) {
+ var rect = card.getBoundingClientRect();
+ card.style.setProperty('--mx', (e.clientX - rect.left).toFixed(1) + 'px');
+ card.style.setProperty('--my', (e.clientY - rect.top).toFixed(1) + 'px');
+ }
+ }, { passive: true });
+
+ /* Efecto magnético sutil en botones CTA principales */
+ root.querySelectorAll('.bg-cta-gradient.cs-btn-shine').forEach(function(btn) {
+ btn.addEventListener('pointermove', function(e) {
+ var r = btn.getBoundingClientRect();
+ var dx = ((e.clientX - (r.left + r.width / 2)) / (r.width / 2)) * 3;
+ var dy = ((e.clientY - (r.top + r.height / 2)) / (r.height / 2)) * 2.2;
+ btn.style.setProperty('--mag-x', dx.toFixed(2) + 'px');
+ btn.style.setProperty('--mag-y', dy.toFixed(2) + 'px');
+ }, { passive: true });
+ btn.addEventListener('pointerleave', function() {
+ btn.style.setProperty('--mag-x', '0px');
+ btn.style.setProperty('--mag-y', '0px');
+ }, { passive: true });
+ });
+ }
+
+ /* 4. Observadores de Intersección + Motor 60fps de Scroll Suavizado (Lerp) */
+ var animTargets = Array.prototype.slice.call(root.querySelectorAll('[data-cs-anim]'));
+ var textTargets = Array.prototype.slice.call(root.querySelectorAll('[data-cs-text]'));
+ var wordTargets = Array.prototype.slice.call(headings);
+ var evoSection = root.querySelector('[data-testid="evolution"]');
+ var stepsWrapper = root.querySelector('.cs-steps-wrapper');
+
+ function checkVisibility() {
+ var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+ if (root.offsetParent === null && getComputedStyle(root).display === 'none') return;
+ function isVis(r, ratio) {
+ return (r.width > 0 || r.height > 0) && r.bottom > 0 && r.top < vh * ratio;
+ }
+ wordTargets.forEach(function(h) {
+ if (h.classList.contains('cs-words-in')) return;
+ if (isVis(h.getBoundingClientRect(), 0.90)) h.classList.add('cs-words-in');
+ });
+ textTargets.forEach(function(t) {
+ if (t.classList.contains('cs-text-in')) return;
+ if (isVis(t.getBoundingClientRect(), 0.90)) t.classList.add('cs-text-in');
+ });
+ animTargets.forEach(function(el) {
+ if (el.classList.contains('cs-in-view')) return;
+ if (isVis(el.getBoundingClientRect(), 0.90)) el.classList.add('cs-in-view');
+ });
+ if (evoSection && !evoSection.classList.contains('cs-chart-active')) {
+ if (isVis(evoSection.getBoundingClientRect(), 0.84)) evoSection.classList.add('cs-chart-active');
+ }
+ if (stepsWrapper && !stepsWrapper.classList.contains('cs-steps-active')) {
+ if (isVis(stepsWrapper.getBoundingClientRect(), 0.85)) stepsWrapper.classList.add('cs-steps-active');
+ }
+ }
+
+ if ('IntersectionObserver' in window) {
+ var io = new IntersectionObserver(function(entries) {
+ entries.forEach(function(entry) {
+ if (entry.isIntersecting && (entry.boundingClientRect.width > 0 || entry.boundingClientRect.height > 0)) {
+ var tgt = entry.target;
+ if (tgt.hasAttribute('data-cs-words-ready')) tgt.classList.add('cs-words-in');
+ if (tgt.hasAttribute('data-cs-text')) tgt.classList.add('cs-text-in');
+ if (tgt.hasAttribute('data-cs-anim')) tgt.classList.add('cs-in-view');
+ if (tgt === evoSection) evoSection.classList.add('cs-chart-active');
+ if (tgt === stepsWrapper) stepsWrapper.classList.add('cs-steps-active');
+ }
+ });
+ }, { threshold: 0.08, rootMargin: '0px 0px -35px 0px' });
+
+ wordTargets.forEach(function(h) { io.observe(h); });
+ textTargets.forEach(function(t) { io.observe(t); });
+ animTargets.forEach(function(el) { io.observe(el); });
+ if (evoSection) io.observe(evoSection);
+ if (stepsWrapper) io.observe(stepsWrapper);
+ }
+
+ /* Motor fluido de progreso de lectura + header frosted + parallax sutil */
+ var progressBar = document.getElementById('csScrollProgress');
+ var mainHeader = document.getElementById('csMainHeader');
+ var lifestyleBox = root.querySelector('[data-testid="lifestyle"] .grid > div:first-child');
+ var finalImgBox = root.querySelector('[data-testid="final-cta"] .grid > div:first-child');
+
+ var curProg = 0;
+ var targetProg = 0;
+ var rafId = null;
+
+ function updateFluidScrollTargets() {
+ var scrollTop = window.pageYOffset || document.documentElement.scrollTop || 0;
+ var maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+ targetProg = Math.min(1, Math.max(0, scrollTop / maxScroll));
+
+ if (mainHeader) {
+ if (scrollTop > 20) mainHeader.classList.add('cs-header-scrolled');
+ else mainHeader.classList.remove('cs-header-scrolled');
+ }
+
+ if (!rafId) {
+ rafId = requestAnimationFrame(tickFluidMotion);
+ }
+ }
+
+ function tickFluidMotion() {
+ curProg += (targetProg - curProg) * 0.14;
+ if (progressBar) {
+ progressBar.style.transform = 'scaleX(' + curProg.toFixed(4) + ')';
+ }
+
+ var vh = window.innerHeight || 800;
+ if (lifestyleBox && lifestyleBox.classList.contains('cs-in-view')) {
+ var lr = lifestyleBox.getBoundingClientRect();
+ if (lr.bottom > 0 && lr.top < vh) {
+ var lOffset = ((lr.top + lr.height * 0.5 - vh * 0.5) / vh) * -14;
+ lifestyleBox.style.setProperty('--cs-py', lOffset.toFixed(2) + 'px');
+ }
+ }
+ if (finalImgBox && finalImgBox.classList.contains('cs-in-view')) {
+ var fr = finalImgBox.getBoundingClientRect();
+ if (fr.bottom > 0 && fr.top < vh) {
+ var fOffset = ((fr.top + fr.height * 0.5 - vh * 0.5) / vh) * -12;
+ finalImgBox.style.setProperty('--cs-py', fOffset.toFixed(2) + 'px');
+ }
+ }
+
+ if (Math.abs(targetProg - curProg) > 0.0006) {
+ rafId = requestAnimationFrame(tickFluidMotion);
+ } else {
+ rafId = null;
+ }
+ }
+
+ window.addEventListener('scroll', function() {
+ checkVisibility();
+ setTimeout(checkVisibility, 120);
+ setTimeout(checkVisibility, 450);
+ updateFluidScrollTargets();
+ }, { passive: true });
+ window.addEventListener('resize', function() {
+ checkVisibility();
+ updateFluidScrollTargets();
+ }, { passive: true });
+
+ checkVisibility();
+ updateFluidScrollTargets();
+ setTimeout(checkVisibility, 220);
+ }
+
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', initColasteelScrollAnimations);
+ } else {
+ initColasteelScrollAnimations();
+ }
+ window.addEventListener('load', initColasteelScrollAnimations);
+ document.addEventListener('shopify:section:load', initColasteelScrollAnimations);
+
+ document.addEventListener('shopify:block:select', function(e) {
+ var blockEl = e.target;
+ if (blockEl && blockEl.classList && blockEl.classList.contains('cs-faq-item')) {
+ if (!blockEl.classList.contains('is-open')) {
+ var btn = blockEl.querySelector('.cs-faq-btn');
+ if (btn) window.toggleColasteelFaq(btn);
+ }
+ }
+ if (blockEl && blockEl.scrollIntoView) {
+ blockEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+ }
+ });
+
+ function updateStickyBar() {
+ var bar = document.getElementById('csStickyBar');
+ if (!bar) return;
+ var scrollPos = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+ if (scrollPos > 300) {
+ bar.classList.remove('translate-y-full');
+ } else {
+ bar.classList.add('translate-y-full');
+ }
+ }
+ window.addEventListener('scroll', updateStickyBar, { passive: true });
+ document.addEventListener('scroll', updateStickyBar, { passive: true });
+ window.addEventListener('load', updateStickyBar);
+ updateStickyBar();
+
+ window.openOrderModal = function(pkgId) {
+ if (pkgId) {
+ modalSelectPkg(pkgId);
+ }
+ var modal = document.getElementById('csOrderModal');
+ if (modal) {
+ modal.classList.remove('hidden');
+ document.body.style.overflow = 'hidden';
+ }
+ };
+
+ window.closeOrderModal = function() {
+ var modal = document.getElementById('csOrderModal');
+ if (modal) {
+ modal.classList.add('hidden');
+ document.body.style.overflow = '';
+ }
+ };
+
+ window.modalSelectPkg = function(pkgId) {
+ selectedPackage = pkgId;
+ document.querySelectorAll('.cs-mod-pkg').forEach(function(el) {
+ var isCur = parseInt(el.getAttribute('data-pkg')) === pkgId;
+ var radio = el.querySelector('.cs-mod-radio');
+ if (isCur) {
+ el.classList.add('selected');
+ el.style.backgroundColor = '#182542';
+ el.style.borderColor = '#3b82f6';
+ el.style.borderWidth = '2px';
+ if (radio) {
+ radio.classList.add('checked');
+ radio.style.backgroundColor = '#3b82f6';
+ radio.style.borderColor = '#3b82f6';
+ radio.innerHTML = '<span style="display:block;width:8px;height:8px;border-radius:9999px;background-color:#ffffff;"></span>';
+ }
+ } else {
+ el.classList.remove('selected');
+ el.style.backgroundColor = '#131b2e';
+ el.style.borderColor = '#23304b';
+ el.style.borderWidth = '1.5px';
+ if (radio) {
+ radio.classList.remove('checked');
+ radio.style.backgroundColor = 'transparent';
+ radio.style.borderColor = 'rgba(255, 255, 255, 0.4)';
+ radio.innerHTML = '';
+ }
+ }
+ });
+ };
+
+ window.goToOfficialCheckout = function() {
+ try {
+ sessionStorage.setItem('wtv_landing_return', '/cloruro-de-magnesio');
+ localStorage.setItem('wtv_landing_return', '/cloruro-de-magnesio');
+ sessionStorage.setItem('wtv_checkout_source', '/cloruro-de-magnesio');
+ localStorage.setItem('wtv_checkout_source', '/cloruro-de-magnesio');
+ sessionStorage.setItem('wtv_in_checkout', 'true');
+ localStorage.setItem('wtv_in_checkout', 'true');
+ sessionStorage.setItem('wtv_checkout_time', Date.now().toString());
+ localStorage.setItem('wtv_checkout_time', Date.now().toString());
+ document.cookie = 'wtv_landing_return=/cloruro-de-magnesio; path=/; max-age=3600';
+ document.cookie = 'wtv_in_checkout=true; path=/; max-age=3600';
+ } catch (e) {}
+
+ var selectedEl = document.querySelector('.cs-mod-pkg.selected');
+ var variantId = (selectedEl && selectedEl.getAttribute('data-variant')) || packageVariants[selectedPackage] || packageVariants[2] || '46782984356014';
+ var btn = document.getElementById('csModalCheckoutBtn');
+ if (btn) {
+ btn.innerHTML = '<span>PROCESANDO PEDIDO...</span>';
+ btn.style.opacity = '0.85';
+ btn.style.pointerEvents = 'none';
+ }
+ window.location.href = '/cart/' + variantId + ':1?checkout';
+ };
+})();
+</script>
+
+{% schema %}
+{
+ "name": "Landing Colasteel Canva",
+ "tag": "section",
+ "class": "section-landing-colasteel-replica",
+ "settings": [
+ {
+ "type": "header",
+ "content": " 1. Paleta de Colores (Estilo Canva)"
+ },
+ {
+ "type": "color",
+ "id": "color_bg_dark",
+ "label": "Fondo Secciones Oscuras (Noche)",
+ "default": "#030712"
+ },
+ {
+ "type": "color",
+ "id": "color_bg_light",
+ "label": "Fondo Secciones Claras (Hielo)",
+ "default": "#f0f7ff"
+ },
+ {
+ "type": "color",
+ "id": "color_bg_kits",
+ "label": "Fondo Sección Kits",
+ "default": "#f1f5f9"
+ },
+ {
+ "type": "color",
+ "id": "color_brand",
+ "label": "Color Primario de Marca (Azul)",
+ "default": "#2563eb"
+ },
+ {
+ "type": "color",
+ "id": "color_cyan",
+ "label": "Color Acento Luminoso (Cian)",
+ "default": "#38bdf8"
+ },
+ {
+ "type": "color",
+ "id": "color_text_dark",
+ "label": "Texto Títulos en Fondo Claro",
+ "default": "#0f172a"
+ },
+ {
+ "type": "color",
+ "id": "color_text_light",
+ "label": "Texto Títulos en Fondo Oscuro",
+ "default": "#f8fafc"
+ },
+ {
+ "type": "color",
+ "id": "color_cta_start",
+ "label": "Botón Principal CTA (Inicio Degradado)",
+ "default": "#10b981"
+ },
+ {
+ "type": "color",
+ "id": "color_cta_end",
+ "label": "Botón Principal CTA (Fin Degradado)",
+ "default": "#059669"
+ },
+ {
+ "type": "color",
+ "id": "color_cta_text",
+ "label": "Texto de Botones CTA",
+ "default": "#ffffff"
+ },
+ {
+ "type": "color",
+ "id": "color_btn_dark",
+ "label": "Botón Secundario Oscuro (Kits 1 y 3)",
+ "default": "#0c1324"
+ },
+ {
+ "type": "color",
+ "id": "color_savings",
+ "label": "Texto de Ahorro (Verde)",
+ "default": "#16a34a"
+ },
+ {
+ "type": "header",
+ "content": " 2. Tipografías, Tamaños y Espaciados"
+ },
+ {
+ "type": "select",
+ "id": "font_heading",
+ "label": "Fuente de Títulos y Botones",
+ "default": "Plus Jakarta Sans",
+ "options": [
+ {
+ "value": "Plus Jakarta Sans",
+ "label": "Plus Jakarta Sans (Original)"
+ },
+ {
+ "value": "Montserrat",
+ "label": "Montserrat (Moderna Geométrica)"
+ },
+ {
+ "value": "Poppins",
+ "label": "Poppins (Redondeada Limpia)"
+ },
+ {
+ "value": "Outfit",
+ "label": "Outfit (Tech Premium)"
+ },
+ {
+ "value": "Playfair Display",
+ "label": "Playfair Display (Editorial)"
+ },
+ {
+ "value": "Arsenal",
+ "label": "Arsenal (World TV Clásica)"
+ },
+ {
+ "value": "Inter",
+ "label": "Inter (Minimalista)"
+ }
+ ]
+ },
+ {
+ "type": "select",
+ "id": "font_body",
+ "label": "Fuente de Párrafos y Textos",
+ "default": "Inter",
+ "options": [
+ {
+ "value": "Inter",
+ "label": "Inter (Original)"
+ },
+ {
+ "value": "Plus Jakarta Sans",
+ "label": "Plus Jakarta Sans"
+ },
+ {
+ "value": "DM Sans",
+ "label": "DM Sans"
+ },
+ {
+ "value": "Poppins",
+ "label": "Poppins"
+ },
+ {
+ "value": "Assistant",
+ "label": "Assistant (World TV)"
+ },
+ {
+ "value": "Roboto",
+ "label": "Roboto"
+ }
+ ]
+ },
+ {
+ "type": "range",
+ "id": "h1_size_pc",
+ "min": 32,
+ "max": 68,
+ "step": 1,
+ "unit": "px",
+ "label": "Tamaño Título Principal Hero (PC)",
+ "default": 52
+ },
+ {
+ "type": "range",
+ "id": "h1_size_mob",
+ "min": 22,
+ "max": 42,
+ "step": 1,
+ "unit": "px",
+ "label": "Tamaño Título Principal Hero (Móvil)",
+ "default": 28
+ },
+ {
+ "type": "range",
+ "id": "h2_size_pc",
+ "min": 28,
+ "max": 60,
+ "step": 1,
+ "unit": "px",
+ "label": "Tamaño Títulos de Sección H2 (PC)",
+ "default": 48
+ },
+ {
+ "type": "range",
+ "id": "h2_size_mob",
+ "min": 22,
+ "max": 40,
+ "step": 1,
+ "unit": "px",
+ "label": "Tamaño Títulos de Sección H2 (Móvil)",
+ "default": 30
+ },
+ {
+ "type": "range",
+ "id": "body_size",
+ "min": 13,
+ "max": 20,
+ "step": 1,
+ "unit": "px",
+ "label": "Tamaño Base de Párrafos",
+ "default": 16
+ },
+ {
+ "type": "range",
+ "id": "card_radius",
+ "min": 8,
+ "max": 40,
+ "step": 2,
+ "unit": "px",
+ "label": "Redondeo de Tarjetas (Border Radius)",
+ "default": 24
+ },
+ {
+ "type": "range",
+ "id": "section_py",
+ "min": 32,
+ "max": 120,
+ "step": 4,
+ "unit": "px",
+ "label": "Espaciado Vertical de Secciones (PC)",
+ "default": 88
+ },
+ {
+ "type": "checkbox",
+ "id": "enable_animations",
+ "label": "Activar Animaciones de Scroll y Brillo CTA",
+ "default": true
+ },
+ {
+ "type": "header",
+ "content": " 3. Mostrar / Ocultar Secciones"
+ },
+ {
+ "type": "checkbox",
+ "id": "show_topbar",
+ "label": "Mostrar Barra Superior Animada (Topbar)",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_header",
+ "label": "Mostrar Encabezado con Logo",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_hero",
+ "label": "Mostrar Sección 1: Hero Principal",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_why",
+ "label": "Mostrar Sección 2: Por Qué Elegirnos + Garantías",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_before_after",
+ "label": "Mostrar Sección 3: Sin vs Con Colasteel",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_lifestyle",
+ "label": "Mostrar Sección 4: Vida en Movimiento",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_ingredients",
+ "label": "Mostrar Sección 5: 5 Ingredientes Activos",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_steps",
+ "label": "Mostrar Sección 6: 3 Sencillos Pasos",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_evolution",
+ "label": "Mostrar Sección 7: Gráfico de Evolución",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_kits",
+ "label": "Mostrar Sección 8: Kits de Tratamiento",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_reviews",
+ "label": "Mostrar Sección 9: Testimonios de Clientes",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_comparison",
+ "label": "Mostrar Sección 10: Tabla Comparativa",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_security",
+ "label": "Mostrar Sección 11: Respaldo y Seguridad",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_faq",
+ "label": "Mostrar Sección 12: Preguntas Frecuentes (FAQ)",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_final_cta",
+ "label": "Mostrar Sección 13: Llamado a la Acción Final",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "show_sticky_bar",
+ "label": "Mostrar Barra Flotante Inferior al hacer Scroll",
+ "default": true
+ },
+ {
+ "type": "header",
+ "content": " 4. Barra Superior, Logo y Hero Principal"
+ },
+ {
+ "type": "text",
+ "id": "topbar_text",
+ "label": "Texto de Barra Superior (Marquesina)",
+ "default": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · REGISTRO INVIMA RSA-0012879-2021 ·"
+ },
+ {
+ "type": "image_picker",
+ "id": "logo_img",
+ "label": "Logo Encabezado y Footer (Opcional)"
+ },
+ {
+ "type": "range",
+ "id": "logo_height",
+ "min": 24,
+ "max": 72,
+ "step": 2,
+ "unit": "px",
+ "label": "Altura Máxima del Logo",
+ "default": 38
+ },
+ {
+ "type": "image_picker",
+ "id": "hero_image",
+ "label": "Imagen Principal del Hero (Reemplazable)"
+ },
+ {
+ "type": "text",
+ "id": "hero_rating",
+ "label": "Calificación Estrellas Hero",
+ "default": "4.9/5"
+ },
+ {
+ "type": "text",
+ "id": "hero_reviews_count",
+ "label": "Texto Clientes Felices Hero",
+ "default": "· +14.800 clientes felices"
+ },
+ {
+ "type": "text",
+ "id": "hero_invima_badge",
+ "label": "Sello INVIMA Hero",
+ "default": "INVIMA RSA-0012879-2021"
+ },
+ {
+ "type": "text",
+ "id": "hero_title_highlight_pc",
+ "label": "Título Hero PC (Parte Destacada en Azul/Cian)",
+ "default": "Recupera tu flexibilidad y bienestar:"
+ },
+ {
+ "type": "text",
+ "id": "hero_title_rest_pc",
+ "label": "Título Hero PC (Continuación)",
+ "default": "la solución líquida con Cloruro de Magnesio y Colágeno diseñada para tu día a día"
+ },
+ {
+ "type": "text",
+ "id": "hero_title_highlight_mob",
+ "label": "Título Hero Móvil (Parte Destacada)",
+ "default": "Recupera tu flexibilidad:"
+ },
+ {
+ "type": "text",
+ "id": "hero_title_rest_mob",
+ "label": "Título Hero Móvil (Continuación)",
+ "default": "Cloruro de Magnesio y Colágeno Líquido"
+ },
+ {
+ "type": "textarea",
+ "id": "hero_desc_mob",
+ "label": "Descripción Corta Hero (Móvil)",
+ "default": "Fórmula sinérgica 100% líquida con Cloruro de Magnesio y Colágeno Hidrolizado que acompaña tus articulaciones todos los días. Sin polvos ni cápsulas."
+ },
+ {
+ "type": "text",
+ "id": "hero_benefits_eyebrow",
+ "label": "Subtítulo sobre Beneficios Hero",
+ "default": "BENEFICIOS"
+ },
+ {
+ "type": "text",
+ "id": "hero_price_label",
+ "label": "Etiqueta Caja de Precio Hero",
+ "default": "Precio de lanzamiento"
+ },
+ {
+ "type": "text",
+ "id": "hero_price_main",
+ "label": "Precio Principal Hero",
+ "default": "$101.031"
+ },
+ {
+ "type": "text",
+ "id": "hero_price_compare",
+ "label": "Precio Anterior Tachado Hero",
+ "default": "$127.500"
+ },
+ {
+ "type": "text",
+ "id": "hero_discount_badge",
+ "label": "Etiqueta Descuento Hero",
+ "default": "-21%"
+ },
+ {
+ "type": "text",
+ "id": "hero_savings_text",
+ "label": "Texto de Ahorro Hero",
+ "default": "Ahorras $26.469"
+ },
+ {
+ "type": "text",
+ "id": "hero_shipping_note",
+ "label": "Nota Envío junto al Ahorro Hero",
+ "default": "Despacho prioritario · Pagas en efectivo"
+ },
+ {
+ "type": "text",
+ "id": "hero_cta_text",
+ "label": "Texto Botón CTA Hero",
+ "default": "Pedir ahora · Paga al recibir en casa"
+ },
+ {
+ "type": "header",
+ "content": "5. Por Qué Elegirnos y Lifestyle"
+ },
+ {
+ "type": "text",
+ "id": "why_eyebrow",
+ "label": "Etiqueta Superior (Por Qué Elegirnos)",
+ "default": "POR QUÉ ELEGIRNOS"
+ },
+ {
+ "type": "text",
+ "id": "why_title",
+ "label": "Título (Por Qué Elegirnos)",
+ "default": "La ventaja definitiva para tu"
+ },
+ {
+ "type": "text",
+ "id": "why_title_highlight",
+ "label": "Título Destacado (Por Qué Elegirnos)",
+ "default": "salud articular"
+ },
+ {
+ "type": "text",
+ "id": "why_subtitle",
+ "label": "Subtítulo (Por Qué Elegirnos)",
+ "default": "Miles de hogares en Colombia comprueban su efectividad a diario."
+ },
+ {
+ "type": "text",
+ "id": "ba_eyebrow",
+ "label": "Etiqueta Superior (¿Te Identificas?)",
+ "default": "¿TE IDENTIFICAS?"
+ },
+ {
+ "type": "text",
+ "id": "ba_title",
+ "label": "Título (¿Te Identificas?)",
+ "default": "¿Sientes que el desgaste frena tus días?"
+ },
+ {
+ "type": "textarea",
+ "id": "ba_subtitle",
+ "label": "Subtítulo (¿Te Identificas?)",
+ "default": "Colasteel fue formulado para ayudarte a superar las molestias constantes en rodillas, hombros, espalda y manos."
+ },
+ {
+ "type": "image_picker",
+ "id": "lifestyle_image",
+ "label": "Imagen Sección Vida en Movimiento"
+ },
+ {
+ "type": "text",
+ "id": "lifestyle_eyebrow",
+ "label": "Etiqueta Superior (Vida en Movimiento)",
+ "default": "VIDA EN MOVIMIENTO"
+ },
+ {
+ "type": "text",
+ "id": "lifestyle_title",
+ "label": "Título (Vida en Movimiento)",
+ "default": "Redescubre el placer de"
+ },
+ {
+ "type": "text",
+ "id": "lifestyle_title_highlight",
+ "label": "Título Destacado (Vida en Movimiento)",
+ "default": "moverte a tu ritmo"
+ },
+ {
+ "type": "textarea",
+ "id": "lifestyle_desc",
+ "label": "Párrafo (Vida en Movimiento)",
+ "default": "Caminar sin temor, disfrutar cada salida con los tuyos y retomar tus proyectos cotidianos. Bríndale a tus cartílagos y huesos los nutrientes necesarios para estar activos."
+ },
+ {
+ "type": "text",
+ "id": "lifestyle_cta",
+ "label": "Botón CTA (Vida en Movimiento)",
+ "default": "QUIERO RECUPERAR MI MOVILIDAD"
+ },
+ {
+ "type": "header",
+ "content": " 6. Ingredientes, Pasos, Evolución y Kits"
+ },
+ {
+ "type": "text",
+ "id": "ing_eyebrow",
+ "label": "Etiqueta Superior (Ingredientes)",
+ "default": "FÓRMULA SINÉRGICA"
+ },
+ {
+ "type": "text",
+ "id": "ing_title",
+ "label": "Título (Ingredientes)",
+ "default": "El poder activo en"
+ },
+ {
+ "type": "text",
+ "id": "ing_title_highlight",
+ "label": "Título Destacado (Ingredientes)",
+ "default": "cada toma diaria"
+ },
+ {
+ "type": "textarea",
+ "id": "ing_subtitle",
+ "label": "Subtítulo (Ingredientes)",
+ "default": "Una combinación magistral de micronutrientes biodisponibles que trabajan en sinergia para revitalizar y proteger tus tejidos conectivos."
+ },
+ {
+ "type": "text",
+ "id": "steps_title",
+ "label": "Título (3 Sencillos Pasos)",
+ "default": "3 sencillos pasos en tu día"
+ },
+ {
+ "type": "text",
+ "id": "evo_title",
+ "label": "Título (Gráfico de Evolución)",
+ "default": "Así evoluciona tu experiencia con"
+ },
+ {
+ "type": "text",
+ "id": "kits_eyebrow",
+ "label": "Etiqueta Superior (Kits)",
+ "default": "SELECCIONA TU TRATAMIENTO"
+ },
+ {
+ "type": "text",
+ "id": "kits_title",
+ "label": "Título Principal (Kits)",
+ "default": "Kits de Colasteel con"
+ },
+ {
+ "type": "text",
+ "id": "kits_title_highlight",
+ "label": "Título Destacado Azul (Kits)",
+ "default": "Envío Incluido"
+ },
+ {
+ "type": "text",
+ "id": "kits_subtitle",
+ "label": "Subtítulo (Kits)",
+ "default": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta"
+ },
+ {
+ "type": "range",
+ "id": "kit_img_height",
+ "min": 110,
+ "max": 240,
+ "step": 5,
+ "unit": "px",
+ "label": "Altura de Foto de Frascos en Kits",
+ "default": 160
+ },
+ {
+ "type": "header",
+ "content": "⭐ 7. Reseñas, Comparativa, FAQ, CTA Final y Modal"
+ },
+ {
+ "type": "text",
+ "id": "reviews_summary",
+ "label": "Resumen Superior de Reseñas",
+ "default": "4.9/5 · Más de 14.800 clientes felices en toda Colombia"
+ },
+ {
+ "type": "text",
+ "id": "reviews_title",
+ "label": "Título de Reseñas",
+ "default": "Voces reales de personas que recuperaron su"
+ },
+ {
+ "type": "text",
+ "id": "comp_title",
+ "label": "Título Tabla Comparativa",
+ "default": "¿Por qué Colasteel supera a los suplementos comunes?"
+ },
+ {
+ "type": "text",
+ "id": "faq_title",
+ "label": "Título Preguntas Frecuentes (FAQ)",
+ "default": "Preguntas habituales sobre Colasteel"
+ },
+ {
+ "type": "image_picker",
+ "id": "final_cta_image",
+ "label": "Imagen Frascos CTA Final (Opcional)"
+ },
+ {
+ "type": "text",
+ "id": "final_cta_title",
+ "label": "Título CTA Final",
+ "default": "Regálale a tu cuerpo la"
+ },
+ {
+ "type": "text",
+ "id": "final_cta_highlight",
+ "label": "Título Destacado CTA Final",
+ "default": "libertad de moverte sin dolor"
+ },
+ {
+ "type": "textarea",
+ "id": "footer_legal",
+ "label": "Texto Legal del Footer",
+ "default": "Suplemento dietario. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. No recomendado en embarazo, lactancia ni menores de edad. Reg. San. INVIMA RSA-0012879-2021."
+ },
+ {
+ "type": "text",
+ "id": "whatsapp_number",
+ "label": "Número de WhatsApp Oficial (con código país 57)",
+ "default": "573170662156"
+ },
+ {
+ "type": "checkbox",
+ "id": "preview_modal",
+ "label": " Vista Previa de Ventana Modal de Compra en el ",
+ "default": false
+ }
+ ],
+ "blocks": [
+ {
+ "type": "hero_benefit",
+ "name": " Beneficio del Hero",
+ "settings": [
+ {
+ "type": "select",
+ "id": "icon",
+ "label": "Ícono del Beneficio",
+ "default": "bone",
+ "options": [
+ {
+ "value": "bone",
+ "label": "Articulación / Hueso"
+ },
+ {
+ "value": "utensils",
+ "label": "Cuchara / Dosis Diaria"
+ },
+ {
+ "value": "badge",
+ "label": "Sello Verificado INVIMA"
+ },
+ {
+ "value": "leaf",
+ "label": "Hoja Natural / Uva"
+ },
+ {
+ "value": "shield",
+ "label": "Escudo de Protección"
+ },
+ {
+ "value": "droplet",
+ "label": "Gota Líquida"
+ },
+ {
+ "value": "check",
+ "label": "Check de Confirmación"
+ }
+ ]
+ },
+ {
+ "type": "text",
+ "id": "title",
+ "label": "Texto Principal del Beneficio",
+ "default": "Protege y flexibiliza tus articulaciones"
+ },
+ {
+ "type": "text",
+ "id": "subtitle",
+ "label": "Subtítulo Opcional"
+ }
+ ]
+ },
+ {
+ "type": "guarantee_card",
+ "name": " Tarjeta de Garantía",
+ "settings": [
+ {
+ "type": "select",
+ "id": "icon",
+ "label": "Ícono",
+ "default": "truck",
+ "options": [
+ {
+ "value": "truck",
+ "label": "Camión de Envío"
+ },
+ {
+ "value": "banknote",
+ "label": "Billete / Pago Efectivo"
+ },
+ {
+ "value": "shield",
+ "label": "Escudo Calidad INVIMA"
+ },
+ {
+ "value": "message",
+ "label": "Burbuja WhatsApp VIP"
+ }
+ ]
+ },
+ {
+ "type": "text",
+ "id": "title",
+ "label": "Título de Garantía",
+ "default": "Cobertura total"
+ },
+ {
+ "type": "text",
+ "id": "desc",
+ "label": "Descripción",
+ "default": "Despacho con número de guía"
+ }
+ ]
+ },
+ {
+ "type": "before_after_item",
+ "name": " Punto Sin vs Con",
+ "settings": [
+ {
+ "type": "select",
+ "id": "side",
+ "label": "Columna",
+ "default": "con",
+ "options": [
+ {
+ "value": "sin",
+ "label": " Sin Colasteel (Antes)"
+ },
+ {
+ "value": "con",
+ "label": " Con Colasteel (Después)"
+ }
+ ]
+ },
+ {
+ "type": "text",
+ "id": "text",
+ "label": "Texto del Punto",
+ "default": "Mañanas ágiles, sin articulaciones tensas ni malestar al despertar"
+ }
+ ]
+ },
+ {
+ "type": "ingredient_card",
+ "name": " Ingrediente Activo",
+ "settings": [
+ {
+ "type": "image_picker",
+ "id": "image",
+ "label": "Foto del Ingrediente (Opcional, reemplaza la ori"
+ },
+ {
+ "type": "text",
+ "id": "default_asset",
+ "label": "Archivo Asset por Defecto",
+ "default": "cloruro.png"
+ },
+ {
+ "type": "text",
+ "id": "title",
+ "label": "Nombre del Ingrediente",
+ "default": "Cloruro de Magnesio"
+ },
+ {
+ "type": "textarea",
+ "id": "desc",
+ "label": "Descripción y Beneficio",
+ "default": "Mineral maestro que fija el calcio óseo, previene calambres nocturnos y disuelve la sobrecarga muscular acumulada."
+ }
+ ]
+ },
+ {
+ "type": "step_card",
+ "name": " Paso de Consumo",
+ "settings": [
+ {
+ "type": "text",
+ "id": "step_number",
+ "label": "Número del Paso",
+ "default": "1"
+ },
+ {
+ "type": "text",
+ "id": "step_label",
+ "label": "Etiqueta (ej. PASO 1)",
+ "default": "Paso 1"
+ },
+ {
+ "type": "textarea",
+ "id": "desc",
+ "label": "Instrucción del Paso",
+ "default": "Dosis diaria: 1 cucharada (15 ml) por la mañana."
+ }
+ ]
+ },
+ {
+ "type": "evo_card",
+ "name": " Hito de Evolución",
+ "settings": [
+ {
+ "type": "text",
+ "id": "time_label",
+ "label": "Etiqueta de Tiempo (ej. Semana 1)",
+ "default": "Semana 1"
+ },
+ {
+ "type": "textarea",
+ "id": "desc",
+ "label": "Descripción del Progreso",
+ "default": "Sientes alivio en la tensión muscular y articulaciones más descansadas"
+ }
+ ]
+ },
+ {
+ "type": "kit_package",
+ "name": " Kit / Paquete de Venta",
+ "settings": [
+ {
+ "type": "number",
+ "id": "pkg_id",
+ "label": "Número de Kit (1, 2, 3...)",
+ "default": 1
+ },
+ {
+ "type": "text",
+ "id": "variant_id",
+ "label": "ID de Variante de Shopify para Checkout",
+ "default": "46782984323246"
+ },
+ {
+ "type": "checkbox",
+ "id": "is_featured",
+ "label": "Destacar como Kit Recomendado (Borde Azul)",
+ "default": false
+ },
+ {
+ "type": "text",
+ "id": "badge_text",
+ "label": "Texto de Etiqueta Superior (Badge)",
+ "default": "OPCIÓN INDIVIDUAL · 30 DÍAS"
+ },
+ {
+ "type": "color",
+ "id": "badge_bg",
+ "label": "Color de Fondo de Etiqueta",
+ "default": "#f1f5f9"
+ },
+ {
+ "type": "color",
+ "id": "badge_color",
+ "label": "Color de Texto de Etiqueta",
+ "default": "#334155"
+ },
+ {
+ "type": "text",
+ "id": "title",
+ "label": "Título del Kit",
+ "default": "1 Frasco Colasteel"
+ },
+ {
+ "type": "text",
+ "id": "subtitle",
+ "label": "Subtítulo / Duración",
+ "default": "Fase de inicio para 30 tomas (500 ml)"
+ },
+ {
+ "type": "image_picker",
+ "id": "image",
+ "label": "Foto Personalizada del Kit (Opcional)"
+ },
+ {
+ "type": "text",
+ "id": "default_asset",
+ "label": "Imagen Asset por Defecto",
+ "default": "cloruro_pkg_1.png"
+ },
+ {
+ "type": "text",
+ "id": "price",
+ "label": "Precio de Venta",
+ "default": "$101.031"
+ },
+ {
+ "type": "text",
+ "id": "compare_price",
+ "label": "Precio Anterior Tachado",
+ "default": "$127.500"
+ },
+ {
+ "type": "text",
+ "id": "savings_text",
+ "label": "Texto de Ahorro en Verde",
+ "default": "Ahorras $26.469 (21% OFF)"
+ },
+ {
+ "type": "text",
+ "id": "btn_text",
+ "label": "Texto del Botón",
+ "default": "COMPRAR AHORA"
+ },
+ {
+ "type": "select",
+ "id": "btn_style",
+ "label": "Estilo del Botón",
+ "default": "dark",
+ "options": [
+ {
+ "value": "green",
+ "label": "Verde Brillante (Recomendado)"
+ },
+ {
+ "value": "dark",
+ "label": "Azul Noche Oscuro"
+ }
+ ]
+ },
+ {
+ "type": "text",
+ "id": "modal_title",
+ "label": "Título en la Ventana Modal",
+ "default": "1 Frasco Individual"
+ },
+ {
+ "type": "text",
+ "id": "modal_subtitle",
+ "label": "Subtítulo en la Ventana Modal",
+ "default": "Tratamiento para 30 días · 30 tomas (500 ml)"
+ },
+ {
+ "type": "color",
+ "id": "modal_sub_color",
+ "label": "Color del Subtítulo en Modal",
+ "default": "#94a3b8"
+ }
+ ]
+ },
+ {
+ "type": "review_item",
+ "name": " Comentario / Reseña",
+ "settings": [
+ {
+ "type": "select",
+ "id": "row_num",
+ "label": "Fila del Carrusel",
+ "default": "1",
+ "options": [
+ {
+ "value": "1",
+ "label": "Fila Superior (Movimiento Izquierda)"
+ },
+ {
+ "value": "2",
+ "label": "Fila Inferior (Movimiento Derecha)"
+ }
+ ]
+ },
+ {
+ "type": "range",
+ "id": "stars",
+ "min": 1,
+ "max": 5,
+ "step": 0.1,
+ "label": "Cantidad de Estrellas",
+ "default": 5
+ },
+ {
+ "type": "text",
+ "id": "author",
+ "label": "Nombre del Cliente",
+ "default": "Hernando Patiño"
+ },
+ {
+ "type": "text",
+ "id": "city",
+ "label": "Ciudad / Verificación",
+ "default": "Cliente verificado · Medellín"
+ },
+ {
+ "type": "textarea",
+ "id": "quote",
+ "label": "Comentario del Cliente",
+ "default": "“Subir las escaleras de mi segundo piso era un suplicio para mis tobillos. Llevo un mes tomando mi copita cada mañana y ahora bajo a caminar al parque sin esa rigidez que me frenaba.”"
+ },
+ {
+ "type": "image_picker",
+ "id": "avatar",
+ "label": "Foto de Perfil Propia (Opcional)"
+ },
+ {
+ "type": "select",
+ "id": "avatar_preset",
+ "label": "Foto Realista Predefinida (si no subes una propia)",
+ "default": "person_man1",
+ "options": [
+ {
+ "value": "person_man1",
+ "label": "Hombre Colombiano Sonriente"
+ },
+ {
+ "value": "pet_dog1",
+ "label": "Perro Golden Retriever (Mascota)"
+ },
+ {
+ "value": "family1",
+ "label": "Familia en Atardecer"
+ },
+ {
+ "value": "landscape_mountain",
+ "label": "Paisaje Montañas de Colombia"
+ },
+ {
+ "value": "person_senior_woman",
+ "label": "Señora Mayor Sonriente"
+ },
+ {
+ "value": "person_woman1",
+ "label": "Mujer Joven Sonriente"
+ },
+ {
+ "value": "pet_cat1",
+ "label": "Gato Doméstico (Mascota)"
+ },
+ {
+ "value": "person_senior_man",
+ "label": "Hombre Mayor con Gafas"
+ },
+ {
+ "value": "landscape_beach",
+ "label": "Paisaje Playa y Mar"
+ },
+ {
+ "value": "person_man2",
+ "label": "Hombre Adulto al Aire Libre"
+ },
+ {
+ "value": "pet_dog2",
+ "label": "Perrito Pug (Mascota)"
+ },
+ {
+ "value": "person_woman2",
+ "label": "Mujer Profesional Sonriente"
+ }
+ ]
+ }
+ ]
+ },
+ {
+ "type": "table_row",
+ "name": " Fila Tabla Comparativa",
+ "settings": [
+ {
+ "type": "text",
+ "id": "feature",
+ "label": "Característica a Comparar",
+ "default": "Fórmula 100% líquida de absorción inmediata"
+ },
+ {
+ "type": "checkbox",
+ "id": "colasteel_has",
+ "label": "Colasteel lo tiene (Check Verde)",
+ "default": true
+ },
+ {
+ "type": "checkbox",
+ "id": "other_has",
+ "label": "Cápsulas comunes lo tienen",
+ "default": false
+ }
+ ]
+ },
+ {
+ "type": "security_item",
+ "name": " Tarjeta de Seguridad",
+ "settings": [
+ {
+ "type": "select",
+ "id": "icon",
+ "label": "Ícono",
+ "default": "package",
+ "options": [
+ {
+ "value": "package",
+ "label": "Caja / Paquete"
+ },
+ {
+ "value": "coins",
+ "label": "Pago Contra Entrega"
+ },
+ {
+ "value": "shield",
+ "label": "Escudo de Garantía"
+ },
+ {
+ "value": "truck",
+ "label": "Camión Transportador"
+ }
+ ]
+ },
+ {
+ "type": "text",
+ "id": "title",
+ "label": "Título",
+ "default": "Despacho prioritario a todo Colombia"
+ },
+ {
+ "type": "textarea",
+ "id": "desc",
+ "label": "Descripción",
+ "default": "Despacho rápido y seguro con número de guía a toda Colombia."
+ }
+ ]
+ },
+ {
+ "type": "faq_question",
+ "name": " Pregunta Frecuente FAQ",
+ "settings": [
+ {
+ "type": "text",
+ "id": "question",
+ "label": "Pregunta",
+ "default": "¿Qué beneficios específicos aporta la fórmula de Colasteel?"
+ },
+ {
+ "type": "textarea",
+ "id": "answer",
+ "label": "Respuesta Desplegable",
+ "default": "Es un tratamiento líquido de alta biodisponibilidad que combina Cloruro de Magnesio puro, Colágeno Hidrolizado, Complejo B y extractos naturales para cuidar articulaciones, huesos y músculos."
+ },
+ {
+ "type": "checkbox",
+ "id": "open_default",
+ "label": "Mostrar Abierta por Defecto",
+ "default": false
+ }
+ ]
+ },
+ {
+ "type": "canva_free_block",
+ "name": " Bloque Libre Canva",
+ "settings": [
+ {
+ "type": "select",
+ "id": "position",
+ "label": "Ubicación del Bloque en la Página",
+ "default": "after_kits",
+ "options": [
+ {
+ "value": "after_hero",
+ "label": "Debajo del Hero Principal"
+ },
+ {
+ "value": "after_why",
+ "label": "Debajo de Por Qué Elegirnos"
+ },
+ {
+ "value": "after_ingredients",
+ "label": "Debajo de Ingredientes"
+ },
+ {
+ "value": "after_kits",
+ "label": "Debajo de Kits de Tratamiento"
+ },
+ {
+ "value": "before_final_cta",
+ "label": "Antes del Llamado a la Acción Final"
+ }
+ ]
+ },
+ {
+ "type": "color",
+ "id": "bg_color",
+ "label": "Color de Fondo de la Sección",
+ "default": "#070b14"
+ },
+ {
+ "type": "color",
+ "id": "text_color",
+ "label": "Color del Texto",
+ "default": "#f8fafc"
+ },
+ {
+ "type": "text",
+ "id": "eyebrow",
+ "label": "Etiqueta Superior (Opcional)",
+ "default": "INFORMACIÓN DESTACADA"
+ },
+ {
+ "type": "text",
+ "id": "title",
+ "label": "Título del Bloque Libre",
+ "default": "Título Personalizable Estilo Canva"
+ },
+ {
+ "type": "textarea",
+ "id": "text",
+ "label": "Párrafo o Contenido",
+ "default": "Agrega aquí cualquier texto, promoción, aviso especial, imagen o banner adicional que quieras mostrar en tu landing page."
+ },
+ {
+ "type": "image_picker",
+ "id": "image",
+ "label": "Imagen del Bloque (Opcional)"
+ },
+ {
+ "type": "text",
+ "id": "btn_text",
+ "label": "Texto del Botón (Dejar vacío para ocultar)",
+ "default": "PEDIR AHORA · PAGA EN CASA"
+ }
+ ]
+ }
+ ],
+ "presets": [
+ {
+ "name": "Landing Colasteel Canva"
+ }
+ ]
+}
+{% endschema %}

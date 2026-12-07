@@ -15,7 +15,7 @@
         {% if section.settings.footer_logo != blank %}
           <img src="{{ section.settings.footer_logo | image_url: width: 350 }}" alt="World TV" class="footer-logo" style="max-width: {{ section.settings.footer_logo_width | default: 160 }}px;" width="451" height="256" loading="lazy" decoding="async">
         {% else %}
-          <img src="{{ 'logo.png' | asset_url }}" alt="World TV" class="footer-logo" style="max-width: {{ section.settings.footer_logo_width | default: 160 }}px;" width="451" height="256" loading="lazy" decoding="async">
+          <img src="{{ 'worldtv-logo-25.png' | asset_url }}" alt="World TV · 25 Años de Trayectoria" class="footer-logo footer-logo-25" style="max-height: 46px; width: auto; max-width: min(280px, 75vw);" width="1404" height="239" loading="lazy" decoding="async">
         {% endif %}
       </a>
 

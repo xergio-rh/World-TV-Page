@@ -1,0 +1,188 @@
+<!-- EXPLORA POR LÍNEA / CATEGORÍAS VISUALES -->
+<style>
+  .wtv-cats-sec {
+    background: #ffffff;
+    padding: 56px 20px 44px;
+  }
+  .wtv-cats-wrap {
+    max-width: 1240px;
+    margin: 0 auto;
+  }
+  .wtv-cats-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 26px;
+    flex-wrap: wrap;
+  }
+  .wtv-cats-kicker {
+    display: block;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #9a241b;
+    margin-bottom: 6px;
+  }
+  .wtv-cats-title {
+    font-family: var(--font-heading-family, 'Arsenal', sans-serif);
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 700;
+    color: #16181d;
+    margin: 0;
+    line-height: 1.15;
+  }
+  .wtv-cats-sub {
+    font-size: 14px;
+    color: #5b616e;
+    margin: 0;
+    max-width: 420px;
+  }
+  .wtv-cats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .wtv-cat-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 280px;
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    background: #16181d;
+    transition: transform 0.28s ease, box-shadow 0.28s ease;
+  }
+  .wtv-cat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(15, 23, 42, 0.14);
+  }
+  .wtv-cat-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+  }
+  .wtv-cat-card:hover img {
+    transform: scale(1.05);
+  }
+  .wtv-cat-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.05) 30%, rgba(15, 23, 42, 0.84) 100%);
+  }
+  .wtv-cat-body {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    color: #ffffff;
+  }
+  .wtv-cat-tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.82);
+    margin-bottom: 4px;
+  }
+  .wtv-cat-name {
+    font-family: var(--font-heading-family, 'Arsenal', sans-serif);
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 6px;
+    color: #ffffff;
+  }
+  .wtv-cat-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #ffffff;
+    opacity: 0.92;
+  }
+  @media (max-width: 960px) {
+    .wtv-cats-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .wtv-cat-card {
+      min-height: 210px;
+    }
+  }
+</style>
+
+<section class="wtv-cats-sec" {{ section.shopify_attributes }}>
+  <div class="wtv-cats-wrap">
+    <div class="wtv-cats-head">
+      <div>
+        <span class="wtv-cats-kicker">Catálogo WorldTV</span>
+        <h2 class="wtv-cats-title">Explora nuestras líneas</h2>
+      </div>
+      <p class="wtv-cats-sub">Suplementos con registro INVIMA, lentes de descanso visual, cuidado facial y prendas de control con despacho desde Medellín.</p>
+    </div>
+
+    <div class="wtv-cats-grid">
+      <a href="/collections/bebidas-funcionales-y-suplementos-naturales-para-el-bienestar-diario" class="wtv-cat-card">
+        <img src="{{ 'banner_nutricion_mobile.jpg' | asset_url }}" alt="Línea de Nutrición WorldTV" width="600" height="750" loading="lazy" decoding="async">
+        <div class="wtv-cat-scrim"></div>
+        <div class="wtv-cat-body">
+          <span class="wtv-cat-tag">Suplementos &amp; Bebidas</span>
+          <h3 class="wtv-cat-name">Nutrición</h3>
+          <span class="wtv-cat-link">Ver línea &rarr;</span>
+        </div>
+      </a>
+
+      <a href="/collections/lentes-para-descanso-visual-y-proteccion-de-pantallas" class="wtv-cat-card">
+        <img src="{{ 'premium_uso.webp' | asset_url }}" alt="Colección Relax Vision" width="600" height="750" loading="lazy" decoding="async">
+        <div class="wtv-cat-scrim"></div>
+        <div class="wtv-cat-body">
+          <span class="wtv-cat-tag">Filtro Luz Azul + UV400</span>
+          <h3 class="wtv-cat-name">Salud Visual</h3>
+          <span class="wtv-cat-link">Ver 5 modelos &rarr;</span>
+        </div>
+      </a>
+
+      <a href="/collections/belleza-y-bienestar" class="wtv-cat-card">
+        <img src="{{ 'banner_belleza_mobile.png' | asset_url }}" alt="Belleza y Bienestar" width="600" height="750" loading="lazy" decoding="async">
+        <div class="wtv-cat-scrim"></div>
+        <div class="wtv-cat-body">
+          <span class="wtv-cat-tag">Cuidado Facial &amp; Piel</span>
+          <h3 class="wtv-cat-name">Belleza y Bienestar</h3>
+          <span class="wtv-cat-link">Ver línea &rarr;</span>
+        </div>
+      </a>
+
+      <a href="/collections/outlet-prendas-moldeadoras-y-termicas" class="wtv-cat-card">
+        <img src="{{ 'banner_outlet_slide_1_mobile.png' | asset_url }}" alt="Outlet Prendas Moldeadoras" width="600" height="750" loading="lazy" decoding="async">
+        <div class="wtv-cat-scrim"></div>
+        <div class="wtv-cat-body">
+          <span class="wtv-cat-tag">Descuentos de Temporada</span>
+          <h3 class="wtv-cat-name">Outlet Moldeadoras</h3>
+          <span class="wtv-cat-link">Ver prendas &rarr;</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Explora Nuestras Líneas",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Explora Nuestras Líneas"
+    }
+  ]
+}
+{% endschema %}
+

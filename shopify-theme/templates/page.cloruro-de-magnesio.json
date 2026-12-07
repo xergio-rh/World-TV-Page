@@ -1,515 +1,515 @@
 {
-  "sections": {
-    "main_replica": {
-      "type": "landing-colasteel-replica",
-      "blocks": {
-        "hb_1": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "bone",
-            "title": "Protege y flexibiliza tus articulaciones",
-            "subtitle": ""
-          }
-        },
-        "hb_2": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "utensils",
-            "title": "Solo 1 dosis diaria, cero pastillas duras",
-            "subtitle": ""
-          }
-        },
-        "hb_3": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "badge",
-            "title": "Aval oficial INVIMA RSA-0012879-2021",
-            "subtitle": ""
-          }
-        },
-        "hb_4": {
-          "type": "hero_benefit",
-          "settings": {
-            "icon": "leaf",
-            "title": "Sabor a uva natural · 0% azúcar añadida",
-            "subtitle": ""
-          }
-        },
-        "ing_1": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "cloruro.png",
-            "title": "Cloruro de Magnesio",
-            "desc": "Mineral maestro que fija el calcio óseo, previene calambres nocturnos y disuelve la sobrecarga muscular acumulada."
-          }
-        },
-        "ing_2": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "colageno.png",
-            "title": "Colágeno Hidrolizado",
-            "desc": "Aporta los componentes estructurales para lubricar articulaciones, amortiguar impactos y restaurar cartílagos desgastados."
-          }
-        },
-        "ing_3": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "complejoB.png",
-            "title": "Complejo B (B1, B2, B6, B12)",
-            "desc": "Complejo neuroprotector que reduce la fatiga física, protege las terminaciones nerviosas y apoya la recuperación motriz."
-          }
-        },
-        "ing_4": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "extractodete.png",
-            "title": "Extracto de Té Verde",
-            "desc": "Elevada concentración de polifenoles antioxidantes que combaten el daño oxidativo y previenen el deterioro articular prematuro."
-          }
-        },
-        "ing_5": {
-          "type": "ingredient_card",
-          "settings": {
-            "default_asset": "uba.png",
-            "title": "Delicioso Sabor a Uva Natural",
-            "desc": "Sabor agradable y refrescante. Cero regusto químico amargo, 100% amigable con tu digestión y libre de azúcares."
-          }
-        },
-        "kit_1": {
-          "type": "kit_package",
-          "settings": {
-            "pkg_id": 1,
-            "variant_id": "46782984323246",
-            "is_featured": false,
-            "badge_text": "OPCIÓN INDIVIDUAL · 30 DÍAS",
-            "badge_bg": "#f1f5f9",
-            "badge_color": "#334155",
-            "title": "1 Frasco Colasteel",
-            "subtitle": "Fase de inicio para 30 tomas (500 ml)",
-            "default_asset": "cloruro_pkg_1.png",
-            "price": "$101.031",
-            "compare_price": "$127.500",
-            "savings_text": "Ahorras $26.469 (21% OFF)",
-            "btn_text": "COMPRAR AHORA",
-            "btn_style": "dark",
-            "modal_title": "1 Frasco Individual",
-            "modal_subtitle": "Tratamiento para 30 días · 30 tomas (500 ml)",
-            "modal_sub_color": "#94a3b8"
-          }
-        },
-        "kit_2": {
-          "type": "kit_package",
-          "settings": {
-            "pkg_id": 2,
-            "variant_id": "46782984356014",
-            "is_featured": true,
-            "badge_text": "🔥 RECOMENDADO · 60 DÍAS",
-            "badge_bg": "#dbeafe",
-            "badge_color": "#1d4ed8",
-            "title": "Paquete x 2 Frascos",
-            "subtitle": "Ideal para consolidar alivio y flexibilidad ($101.031 c/u)",
-            "default_asset": "cloruro_pkg_2.png",
-            "price": "$179.800",
-            "compare_price": "$255.000",
-            "savings_text": "Ahorras $75.200 (30% OFF · $101.031 c/u)",
-            "btn_text": "COMPRAR AHORA",
-            "btn_style": "green",
-            "modal_title": "Paquete x 2 Frascos",
-            "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $75.200",
-            "modal_sub_color": "#38bdf8"
-          }
-        },
-        "kit_3": {
-          "type": "kit_package",
-          "settings": {
-            "pkg_id": 3,
-            "variant_id": "46782984388782",
-            "is_featured": false,
-            "badge_text": "MÁXIMO AHORRO · 90 DÍAS",
-            "badge_bg": "#dcfce7",
-            "badge_color": "#166534",
-            "title": "Paquete x 3 Frascos",
-            "subtitle": "Nutrición articular intensiva y duradera ($89.900 c/u)",
-            "default_asset": "cloruro_pkg_3.png",
-            "price": "$221.250",
-            "compare_price": "$382.500",
-            "savings_text": "Máximo Ahorro: $179.800 (42% OFF · $89.900 c/u)",
-            "btn_text": "COMPRAR AHORA",
-            "btn_style": "dark",
-            "modal_title": "Paquete x 3 Frascos",
-            "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $179.800",
-            "modal_sub_color": "#34d399"
-          }
-        },
-        "rev_1": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 5,
-            "author": "Carlos Arturo Mendoza",
-            "city": "Cliente verificado · Medellín",
-            "quote": "“Subir las escaleras de mi segundo piso era un suplicio para mis tobillos. Llevo un mes tomando mi copita cada mañana y ahora bajo a caminar al parque sin esa rigidez que me frenaba.”",
-            "avatar_preset": "avatar_p01"
-          }
-        },
-        "rev_2": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.8,
-            "author": "Martha Lucía Restrepo",
-            "city": "Cliente verificado · Bogotá",
-            "quote": "“Ya puedo salir a pasear a mi perro Toby todas las mañanas sin que me traqueen las rodillas. El sabor a uva pasa súper rico con agua fría y no cae nada pesado al estómago.”",
-            "avatar_preset": "avatar_p02"
-          }
-        },
-        "rev_3": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 5,
-            "author": "Jairo Alonso Gómez",
-            "city": "Cliente verificado · Manizales",
-            "quote": "“Compré la promoción de 3 frascos para compartir con mi esposo. Nos encantó que no toca tragar cápsulas gigantes ni batir polvos que dejan grumos. Se siente la energía desde la primera semana.”",
-            "avatar_preset": "avatar_p03"
-          }
-        },
-        "rev_4": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.6,
-            "author": "Beatriz Elena Ospina",
-            "city": "Cliente verificado · Bucaramanga",
-            "quote": "“Trabajo manejando camión varias horas al día y terminaba con la espalda baja tiesa. Desde que empecé el tratamiento con Colasteel duermo de corrido y amanezco mucho más suelto.”",
-            "avatar_preset": "avatar_p04"
-          }
-        },
-        "rev_5": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 4.9,
-            "author": "Héctor Fabio Quintero",
-            "city": "Cliente verificado · Pereira",
-            "quote": "“A mis 64 años había probado de todo para el desgaste en las manos al tejer. Este jarabe me devolvió la agilidad en los dedos y el mensajero fue muy amable al entregármelo en la puerta.”",
-            "avatar_preset": "avatar_p05"
-          }
-        },
-        "rev_6": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "1",
-            "stars": 5,
-            "author": "Sandra Milena Vargas",
-            "city": "Cliente verificado · Barranquilla",
-            "quote": "“Se lo regalé a mis papás y quedaron tan encantados que ya vamos por el segundo pedido. El pago contraentrega nos dio total tranquilidad porque revisamos la caja antes de pagar.”",
-            "avatar_preset": "avatar_p06"
-          }
-        },
-        "rev_7": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.7,
-            "author": "Óscar Iván Salazar",
-            "city": "Cliente verificado · Ibagué",
-            "quote": "“Los calambres nocturnos en las pantorrillas no me dejaban descansar bien. Apenas llevaba diez días tomándolo en ayunas y el alivio muscular fue impresionante. Vale cada peso.”",
-            "avatar_preset": "avatar_p07"
-          }
-        },
-        "rev_8": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 5,
-            "author": "Gloria Patricia Cárdenas",
-            "city": "Cliente verificado · Armenia",
-            "quote": "“Me daba desconfianza pedir por internet, pero me escribieron al WhatsApp con el número de guía y en dos días estaba en mi casa. La fórmula líquida se absorbe muchísimo mejor.”",
-            "avatar_preset": "avatar_p08"
-          }
-        },
-        "rev_9": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.5,
-            "author": "Luis Fernando Ramírez",
-            "city": "Cliente verificado · Cartagena",
-            "quote": "“Hago caminatas frente al mar y sentía punzadas constantes en la cadera. Con el paquete dúo de Colasteel recuperé el ritmo y ya no siento ese cansancio pesado al terminar el día.”",
-            "avatar_preset": "avatar_p09"
-          }
-        },
-        "rev_10": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.9,
-            "author": "Nubia Esperanza Torres",
-            "city": "Cliente verificado · Villavicencio",
-            "quote": "“Lo que más destaco es que no tiene azúcar añadida y cuenta con su registro INVIMA claro en la etiqueta. Uno siente las articulaciones lubricadas y menos inflamadas al levantarse.”",
-            "avatar_preset": "avatar_p10"
-          }
-        },
-        "rev_11": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 5,
-            "author": "Alfonso León Vélez",
-            "city": "Cliente verificado · Santa Marta",
-            "quote": "“Mi traumatólogo me sugirió complementar con magnesio y colágeno. Encontrar ambos activos juntos en versión líquida fue lo máximo; ya no olvido mi toma diaria porque sabe delicioso.”",
-            "avatar_preset": "avatar_p11"
-          }
-        },
-        "rev_12": {
-          "type": "review_item",
-          "settings": {
-            "row_num": "2",
-            "stars": 4.8,
-            "author": "Claudia Patricia Morales",
-            "city": "Cliente verificado · Cúcuta",
-            "quote": "“Paso ocho horas frente al computador y el dolor de cuello y hombros era diario. Con una sola cucharada cada mañana me siento más descansada, vital y con mucha mejor movilidad.”",
-            "avatar_preset": "avatar_p12"
-          }
-        },
-        "row_1": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Fórmula 100% líquida de absorción inmediata",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "row_2": {
-          "type": "table_row",
-          "settings": {
-            "feature": "5 activos funcionales en sinergia",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "row_3": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Calidad oficial",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "row_4": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Sabor natural a uva 0% azúcar añadida",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "row_5": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Pagas en efectivo",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "row_6": {
-          "type": "table_row",
-          "settings": {
-            "feature": "Despacho prioritario a todo Colombia",
-            "colasteel_has": true,
-            "other_has": false
-          }
-        },
-        "faq_1": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Qué beneficios específicos aporta la fórmula de Colasteel?",
-            "answer": "Es un tratamiento líquido de alta biodisponibilidad que combina Cloruro de Magnesio puro, Colágeno Hidrolizado, Complejo B y extractos naturales para cuidar articulaciones, huesos y músculos.",
-            "open_default": true
-          }
-        },
-        "faq_2": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Cuál es el modo de consumo y dosis recomendada?",
-            "answer": "Toma 1 cucharada dosificadora (15 ml) al día, preferiblemente por la mañana. Al ser una fórmula 100% líquida con agradable sabor a uva natural, puedes tomarla pura o diluida en medio vaso de agua o jugo sin dejar grumos.",
-            "open_default": false
-          }
-        },
-        "faq_3": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿A partir de qué momento se percibe el alivio?",
-            "answer": "La mayoría de usuarios perciben menor rigidez matutina y mayor descanso muscular desde las primeras 1 a 2 semanas. Para consolidar la nutrición y flexibilidad articular a largo plazo, se recomienda el tratamiento de 2 a 3 frascos (60 a 90 días).",
-            "open_default": false
-          }
-        },
-        "faq_4": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Existen contraindicaciones para su consumo?",
-            "answer": "Es un suplemento dietario natural, libre de azúcar añadida y amigable con la digestión. No se recomienda en embarazo, lactancia ni menores de edad. Si presentas alguna condición médica o renal preexistente, consulta previamente con tu médico.",
-            "open_default": false
-          }
-        },
-        "faq_5": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Cuenta con certificación oficial sanitaria INVIMA?",
-            "answer": "Sí. Colasteel cuenta con Registro Sanitario Oficial INVIMA RSA-0012879-2021 vigente en Colombia, lo cual respalda su calidad, pureza e inocuidad en cada frasco.",
-            "open_default": false
-          }
-        },
-        "faq_6": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿Cómo funciona la forma de pago contra entrega?",
-            "answer": "Realizas tu pedido hoy sin pagar por adelantado. Despachamos tu paquete con envío incluido y solo abonas el valor en efectivo directamente al transportador en el momento en que recibes el producto en la puerta de tu casa.",
-            "open_default": false
-          }
-        },
-        "faq_7": {
-          "type": "faq_question",
-          "settings": {
-            "question": "¿En cuántos días hábiles llega mi paquete?",
-            "answer": "En ciudades principales la entrega toma de 1 a 3 días hábiles, y en municipios o poblaciones intermedias entre 3 y 5 días hábiles. Te enviamos el número de guía por WhatsApp para que sigas tu envío en tiempo real.",
-            "open_default": false
-          }
-        }
-      },
-      "block_order": [
-        "hb_1",
-        "hb_2",
-        "hb_3",
-        "hb_4",
-        "ing_1",
-        "ing_2",
-        "ing_3",
-        "ing_4",
-        "ing_5",
-        "kit_1",
-        "kit_2",
-        "kit_3",
-        "rev_1",
-        "rev_2",
-        "rev_3",
-        "rev_4",
-        "rev_5",
-        "rev_6",
-        "rev_7",
-        "rev_8",
-        "rev_9",
-        "rev_10",
-        "rev_11",
-        "rev_12",
-        "row_1",
-        "row_2",
-        "row_3",
-        "row_4",
-        "row_5",
-        "row_6",
-        "faq_1",
-        "faq_2",
-        "faq_3",
-        "faq_4",
-        "faq_5",
-        "faq_6",
-        "faq_7"
-      ],
-      "settings": {
-        "color_bg_dark": "#030712",
-        "color_bg_light": "#f0f7ff",
-        "color_bg_kits": "#f1f5f9",
-        "color_brand": "#2563eb",
-        "color_cyan": "#38bdf8",
-        "color_text_dark": "#0f172a",
-        "color_text_light": "#f8fafc",
-        "color_cta_start": "#10b981",
-        "color_cta_end": "#059669",
-        "color_cta_text": "#ffffff",
-        "color_btn_dark": "#0c1324",
-        "color_savings": "#16a34a",
-        "font_heading": "Plus Jakarta Sans",
-        "font_body": "Inter",
-        "h1_size_pc": 52,
-        "h1_size_mob": 28,
-        "h2_size_pc": 48,
-        "h2_size_mob": 30,
-        "body_size": 16,
-        "card_radius": 24,
-        "section_py": 88,
-        "enable_animations": true,
-        "show_topbar": true,
-        "show_header": true,
-        "show_hero": true,
-        "show_why": true,
-        "show_before_after": true,
-        "show_lifestyle": true,
-        "show_ingredients": true,
-        "show_steps": true,
-        "show_evolution": true,
-        "show_kits": true,
-        "show_reviews": true,
-        "show_comparison": true,
-        "show_security": true,
-        "show_faq": true,
-        "show_final_cta": true,
-        "show_sticky_bar": true,
-        "topbar_text": "📦 ENVÍO INCLUIDO A TODA COLOMBIA · 🤝 PAGA AL RECIBIR EN CASA · ✅ REGISTRO INVIMA RSA-0012879-2021 · ",
-        "logo_height": 38,
-        "hero_rating": "4.9/5",
-        "hero_reviews_count": "· +14.800 clientes felices",
-        "hero_invima_badge": "INVIMA RSA-0012879-2021",
-        "hero_title_highlight_pc": "Recupera tu flexibilidad y bienestar:",
-        "hero_title_rest_pc": "la solución líquida con Cloruro de Magnesio y Colágeno diseñada para tu día a día",
-        "hero_title_highlight_mob": "Recupera tu flexibilidad:",
-        "hero_title_rest_mob": "Cloruro de Magnesio y Colágeno Líquido",
-        "hero_desc_mob": "Fórmula sinérgica 100% líquida con Cloruro de Magnesio y Colágeno Hidrolizado que acompaña tus articulaciones todos los días. Sin polvos ni cápsulas.",
-        "hero_benefits_eyebrow": "BENEFICIOS",
-        "hero_price_label": "Precio de lanzamiento",
-        "hero_price_main": "$101.031",
-        "hero_price_compare": "$127.500",
-        "hero_discount_badge": "-21%",
-        "hero_savings_text": "Ahorras $26.469",
-        "hero_shipping_note": "Despacho prioritario · Pagas en efectivo",
-        "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
-        "why_eyebrow": "POR QUÉ ELEGIRNOS",
-        "why_title": "La ventaja definitiva para tu",
-        "why_title_highlight": "salud articular",
-        "why_subtitle": "Miles de hogares en Colombia comprueban su efectividad a diario.",
-        "ba_eyebrow": "¿TE IDENTIFICAS?",
-        "ba_title": "¿Sientes que el desgaste frena tus días?",
-        "ba_subtitle": "Colasteel fue formulado para ayudarte a superar las molestias constantes en rodillas, hombros, espalda y manos.",
-        "lifestyle_eyebrow": "VIDA EN MOVIMIENTO",
-        "lifestyle_title": "Redescubre el placer de",
-        "lifestyle_title_highlight": "moverte a tu ritmo",
-        "lifestyle_desc": "Caminar sin temor, disfrutar cada salida con los tuyos y retomar tus proyectos cotidianos. Bríndale a tus cartílagos y huesos los nutrientes necesarios para estar activos.",
-        "lifestyle_cta": "QUIERO RECUPERAR MI MOVILIDAD",
-        "ing_eyebrow": "FÓRMULA SINÉRGICA",
-        "ing_title": "El poder activo en",
-        "ing_title_highlight": "cada toma diaria",
-        "ing_subtitle": "Una combinación magistral de micronutrientes biodisponibles que trabajan en sinergia para revitalizar y proteger tus tejidos conectivos.",
-        "steps_title": "3 sencillos pasos en tu día",
-        "evo_title": "Así evoluciona tu experiencia con",
-        "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
-        "kits_title": "Kits de Colasteel con",
-        "kits_title_highlight": "Envío Incluido",
-        "kits_subtitle": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta",
-        "kit_img_height": 160,
-        "reviews_summary": "4.9/5 · Más de 14.800 clientes felices en toda Colombia",
-        "reviews_title": "Voces reales de personas que recuperaron su",
-        "comp_title": "¿Por qué Colasteel supera a los suplementos comunes?",
-        "faq_title": "Preguntas habituales sobre Colasteel",
-        "final_cta_title": "Regálale a tu cuerpo la",
-        "final_cta_highlight": "libertad de moverte sin dolor",
-        "footer_legal": "Suplemento dietario. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. No recomendado en embarazo, lactancia ni menores de edad. Reg. San. INVIMA RSA-0012879-2021.",
-        "whatsapp_number": "573170662156",
-        "preview_modal": false
-      }
-    }
-  },
-  "order": [
-    "main_replica"
-  ]
+ "sections": {
+ "main_replica": {
+ "type": "landing-colasteel-replica",
+ "blocks": {
+ "hb_1": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "bone",
+ "title": "Protege y flexibiliza tus articulaciones",
+ "subtitle": ""
+ }
+ },
+ "hb_2": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "utensils",
+ "title": "Solo 1 dosis diaria, cero pastillas duras",
+ "subtitle": ""
+ }
+ },
+ "hb_3": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "badge",
+ "title": "Aval oficial INVIMA RSA-0012879-2021",
+ "subtitle": ""
+ }
+ },
+ "hb_4": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "leaf",
+ "title": "Sabor a uva natural · 0% azúcar añadida",
+ "subtitle": ""
+ }
+ },
+ "ing_1": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "cloruro.png",
+ "title": "Cloruro de Magnesio",
+ "desc": "Mineral maestro que fija el calcio óseo, previene calambres nocturnos y disuelve la sobrecarga muscular acumulada."
+ }
+ },
+ "ing_2": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "colageno.png",
+ "title": "Colágeno Hidrolizado",
+ "desc": "Aporta los componentes estructurales para lubricar articulaciones, amortiguar impactos y restaurar cartílagos desgastados."
+ }
+ },
+ "ing_3": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "complejoB.png",
+ "title": "Complejo B (B1, B2, B6, B12)",
+ "desc": "Complejo neuroprotector que reduce la fatiga física, protege las terminaciones nerviosas y apoya la recuperación motriz."
+ }
+ },
+ "ing_4": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "extractodete.png",
+ "title": "Extracto de Té Verde",
+ "desc": "Elevada concentración de polifenoles antioxidantes que combaten el daño oxidativo y previenen el deterioro articular prematuro."
+ }
+ },
+ "ing_5": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "uba.png",
+ "title": "Delicioso Sabor a Uva Natural",
+ "desc": "Sabor agradable y refrescante. Cero regusto químico amargo, 100% amigable con tu digestión y libre de azúcares."
+ }
+ },
+ "kit_1": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 1,
+ "variant_id": "46782984323246",
+ "is_featured": false,
+ "badge_text": "OPCIÓN INDIVIDUAL · 30 DÍAS",
+ "badge_bg": "#f1f5f9",
+ "badge_color": "#334155",
+ "title": "1 Frasco Colasteel",
+ "subtitle": "Fase de inicio para 30 tomas (500 ml)",
+ "default_asset": "cloruro_pkg_1.png",
+ "price": "$101.031",
+ "compare_price": "$127.500",
+ "savings_text": "Ahorras $26.469 (21% OFF)",
+ "btn_text": "COMPRAR AHORA",
+ "btn_style": "dark",
+ "modal_title": "1 Frasco Individual",
+ "modal_subtitle": "Tratamiento para 30 días · 30 tomas (500 ml)",
+ "modal_sub_color": "#94a3b8"
+ }
+ },
+ "kit_2": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 2,
+ "variant_id": "46782984356014",
+ "is_featured": true,
+ "badge_text": " RECOMENDADO · 60 DÍAS",
+ "badge_bg": "#dbeafe",
+ "badge_color": "#1d4ed8",
+ "title": "Paquete x 2 Frascos",
+ "subtitle": "Ideal para consolidar alivio y flexibilidad ($101.031 c/u)",
+ "default_asset": "cloruro_pkg_2.png",
+ "price": "$179.800",
+ "compare_price": "$255.000",
+ "savings_text": "Ahorras $75.200 (30% OFF · $101.031 c/u)",
+ "btn_text": "COMPRAR AHORA",
+ "btn_style": "green",
+ "modal_title": "Paquete x 2 Frascos",
+ "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $75.200",
+ "modal_sub_color": "#38bdf8"
+ }
+ },
+ "kit_3": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 3,
+ "variant_id": "46782984388782",
+ "is_featured": false,
+ "badge_text": "MÁXIMO AHORRO · 90 DÍAS",
+ "badge_bg": "#dcfce7",
+ "badge_color": "#166534",
+ "title": "Paquete x 3 Frascos",
+ "subtitle": "Nutrición articular intensiva y duradera ($89.900 c/u)",
+ "default_asset": "cloruro_pkg_3.png",
+ "price": "$221.250",
+ "compare_price": "$382.500",
+ "savings_text": "Máximo Ahorro: $179.800 (42% OFF · $89.900 c/u)",
+ "btn_text": "COMPRAR AHORA",
+ "btn_style": "dark",
+ "modal_title": "Paquete x 3 Frascos",
+ "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $179.800",
+ "modal_sub_color": "#34d399"
+ }
+ },
+ "rev_1": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Carlos Arturo Mendoza",
+ "city": "Cliente verificado · Medellín",
+ "quote": "“Subir las escaleras de mi segundo piso era un suplicio para mis tobillos. Llevo un mes tomando mi copita cada mañana y ahora bajo a caminar al parque sin esa rigidez que me frenaba.”",
+ "avatar_preset": "avatar_p01"
+ }
+ },
+ "rev_2": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.8,
+ "author": "Martha Lucía Restrepo",
+ "city": "Cliente verificado · Bogotá",
+ "quote": "“Ya puedo salir a pasear a mi perro Toby todas las mañanas sin que me traqueen las rodillas. El sabor a uva pasa súper rico con agua fría y no cae nada pesado al estómago.”",
+ "avatar_preset": "avatar_p02"
+ }
+ },
+ "rev_3": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Jairo Alonso Gómez",
+ "city": "Cliente verificado · Manizales",
+ "quote": "“Compré la promoción de 3 frascos para compartir con mi esposo. Nos encantó que no toca tragar cápsulas gigantes ni batir polvos que dejan grumos. Se siente la energía desde la primera semana.”",
+ "avatar_preset": "avatar_p03"
+ }
+ },
+ "rev_4": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.6,
+ "author": "Beatriz Elena Ospina",
+ "city": "Cliente verificado · Bucaramanga",
+ "quote": "“Trabajo manejando camión varias horas al día y terminaba con la espalda baja tiesa. Desde que empecé el tratamiento con Colasteel duermo de corrido y amanezco mucho más suelto.”",
+ "avatar_preset": "avatar_p04"
+ }
+ },
+ "rev_5": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.9,
+ "author": "Héctor Fabio Quintero",
+ "city": "Cliente verificado · Pereira",
+ "quote": "“A mis 64 años había probado de todo para el desgaste en las manos al tejer. Este jarabe me devolvió la agilidad en los dedos y el mensajero fue muy amable al entregármelo en la puerta.”",
+ "avatar_preset": "avatar_p05"
+ }
+ },
+ "rev_6": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Sandra Milena Vargas",
+ "city": "Cliente verificado · Barranquilla",
+ "quote": "“Se lo regalé a mis papás y quedaron tan encantados que ya vamos por el segundo pedido. El pago contraentrega nos dio total tranquilidad porque revisamos la caja antes de pagar.”",
+ "avatar_preset": "avatar_p06"
+ }
+ },
+ "rev_7": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.7,
+ "author": "Óscar Iván Salazar",
+ "city": "Cliente verificado · Ibagué",
+ "quote": "“Los calambres nocturnos en las pantorrillas no me dejaban descansar bien. Apenas llevaba diez días tomándolo en ayunas y el alivio muscular fue impresionante. Vale cada peso.”",
+ "avatar_preset": "avatar_p07"
+ }
+ },
+ "rev_8": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Gloria Patricia Cárdenas",
+ "city": "Cliente verificado · Armenia",
+ "quote": "“Me daba desconfianza pedir por internet, pero me escribieron al WhatsApp con el número de guía y en dos días estaba en mi casa. La fórmula líquida se absorbe muchísimo mejor.”",
+ "avatar_preset": "avatar_p08"
+ }
+ },
+ "rev_9": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.5,
+ "author": "Luis Fernando Ramírez",
+ "city": "Cliente verificado · Cartagena",
+ "quote": "“Hago caminatas frente al mar y sentía punzadas constantes en la cadera. Con el paquete dúo de Colasteel recuperé el ritmo y ya no siento ese cansancio pesado al terminar el día.”",
+ "avatar_preset": "avatar_p09"
+ }
+ },
+ "rev_10": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.9,
+ "author": "Nubia Esperanza Torres",
+ "city": "Cliente verificado · Villavicencio",
+ "quote": "“Lo que más destaco es que no tiene azúcar añadida y cuenta con su registro INVIMA claro en la etiqueta. Uno siente las articulaciones lubricadas y menos inflamadas al levantarse.”",
+ "avatar_preset": "avatar_p10"
+ }
+ },
+ "rev_11": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Alfonso León Vélez",
+ "city": "Cliente verificado · Santa Marta",
+ "quote": "“Mi traumatólogo me sugirió complementar con magnesio y colágeno. Encontrar ambos activos juntos en versión líquida fue lo máximo; ya no olvido mi toma diaria porque sabe delicioso.”",
+ "avatar_preset": "avatar_p11"
+ }
+ },
+ "rev_12": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.8,
+ "author": "Claudia Patricia Morales",
+ "city": "Cliente verificado · Cúcuta",
+ "quote": "“Paso ocho horas frente al computador y el dolor de cuello y hombros era diario. Con una sola cucharada cada mañana me siento más descansada, vital y con mucha mejor movilidad.”",
+ "avatar_preset": "avatar_p12"
+ }
+ },
+ "row_1": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Fórmula 100% líquida de absorción inmediata",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "row_2": {
+ "type": "table_row",
+ "settings": {
+ "feature": "5 activos funcionales en sinergia",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "row_3": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Calidad oficial",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "row_4": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Sabor natural a uva 0% azúcar añadida",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "row_5": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Pagas en efectivo",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "row_6": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Despacho prioritario a todo Colombia",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "faq_1": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Qué beneficios específicos aporta la fórmula de Colasteel?",
+ "answer": "Es un tratamiento líquido de alta biodisponibilidad que combina Cloruro de Magnesio puro, Colágeno Hidrolizado, Complejo B y extractos naturales para cuidar articulaciones, huesos y músculos.",
+ "open_default": true
+ }
+ },
+ "faq_2": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuál es el modo de consumo y dosis recomendada?",
+ "answer": "Toma 1 cucharada dosificadora (15 ml) al día, preferiblemente por la mañana. Al ser una fórmula 100% líquida con agradable sabor a uva natural, puedes tomarla pura o diluida en medio vaso de agua o jugo sin dejar grumos.",
+ "open_default": false
+ }
+ },
+ "faq_3": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿A partir de qué momento se percibe el alivio?",
+ "answer": "La mayoría de usuarios perciben menor rigidez matutina y mayor descanso muscular desde las primeras 1 a 2 semanas. Para consolidar la nutrición y flexibilidad articular a largo plazo, se recomienda el tratamiento de 2 a 3 frascos (60 a 90 días).",
+ "open_default": false
+ }
+ },
+ "faq_4": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Existen contraindicaciones para su consumo?",
+ "answer": "Es un suplemento dietario natural, libre de azúcar añadida y amigable con la digestión. No se recomienda en embarazo, lactancia ni menores de edad. Si presentas alguna condición médica o renal preexistente, consulta previamente con tu médico.",
+ "open_default": false
+ }
+ },
+ "faq_5": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuenta con certificación oficial sanitaria INVIMA?",
+ "answer": "Sí. Colasteel cuenta con Registro Sanitario Oficial INVIMA RSA-0012879-2021 vigente en Colombia, lo cual respalda su calidad, pureza e inocuidad en cada frasco.",
+ "open_default": false
+ }
+ },
+ "faq_6": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cómo funciona la forma de pago contra entrega?",
+ "answer": "Realizas tu pedido hoy sin pagar por adelantado. Despachamos tu paquete con envío incluido y solo abonas el valor en efectivo directamente al transportador en el momento en que recibes el producto en la puerta de tu casa.",
+ "open_default": false
+ }
+ },
+ "faq_7": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿En cuántos días hábiles llega mi paquete?",
+ "answer": "En ciudades principales la entrega toma de 1 a 3 días hábiles, y en municipios o poblaciones intermedias entre 3 y 5 días hábiles. Te enviamos el número de guía por WhatsApp para que sigas tu envío en tiempo real.",
+ "open_default": false
+ }
+ }
+ },
+ "block_order": [
+ "hb_1",
+ "hb_2",
+ "hb_3",
+ "hb_4",
+ "ing_1",
+ "ing_2",
+ "ing_3",
+ "ing_4",
+ "ing_5",
+ "kit_1",
+ "kit_2",
+ "kit_3",
+ "rev_1",
+ "rev_2",
+ "rev_3",
+ "rev_4",
+ "rev_5",
+ "rev_6",
+ "rev_7",
+ "rev_8",
+ "rev_9",
+ "rev_10",
+ "rev_11",
+ "rev_12",
+ "row_1",
+ "row_2",
+ "row_3",
+ "row_4",
+ "row_5",
+ "row_6",
+ "faq_1",
+ "faq_2",
+ "faq_3",
+ "faq_4",
+ "faq_5",
+ "faq_6",
+ "faq_7"
+ ],
+ "settings": {
+ "color_bg_dark": "#030712",
+ "color_bg_light": "#f0f7ff",
+ "color_bg_kits": "#f1f5f9",
+ "color_brand": "#2563eb",
+ "color_cyan": "#38bdf8",
+ "color_text_dark": "#0f172a",
+ "color_text_light": "#f8fafc",
+ "color_cta_start": "#10b981",
+ "color_cta_end": "#059669",
+ "color_cta_text": "#ffffff",
+ "color_btn_dark": "#0c1324",
+ "color_savings": "#16a34a",
+ "font_heading": "Plus Jakarta Sans",
+ "font_body": "Inter",
+ "h1_size_pc": 52,
+ "h1_size_mob": 28,
+ "h2_size_pc": 48,
+ "h2_size_mob": 30,
+ "body_size": 16,
+ "card_radius": 24,
+ "section_py": 88,
+ "enable_animations": true,
+ "show_topbar": true,
+ "show_header": true,
+ "show_hero": true,
+ "show_why": true,
+ "show_before_after": true,
+ "show_lifestyle": true,
+ "show_ingredients": true,
+ "show_steps": true,
+ "show_evolution": true,
+ "show_kits": true,
+ "show_reviews": true,
+ "show_comparison": true,
+ "show_security": true,
+ "show_faq": true,
+ "show_final_cta": true,
+ "show_sticky_bar": true,
+ "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · REGISTRO INVIMA RSA-0012879-2021 · ",
+ "logo_height": 38,
+ "hero_rating": "4.9/5",
+ "hero_reviews_count": "· +14.800 clientes felices",
+ "hero_invima_badge": "INVIMA RSA-0012879-2021",
+ "hero_title_highlight_pc": "Recupera tu flexibilidad y bienestar:",
+ "hero_title_rest_pc": "la solución líquida con Cloruro de Magnesio y Colágeno diseñada para tu día a día",
+ "hero_title_highlight_mob": "Recupera tu flexibilidad:",
+ "hero_title_rest_mob": "Cloruro de Magnesio y Colágeno Líquido",
+ "hero_desc_mob": "Fórmula sinérgica 100% líquida con Cloruro de Magnesio y Colágeno Hidrolizado que acompaña tus articulaciones todos los días. Sin polvos ni cápsulas.",
+ "hero_benefits_eyebrow": "BENEFICIOS",
+ "hero_price_label": "Precio de lanzamiento",
+ "hero_price_main": "$101.031",
+ "hero_price_compare": "$127.500",
+ "hero_discount_badge": "-21%",
+ "hero_savings_text": "Ahorras $26.469",
+ "hero_shipping_note": "Envío incluido · Addi / Sistecrédito 6 cuotas",
+ "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+ "why_eyebrow": "POR QUÉ ELEGIRNOS",
+ "why_title": "La ventaja definitiva para tu",
+ "why_title_highlight": "salud articular",
+ "why_subtitle": "Miles de hogares en Colombia comprueban su efectividad a diario.",
+ "ba_eyebrow": "¿TE IDENTIFICAS?",
+ "ba_title": "¿Sientes que el desgaste frena tus días?",
+ "ba_subtitle": "Colasteel fue formulado para ayudarte a superar las molestias constantes en rodillas, hombros, espalda y manos.",
+ "lifestyle_eyebrow": "VIDA EN MOVIMIENTO",
+ "lifestyle_title": "Redescubre el placer de",
+ "lifestyle_title_highlight": "moverte a tu ritmo",
+ "lifestyle_desc": "Caminar sin temor, disfrutar cada salida con los tuyos y retomar tus proyectos cotidianos. Bríndale a tus cartílagos y huesos los nutrientes necesarios para estar activos.",
+ "lifestyle_cta": "QUIERO RECUPERAR MI MOVILIDAD",
+ "ing_eyebrow": "FÓRMULA SINÉRGICA",
+ "ing_title": "El poder activo en",
+ "ing_title_highlight": "cada toma diaria",
+ "ing_subtitle": "Una combinación magistral de micronutrientes biodisponibles que trabajan en sinergia para revitalizar y proteger tus tejidos conectivos.",
+ "steps_title": "3 sencillos pasos en tu día",
+ "evo_title": "Así evoluciona tu experiencia con",
+ "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
+ "kits_title": "Kits de Colasteel con",
+ "kits_title_highlight": "Envío Incluido",
+ "kits_subtitle": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta",
+ "kit_img_height": 160,
+ "reviews_summary": "4.9/5 · Más de 14.800 clientes felices en toda Colombia",
+ "reviews_title": "Voces reales de personas que recuperaron su",
+ "comp_title": "¿Por qué Colasteel supera a los suplementos comunes?",
+ "faq_title": "Preguntas habituales sobre Colasteel",
+ "final_cta_title": "Regálale a tu cuerpo la",
+ "final_cta_highlight": "libertad de moverte sin dolor",
+ "footer_legal": "Suplemento dietario. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. No recomendado en embarazo, lactancia ni menores de edad. Reg. San. INVIMA RSA-0012879-2021.",
+ "whatsapp_number": "573170662156",
+ "preview_modal": false
+ }
+ }
+ },
+ "order": [
+ "main_replica"
+ ]
 }

@@ -1,0 +1,164 @@
+<!-- 4. BENEFICIOS AMALAKI -->
+<section class="ama-benefits-section ama-amalaki-section" id="beneficios" {{ section.shopify_attributes }}>
+  <div class="ama-section-container">
+    <div class="ama-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="ama-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="ama-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="ama-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ama-benefits-grid">
+      {%- for block in section.blocks -%}
+{%- if block.type == 'item_b' -%}
+{% if block.settings.title != blank %}
+        <div class="ama-benefit-card" {{ block.shopify_attributes }} {% if block.settings.wtv_bg != blank or block.settings.wtv_color != blank %}style="{% if block.settings.wtv_bg != blank %}background:{{ block.settings.wtv_bg }} !important;{% endif %}{% if block.settings.wtv_color != blank %}color:{{ block.settings.wtv_color }} !important;{% endif %}"{% endif %}>
+          <div class="{{ block.settings.estilo_clase | default: 'ama-b-icon rose' }}">
+            {% if block.settings.icon_svg != blank %}{{ block.settings.icon_svg }}{% else %}<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F43F5E" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>{% endif %}
+          </div>
+          <h3>{{ block.settings.title }}</h3>
+          {% if block.settings.desc != blank %}
+            <p>{{ block.settings.desc }}</p>
+          {% endif %}
+        </div>
+      {% endif %}
+{%- endif -%}
+{%- endfor -%}
+
+      
+
+      
+
+      
+    </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "4. Beneficios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "PODER ANTIOXIDANTE MILENARIO"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Los 4 Efectos Rejuvenecedores del Amalaki"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Considerada la fruta sagrada de la medicina ayurvédica, el Amalaki concentra hasta 20 veces más vitamina C natural que la naranja."
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item_b",
+      "name": "Beneficio",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Título Beneficio",
+          "default": "Piel Firme, Elástica y Luminosa"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Descripción Beneficio",
+          "default": "El colágeno hidrolizado junto a los polifenoles del amalaki estimulan los fibroblastos dérmicos, atenuando líneas de expresión y sequedad."
+        },
+        {
+          "type": "text",
+          "id": "estilo_clase",
+          "label": "Variante de estilo (clase CSS, avanzado)"
+        },
+        {
+          "type": "html",
+          "id": "icon_svg",
+          "label": "Ícono (código SVG, avanzado)"
+        },
+        {
+          "type": "color",
+          "id": "wtv_bg",
+          "label": "Color de fondo de este cuadro"
+        },
+        {
+          "type": "color",
+          "id": "wtv_color",
+          "label": "Color de texto de este cuadro"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}
+{% endschema %}

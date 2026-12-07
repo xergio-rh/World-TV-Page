@@ -1,0 +1,175 @@
+<section class="cs-section" style="padding-top: 0;">
+  <div class="cs-gifts-stack-box">
+    <div class="cs-gifts-header">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.3"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>
+      {% if section.settings.gifts_box_title != blank %}
+        <span>{{ section.settings.gifts_box_title }}</span>
+      {% endif %}
+    </div>
+    <div class="cs-gifts-grid">
+      {%- for block in section.blocks -%}
+{%- if block.type == 'item_gift' -%}
+<div class="cs-gift-item" {{ block.shopify_attributes }} {% if block.settings.wtv_bg != blank or block.settings.wtv_color != blank %}style="{% if block.settings.wtv_bg != blank %}background:{{ block.settings.wtv_bg }} !important;{% endif %}{% if block.settings.wtv_color != blank %}color:{{ block.settings.wtv_color }} !important;{% endif %}"{% endif %}>
+        <div class="cs-gift-icon-wrap">
+          {% if block.settings.icon_svg != blank %}{{ block.settings.icon_svg }}{% else %}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>{% endif %}
+        </div>
+        {% if block.settings.tag != blank %}
+          <span class="cs-gift-tag">{{ block.settings.tag }}</span>
+        {% endif %}
+        {% if block.settings.title != blank %}
+          <h5>{{ block.settings.title }}</h5>
+        {% endif %}
+        {% if block.settings.desc != blank %}
+          <p>{{ block.settings.desc }}</p>
+        {% endif %}
+        <div class="cs-gift-val"><del>{{ block.settings.value }}</del> {% if section.settings.txt_1 != blank %}{{ section.settings.txt_1 }}{% endif %}</div>
+      </div>
+{%- endif -%}
+{%- endfor -%}
+
+      
+
+      
+    </div>
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "9. Regalos Gratuitos",
+  "tag": "section",
+  "class": "section-cs-gifts",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Caja de Beneficios Incluidos"
+    },
+    {
+      "type": "text",
+      "id": "gifts_box_title",
+      "label": "Título de la Caja",
+      "default": "3 BENEFICIOS EXCLUSIVOS INCLUIDOS EN TU ORDEN HOY"
+    },
+    {
+      "type": "header",
+      "content": "Otros textos de la sección"
+    },
+    {
+      "type": "text",
+      "id": "txt_1",
+      "label": "Texto: GRATIS",
+      "default": "GRATIS"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "9. Regalos Gratuitos"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item_gift",
+      "name": "Regalo",
+      "settings": [
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Etiqueta Regalo",
+          "default": "BENEFICIO #1"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Título Regalo",
+          "default": "ENVÍO NACIONAL GRATIS"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Descripción Regalo",
+          "default": "Despacho asegurado a cualquier ciudad o municipio de Colombia."
+        },
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Valor Tachado Regalo",
+          "default": "$20.000"
+        },
+        {
+          "type": "html",
+          "id": "icon_svg",
+          "label": "Ícono (código SVG, avanzado)"
+        },
+        {
+          "type": "color",
+          "id": "wtv_bg",
+          "label": "Color de fondo de este cuadro"
+        },
+        {
+          "type": "color",
+          "id": "wtv_color",
+          "label": "Color de texto de este cuadro"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}
+{% endschema %}

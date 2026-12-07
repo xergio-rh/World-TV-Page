@@ -1,0 +1,197 @@
+<section {{ section.shopify_attributes }} class="bestsellers-section" style="padding: 50px 24px; max-width: 1200px; margin: 0 auto;">
+  <div class="section-header">
+    <h2>{% if section.settings.txt_1 != blank %}{{ section.settings.txt_1 }}{% endif %}</h2>
+    {% if search.performed %}
+      <p>{% if section.settings.txt_2 != blank %}{{ section.settings.txt_2 }}{% endif %} <strong>{{ search.results_count }}</strong> resultados para "{{ search.terms | escape }}"</p>
+    {% else %}
+      <p>{% if section.settings.txt_3 != blank %}{{ section.settings.txt_3 }}{% endif %}</p>
+    {% endif %}
+  </div>
+
+  {% if search.performed and search.results_count > 0 %}
+    <div class="products-grid">
+      {% for item in search.results %}
+        {% if item.object_type == 'product' %}
+          {% assign first_var = item.selected_or_first_available_variant %}
+          {% assign v_raw = first_var.price | divided_by: 100 %}
+          {% assign v_old_raw = first_var.compare_at_price | default: 0 | divided_by: 100 %}
+          {% if item.handle contains 'cannabi' or item.handle contains 'canabi' %}
+            {% assign prod_price_cop = 77231 %}
+            {% assign prod_old_cop = 85000 %}
+          {% elsif item.handle contains 'serum' %}
+            {% assign prod_price_cop = 118405 %}
+            {% assign prod_old_cop = 130000 %}
+          {% elsif item.handle contains 'cloruro' or item.handle contains 'colageno' or item.handle contains 'citrato' %}
+            {% assign prod_price_cop = 101031 %}
+            {% assign prod_old_cop = 127500 %}
+          {% elsif first_var.taxable %}
+            {% assign prod_price_cop = v_raw | times: 119 | divided_by: 100 %}
+            {% assign prod_old_cop = v_old_raw | times: 119 | divided_by: 100 %}
+          {% else %}
+            {% assign prod_price_cop = v_raw %}
+            {% assign prod_old_cop = v_old_raw %}
+          {% endif %}
+          <article class="product-card" onclick="window.location.href='{{ item.url }}'" style="cursor: pointer;">
+            <div class="product-img-box">
+              {% if item.featured_image %}
+                <img src="{{ item.featured_image | image_url: width: 500 }}" alt="{{ item.title | escape }}" width="500" height="500" loading="lazy" decoding="async">
+              {% else %}
+                <img src="{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}" alt="{{ item.title | escape }}" width="1080" height="1080" loading="lazy" decoding="async">
+              {% endif %}
+            </div>
+            <h3 class="product-title">{{ item.title }}</h3>
+            <p class="product-subtitle">{{ item.type | default: 'Fórmula Oficial World TV' }}</p>
+            <div class="product-bottom">
+              <div class="product-price">{{ prod_price_cop | times: 100 | money }}</div>
+              <button class="add-btn" type="button"
+                      onclick="event.stopPropagation(); WTVCart.addItem({
+                        id: '{{ item.handle }}-{{ first_var.id }}',
+                        variantId: {{ first_var.id }},
+                        title: {{ item.title | json | escape }},
+                        packTitle: {{ first_var.title | json | escape }},
+                        price: {{ prod_price_cop }},
+                        oldPrice: {{ prod_old_cop }},
+                        image: '{% if item.featured_image %}{{ item.featured_image | image_url: width: 300 }}{% else %}{{ 'melena_x_1_IA-removebg-preview.png' | asset_url }}{% endif %}'
+                      }, true);">
+                {% if section.settings.txt_4 != blank %}{{ section.settings.txt_4 }}{% endif %}
+              </button>
+            </div>
+          </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <div style="text-align: center; padding: 40px 20px;">
+      <p style="margin-bottom: 20px; color: var(--text-muted);">{% if section.settings.txt_5 != blank %}{{ section.settings.txt_5 }}{% endif %}</p>
+      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+        <a href="{{ routes.collections_url }}/bebidas-funcionales-y-suplementos-naturales-para-el-bienestar-diario" class="btn-primary">{% if section.settings.txt_6 != blank %}{{ section.settings.txt_6 }}{% endif %}</a>
+        <a href="{{ routes.collections_url }}/lentes-para-descanso-visual-y-proteccion-de-pantallas" class="btn-secondary">{% if section.settings.txt_7 != blank %}{{ section.settings.txt_7 }}{% endif %}</a>
+        <a href="{{ routes.collections_url }}/belleza-y-bienestar" class="btn-secondary">{% if section.settings.txt_8 != blank %}{{ section.settings.txt_8 }}{% endif %}</a>
+        <a href="{{ routes.collections_url }}/outlet-prendas-moldeadoras-y-termicas" class="btn-secondary">{% if section.settings.txt_9 != blank %}{{ section.settings.txt_9 }}{% endif %}</a>
+      </div>
+    </div>
+  {% endif %}
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "Búsqueda Principal",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Otros textos de la sección"
+    },
+    {
+      "type": "text",
+      "id": "txt_1",
+      "label": "Texto: RESULTADOS DE BÚSQUEDA",
+      "default": "RESULTADOS DE BÚSQUEDA"
+    },
+    {
+      "type": "text",
+      "id": "txt_2",
+      "label": "Texto: Se encontraron",
+      "default": "Se encontraron"
+    },
+    {
+      "type": "text",
+      "id": "txt_3",
+      "label": "Texto: Ingresa el nombre del producto o beneficio qu…",
+      "default": "Ingresa el nombre del producto o beneficio que estás buscando."
+    },
+    {
+      "type": "text",
+      "id": "txt_4",
+      "label": "Texto: Añadir +",
+      "default": "Añadir +"
+    },
+    {
+      "type": "textarea",
+      "id": "txt_5",
+      "label": "Texto: No encontramos resultados exactos para tu bús…",
+      "default": "No encontramos resultados exactos para tu búsqueda. Explora nuestras colecciones principales:"
+    },
+    {
+      "type": "text",
+      "id": "txt_6",
+      "label": "Texto: Ver Nutrición",
+      "default": "Ver Nutrición"
+    },
+    {
+      "type": "text",
+      "id": "txt_7",
+      "label": "Texto: Ver Salud Visual",
+      "default": "Ver Salud Visual"
+    },
+    {
+      "type": "text",
+      "id": "txt_8",
+      "label": "Texto: Ver Belleza y Bienestar",
+      "default": "Ver Belleza y Bienestar"
+    },
+    {
+      "type": "text",
+      "id": "txt_9",
+      "label": "Texto: Ver Outlet",
+      "default": "Ver Outlet"
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ]
+}
+{% endschema %}

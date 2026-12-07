@@ -1,0 +1,25 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "nutricion_title": "REVOLUCIONA TU SALUD CON NUESTRA",
+        "nutricion_highlight": "LÍNEA DE NUTRICIÓN",
+        "vision_title": "PROTEGE TU MIRADA Y REDUCE LA",
+        "vision_highlight": "FATIGA OCULAR",
+        "beauty_title": "BELLEZA Y BIENESTAR PARA TU",
+        "beauty_highlight": "PIEL Y CUERPO",
+        "outlet_title": "OUTLET PRENDAS",
+        "outlet_highlight": "MOLDEADORAS Y TÉRMICAS",
+        "show_filter_bar": true,
+        "filter_label": "Filtrar por:",
+        "products_count_text": "productos encontrados",
+        "tax_tag_text": "IVA INCLUIDO",
+        "add_btn_text": "AÑADIR +"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

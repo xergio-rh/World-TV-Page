@@ -1,0 +1,149 @@
+<!-- 10. PREGUNTAS FRECUENTES -->
+<section class="cit-faq-section cit-magnesio-section" id="faq" {{ section.shopify_attributes }}>
+  <div class="cit-section-container small">
+    <div class="cit-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="cit-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="cit-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="cit-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="cit-faq-list">
+      {% if section.settings.faq1_q != blank %}
+      <details class="cit-faq-item">
+        <summary>{{ section.settings.faq1_q }}</summary>
+        <div class="cit-faq-answer">
+          <p>{{ section.settings.faq1_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq2_q != blank %}
+      <details class="cit-faq-item">
+        <summary>{{ section.settings.faq2_q }}</summary>
+        <div class="cit-faq-answer">
+          <p>{{ section.settings.faq2_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq3_q != blank %}
+      <details class="cit-faq-item">
+        <summary>{{ section.settings.faq3_q }}</summary>
+        <div class="cit-faq-answer">
+          <p>{{ section.settings.faq3_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq4_q != blank %}
+      <details class="cit-faq-item">
+        <summary>{{ section.settings.faq4_q }}</summary>
+        <div class="cit-faq-answer">
+          <p>{{ section.settings.faq4_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+
+      {% if section.settings.faq5_q != blank %}
+      <details class="cit-faq-item">
+        <summary>{{ section.settings.faq5_q }}</summary>
+        <div class="cit-faq-answer">
+          <p>{{ section.settings.faq5_a }}</p>
+        </div>
+      </details>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "10. Preguntas Frecuentes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "RESOLVEMOS TUS DUDAS"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Preguntas Frecuentes sobre el Citrato de Magnesio"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Texto Introductorio",
+      "default": "Todo lo que necesitas saber antes de iniciar tu tratamiento de relajación y bienestar."
+    },
+    {
+      "type": "text",
+      "id": "faq1_q",
+      "label": "Pregunta 1",
+      "default": "¿Por qué el Citrato de Magnesio líquido es superior a las pastillas o cápsulas?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq1_a",
+      "label": "Respuesta 1",
+      "default": "Al encontrarse ya disuelto y ligado al ácido cítrico orgánico, tu organismo lo absorbe hasta 3 veces más rápido en el intestino sin necesidad de romper comprimidos compactos ni provocar irritación estomacal."
+    },
+    {
+      "type": "text",
+      "id": "faq2_q",
+      "label": "Pregunta 2",
+      "default": "¿A qué hora del día es mejor tomarlo?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq2_a",
+      "label": "Respuesta 2",
+      "default": "El momento más recomendado es en la noche, entre 30 y 45 minutos antes de acostarse. La manzanilla y el magnesio trabajan juntos para inducir el descanso y relajar la musculatura."
+    },
+    {
+      "type": "text",
+      "id": "faq3_q",
+      "label": "Pregunta 3",
+      "default": "¿Cuenta con Registro Sanitario INVIMA en Colombia?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq3_a",
+      "label": "Respuesta 3",
+      "default": "Sí, cuenta con Registro Sanitario Oficial vigente emitido por el INVIMA, garantizando pureza, seguridad alimentaria y calidad farmacéutica en todos sus ingredientes."
+    },
+    {
+      "type": "text",
+      "id": "faq4_q",
+      "label": "Pregunta 4",
+      "default": "¿En cuántos días comienzo a sentir los efectos?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq4_a",
+      "label": "Respuesta 4",
+      "default": "La relajación muscular y el alivio de la tensión se perciben desde las primeras tomas. La regularización del ciclo de sueño profundo y la disminución de calambres suelen consolidarse entre los primeros 5 y 10 días de uso continuo."
+    },
+    {
+      "type": "text",
+      "id": "faq5_q",
+      "label": "Pregunta 5",
+      "default": "¿Cómo funciona la entrega y el pago contraentrega?"
+    },
+    {
+      "type": "textarea",
+      "id": "faq5_a",
+      "label": "Respuesta 5",
+      "default": "Despachamos de inmediato con transportadoras oficiales (Envía, Coordinadora, Servientrega) con envío incluido. En 24 a 48 horas hábiles recibes en la puerta de tu hogar y pagas en efectivo al mensajero."
+    }
+  ]
+}
+{% endschema %}

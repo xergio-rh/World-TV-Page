@@ -87,7 +87,7 @@
 
         {% assign m5_title = section.settings.m5_name | default: 'Venturi' %}
         {% assign m5_img = section.settings.m5_thumb | image_url: width: 300 %}
-        {% if section.settings.m5_thumb == blank %}{% assign m5_img = 'ventury_uso.webp' | asset_url %}{% endif %}
+        {% if section.settings.m5_thumb == blank %}{% assign m5_img = 'ventury.webp' | asset_url %}{% endif %}
         <div class="model-item"
              data-variant-id="46426902921390"
              data-img="{% if section.settings.m5_full_img != blank %}{{ section.settings.m5_full_img | image_url: width: 900 }}{% else %}{{ 'ventury_uso.webp' | asset_url }}{% endif %}"

@@ -1,0 +1,1656 @@
+/* ==========================================================================
+   LANDING PAGE: CANNABIX - CREMA TÓPICA CON CBD, ÁRNICA Y MAGNESIO
+   Architecture: High-Converting Mobile-First Dark Botanical Design
+   World TV Colombia - 2026
+   ========================================================================== */
+
+:root {
+  --cnx-bg-main: #060D09;
+  --cnx-bg-card: #0D1A13;
+  --cnx-bg-elevated: #13241B;
+  --cnx-bg-glass: rgba(13, 26, 19, 0.85);
+  --cnx-border: rgba(16, 185, 129, 0.18);
+  --cnx-border-active: #10B981;
+  --cnx-primary: #10B981;
+  --cnx-primary-hover: #059669;
+  --cnx-primary-glow: rgba(16, 185, 129, 0.35);
+  --cnx-accent-amber: #F59E0B;
+  --cnx-accent-mint: #34D399;
+  --cnx-text-main: #FFFFFF;
+  --cnx-text-muted: #CBD5E1;
+  --cnx-text-dim: #94A3B8;
+  --cnx-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Base resets for Cannabix Landing */
+.cnx-landing-wrapper {
+  background-color: var(--cnx-bg-main);
+  color: var(--cnx-text-main);
+  font-family: var(--cnx-font);
+  line-height: 1.5;
+  overflow-x: hidden;
+  position: relative;
+  -webkit-font-smoothing: antialiased;
+}
+
+.cnx-landing-wrapper * {
+  box-sizing: border-box;
+}
+
+/* ==========================================================================
+   1. TICKER / TOP MARQUEE STRIP
+   ========================================================================== */
+.cnx-marquee-strip {
+  background: linear-gradient(90deg, #042F1E 0%, #064E3B 50%, #042F1E 100%);
+  border-bottom: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 8px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.cnx-marquee-track {
+  display: inline-flex;
+  animation: cnxMarquee 26s linear infinite;
+  gap: 36px;
+}
+
+.cnx-marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #D1FAE5;
+  text-transform: uppercase;
+}
+
+@keyframes cnxMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ==========================================================================
+   2. NAVBAR
+   ========================================================================== */
+.cnx-landing-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(6, 13, 9, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--cnx-border);
+  padding: 10px 16px;
+}
+
+.cnx-nav-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cnx-nav-logo img {
+  height: 34px;
+  width: auto;
+  display: block;
+}
+
+.cnx-nav-trust-pill {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #34D399;
+}
+
+.cnx-nav-cta-btn {
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  color: #FFFFFF;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+  transition: all 0.2s ease;
+}
+
+.cnx-nav-cta-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.5);
+}
+
+@media (min-width: 768px) {
+  .cnx-nav-trust-pill {
+    display: flex;
+  }
+}
+
+/* ==========================================================================
+   3. HERO PRINCIPAL DE ALTO IMPACTO
+   ========================================================================== */
+.cnx-hero-section {
+  padding: 24px 16px 40px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.cnx-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .cnx-hero-grid {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 48px;
+    padding: 32px 0 60px;
+  }
+}
+
+/* Visual Column */
+.cnx-hero-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cnx-visual-img-container {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 0;
+}
+
+.cnx-visual-glow {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.28) 0%, rgba(5, 150, 105, 0.08) 50%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(40px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.cnx-main-product-img {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.65));
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .cnx-hero-section {
+    padding: 10px 14px 24px;
+  }
+  .cnx-hero-grid {
+    gap: 14px;
+  }
+  .cnx-visual-img-container {
+    max-width: 250px;
+  }
+  .cnx-main-product-img {
+    max-width: 250px;
+    max-height: 230px;
+    object-fit: contain;
+  }
+  .cnx-badge-floating {
+    padding: 4px 8px;
+    font-size: 9.5px;
+  }
+  .cnx-badge-floating.top-left {
+    top: 6px;
+    left: 4px;
+  }
+  .cnx-badge-floating.bottom-right {
+    bottom: 6px;
+    right: 4px;
+  }
+  .cnx-hero-pack-switcher {
+    max-width: 340px;
+    margin-top: 10px;
+    gap: 6px;
+  }
+  .cnx-switcher-btn {
+    padding: 6px 2px;
+  }
+  .cnx-switcher-btn strong {
+    font-size: 11px;
+  }
+  .cnx-switcher-btn span {
+    font-size: 9px;
+  }
+  .cnx-hero-headline {
+    font-size: 22px;
+    line-height: 1.2;
+  }
+  .cnx-hero-subhead {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .cnx-hero-price-box {
+    padding: 12px 14px;
+    gap: 8px;
+  }
+  .cnx-price-current {
+    font-size: 26px;
+  }
+  .cnx-btn-cta-master {
+    padding: 15px 18px;
+    font-size: 14.5px;
+  }
+}
+
+.cnx-badge-floating {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(13, 26, 19, 0.92);
+  border: 1px solid var(--cnx-border);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+.cnx-badge-floating.top-left {
+  top: 10px;
+  left: 10px;
+  color: #34D399;
+}
+
+.cnx-badge-floating.bottom-right {
+  bottom: 12px;
+  right: 10px;
+  color: #FBBF24;
+}
+
+/* Bundle Switcher Buttons under Hero Image */
+.cnx-hero-pack-switcher {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  width: 100%;
+  max-width: 440px;
+  margin-top: 18px;
+  position: relative;
+  z-index: 2;
+}
+
+.cnx-switcher-btn {
+  background: var(--cnx-bg-elevated);
+  border: 1px solid var(--cnx-border);
+  border-radius: 12px;
+  padding: 8px 4px;
+  color: var(--cnx-text-muted);
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.cnx-switcher-btn strong {
+  display: block;
+  font-size: 12.5px;
+  color: #FFFFFF;
+}
+
+.cnx-switcher-btn span {
+  display: block;
+  font-size: 10px;
+  color: var(--cnx-text-dim);
+}
+
+.cnx-switcher-btn.active {
+  background: rgba(16, 185, 129, 0.16);
+  border-color: var(--cnx-primary);
+  box-shadow: 0 0 14px rgba(16, 185, 129, 0.3);
+}
+
+.cnx-switcher-btn.active strong {
+  color: #34D399;
+}
+
+.cnx-switcher-tag {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #10B981, #059669);
+  color: #FFFFFF;
+  font-size: 8px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 999px;
+  white-space: nowrap;
+  letter-spacing: 0.04em;
+}
+
+/* Copy Column */
+.cnx-hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cnx-rating-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  padding: 5px 12px;
+  border-radius: 999px;
+  width: fit-content;
+}
+
+.cnx-stars {
+  color: #F59E0B;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.cnx-rating-text {
+  font-size: 11px;
+  font-weight: 700;
+  color: #FDE68A;
+}
+
+.cnx-tag-verified {
+  background: #F59E0B;
+  color: #000000;
+  font-size: 8.5px;
+  font-weight: 900;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.cnx-hero-headline {
+  font-size: 27px;
+  font-weight: 900;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+.cnx-hero-headline span.highlight {
+  background: linear-gradient(135deg, #34D399 0%, #10B981 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (min-width: 768px) {
+  .cnx-hero-headline {
+    font-size: 38px;
+  }
+}
+
+.cnx-hero-subhead {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--cnx-text-muted);
+  margin: 0;
+}
+
+.cnx-hero-subhead strong {
+  color: #FFFFFF;
+}
+
+/* Hero Pricing Box */
+.cnx-hero-price-box {
+  background: var(--cnx-bg-card);
+  border: 1px solid var(--cnx-border);
+  border-radius: 16px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.cnx-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cnx-price-current {
+  font-size: 32px;
+  font-weight: 900;
+  color: #34D399;
+  letter-spacing: -0.02em;
+}
+
+.cnx-price-old {
+  font-size: 17px;
+  text-decoration: line-through;
+  color: var(--cnx-text-dim);
+}
+
+.cnx-price-save-badge {
+  background: rgba(16, 185, 129, 0.18);
+  border: 1px solid #10B981;
+  color: #6EE7B7;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  text-transform: uppercase;
+}
+
+.cnx-price-shipping-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #D1FAE5;
+}
+
+/* Master CTA Button */
+.cnx-btn-cta-master {
+  width: 100%;
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  color: #FFFFFF;
+  border: none;
+  padding: 18px 24px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 10px 28px rgba(16, 185, 129, 0.45);
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.cnx-btn-cta-master:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(16, 185, 129, 0.6);
+}
+
+.cnx-btn-cta-master:active {
+  transform: translateY(0);
+}
+
+.cnx-btn-cta-master::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+  animation: cnxShimmer 3.5s infinite;
+}
+
+@keyframes cnxShimmer {
+  0% { left: -100%; }
+  35% { left: 150%; }
+  100% { left: 150%; }
+}
+
+/* Hero Trust Pills Grid */
+.cnx-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.cnx-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--cnx-text-muted);
+  background: rgba(13, 26, 19, 0.5);
+  border: 1px solid rgba(16, 185, 129, 0.1);
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+/* ==========================================================================
+   4. CREDENTIALS STRIP (INVIMA, LABORATORIO, SELLO)
+   ========================================================================== */
+.cnx-credentials-strip {
+  background: var(--cnx-bg-card);
+  border-top: 1px solid var(--cnx-border);
+  border-bottom: 1px solid var(--cnx-border);
+  padding: 24px 16px;
+}
+
+.cnx-credentials-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .cnx-credentials-container {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+}
+
+.cnx-cred-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(6, 13, 9, 0.6);
+  border: 1px solid var(--cnx-border);
+  padding: 12px 14px;
+  border-radius: 12px;
+}
+
+.cnx-cred-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #34D399;
+}
+
+.cnx-cred-text strong {
+  display: block;
+  font-size: 13px;
+  color: #FFFFFF;
+}
+
+.cnx-cred-text span {
+  display: block;
+  font-size: 10.5px;
+  color: var(--cnx-text-dim);
+}
+
+/* ==========================================================================
+   5. PROBLEM & EMPATHY SECTION
+   ========================================================================== */
+.cnx-section {
+  padding: 48px 16px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.cnx-section-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 36px;
+}
+
+.cnx-section-badge {
+  display: inline-block;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #34D399;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.cnx-section-title {
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.25;
+  color: #FFFFFF;
+  margin: 0 0 12px;
+  letter-spacing: -0.01em;
+}
+
+@media (min-width: 768px) {
+  .cnx-section-title {
+    font-size: 34px;
+  }
+}
+
+.cnx-section-lead {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--cnx-text-muted);
+  margin: 0;
+}
+
+/* Problem Cards */
+.cnx-problem-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .cnx-problem-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cnx-problem-card {
+  background: var(--cnx-bg-card);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: 16px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+}
+
+.cnx-problem-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: #10B981;
+}
+
+.cnx-problem-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #10B981;
+}
+
+.cnx-problem-card h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.cnx-problem-card p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--cnx-text-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   6. 5 ACTIVOS BOTÁNICOS & MINERALES (INGREDIENTES)
+   ========================================================================== */
+.cnx-ingredients-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 600px) {
+  .cnx-ingredients-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cnx-ingredients-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cnx-ing-card {
+  background: var(--cnx-bg-card);
+  border: 1px solid var(--cnx-border);
+  border-radius: 18px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.cnx-ing-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--cnx-primary);
+}
+
+.cnx-ing-img-wrap {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.cnx-ing-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cnx-ing-card h3 {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.cnx-ing-role {
+  font-size: 11px;
+  font-weight: 700;
+  color: #34D399;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: rgba(16, 185, 129, 0.12);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.cnx-ing-card p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--cnx-text-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   7. BENEFICIOS Y MECANISMO DE ACCIÓN
+   ========================================================================== */
+.cnx-benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .cnx-benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.cnx-benefit-card {
+  background: var(--cnx-bg-card);
+  border: 1px solid var(--cnx-border);
+  border-radius: 16px;
+  padding: 22px 20px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.cnx-benefit-number {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #10B981, #059669);
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+}
+
+.cnx-benefit-content h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0 0 6px;
+}
+
+.cnx-benefit-content p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--cnx-text-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   8. MODO DE USO Y RUTINA DE APLICACIÓN
+   ========================================================================== */
+.cnx-usage-block {
+  background: linear-gradient(180deg, #0A1610 0%, #060D09 100%);
+  border: 1px solid var(--cnx-border);
+  border-radius: 20px;
+  padding: 30px 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .cnx-usage-block {
+    grid-template-columns: 1fr 1fr;
+    padding: 40px 32px;
+  }
+}
+
+.cnx-usage-visual {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+  border: 1px solid var(--cnx-border);
+}
+
+.cnx-usage-visual img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.cnx-usage-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cnx-step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.cnx-step-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid #10B981;
+  color: #34D399;
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cnx-step-text strong {
+  display: block;
+  font-size: 14.5px;
+  color: #FFFFFF;
+  margin-bottom: 3px;
+}
+
+.cnx-step-text p {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--cnx-text-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   9. SELECCIÓN DE PAQUETES (BUNDLES PRICING)
+   ========================================================================== */
+.cnx-bundles-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 860px) {
+  .cnx-bundles-grid {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+  }
+}
+
+.cnx-bundle-card {
+  background: var(--cnx-bg-card);
+  border: 1px solid var(--cnx-border);
+  border-radius: 20px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.cnx-bundle-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--cnx-primary);
+  box-shadow: 0 14px 34px rgba(16, 185, 129, 0.25);
+}
+
+.cnx-bundle-card.featured {
+  background: linear-gradient(180deg, #10281B 0%, #0D1E15 100%);
+  border: 2px solid var(--cnx-primary);
+  box-shadow: 0 12px 36px rgba(16, 185, 129, 0.35);
+}
+
+.cnx-bundle-ribbon {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #10B981, #059669);
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  padding: 4px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+}
+
+.cnx-bundle-top h3 {
+  font-size: 19px;
+  font-weight: 900;
+  color: #FFFFFF;
+  margin: 8px 0 4px;
+  text-align: center;
+}
+
+.cnx-bundle-subtitle {
+  font-size: 12px;
+  color: var(--cnx-text-dim);
+  text-align: center;
+  margin: 0 0 16px;
+}
+
+.cnx-bundle-img {
+  width: 100%;
+  max-width: 210px;
+  height: auto;
+  margin: 0 auto 16px;
+  display: block;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.5));
+}
+
+.cnx-bundle-pricing {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.cnx-bundle-price-main {
+  font-size: 28px;
+  font-weight: 900;
+  color: #34D399;
+  letter-spacing: -0.02em;
+}
+
+.cnx-bundle-price-strikethrough {
+  font-size: 14px;
+  color: var(--cnx-text-dim);
+  text-decoration: line-through;
+  margin-left: 6px;
+}
+
+.cnx-bundle-savings-tag {
+  display: inline-block;
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid #10B981;
+  color: #6EE7B7;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 6px;
+  margin-top: 6px;
+}
+
+.cnx-bundle-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cnx-bundle-features li {
+  font-size: 12.5px;
+  color: var(--cnx-text-muted);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cnx-bundle-features svg {
+  color: #10B981;
+  flex-shrink: 0;
+}
+
+.cnx-bundle-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: all 0.2s ease;
+}
+
+.cnx-bundle-btn.primary {
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px rgba(16, 185, 129, 0.4);
+}
+
+.cnx-bundle-btn.secondary {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34D399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.cnx-bundle-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   10. PASOS PARA EL PAGO CONTRAENTREGA (COD STEPS)
+   ========================================================================== */
+.cnx-steps-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .cnx-steps-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cnx-step-box {
+  background: var(--cnx-bg-card);
+  border: 1px solid var(--cnx-border);
+  border-radius: 16px;
+  padding: 24px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cnx-step-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid #10B981;
+  color: #34D399;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cnx-step-box h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.cnx-step-box p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--cnx-text-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   11. FORMULARIO DIRECTO INLINE EN PÁGINA
+   ========================================================================== */
+.cnx-form-section {
+  background: linear-gradient(180deg, #091710 0%, #060D09 100%);
+  border-top: 1px solid var(--cnx-border);
+  border-bottom: 1px solid var(--cnx-border);
+  padding: 48px 16px;
+}
+
+.cnx-form-container {
+  max-width: 680px;
+  margin: 0 auto;
+  background: var(--cnx-bg-card);
+  border: 1px solid var(--cnx-border);
+  border-radius: 20px;
+  padding: 28px 20px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+
+@media (min-width: 600px) {
+  .cnx-form-container {
+    padding: 36px 32px;
+  }
+}
+
+.cnx-form-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.cnx-form-header h2 {
+  font-size: 23px;
+  font-weight: 900;
+  color: #FFFFFF;
+  margin: 0 0 8px;
+}
+
+.cnx-form-header p {
+  font-size: 13px;
+  color: var(--cnx-text-muted);
+  margin: 0;
+}
+
+/* Package Selector Radio Buttons */
+.cnx-packages-block {
+  margin-bottom: 20px;
+}
+
+.cnx-pkg-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--cnx-bg-elevated);
+  border: 1px solid var(--cnx-border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cnx-pkg-item.active {
+  border-color: var(--cnx-primary);
+  background: rgba(16, 185, 129, 0.14);
+}
+
+.cnx-pkg-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.cnx-pkg-info strong {
+  font-size: 13px;
+  color: #FFFFFF;
+}
+
+.cnx-pkg-info span {
+  font-size: 10.5px;
+  color: var(--cnx-text-dim);
+}
+
+.cnx-pkg-price {
+  font-size: 15px;
+  font-weight: 800;
+  color: #34D399;
+}
+
+.cnx-form-fields-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 600px) {
+  .cnx-form-fields-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cnx-form-fields-grid .full {
+    grid-column: span 2;
+  }
+}
+
+.cnx-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cnx-form-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--cnx-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.cnx-input {
+  width: 100%;
+  background: #060D09;
+  border: 1px solid var(--cnx-border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 13.5px;
+  color: #FFFFFF;
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.cnx-input:focus {
+  outline: none;
+  border-color: var(--cnx-primary);
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+
+.cnx-btn-submit-order {
+  width: 100%;
+  margin-top: 18px;
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  color: #FFFFFF;
+  border: none;
+  padding: 16px 20px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.4);
+  transition: all 0.2s ease;
+}
+
+.cnx-btn-submit-order:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(16, 185, 129, 0.55);
+}
+
+/* ==========================================================================
+   12. RESEÑAS VERIFICADAS
+   ========================================================================== */
+.cnx-reviews-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .cnx-reviews-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cnx-review-card {
+  background: var(--cnx-bg-card);
+  border: 1px solid var(--cnx-border);
+  border-radius: 16px;
+  padding: 22px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cnx-review-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cnx-review-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.2);
+  color: #34D399;
+  font-weight: 800;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cnx-review-meta strong {
+  display: block;
+  font-size: 13.5px;
+  color: #FFFFFF;
+}
+
+.cnx-review-meta span {
+  display: block;
+  font-size: 10.5px;
+  color: var(--cnx-text-dim);
+}
+
+.cnx-review-text {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--cnx-text-muted);
+  font-style: italic;
+  margin: 0;
+}
+
+/* ==========================================================================
+   13. FAQ ACCORDION
+   ========================================================================== */
+.cnx-faq-grid {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cnx-faq-item {
+  background: var(--cnx-bg-card);
+  border: 1px solid var(--cnx-border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.cnx-faq-item.active {
+  border-color: var(--cnx-primary);
+}
+
+.cnx-faq-question {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 16px 18px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cnx-faq-question svg {
+  color: #34D399;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.cnx-faq-item.active .cnx-faq-question svg {
+  transform: rotate(180deg);
+}
+
+.cnx-faq-answer {
+  display: none;
+  padding: 0 18px 18px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--cnx-text-muted);
+}
+
+.cnx-faq-item.active .cnx-faq-answer {
+  display: block;
+}
+
+/* ==========================================================================
+   14. FOOTER INSTITUCIONAL WORLD TV
+   ========================================================================== */
+.cnx-landing-footer {
+  background: #040906;
+  border-top: 1px solid rgba(16, 185, 129, 0.25);
+  padding: 44px 20px 96px;
+  text-align: center;
+  color: #A8A29E;
+}
+
+.cnx-footer-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.cnx-footer-logo img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+.cnx-footer-desc {
+  font-size: 12.5px;
+  line-height: 1.6;
+  max-width: 650px;
+  color: #D1D5DB;
+  margin: 0;
+}
+
+.cnx-footer-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  align-items: center;
+  opacity: 0.95;
+  margin: 6px 0;
+}
+
+.cnx-footer-badge {
+  font-size: 11px;
+  font-weight: 700;
+  color: #34D399;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cnx-footer-copyright {
+  font-size: 11px;
+  color: #64748B;
+  margin: 0;
+}
+
+/* ==========================================================================
+   15. SMART STICKY BOTTOM BAR (MÓVIL & ESCRITORIO)
+   ========================================================================== */
+.cnx-sticky-bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 999 !important;
+  background: rgba(6, 13, 9, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(16, 185, 129, 0.35);
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.65);
+  transform: translateY(115%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+}
+
+.cnx-sticky-bottom-bar.is-visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cnx-sticky-content {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cnx-sticky-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.cnx-sticky-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #94A3B8;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+
+.cnx-sticky-price {
+  font-size: 18px;
+  font-weight: 900;
+  color: #34D399;
+  letter-spacing: -0.01em;
+}
+
+.cnx-sticky-btn {
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%) !important;
+  color: #FFFFFF !important;
+  border: none !important;
+  outline: none !important;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 4px 16px rgba(16, 185, 129, 0.45);
+  transition: all 0.2s ease;
+}
+
+.cnx-sticky-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.6);
+}
+
+/* ==========================================================================
+   16. MODAL 1-CLICK CHECKOUT CONTRAENTREGA
+   ========================================================================== */
+.cnx-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.cnx-modal-backdrop.is-open {
+  display: flex;
+  opacity: 1;
+}
+
+.cnx-modal-sheet {
+  background: #091710;
+  border: 1px solid var(--cnx-border);
+  border-radius: 20px;
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+  padding: 24px 20px;
+  position: relative;
+  transform: translateY(20px);
+  transition: transform 0.25s ease;
+}
+
+.cnx-modal-backdrop.is-open .cnx-modal-sheet {
+  transform: translateY(0);
+}
+
+.cnx-modal-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #FFFFFF;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cnx-modal-close-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.cnx-modal-title {
+  font-size: 20px;
+  font-weight: 900;
+  color: #FFFFFF;
+  margin: 0 0 6px;
+}
+
+.cnx-modal-subtitle {
+  font-size: 12.5px;
+  color: var(--cnx-text-muted);
+  margin: 0 0 18px;
+}
+
+
+/* OFICIAL: ASEGURAR VISIBILIDAD DEL FOOTER UNIFICADO */
+footer.wtv-unified-landing-footer,
+.wtv-unified-landing-footer {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  height: auto !important;
+  min-height: 180px !important;
+  pointer-events: auto !important;
+}

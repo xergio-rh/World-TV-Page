@@ -104,6 +104,11 @@
   width: 140px;  
   height: auto;  
   object-fit: contain;  
+ }
+ .site-logo.site-logo-25 {
+  width: auto;
+  height: 40px;
+  max-width: min(260px, 56vw);
  }  
    
  .search-bar {  
@@ -1065,6 +1070,11 @@
   width: 120px;  
   height: auto;  
   object-fit: contain;  
+ }
+ .footer-logo.footer-logo-25 {
+  width: auto;
+  height: 44px;
+  max-width: min(280px, 75vw);
  }  
    
  .footer-contact-item {  
@@ -1932,6 +1942,11 @@
    
   .site-logo {  
   width: 110px;  
+  }
+  .site-logo.site-logo-25 {
+  width: auto;
+  height: 30px;
+  max-width: 56vw;
   }  
    
   /* Acciones derechas (Lupa y Carrito) */  

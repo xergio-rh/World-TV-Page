@@ -1,0 +1,515 @@
+{
+ "sections": {
+ "main_replica": {
+ "type": "landing-cannabix-replica",
+ "blocks": {
+ "cnx_hb_1": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "heart",
+ "title": "Alivio en cuello, espalda y rodillas",
+ "subtitle": "Sensación calmante en zonas tensadas"
+ }
+ },
+ "cnx_hb_2": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "sparkles",
+ "title": "CBD, Árnica y Cloruro de Magnesio",
+ "subtitle": "Con Colágeno y Extracto de Vainilla"
+ }
+ },
+ "cnx_hb_3": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "shield",
+ "title": "Libre de THC · Registro INVIMA",
+ "subtitle": "Fórmula tópica segura y natural"
+ }
+ },
+ "cnx_hb_4": {
+ "type": "hero_benefit",
+ "settings": {
+ "icon": "droplets",
+ "title": "Absorción rápida no grasosa · 60 g",
+ "subtitle": "No mancha la ropa y huele suave"
+ }
+ },
+ "cnx_ing_1": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "cannabix_ing_cbd.png",
+ "title": "Cannabidiol (CBD)",
+ "desc": "Extracto fitocannabinoide natural que brinda alivio tópico localizado y sensación de relajación profunda."
+ }
+ },
+ "cnx_ing_2": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "cannabix_ing_arnica.png",
+ "title": "Árnica Montana",
+ "desc": "Planta reconocida por calmar molestias musculares, golpes, fatiga física e inflamación localizada."
+ }
+ },
+ "cnx_ing_3": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "cannabix_ing_magnesio.png",
+ "title": "Cloruro de Magnesio",
+ "desc": "Favorece la descontractura muscular y la recuperación en piernas, espalda, cuello y articulaciones."
+ }
+ },
+ "cnx_ing_4": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "cannabix_ing_colageno.png",
+ "title": "Colágeno",
+ "desc": "Nutre, hidrata y mejora la elasticidad de la piel en cada masaje sin dejar sensación reseca."
+ }
+ },
+ "cnx_ing_5": {
+ "type": "ingredient_card",
+ "settings": {
+ "default_asset": "cannabix_ing_vainilla.png",
+ "title": "Extracto de Vainilla",
+ "desc": "Aporta un aroma suave y reconfortante junto con un efecto térmico relajante sobre la zona aplicada."
+ }
+ },
+ "cnx_kit_1": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 1,
+ "variant_id": "47994652721326",
+ "is_featured": false,
+ "badge_text": "OPCIÓN INDIVIDUAL · 60 G",
+ "badge_bg": "#dcfce7",
+ "badge_color": "#166534",
+ "title": "1 Unidad Cannabix",
+ "subtitle": "Alivio individual localizado (60 g)",
+ "default_asset": "cannabix_pkg_1.png",
+ "price": "$77.231",
+ "compare_price": "$85.000",
+ "savings_text": "Ahorras $7.769 (9% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "dark",
+ "modal_title": "1 Unidad Cannabix (60 g)",
+ "modal_subtitle": "Libre de THC · Envío incluido",
+ "modal_sub_color": "#4ade80"
+ }
+ },
+ "cnx_kit_2": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 2,
+ "variant_id": "47994652688558",
+ "is_featured": true,
+ "badge_text": " RECOMENDADO · DÚO ALIVIO",
+ "badge_bg": "#bbf7d0",
+ "badge_color": "#166534",
+ "title": "Paquete x 2 Unidades",
+ "subtitle": "Dúo alivio continuo ($68.366 c/u)",
+ "default_asset": "cannabix_pkg_2.png",
+ "price": "$136.731",
+ "compare_price": "$170.000",
+ "savings_text": "Ahorras $33.269 (21% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "cta",
+ "modal_title": "Paquete x 2 Unidades (120 g)",
+ "modal_subtitle": "RECOMENDADO · Ahorras $33.269",
+ "modal_sub_color": "#22c55e"
+ }
+ },
+ "cnx_kit_3": {
+ "type": "kit_package",
+ "settings": {
+ "pkg_id": 3,
+ "variant_id": "47994652655790",
+ "is_featured": false,
+ "badge_text": "MÁXIMO AHORRO · FAMILIAR",
+ "badge_bg": "#d1fae5",
+ "badge_color": "#047857",
+ "title": "Paquete x 3 Unidades",
+ "subtitle": "Tratamiento familiar ($65.410 c/u)",
+ "default_asset": "cannabix_pkg_3.png",
+ "price": "$196.231",
+ "compare_price": "$255.000",
+ "savings_text": "Máximo Ahorro: $58.769 (29% OFF · Envío incluido)",
+ "btn_text": "COMPRAR AHORA →",
+ "btn_style": "dark",
+ "modal_title": "Paquete x 3 Unidades (180 g)",
+ "modal_subtitle": "MÁXIMO AHORRO · Ahorras $58.769",
+ "modal_sub_color": "#34d399"
+ }
+ },
+ "cnx_rev_1": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Hernán Darío Valencia",
+ "city": "Medellín",
+ "quote": "Trabajo todo el día frente al computador y terminaba con el cuello rígido. Me aplico Cannabix con un masaje corto en la noche y el alivio es inmediato.",
+ "avatar_preset": "person_woman2"
+ }
+ },
+ "cnx_rev_2": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.7,
+ "author": "Luz Marina Castillo",
+ "city": "Bogotá",
+ "quote": "Se la compré a mi papá para sus rodillas y le fascinó. Dice que se absorbe rápido, no queda grasosa y el olorcito a vainilla es muy suave.",
+ "avatar_preset": "person_senior_woman"
+ }
+ },
+ "cnx_rev_3": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.8,
+ "author": "César Augusto Mejía",
+ "city": "Cali",
+ "quote": "Salgo a trotar 4 veces por semana y siempre cargo Cannabix en el maletín para las pantorrillas. La mezcla con árnica y magnesio se siente brutal.",
+ "avatar_preset": "person_senior_man"
+ }
+ },
+ "cnx_rev_4": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 5,
+ "author": "Claudia Milena Parra",
+ "city": "Pereira",
+ "quote": "Pedí el paquete x2 contraentrega y llegó en 48 horas sellado. No mancha las sábanas y deja la piel súper hidratada gracias al colágeno.",
+ "avatar_preset": "family1"
+ }
+ },
+ "cnx_rev_5": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.5,
+ "author": "Javier Orlando León",
+ "city": "Barranquilla",
+ "quote": "Tenía mucha sobrecarga lumbar por levantar peso en el trabajo. Dos aplicaciones al día con masaje circular me devolvieron la soltura.",
+ "avatar_preset": "avatar_p01"
+ }
+ },
+ "cnx_rev_6": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "1",
+ "stars": 4.9,
+ "author": "Adriana Lucía Torres",
+ "city": "Bucaramanga",
+ "quote": "A diferencia de los ungüentos que huelen fortísimo a mentol, Cannabix es súper agradable y sí quita la tensión muscular.",
+ "avatar_preset": "avatar_p02"
+ }
+ },
+ "cnx_rev_7": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.6,
+ "author": "Rodrigo Bermúdez",
+ "city": "Manizales",
+ "quote": "Excelente servicio con envío incluido y pago en efectivo al mensajero. Ya voy por mi segundo kit familiar de 3 cajas.",
+ "avatar_preset": "avatar_p03"
+ }
+ },
+ "cnx_rev_8": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Martha Isabel Ospina",
+ "city": "Cartagena",
+ "quote": "Mis piernas terminaban cansadísimas al final del día. Con Cannabix antes de dormir descanso delicioso y sin calambres.",
+ "avatar_preset": "avatar_p04"
+ }
+ },
+ "cnx_rev_9": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.8,
+ "author": "Andrés Camilo Vega",
+ "city": "Ibagué",
+ "quote": "Libre de THC y con registro INVIMA, justo lo que buscaba para usar tranquilo todos los días después del gimnasio.",
+ "avatar_preset": "avatar_p05"
+ }
+ },
+ "cnx_rev_10": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 5,
+ "author": "Paola Andrea Rincón",
+ "city": "Villavicencio",
+ "quote": "Mi abuelita la usa en las manos y hombros todas las mañanas y dice que le da muchísimo confort. Súper recomendada.",
+ "avatar_preset": "avatar_p06"
+ }
+ },
+ "cnx_rev_11": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.7,
+ "author": "Diego Fernando Cruz",
+ "city": "Pasto",
+ "quote": "Rinde bastante porque con poca cantidad cubre toda la zona afectada. Llega muy bien empacada.",
+ "avatar_preset": "avatar_p07"
+ }
+ },
+ "cnx_rev_12": {
+ "type": "review_item",
+ "settings": {
+ "row_num": "2",
+ "stars": 4.9,
+ "author": "Yolanda Patricia Gómez",
+ "city": "Cúcuta",
+ "quote": "La combinación de CBD, árnica y cloruro de magnesio en crema realmente funciona. Feliz con la compra.",
+ "avatar_preset": "avatar_p08"
+ }
+ },
+ "cnx_row_1": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Cannabidiol (CBD) libre de THC + Árnica Montana",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cnx_row_2": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Cloruro de Magnesio + Colágeno + Vainilla",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cnx_row_3": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Absorción rápida sin sensación grasosa ni olor fuerte",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cnx_row_4": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Efecto térmico relajante sobre zonas tensadas",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cnx_row_5": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Registro Sanitario INVIMA oficial en Colombia",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cnx_row_6": {
+ "type": "table_row",
+ "settings": {
+ "feature": "Envío incluido + Pago contraentrega en casa",
+ "colasteel_has": true,
+ "other_has": false
+ }
+ },
+ "cnx_faq_1": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Para qué sirve Cannabix Crema Tópica?",
+ "answer": "Es una crema de uso tópico con Cannabidiol (CBD) libre de THC, Árnica Montana, Cloruro de Magnesio, Colágeno y Extracto de Vainilla diseñada para brindar sensación de alivio y bienestar sobre la piel en zonas tensadas como cuello, espalda, hombros, rodillas y piernas.",
+ "open_default": true
+ }
+ },
+ "cnx_faq_2": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cómo se aplica para obtener el mejor alivio?",
+ "answer": "Sobre la piel limpia y seca, aplica una porción generosa en la zona con molestia y masajea suavemente con movimientos circulares durante 2 a 3 minutos hasta su total absorción. Puedes repetir 2 a 3 veces al día.",
+ "open_default": false
+ }
+ },
+ "cnx_faq_3": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Contiene THC o produce algún efecto psicoactivo?",
+ "answer": "No. Cannabix es 100% libre de THC y de uso tópico exclusivo, por lo que no genera ningún efecto psicoactivo y puede usarse a cualquier hora del día.",
+ "open_default": false
+ }
+ },
+ "cnx_faq_4": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Deja la piel grasosa o mancha la ropa?",
+ "answer": "No. Su textura ligera con colágeno se absorbe en pocos segundos hidratando la piel sin dejar residuos grasos ni manchas en la ropa o sábanas.",
+ "open_default": false
+ }
+ },
+ "cnx_faq_5": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuenta con Registro Sanitario INVIMA en Colombia?",
+ "answer": "Sí, Cannabix cuenta con Registro Sanitario INVIMA vigente en Colombia y se entrega totalmente sellado de fábrica.",
+ "open_default": false
+ }
+ },
+ "cnx_faq_6": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿El envío tiene costo adicional?",
+ "answer": "No. Todos nuestros paquetes incluyen envío a toda Colombia y pagas en efectivo al recibir tu pedido en casa.",
+ "open_default": false
+ }
+ },
+ "cnx_faq_7": {
+ "type": "faq_question",
+ "settings": {
+ "question": "¿Cuánto tarda la entrega?",
+ "answer": "Despachamos el mismo día hábil con transportadoras aliadas (Servientrega, Coordinadora o Envía) y llega entre 24 y 72 horas hábiles.",
+ "open_default": false
+ }
+ }
+ },
+ "block_order": [
+ "cnx_hb_1",
+ "cnx_hb_2",
+ "cnx_hb_3",
+ "cnx_hb_4",
+ "cnx_ing_1",
+ "cnx_ing_2",
+ "cnx_ing_3",
+ "cnx_ing_4",
+ "cnx_ing_5",
+ "cnx_kit_1",
+ "cnx_kit_2",
+ "cnx_kit_3",
+ "cnx_rev_1",
+ "cnx_rev_2",
+ "cnx_rev_3",
+ "cnx_rev_4",
+ "cnx_rev_5",
+ "cnx_rev_6",
+ "cnx_rev_7",
+ "cnx_rev_8",
+ "cnx_rev_9",
+ "cnx_rev_10",
+ "cnx_rev_11",
+ "cnx_rev_12",
+ "cnx_row_1",
+ "cnx_row_2",
+ "cnx_row_3",
+ "cnx_row_4",
+ "cnx_row_5",
+ "cnx_row_6",
+ "cnx_faq_1",
+ "cnx_faq_2",
+ "cnx_faq_3",
+ "cnx_faq_4",
+ "cnx_faq_5",
+ "cnx_faq_6",
+ "cnx_faq_7"
+ ],
+ "settings": {
+ "color_bg_dark": "#09090b",
+ "color_bg_light": "#f2fbf4",
+ "color_bg_kits": "#dcfce7",
+ "color_brand": "#15803d",
+ "color_cyan": "#22c55e",
+ "color_text_dark": "#130921",
+ "color_text_light": "#faf8ff",
+ "color_cta_start": "#10b981",
+ "color_cta_end": "#059669",
+ "color_cta_text": "#ffffff",
+ "color_btn_dark": "#130921",
+ "color_savings": "#15803d",
+ "font_heading": "Plus Jakarta Sans",
+ "font_body": "Inter",
+ "h1_size_pc": 52,
+ "h1_size_mob": 28,
+ "h2_size_pc": 48,
+ "h2_size_mob": 30,
+ "body_size": 16,
+ "card_radius": 24,
+ "section_py": 88,
+ "enable_animations": true,
+ "show_topbar": true,
+ "show_header": true,
+ "show_hero": true,
+ "show_why": true,
+ "show_before_after": true,
+ "show_lifestyle": true,
+ "show_ingredients": true,
+ "show_steps": true,
+ "show_evolution": true,
+ "show_kits": true,
+ "show_reviews": true,
+ "show_comparison": true,
+ "show_security": true,
+ "show_faq": true,
+ "show_final_cta": true,
+ "show_sticky_bar": true,
+ "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · CREMA TÓPICA CON CBD Y ÁRNICA · LIBRE DE THC · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · ",
+ "logo_height": 38,
+ "hero_rating": "4.9/5",
+ "hero_reviews_count": "· +18.400 clientes aliviados",
+ "hero_invima_badge": "Registro Oficial INVIMA",
+ "hero_title_highlight_pc": "Alivio inmediato en zonas tensadas:",
+ "hero_title_rest_pc": "la crema tópica con Cannabidiol, Árnica y Magnesio para relajar cuello, espalda y rodillas",
+ "hero_title_highlight_mob": "Alivio muscular hoy:",
+ "hero_title_rest_mob": "Cannabix Crema Tópica con CBD, Árnica y Magnesio",
+ "hero_desc_mob": "Fórmula botánica libre de THC con Cannabidiol, Árnica Montana, Cloruro de Magnesio, Colágeno y Vainilla. Absorción rápida · 60 g.",
+ "hero_benefits_eyebrow": "BENEFICIOS",
+ "hero_price_label": "PRECIO ESPECIAL DE HOY",
+ "hero_price_main": "$77.231",
+ "hero_price_compare": "$85.000",
+ "hero_discount_badge": "-9%",
+ "hero_savings_text": "Ahorras $7.769",
+ "hero_shipping_note": "Envío incluido · Addi / Sistecrédito 6 cuotas",
+ "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+ "why_eyebrow": "POR QUÉ ELEGIR CANNABIX",
+ "why_title": "Alivio focalizado y bienestar para tus",
+ "why_title_highlight": "músculos y articulaciones",
+ "why_subtitle": "Miles de personas en Colombia liberan contracturas y pesadez muscular sin sensación grasosa ni olores invasivos.",
+ "ba_eyebrow": "¿TE IDENTIFICAS?",
+ "ba_title": "¿Terminas el día con el cuello tenso, espalda cargada o calambres?",
+ "ba_subtitle": "Cannabix penetra rápidamente en la zona aplicada para brindar una sensación térmica calmante y relajar la musculatura.",
+ "lifestyle_eyebrow": "LIBERTAD DE MOVIMIENTO",
+ "lifestyle_title": "Muévete con soltura",
+ "lifestyle_title_highlight": "y sin tensiones",
+ "lifestyle_desc": "Masajear cuello, hombros, espalda o rodillas con extractos naturales de CBD y árnica devuelve el confort desde el primer día.",
+ "lifestyle_cta": "QUIERO ALIVIAR MIS MÚSCULOS",
+ "ing_eyebrow": "FÓRMULA BOTÁNICA",
+ "ing_title": "5 activos naturales en",
+ "ing_title_highlight": "cada aplicación",
+ "ing_subtitle": "Cannabidiol (CBD) libre de THC combinado con Árnica Montana, Cloruro de Magnesio, Colágeno y Extracto de Vainilla.",
+ "steps_title": "3 sencillos pasos de aplicación",
+ "evo_title": "Así evoluciona tu alivio con",
+ "kits_eyebrow": "ELIGE TU TRATAMIENTO",
+ "kits_title": "Kits de Cannabix con",
+ "kits_title_highlight": "Envío Incluido",
+ "kits_subtitle": "Despacho prioritario a toda Colombia · Pagas en efectivo al recibir en tu puerta",
+ "kit_img_height": 160,
+ "reviews_summary": "4.9/5 · Más de 18.400 clientes aliviados en toda Colombia",
+ "reviews_title": "Historias reales de quienes recuperaron su",
+ "comp_title": "¿Por qué Cannabix supera a los ungüentos comunes?",
+ "faq_title": "Preguntas frecuentes sobre Cannabix",
+ "final_cta_title": "Regálale a tu cuerpo",
+ "final_cta_highlight": "alivio localizado y descanso muscular real",
+ "footer_legal": "Producto cosmético de uso tópico externo. Libre de THC. Evite el contacto con ojos y heridas abiertas. Registro Sanitario INVIMA.",
+ "whatsapp_number": "573170662156",
+ "preview_modal": false
+ }
+ }
+ },
+ "order": [
+ "main_replica"
+ ]
+}

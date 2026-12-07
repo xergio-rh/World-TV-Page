@@ -1,0 +1,125 @@
+{
+  "sections": {
+    "hero_banner": {
+      "type": "hero-banner",
+      "settings": {
+        "heading_line1": "Mente sin límites con",
+        "heading_highlight": "Melena de León SI100",
+        "primary_btn_label": "Comprar Melena de León",
+        "slide2_heading_line1": "Vitalidad y movimiento con",
+        "slide2_heading_highlight": "Colasteel Cloruro de Magnesio",
+        "slide2_btn_label": "Comprar Colasteel",
+        "slide3_heading_line1": "Equilibrio, descanso y belleza con",
+        "slide3_heading_highlight": "Inositol & Colágeno Marino",
+        "slide3_btn_label": "Ver Productos"
+      }
+    },
+    "trust_badges": {
+      "type": "trust-badges",
+      "settings": {
+        "b1_title": "Envíos a Toda Colombia",
+        "b1_desc": "Despachos rápidos y asegurados en 24-48h",
+        "b2_title": "Registro INVIMA",
+        "b2_desc": "Garantía oficial y respaldo sanitario",
+        "b3_title": "100% Naturales",
+        "b3_desc": "Ingredientes seleccionados para tu bienestar",
+        "b4_title": "25 Años de Experiencia",
+        "b4_desc": "Trayectoria y respaldo garantizado en Colombia"
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "heading": "LO MÁS VENDIDO",
+        "subheading": "Despacho directo desde Medellín con envío incluido y pago contraentrega o en cuotas.",
+        "products_to_show": 4,
+        "btn_text": "Agregar"
+      }
+    },
+    "categories_showcase": {
+      "type": "categories-showcase",
+      "settings": {}
+    },
+    "relax_vision": {
+      "type": "relax-vision",
+      "settings": {
+        "tag": "COLECCIÓN RELAX VISION",
+        "heading": "Protección Total para tu Visión y Descanso",
+        "description": "Lentes especializados con filtro azul, protección UV 400 y tecnología antirreflejo diseñados para aliviar la fatiga ocular frente a pantallas.",
+        "models_label": "MODELOS DISPONIBLES EN LA COLECCIÓN:",
+        "m1_name": "Premium",
+        "m1_desc": "Filtro Luz Azul + Protección UV400 Avanzada • $217.651 COP",
+        "m1_price_val": "217651",
+        "m2_name": "Clásicas",
+        "m2_desc": "Filtro Antirreflejo + Luz Azul • $202.181 COP",
+        "m2_price_val": "202181",
+        "m3_name": "Chromax",
+        "m3_desc": "Protección UV400 y Contraste Mejorado • $231.931 COP",
+        "m3_price_val": "231931",
+        "m4_name": "Sky",
+        "m4_desc": "Filtro Azul y Diseño Liviano • $206.900 COP",
+        "m4_price_val": "206900",
+        "m5_name": "Venturi",
+        "m5_desc": "Filtro Azul y Máxima Ergonomía • $204.900 COP",
+        "m5_price_val": "204900",
+        "showcase_title": "Relax Vision Premium",
+        "showcase_desc": "Filtro Luz Azul + Protección UV400 Avanzada",
+        "buy_btn_label": "COMPRAR MODELO SELECCIONADO",
+        "btn_label": "VER LOS 5 MODELOS"
+      }
+    },
+    "kits_combos": {
+      "type": "kits-combos",
+      "settings": {
+        "title": "ARMA TU TRATAMIENTO Y AHORRA",
+        "subtitle": "Combina nuestras mejores fórmulas y asegura tu bienestar al mejor precio.",
+        "kit_1_badge": "Pack Vitalidad Total • Envío Incluido",
+        "kit_1_title": "Kit Vitalidad Diaria",
+        "kit_1_desc": "1x Melena de León SI100 + 1x Colasteel Cloruro de Magnesio para un soporte físico y mental completo.",
+        "kit_1_old_price": "$227.000",
+        "kit_1_price": "$179.800 COP",
+        "kit_1_btn_text": "COMPRAR AHORA",
+        "kit_2_badge": "Pack Enfoque Total • Envío Incluido",
+        "kit_2_title": "Kit Descanso & Claridad",
+        "kit_2_desc": "1x Inositol en Polvo + 1x Gafas Relax Vision Clásicas para cuidar tu mente y tus ojos.",
+        "kit_2_old_price": "$264.800",
+        "kit_2_price": "$219.800 COP",
+        "kit_2_btn_text": "COMPRAR AHORA"
+      }
+    },
+    "outlet_banner": {
+      "type": "outlet-banner",
+      "settings": {
+        "title": "OUTLET",
+        "subtitle": "Prendas moldeadoras y térmicas con descuento exclusivo",
+        "button_text": "Ver prendas"
+      }
+    },
+    "testimonials": {
+      "type": "testimonials",
+      "settings": {
+        "title": "LO QUE DICEN NUESTROS CLIENTES",
+        "subtitle": "Miles de colombianos transformando su día a día con World TV.",
+        "r1_author": "Andrés R.",
+        "r1_city": "Bucaramanga",
+        "r1_text": "La Melena de León me cambió las mañanas en la oficina. Cero brain fog y un enfoque brutal.",
+        "r2_author": "Camila M.",
+        "r2_city": "Bogotá",
+        "r2_text": "Las gafas Relax Vision me quitaron el dolor de cabeza frente al computador. El diseño se ve súper elegante.",
+        "r3_author": "Esteban P.",
+        "r3_city": "Medellín",
+        "r3_text": "El cloruro de magnesio sabe delicioso y se nota la calidad. Lo mejor es que pude pagar contraentrega."
+      }
+    }
+  },
+  "order": [
+    "hero_banner",
+    "trust_badges",
+    "categories_showcase",
+    "featured_collection",
+    "relax_vision",
+    "kits_combos",
+    "outlet_banner",
+    "testimonials"
+  ]
+}

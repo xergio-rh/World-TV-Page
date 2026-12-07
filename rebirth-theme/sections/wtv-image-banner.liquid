@@ -1,0 +1,248 @@
+{%- style -%}
+  #shopify-section-{{ section.id }} .wtv-img-banner-wrap {
+    padding: {{ section.settings.margin_y | default: 20 }}px {{ section.settings.margin_x | default: 0 }}px;
+    background-color: {{ section.settings.sec_bg | default: 'transparent' }};
+  }
+  #shopify-section-{{ section.id }} .wtv-img-banner {
+    position: relative;
+    min-height: {{ section.settings.height_desktop | default: 400 }}px;
+    border-radius: {{ section.settings.radius | default: 0 }}px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: {{ section.settings.align | default: 'center' }};
+    text-align: {{ section.settings.text_align | default: 'center' }};
+    background-size: cover;
+    background-position: center;
+    background-color: #1A1A1A;
+  }
+  #shopify-section-{{ section.id }} .wtv-img-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, {{ section.settings.overlay | default: 35 | divided_by: 100.0 }});
+    z-index: 1;
+  }
+  #shopify-section-{{ section.id }} .wtv-img-banner-content {
+    position: relative;
+    z-index: 2;
+    padding: 32px;
+    max-width: 720px;
+  }
+  #shopify-section-{{ section.id }} .wtv-img-banner-title {
+    color: {{ section.settings.title_color | default: '#FFFFFF' }};
+    font-size: {{ section.settings.title_size | default: 40 }}px;
+    margin-bottom: 12px;
+    line-height: 1.15;
+  }
+  #shopify-section-{{ section.id }} .wtv-img-banner-sub {
+    color: {{ section.settings.text_color | default: '#F3F3F3' }};
+    font-size: {{ section.settings.text_size | default: 16 }}px;
+    margin-bottom: 22px;
+  }
+  #shopify-section-{{ section.id }} .wtv-img-banner-btn {
+    display: inline-block;
+    background-color: {{ section.settings.btn_bg | default: '#D90429' }};
+    color: {{ section.settings.btn_text_color | default: '#FFFFFF' }};
+    padding: 13px 30px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  @media (max-width: 768px) {
+    #shopify-section-{{ section.id }} .wtv-img-banner {
+      min-height: {{ section.settings.height_mobile | default: 320 }}px;
+      {% if section.settings.image_mobile != blank %}
+        background-image: url('{{ section.settings.image_mobile | image_url: width: 900 }}') !important;
+      {% endif %}
+    }
+    #shopify-section-{{ section.id }} .wtv-img-banner-title {
+      font-size: {{ section.settings.title_size | default: 40 | times: 0.7 | round }}px;
+    }
+  }
+{%- endstyle -%}
+
+<section class="wtv-img-banner-wrap" {{ section.shopify_attributes }}>
+  {% assign bg_pc = 'banner_hero_melena_pc.png' | asset_url %}
+  {% if section.settings.image_desktop != blank %}
+    {% assign bg_pc = section.settings.image_desktop | image_url: width: 1920 %}
+  {% endif %}
+  <div class="wtv-img-banner" style="background-image: url('{{ bg_pc }}');">
+    <div class="wtv-img-banner-content">
+      {% if section.settings.title != blank %}
+        <h2 class="wtv-img-banner-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.subtitle != blank %}
+        <p class="wtv-img-banner-sub">{{ section.settings.subtitle }}</p>
+      {% endif %}
+      {% if section.settings.btn_label != blank %}
+        <a href="{{ section.settings.btn_url | default: '#' }}" class="wtv-img-banner-btn">{{ section.settings.btn_label }}</a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "WTV · Banner de Imagen",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image_desktop",
+      "label": "Imagen de fondo (PC)"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile",
+      "label": "Imagen de fondo (Móvil)"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título",
+      "default": "Descubre Nuestras Ofertas"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "label": "Tamaño del título",
+      "min": 22,
+      "max": 68,
+      "step": 2,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Subtítulo",
+      "default": "Envío incluido a toda Colombia y pago contraentrega."
+    },
+    {
+      "type": "range",
+      "id": "text_size",
+      "label": "Tamaño del subtítulo",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "text",
+      "id": "btn_label",
+      "label": "Texto del botón",
+      "default": "COMPRAR AHORA"
+    },
+    {
+      "type": "url",
+      "id": "btn_url",
+      "label": "Enlace del botón"
+    },
+    {
+      "type": "header",
+      "content": "📐 Tamaño y Posición"
+    },
+    {
+      "type": "range",
+      "id": "height_desktop",
+      "label": "Altura en PC",
+      "min": 240,
+      "max": 700,
+      "step": 20,
+      "unit": "px",
+      "default": 400
+    },
+    {
+      "type": "range",
+      "id": "height_mobile",
+      "label": "Altura en Móvil",
+      "min": 200,
+      "max": 560,
+      "step": 20,
+      "unit": "px",
+      "default": 320
+    },
+    {
+      "type": "range",
+      "id": "overlay",
+      "label": "Oscuridad sobre imagen (%)",
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "unit": "%",
+      "default": 35
+    },
+    {
+      "type": "range",
+      "id": "radius",
+      "label": "Redondez de esquinas",
+      "min": 0,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_y",
+      "label": "Margen vertical",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_x",
+      "label": "Margen lateral",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "🎨 Colores"
+    },
+    {
+      "type": "color",
+      "id": "sec_bg",
+      "label": "Fondo exterior"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Color del título",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Color del subtítulo",
+      "default": "#F3F3F3"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Color del botón",
+      "default": "#D90429"
+    },
+    {
+      "type": "color",
+      "id": "btn_text_color",
+      "label": "Color texto botón",
+      "default": "#FFFFFF"
+    }
+  ],
+  "presets": [
+    {
+      "name": "WTV · Banner de Imagen"
+    }
+  ]
+}
+{% endschema %}
+

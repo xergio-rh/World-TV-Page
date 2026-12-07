@@ -1,0 +1,174 @@
+<!-- 10. TESTIMONIOS Y RESEÑAS VERIFICADAS -->
+<section class="sf-reviews-section sf-serum-section" {{ section.shopify_attributes }}>
+  <div class="sf-section-container">
+    
+    <div class="sf-section-header">
+      {% if section.settings.badge != blank %}
+        <span class="sf-section-badge">{{ section.settings.badge }}</span>
+      {% endif %}
+      {% if section.settings.title != blank %}
+        <h2 class="sf-section-title">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.lead != blank %}
+        <p class="sf-section-lead">{{ section.settings.lead }}</p>
+      {% endif %}
+    </div>
+
+    <div class="sf-reviews-grid">
+      {%- for block in section.blocks -%}
+{%- if block.type == 'item_r' -%}
+{% if block.settings.author != blank or block.settings.text != blank %}
+        <div class="sf-review-card" {{ block.shopify_attributes }} {% if block.settings.wtv_bg != blank or block.settings.wtv_color != blank %}style="{% if block.settings.wtv_bg != blank %}background:{{ block.settings.wtv_bg }} !important;{% endif %}{% if block.settings.wtv_color != blank %}color:{{ block.settings.wtv_color }} !important;{% endif %}"{% endif %}>
+          <div class="sf-review-author">
+            <div class="sf-review-avatar">{{ block.settings.initials | default: 'LG' }}</div>
+            <div class="sf-review-meta">
+              {% if block.settings.author != blank %}
+                <strong>{{ block.settings.author }}</strong>
+              {% endif %}
+              {% if block.settings.city != blank %}
+                <span>{{ block.settings.city }} · Compradora Verificada</span>
+              {% endif %}
+            </div>
+          </div>
+          <div class="sf-stars">★★★★★</div>
+          {% if block.settings.text != blank %}
+            <p class="sf-review-text">"{{ block.settings.text }}"</p>
+          {% endif %}
+        </div>
+      {% endif %}
+{%- endif -%}
+{%- endfor -%}
+
+      
+
+      
+    </div>
+
+  </div>
+</section>
+
+{%- style -%}
+  {% if section.settings.wtv_hide %}#shopify-section-{{ section.id }} { display: none !important; }{% endif %}
+  {% if section.settings.wtv_bg != blank %}#shopify-section-{{ section.id }}, #shopify-section-{{ section.id }} > :first-child { background: {{ section.settings.wtv_bg }} !important; }{% endif %}
+  {% if section.settings.wtv_heading != blank %}#shopify-section-{{ section.id }} h1, #shopify-section-{{ section.id }} h2, #shopify-section-{{ section.id }} h3, #shopify-section-{{ section.id }} h4 { color: {{ section.settings.wtv_heading }} !important; }{% endif %}
+  {% if section.settings.wtv_text != blank %}#shopify-section-{{ section.id }} p, #shopify-section-{{ section.id }} li, #shopify-section-{{ section.id }} summary { color: {{ section.settings.wtv_text }} !important; }{% endif %}
+  {% if section.settings.wtv_pad_top > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-top: calc(var(--wtv-pt, 0px) + {{ section.settings.wtv_pad_top }}px) !important; }{% endif %}
+  {% if section.settings.wtv_pad_bottom > 0 %}#shopify-section-{{ section.id }} > :first-child { padding-bottom: {{ section.settings.wtv_pad_bottom }}px !important; }{% endif %}
+  {{ section.settings.wtv_custom_css }}
+{%- endstyle -%}
+{% schema %}
+{
+  "name": "10. Reseñas y Testimonios",
+  "settings": [
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge Sección",
+      "default": "EXPERIENCIAS REALES"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Título Sección",
+      "default": "Lo que dicen quienes ya iluminaron su piel"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Lead Sección",
+      "default": "Más de 14.200 mujeres y hombres en Colombia han transformado la textura y el brillo de su cutis con nuestra fórmula."
+    },
+    {
+      "type": "header",
+      "content": "Estilo de la sección (colores y espacios)"
+    },
+    {
+      "type": "checkbox",
+      "id": "wtv_hide",
+      "label": "Ocultar esta sección",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "wtv_bg",
+      "label": "Color de fondo de la sección"
+    },
+    {
+      "type": "color",
+      "id": "wtv_heading",
+      "label": "Color de títulos"
+    },
+    {
+      "type": "color",
+      "id": "wtv_text",
+      "label": "Color de textos"
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_top",
+      "label": "Espacio superior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "wtv_pad_bottom",
+      "label": "Espacio inferior extra (px)",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 0
+    },
+    {
+      "type": "textarea",
+      "id": "wtv_custom_css",
+      "label": "CSS personalizado (avanzado, opcional)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item_r",
+      "name": "Reseña",
+      "settings": [
+        {
+          "type": "text",
+          "id": "initials",
+          "label": "Iniciales Autor",
+          "default": "LG"
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Nombre Autor",
+          "default": "Lorena Gutiérrez"
+        },
+        {
+          "type": "text",
+          "id": "city",
+          "label": "Ciudad Autor",
+          "default": "Bogotá D.C."
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Testimonio",
+          "default": "Tenía manchitas por el sol y después de 3 semanas con el sérum mi piel se ve con un brillo saludable que hace años no tenía. No deja sensación grasosa para nada, es una seda. ¡Súper recomendado!"
+        },
+        {
+          "type": "color",
+          "id": "wtv_bg",
+          "label": "Color de fondo de este cuadro"
+        },
+        {
+          "type": "color",
+          "id": "wtv_color",
+          "label": "Color de texto de este cuadro"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}
+{% endschema %}

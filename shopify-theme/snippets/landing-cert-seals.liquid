@@ -1,0 +1,52 @@
+{%- comment -%} Sellos oficiales distribuidos (INVIMA, +50.000 envíos, Envío incluido, 25 años) {%- endcomment -%}
+{%- if theme == 'dark' -%}
+  {%- assign card_style = 'background: rgba(255,255,255,0.06) !important; border: 1px solid rgba(255,255,255,0.16) !important;' -%}
+  {%- assign title_style = 'color: #ffffff !important;' -%}
+  {%- assign sub_style = 'color: #cbd5e1 !important;' -%}
+{%- else -%}
+  {%- assign card_style = 'background: #ffffff !important; border: 1px solid #cbd5e1 !important; box-shadow: 0 8px 22px -12px rgba(15,23,42,0.14) !important;' -%}
+  {%- assign title_style = 'color: #0f172a !important;' -%}
+  {%- assign sub_style = 'color: #475569 !important;' -%}
+{%- endif -%}
+
+<div class="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-3 sm:gap-4" style="display: grid; gap: 12px;">
+  <div class="flex items-center gap-3 rounded-2xl p-3.5 sm:p-4" style="{{ card_style }}">
+    <span class="flex size-10 shrink-0 items-center justify-center rounded-xl" style="background: rgba(16,185,129,0.14) !important; color: #059669 !important;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+    </span>
+    <div class="min-w-0 text-left">
+      <p class="text-xs sm:text-sm font-extrabold leading-tight" style="{{ title_style }}">Registro INVIMA</p>
+      <p class="mt-0.5 text-[11px] leading-snug" style="{{ sub_style }}">Calidad oficial certificada</p>
+    </div>
+  </div>
+
+  <div class="flex items-center gap-3 rounded-2xl p-3.5 sm:p-4" style="{{ card_style }}">
+    <span class="flex size-10 shrink-0 items-center justify-center rounded-xl" style="background: rgba(14,165,233,0.14) !important; color: #0284c7 !important;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/></svg>
+    </span>
+    <div class="min-w-0 text-left">
+      <p class="text-xs sm:text-sm font-extrabold leading-tight" style="{{ title_style }}">+50.000 envíos</p>
+      <p class="mt-0.5 text-[11px] leading-snug" style="{{ sub_style }}">Entregas en toda Colombia</p>
+    </div>
+  </div>
+
+  <div class="flex items-center gap-3 rounded-2xl p-3.5 sm:p-4" style="{{ card_style }}">
+    <span class="flex size-10 shrink-0 items-center justify-center rounded-xl" style="background: rgba(20,184,166,0.14) !important; color: #0d9488 !important;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+    </span>
+    <div class="min-w-0 text-left">
+      <p class="text-xs sm:text-sm font-extrabold leading-tight" style="{{ title_style }}">Envío incluido</p>
+      <p class="mt-0.5 text-[11px] leading-snug" style="{{ sub_style }}">Sin costos ocultos de flete</p>
+    </div>
+  </div>
+
+  <div class="flex items-center gap-3 rounded-2xl p-3.5 sm:p-4" style="{{ card_style }}">
+    <span class="flex size-10 shrink-0 items-center justify-center rounded-xl" style="background: rgba(245,158,11,0.16) !important; color: #b45309 !important;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+    </span>
+    <div class="min-w-0 text-left">
+      <p class="text-xs sm:text-sm font-extrabold leading-tight" style="{{ title_style }}">25 Años World TV</p>
+      <p class="mt-0.5 text-[11px] leading-snug" style="{{ sub_style }}">Trayectoria y garantía real</p>
+    </div>
+  </div>
+</div>

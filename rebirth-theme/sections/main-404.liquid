@@ -1,0 +1,39 @@
+{% assign current_path = request.path | downcase %}
+<div id="wtv404Router">
+  {% if current_path contains 'vision' or current_path contains 'gafas' %}
+    {% render 'view-vision' %}
+  {% elsif current_path contains 'belleza' %}
+    {% render 'view-belleza' %}
+  {% elsif current_path contains 'outlet' %}
+    {% render 'view-outlet' %}
+  {% elsif current_path contains 'melena' %}
+    {% render 'landing-melena' %}
+  {% elsif current_path contains 'resveratrol' %}
+    {% render 'landing-resveratrol' %}
+  {% elsif current_path contains 'inositol' %}
+    {% render 'landing-inositol' %}
+  {% elsif current_path contains 'amalaki' %}
+    {% render 'landing-amalaki' %}
+  {% elsif current_path contains 'colageno' %}
+    {% render 'landing-colageno-marino' %}
+  {% elsif current_path contains 'citrato' %}
+    {% render 'landing-citrato' %}
+  {% elsif current_path contains 'serum' %}
+    {% render 'landing-serum' %}
+  {% elsif current_path contains 'cannabix' %}
+    {% render 'landing-cannabix' %}
+  {% elsif current_path contains 'cloruro' or current_path contains 'colasteel' %}
+    <!-- Renderizado directamente por section landing-colasteel-replica en theme.liquid -->
+  {% elsif current_path contains 'product' %}
+    {% render 'view-producto-colasteel' %}
+  {% else %}
+    {% render 'view-nutricion' %}
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "Enrutador Inteligente",
+  "settings": []
+}
+{% endschema %}

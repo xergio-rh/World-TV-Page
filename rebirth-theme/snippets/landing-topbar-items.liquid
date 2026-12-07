@@ -1,0 +1,51 @@
+{%- assign tb_raw = text | default: '' -%}
+{%- assign tb_parts = tb_raw | split: '·' -%}
+<style>
+  .wtv-tb-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 10px;
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+  .wtv-tb-ico {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    opacity: 0.95;
+  }
+  .wtv-tb-dot {
+    display: inline-block;
+    width: 3px;
+    height: 3px;
+    border-radius: 9999px;
+    background: currentColor;
+    opacity: 0.45;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+</style>
+{%- for part in tb_parts -%}
+  {%- assign item = part | strip -%}
+  {%- if item != '' -%}
+    {%- assign low = item | downcase -%}
+    <span class="wtv-tb-item">
+      {%- if low contains '50.000' or low contains 'envíos en colombia' -%}
+        <svg class="wtv-tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+      {%- elsif low contains 'envío incluido' or low contains 'envio incluido' -%}
+        <svg class="wtv-tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+      {%- elsif low contains 'addi' or low contains 'sistecrédito' or low contains 'cuotas' -%}
+        <svg class="wtv-tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>
+      {%- elsif low contains 'invima' -%}
+        <svg class="wtv-tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+      {%- elsif low contains 'paga al recibir' or low contains 'contraentrega' -%}
+        <svg class="wtv-tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+      {%- else -%}
+        <svg class="wtv-tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      {%- endif -%}
+      <span>{{ item }}</span>
+      <span class="wtv-tb-dot" aria-hidden="true"></span>
+    </span>
+  {%- endif -%}
+{%- endfor -%}

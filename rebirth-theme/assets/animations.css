@@ -1,0 +1,3861 @@
+/* ==========================================================================
+   WORLD TV - TIPOGRAFÍA OFICIAL (ARSENAL + ASSISTANT) Y ANIMACIONES GLOBALES
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&family=Assistant:wght@300;400;500;600;700;800&display=swap');
+
+@font-face {
+  font-family: 'Assistant';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://www.worldtv.com.co/cdn/fonts/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2") format("woff2"),
+       url("https://www.worldtv.com.co/cdn/fonts/assistant/assistant_n4.6e9875ce64e0fefcd3f4446b7ec9036b3ddd2985.woff") format("woff");
+}
+
+@font-face {
+  font-family: 'Assistant';
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://www.worldtv.com.co/cdn/fonts/assistant/assistant_n7.bf44452348ec8b8efa3aa3068825305886b1c83c.woff2") format("woff2"),
+       url("https://www.worldtv.com.co/cdn/fonts/assistant/assistant_n7.0c887fee83f6b3bda822f1150b912c72da0f7b64.woff") format("woff");
+}
+
+@font-face {
+  font-family: 'Arsenal';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://www.worldtv.com.co/cdn/fonts/arsenal/arsenal_n4.51305299cd12b61bc0400367405b80442269043d.woff2") format("woff2"),
+       url("https://www.worldtv.com.co/cdn/fonts/arsenal/arsenal_n4.93261dd112afca16489c9f1c0d423ccd8a12c0a3.woff") format("woff");
+}
+
+:root {
+  --font-serif: 'Arsenal', sans-serif !important;
+  --font-sans: 'Assistant', sans-serif !important;
+  --font-heading-family: 'Arsenal', sans-serif !important;
+  --font-body-family: 'Assistant', sans-serif !important;
+}
+
+body, button, input, select, textarea {
+  font-family: var(--font-sans) !important;
+  letter-spacing: 0.025rem;
+}
+
+h1, h2, h3, .hero-title, .vision-title, .outlet-title, .product-title-main, .section-header h2, .section-title-center {
+  font-family: var(--font-serif) !important;
+  letter-spacing: 0.02rem;
+}
+
+/* --- 1. KEYFRAMES GLOBALES --- */
+@keyframes fadeUpIn {
+  0% {
+    opacity: 0;
+    transform: translateY(32px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes floatContinuous {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pulseBadge {
+  0%, 100% {
+    transform: translateX(-50%) scale(1);
+    box-shadow: 0 2px 8px rgba(230, 0, 18, 0.35);
+  }
+  50% {
+    transform: translateX(-50%) scale(1.08);
+    box-shadow: 0 4px 16px rgba(230, 0, 18, 0.6);
+  }
+}
+
+@keyframes pulsePill {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes buttonShine {
+  0% {
+    left: -100%;
+  }
+  20% {
+    left: 120%;
+  }
+  100% {
+    left: 120%;
+  }
+}
+
+@keyframes topBarGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes cartWiggle {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  20% { transform: rotate(-14deg) scale(1.15); }
+  40% { transform: rotate(12deg) scale(1.15); }
+  60% { transform: rotate(-8deg) scale(1.1); }
+  80% { transform: rotate(6deg) scale(1.05); }
+}
+
+@keyframes iconPop {
+  0% { transform: scale(1) rotate(0deg); }
+  40% { transform: scale(1.22) rotate(-8deg); }
+  80% { transform: scale(0.95) rotate(4deg); }
+  100% { transform: scale(1.1) rotate(0deg); }
+}
+
+@keyframes heroBannerZoom {
+  0% {
+    background-size: 100%;
+  }
+  50% {
+    background-size: 106%;
+  }
+  100% {
+    background-size: 100%;
+  }
+}
+
+@keyframes pricePop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.14); color: #E60012; }
+  100% { transform: scale(1); }
+}
+
+@keyframes imgSwitchAnim {
+  0% {
+    opacity: 0.3;
+    transform: scale(0.94);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes rippleEffect {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+@keyframes shippingPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 2px 10px rgba(230, 0, 18, 0.25);
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 6px 20px rgba(230, 0, 18, 0.45);
+  }
+}
+
+@keyframes borderGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(217, 4, 41, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(217, 4, 41, 0);
+  }
+}
+
+/* --- 2. SCROLL REVEAL (CLASES INYECTADAS POR JS) --- */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(30px) scale(0.98);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-item.revealed {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* --- 3. TOP BAR Y HEADER ANIMADOS --- */
+.top-bar {
+  background: linear-gradient(270deg, #E60012, #B8000E, #FF1E2E, #E60012);
+  background-size: 300% 300%;
+  animation: topBarGradient 7s ease infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+.logo-link,
+.footer-logo-link {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease;
+}
+
+.logo-link:hover,
+.footer-logo-link:hover {
+  transform: scale(1.08) rotate(-1.5deg);
+  filter: drop-shadow(0 4px 10px rgba(217, 4, 41, 0.18));
+}
+
+/* Links de navegación con línea animada e impulso */
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  position: relative;
+  display: inline-block;
+  transition: color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  width: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, var(--brand-red), #FF6B6B);
+  border-radius: 4px;
+  transition: width 0.35s cubic-bezier(0.16, 1, 0.3, 1), left 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-links a:hover {
+  transform: translateY(-2px);
+  color: var(--brand-red) !important;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* Barra de búsqueda interactiva */
+.search-bar {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.search-bar:hover {
+  transform: translateY(-1px);
+}
+
+.search-bar input {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.search-bar input:hover {
+  border-color: #222;
+  background-color: #FAFAFA;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.search-bar input:focus {
+  background-color: #FFFFFF !important;
+  border-color: var(--brand-red) !important;
+  box-shadow: 0 0 0 4px rgba(217, 4, 41, 0.12), 0 6px 20px rgba(0, 0, 0, 0.08) !important;
+  transform: scale(1.015);
+}
+
+.search-bar > button.search-submit-btn,
+.search-bar > button[type="submit"],
+button.search-submit-btn {
+  position: absolute !important;
+  right: 14px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  cursor: pointer !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 24px !important;
+  height: 24px !important;
+  color: #444 !important;
+  z-index: 5 !important;
+}
+
+.search-bar > button.search-submit-btn svg,
+.search-bar > button[type="submit"] svg,
+button.search-submit-btn svg {
+  position: static !important;
+  transform: none !important;
+  width: 18px !important;
+  height: 18px !important;
+  display: block !important;
+  color: inherit !important;
+  transition: transform 0.25s ease, color 0.25s ease !important;
+}
+
+.search-bar:hover > button.search-submit-btn svg,
+.search-bar:hover > button[type="submit"] svg,
+.search-bar input:focus ~ button.search-submit-btn svg,
+.search-bar input:focus ~ button[type="submit"] svg {
+  transform: scale(1.15) !important;
+  color: var(--brand-red) !important;
+}
+
+.search-bar > svg {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: #444;
+  pointer-events: none;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.3s ease;
+}
+
+.search-bar:hover > svg,
+.search-bar input:focus + svg {
+  transform: translateY(-50%) scale(1.2) rotate(12deg);
+  color: var(--brand-red);
+}
+
+/* Iconos del Header (Carrito, Lupa móvil, Menú Hamburguesa) */
+.cart-btn,
+.search-toggle-btn,
+.mobile-menu-btn {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.25s ease, background-color 0.25s ease;
+  border-radius: 50%;
+  padding: 8px;
+}
+
+.cart-btn:hover,
+.search-toggle-btn:hover,
+.mobile-menu-btn:hover {
+  color: var(--brand-red);
+  background-color: rgba(217, 4, 41, 0.07);
+  transform: translateY(-2px) scale(1.1);
+}
+
+.cart-btn:hover svg {
+  animation: cartWiggle 0.65s ease;
+}
+
+.cart-btn:active,
+.search-toggle-btn:active,
+.mobile-menu-btn:active {
+  transform: scale(0.9);
+}
+
+/* --- 4. TODOS LOS BOTONES ANIMADOS (HOVER, SHINE, RIPPLE, PRESS) --- */
+.btn-primary,
+.btn-secondary,
+.btn-dark,
+.add-btn,
+.btn-beauty-add,
+.outlet-btn,
+.cart-checkout-btn,
+.btn-add-cart,
+.btn-checkout-submit,
+.btn-sticky-buy,
+.upsell-add {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  will-change: transform, box-shadow;
+  z-index: 1;
+}
+
+/* Brillo diagonal que cruza los botones */
+.btn-primary::before,
+.btn-dark::before,
+.outlet-btn::before,
+.cart-checkout-btn::before,
+.btn-checkout-submit::before,
+.btn-sticky-buy::before,
+.btn-beauty-add::before,
+.add-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+  transform: skewX(-25deg);
+  transition: left 0.6s ease;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.btn-primary:hover::before,
+.btn-dark:hover::before,
+.outlet-btn:hover::before,
+.cart-checkout-btn:hover::before,
+.btn-checkout-submit:hover::before,
+.btn-sticky-buy:hover::before,
+.btn-beauty-add:hover::before,
+.add-btn:hover::before {
+  left: 130%;
+}
+
+/* Hovers específicos por tipo de botón */
+.btn-primary:hover {
+  transform: translateY(-4px) scale(1.03) !important;
+  box-shadow: 0 12px 26px rgba(158, 42, 43, 0.38) !important;
+  background-color: #7D1F20 !important;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-4px) scale(1.03) !important;
+  background-color: var(--brand-dark) !important;
+  color: #FFFFFF !important;
+  border-color: var(--brand-dark) !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14) !important;
+}
+
+.btn-dark:hover {
+  transform: translateY(-4px) scale(1.04) !important;
+  background: var(--brand-red) !important;
+  box-shadow: 0 12px 28px rgba(217, 4, 41, 0.32) !important;
+}
+
+.add-btn:hover {
+  transform: translateY(-3px) scale(1.06) !important;
+  background: var(--brand-red) !important;
+  border-color: var(--brand-red) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 8px 18px rgba(217, 4, 41, 0.28) !important;
+}
+
+.btn-beauty-add:hover {
+  transform: translateY(-3px) scale(1.02) !important;
+  background: var(--brand-red) !important;
+  border-color: var(--brand-red) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 22px rgba(217, 4, 41, 0.28) !important;
+  letter-spacing: 1px;
+}
+
+.outlet-btn:hover {
+  transform: translateY(-4px) scale(1.05) !important;
+  background-color: #FFD166 !important;
+  box-shadow: 0 12px 28px rgba(255, 183, 3, 0.45) !important;
+}
+
+.cart-checkout-btn:hover,
+.btn-checkout-submit:hover,
+.btn-sticky-buy:hover {
+  transform: translateY(-3px) scale(1.02) !important;
+  box-shadow: 0 12px 28px rgba(230, 0, 18, 0.42) !important;
+}
+
+.btn-add-cart:hover {
+  transform: translateY(-3px) scale(1.02) !important;
+  background-color: var(--brand-dark) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.16) !important;
+}
+
+.upsell-add:hover {
+  transform: translateY(-2px) scale(1.05) !important;
+  background: var(--brand-red) !important;
+  border-color: var(--brand-red) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 6px 14px rgba(217, 4, 41, 0.25) !important;
+}
+
+/* Efecto táctil al presionar cualquier botón */
+.btn-primary:active,
+.btn-secondary:active,
+.btn-dark:active,
+.add-btn:active,
+.btn-beauty-add:active,
+.outlet-btn:active,
+.cart-checkout-btn:active,
+.btn-add-cart:active,
+.btn-checkout-submit:active,
+.btn-sticky-buy:active,
+.upsell-add:active,
+button:active {
+  transform: translateY(1px) scale(0.96) !important;
+}
+
+/* Ripple span inyectado por JS al hacer clic */
+.click-ripple {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  animation: rippleEffect 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  background-color: rgba(255, 255, 255, 0.55);
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Botones de cantidad (+ / -) y cerrar (x) */
+.qty-selector button,
+.qty-selector-sticky button {
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.qty-selector button:hover,
+.qty-selector-sticky button:hover {
+  background-color: var(--brand-red) !important;
+  color: #FFFFFF !important;
+  transform: scale(1.15);
+}
+
+.cart-close-btn,
+.checkout-close-btn,
+.item-remove {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.25s ease, background-color 0.25s ease;
+  border-radius: 50%;
+}
+
+.cart-close-btn:hover,
+.checkout-close-btn:hover,
+.item-remove:hover {
+  transform: rotate(90deg) scale(1.2);
+  color: var(--brand-red) !important;
+}
+
+/* --- 5. HERO BANNERS Y ETIQUETAS FLOTANTES --- */
+.hero-content,
+.vision-hero-content,
+.beauty-hero-content,
+.outlet-hero-content {
+  animation: fadeUpIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.pill-badge,
+.vision-tag,
+.vision-tag-top,
+.beauty-tag-top,
+.outlet-tag-top,
+.outlet-badge {
+  animation: floatContinuous 3.2s ease-in-out infinite;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.pill-badge:hover,
+.vision-tag:hover,
+.vision-tag-top:hover,
+.beauty-tag-top:hover,
+.outlet-tag-top:hover,
+.outlet-badge:hover {
+  transform: scale(1.08) translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.hero-checks span {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.25s ease;
+  display: inline-block;
+}
+
+.hero-checks span:hover {
+  transform: translateY(-3px) scale(1.05);
+  color: var(--brand-burgundy);
+}
+
+/* --- 6. TARJETAS DE PRODUCTO, TRUST, KITS, RESEÑAS, INGREDIENTES --- */
+.product-card,
+.beauty-card {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.35s ease !important;
+}
+
+.product-card:hover,
+.beauty-card:hover {
+  transform: translateY(-10px) !important;
+  box-shadow: 0 20px 38px rgba(0, 0, 0, 0.11) !important;
+  border-color: rgba(217, 4, 41, 0.35) !important;
+}
+
+.product-img-box img {
+  transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s ease !important;
+}
+
+.product-card:hover .product-img-box img,
+.beauty-card:hover .product-img-box img {
+  transform: scale(1.09) translateY(-3px) !important;
+  filter: contrast(1.03);
+}
+
+.product-title {
+  transition: color 0.25s ease;
+}
+
+.product-card:hover .product-title,
+.beauty-card:hover .product-title {
+  color: var(--brand-red);
+}
+
+.product-rating {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transform-origin: left center;
+}
+
+.product-card:hover .product-rating,
+.beauty-card:hover .product-rating {
+  transform: scale(1.06);
+}
+
+.product-price,
+.price-box .new-p {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.25s ease;
+  display: inline-block;
+}
+
+.product-card:hover .product-price,
+.beauty-card:hover .price-box .new-p {
+  transform: scale(1.06);
+}
+
+/* Trust Cards & Mini Trust Items */
+.trust-card {
+  transition: transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.38s ease,
+              border-color 0.3s ease !important;
+}
+
+.trust-card:hover {
+  transform: translateY(-7px) scale(1.03) !important;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.09) !important;
+  border-color: var(--brand-red) !important;
+}
+
+.trust-icon {
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+              background-color 0.35s ease,
+              color 0.35s ease;
+}
+
+.trust-card:hover .trust-icon {
+  transform: scale(1.18) rotate(10deg);
+  background-color: var(--brand-red);
+  color: #FFFFFF;
+}
+
+.mini-trust-item {
+  padding: 8px;
+  border-radius: 8px;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s ease;
+}
+
+.mini-trust-item:hover {
+  transform: translateX(5px) translateY(-2px);
+  background-color: #F9F6F0;
+}
+
+.mini-trust-item svg {
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.3s ease;
+}
+
+.mini-trust-item:hover svg {
+  transform: scale(1.25) rotate(-8deg);
+  color: var(--brand-red);
+}
+
+/* Kits & Combos */
+.kit-card {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.4s ease,
+              border-color 0.3s ease;
+}
+
+.kit-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border-color: var(--brand-burgundy);
+}
+
+.kit-image-box img {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kit-card:hover .kit-image-box img {
+  transform: scale(1.08) rotate(-1deg);
+}
+
+/* Colección Relax Vision Interactiva */
+.model-item {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.3s ease,
+              border-color 0.3s ease,
+              background-color 0.3s ease !important;
+}
+
+.model-item:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.model-item.active {
+  animation: borderGlow 2s infinite;
+}
+
+.vision-image-card {
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s ease;
+}
+
+.vision-image-card:hover {
+  transform: translateY(-6px) scale(1.015);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.18);
+}
+
+.vision-image-card img {
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.vision-image-card:hover img {
+  transform: scale(1.06);
+}
+
+/* Banner Outlet */
+.outlet-banner {
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s ease;
+}
+
+.outlet-banner:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.25);
+}
+
+.outlet-people {
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.outlet-banner:hover .outlet-people {
+  transform: scale(1.05);
+}
+
+/* Testimonios / Reviews */
+.review-card {
+  transition: transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.38s ease,
+              border-color 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.08);
+  border-color: #E09F3E;
+}
+
+.review-stars {
+  display: inline-block;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), letter-spacing 0.3s ease;
+}
+
+.review-card:hover .review-stars {
+  transform: scale(1.12);
+  letter-spacing: 3px;
+}
+
+/* --- 7. PÁGINA DE PRODUCTO (GALERÍA, PAQUETES, INGREDIENTES, SELLOS) --- */
+.main-image-box {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+.main-image-box:hover {
+  transform: scale(1.015);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.08);
+}
+
+.main-image-box img {
+  transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.main-image-box:hover img {
+  transform: scale(1.07);
+}
+
+.thumb-item {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+              border-color 0.25s ease,
+              box-shadow 0.3s ease !important;
+}
+
+.thumb-item:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.thumb-item img {
+  transition: transform 0.4s ease;
+}
+
+.thumb-item:hover img {
+  transform: scale(1.1);
+}
+
+/* Paquetes (Lleva 1, 2, 3) */
+.pack-option,
+.chk-pkg-card {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.35s ease,
+              border-color 0.25s ease !important;
+}
+
+.pack-option:hover,
+.chk-pkg-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 12px 24px rgba(217, 4, 41, 0.14);
+  border-color: var(--brand-red);
+}
+
+.pack-option img,
+.chk-pkg-card img {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.pack-option:hover img,
+.chk-pkg-card:hover img {
+  transform: scale(1.15) rotate(-3deg);
+}
+
+.badge-best,
+.badge-best-chk {
+  animation: pulseBadge 2s infinite ease-in-out;
+}
+
+.save-pill {
+  animation: pulsePill 2.4s infinite ease-in-out;
+  display: inline-block;
+}
+
+/* Ingredientes Clave */
+.ingredient-card {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.ingredient-card:hover {
+  transform: translateY(-8px);
+}
+
+.ingredient-circle {
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.45s ease,
+              border-color 0.35s ease;
+}
+
+.ingredient-card:hover .ingredient-circle {
+  transform: scale(1.08);
+  border-color: var(--brand-red);
+  box-shadow: 0 14px 30px rgba(217, 4, 41, 0.15);
+}
+
+.ingredient-circle img {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ingredient-card:hover .ingredient-circle img {
+  transform: scale(1.14) rotate(3deg);
+}
+
+.ingredient-card h4 {
+  transition: color 0.25s ease;
+}
+
+.ingredient-card:hover h4 {
+  color: var(--brand-red);
+}
+
+/* Modo de uso y Sellos de Calidad */
+.usage-card-wrapper {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+.usage-card-wrapper:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.07);
+}
+
+.usage-img img {
+  transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.usage-card-wrapper:hover .usage-img img {
+  transform: scale(1.06);
+}
+
+.benefits-bullet-list li {
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.benefits-bullet-list li:hover {
+  transform: translateX(6px);
+  color: var(--brand-dark);
+}
+
+.badge-item {
+  transition: transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.38s ease,
+              border-color 0.3s ease;
+}
+
+.badge-item:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.08);
+  border-color: var(--brand-red);
+}
+
+.badge-icon-box {
+  display: inline-block;
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.3s ease;
+}
+
+.badge-item:hover .badge-icon-box {
+  animation: iconPop 0.6s ease forwards;
+  color: var(--brand-red);
+}
+
+/* --- 8. FILTROS, CARRITO, CHECKOUT Y FOOTER --- */
+.filters-container {
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.filters-container:hover {
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+}
+
+.filter-select {
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.filter-select:hover,
+.filter-select:focus {
+  border-color: var(--brand-red);
+  box-shadow: 0 0 0 3px rgba(217, 4, 41, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Items del carrito y upsells */
+.cart-item-card,
+.upsell-card {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+}
+
+.cart-item-card:hover {
+  transform: translateX(4px);
+}
+
+.upsell-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.07);
+}
+
+.upsell-card img {
+  transition: transform 0.35s ease;
+}
+
+.upsell-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Inputs del formulario Checkout */
+.input-with-icon input,
+.form-group select,
+.footer-newsletter input {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.25s ease, background-color 0.25s ease;
+}
+
+.input-with-icon input:hover,
+.form-group select:hover,
+.footer-newsletter input:hover {
+  border-color: #999;
+}
+
+.input-with-icon input:focus,
+.form-group select:focus,
+.footer-newsletter input:focus {
+  border-color: var(--brand-red) !important;
+  background-color: #FFFFFF !important;
+  box-shadow: 0 0 0 3.5px rgba(217, 4, 41, 0.12) !important;
+  transform: translateY(-1px);
+}
+
+.input-with-icon svg {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.3s ease;
+}
+
+.input-with-icon:focus-within svg {
+  transform: scale(1.25);
+  color: var(--brand-red);
+}
+
+.shipping-banner-bar {
+  animation: shippingPulse 2.2s infinite ease-in-out;
+}
+
+.payment-methods-icons span,
+.checkout-payment-icons span {
+  display: inline-block;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.25s ease;
+  cursor: default;
+}
+
+.payment-methods-icons span:hover,
+.checkout-payment-icons span:hover {
+  transform: translateY(-3px) scale(1.12);
+  color: var(--brand-red);
+}
+
+/* Footer enlaces y contacto */
+.footer-col ul li a {
+  display: inline-block;
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.25s ease !important;
+}
+
+.footer-col ul li a:hover {
+  transform: translateX(7px);
+  color: var(--brand-red) !important;
+}
+
+.footer-contact-item {
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.25s ease;
+}
+
+.footer-contact-item:hover {
+  transform: translateX(6px);
+  color: var(--brand-dark);
+}
+
+.footer-contact-item svg {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.25s ease;
+}
+
+.footer-contact-item:hover svg {
+  transform: scale(1.25) rotate(-8deg);
+  color: var(--brand-red);
+}
+
+/* Clases utilitarias para animaciones disparadas desde JS */
+.anim-img-switch {
+  animation: imgSwitchAnim 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.anim-price-pop {
+  animation: pricePop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* --- 9. ICONOGRAFÍA VECTORIAL PROFESIONAL (SIN EMOJIS) --- */
+.inline-icon,
+.verified-icon {
+  display: inline-block;
+  vertical-align: -2px;
+  flex-shrink: 0;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.verified-icon {
+  color: #16A34A;
+  margin-left: 3px;
+}
+
+.review-card:hover .verified-icon {
+  transform: scale(1.2) rotate(-6deg);
+}
+
+.top-bar,
+.vision-tag,
+.vision-tag-top,
+.beauty-tag-top,
+.outlet-tag-top,
+.outlet-badge,
+.shipping-banner-bar,
+.footer-payments,
+.cart-trust-badges > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.top-bar,
+.shipping-banner-bar {
+  display: flex;
+}
+
+/* ==========================================================================
+   ESTILOS GLOBALES DEL CARRITO DINÁMICO, BADGE, KITS SELECCIONADOS Y TOAST
+   ========================================================================== */
+.cart-btn {
+  position: relative;
+}
+
+.cart-count-badge {
+  position: absolute;
+  top: -4px;
+  right: -5px;
+  background-color: var(--brand-red, #D90429);
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 800;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(217, 4, 41, 0.35);
+  pointer-events: none;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.cart-count-badge.pop {
+  transform: scale(1.3);
+}
+
+.cart-item-pack-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--brand-red, #D90429);
+  background: #FFE8EC;
+  padding: 2px 7px;
+  border-radius: 4px;
+  margin-bottom: 5px;
+}
+
+.cart-empty-state {
+  text-align: center;
+  padding: 36px 16px;
+  border-bottom: 1px solid var(--border-soft, #E5E0D8);
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.cart-empty-state svg {
+  color: #BBB;
+  margin-bottom: 10px;
+}
+
+.cart-empty-state h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--brand-dark, #1A1A1A);
+  margin-bottom: 4px;
+}
+
+.cart-empty-state p {
+  font-size: 12.5px;
+  color: #777;
+}
+
+.kit-card {
+  position: relative;
+}
+
+.kit-card.kit-selected {
+  border-color: var(--brand-red, #D90429) !important;
+  box-shadow: 0 12px 30px rgba(217, 4, 41, 0.18) !important;
+}
+
+.kit-selected-ribbon {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: var(--brand-red, #D90429);
+  color: #FFF;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 50px;
+  letter-spacing: 0.4px;
+  z-index: 5;
+  box-shadow: 0 3px 10px rgba(217, 4, 41, 0.3);
+}
+
+.chk-mini-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  background: #FFF;
+  border: 1px solid #EAEAEA;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.chk-mini-item img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #F7F7F7;
+  padding: 2px;
+}
+
+.chk-mini-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.chk-mini-item-info h5 {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #1A1A1A;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0 0 2px;
+}
+
+.chk-mini-item-info span {
+  font-size: 10.5px;
+  color: #666;
+  display: block;
+}
+
+.chk-mini-item-price {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--brand-red, #D90429);
+}
+
+.wtv-cart-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #1A1A1A;
+  color: #FFFFFF;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  z-index: 2000;
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.wtv-cart-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   ESTILOS DE PROMOCIÓN Y MODAL DE PAGO CONTRAENTREGA (1 SOLO PASO)
+   ========================================================================== */
+.cart-cod-top-banner {
+  background: #ECFDF5;
+  border-bottom: 1px solid #A7F3D0;
+  color: #065F46;
+  padding: 10px 18px;
+  font-size: 11.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1.35;
+}
+
+.cart-cod-top-banner svg {
+  flex-shrink: 0;
+  color: #059669;
+}
+
+.cod-form-notice {
+  display: none !important;
+}
+
+.cod-form-notice svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.cod-form-notice strong {
+  display: block;
+  font-size: 12px;
+  color: #166534;
+  margin-bottom: 2px;
+}
+
+.cod-form-notice span {
+  display: block;
+  font-size: 11.5px;
+  color: #15803D;
+  line-height: 1.4;
+}
+
+/* Sello de Pago Contraentrega sobre tarjetas de producto */
+.card-cod-badge {
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  background: #15803D;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 4px 9px;
+  border-radius: 50px;
+  letter-spacing: 0.3px;
+  z-index: 4;
+  box-shadow: 0 2px 8px rgba(21, 128, 61, 0.25);
+  pointer-events: none;
+}
+
+/* Píldora de encabezado de sección promocionando Contraentrega */
+.cod-section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #FFF1F2;
+  color: var(--brand-red, #D90429);
+  border: 1px solid rgba(217, 4, 41, 0.2);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 5px 14px;
+  border-radius: 50px;
+  letter-spacing: 0.6px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+/* Caja destacada de Contraentrega en la ficha de producto */
+.cod-product-promo-box {
+  margin-top: 16px;
+  background: #F0FDF4;
+  border: 1.5px solid #86EFAC;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cod-product-promo-box .cod-promo-icon {
+  color: #15803D;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.cod-product-promo-box .cod-promo-text strong {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #14532D;
+  margin-bottom: 3px;
+}
+
+.cod-product-promo-box .cod-promo-text span {
+  display: block;
+  font-size: 12px;
+  color: #166534;
+  line-height: 1.45;
+}
+
+/* Vista de Confirmación de Pedido Contraentrega Exitoso */
+.cod-success-view {
+  padding: 28px 24px;
+}
+
+.cod-success-card {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.cod-success-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #DCFCE7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+}
+
+.cod-order-badge {
+  display: inline-block;
+  background: #F0FDF4;
+  border: 1px solid #86EFAC;
+  color: #15803D;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 10px;
+}
+
+.cod-success-card h3 {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  color: #1A1A1A;
+  margin-bottom: 8px;
+}
+
+.cod-success-lead {
+  font-size: 13.5px;
+  color: #444;
+  line-height: 1.55;
+  margin-bottom: 20px;
+}
+
+.cod-summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.cod-summary-block {
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.cod-summary-block h5 {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--brand-red, #D90429);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.cod-summary-block p {
+  font-size: 12.5px;
+  color: #333;
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+.cod-items-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px;
+}
+
+.cod-items-ul li {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 4px 0;
+  border-bottom: 1px dashed #E5E7EB;
+  gap: 8px;
+}
+
+.cod-total-pay-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 8px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #15803D;
+}
+
+@media (max-width: 900px) {
+  .cod-summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================================
+   SISTEMA DUAL DE PAGO: 1) PAGAR AHORA (TARJETA / PSE) Y 2) PAGO CONTRAENTREGA
+   ============================================================================ */
+
+/* Contenedor de los 2 botones en el Carrito y en la Ficha de Producto */
+.cart-dual-pay-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.product-dual-pay-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+  .product-dual-pay-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.btn-pay-now-main {
+  background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.22) !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.4px;
+  margin-bottom: 0 !important;
+}
+
+.btn-pay-now-main:hover {
+  background: linear-gradient(135deg, #0F172A 0%, #020617 100%) !important;
+  transform: translateY(-2px);
+}
+
+.btn-cod-main {
+  margin-bottom: 0 !important;
+}
+
+.btn-pay-now-sticky {
+  background: #1E293B !important;
+  color: #fff !important;
+}
+
+/* Selector de Modalidad de Pago dentro del Modal de Checkout */
+.payment-mode-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 600px) {
+  .payment-mode-selector {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pay-mode-tab {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 13px;
+  border: 2px solid #E5E7EB;
+  border-radius: 10px;
+  background: #FFFFFF;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.pay-mode-tab:hover {
+  border-color: #CBD5E1;
+}
+
+.pay-mode-tab.active {
+  border-color: var(--brand-red, #D90429);
+  background: #FFF5F5;
+  box-shadow: 0 4px 12px rgba(217, 4, 41, 0.08);
+}
+
+.pay-mode-radio {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #9CA3AF;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.pay-mode-tab.active .pay-mode-radio {
+  border-color: var(--brand-red, #D90429);
+}
+
+.pay-mode-tab.active .pay-mode-radio::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--brand-red, #D90429);
+}
+
+.pay-mode-info strong {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #1A1A1A;
+  margin-bottom: 2px;
+}
+
+.pay-mode-info span {
+  display: block;
+  font-size: 10.5px;
+  color: #555;
+  line-height: 1.25;
+}
+
+/* Barra de Métodos de Pago Oficiales en la Ficha de Producto */
+.product-payment-trust-bar {
+  margin: 16px 0 20px;
+  padding: 14px 16px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+.p-pay-trust-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #1E293B;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.p-pay-trust-header svg {
+  color: #16A34A;
+  flex-shrink: 0;
+}
+
+.p-pay-badges-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.pay-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 7px;
+  background: #FFFFFF !important;
+  border: 1px solid #E2E8F0 !important;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+  flex-shrink: 0;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.pay-logo-badge:hover {
+  transform: translateY(-1.5px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+}
+
+.pay-logo-badge svg {
+  display: block !important;
+  height: 18px !important;
+  width: auto !important;
+  max-width: 85px !important;
+  position: static !important;
+  transform: none !important;
+}
+
+.pay-logo-badge img {
+  display: block;
+  height: 20px;
+  width: auto;
+  max-width: 85px;
+  object-fit: contain;
+}
+
+/* Reglas por marca */
+.pay-logo-badge.p-badge-bold svg {
+  height: 16px !important;
+}
+
+.pay-logo-badge.p-badge-visa {
+  background: #FFFFFF !important;
+  border-color: #E2E8F0 !important;
+  padding: 0 8px;
+}
+.pay-logo-badge.p-badge-visa svg {
+  height: 15px !important;
+}
+
+.pay-logo-badge.p-badge-mc {
+  background: #FFFFFF !important;
+  border-color: #E2E8F0 !important;
+  padding: 0 6px;
+}
+.pay-logo-badge.p-badge-mc svg {
+  height: 22px !important;
+}
+
+.pay-logo-badge.p-badge-amex {
+  background: #006FCF !important;
+  border-color: #006FCF !important;
+  padding: 0 6px;
+}
+.pay-logo-badge.p-badge-amex svg {
+  height: 20px !important;
+}
+
+.pay-logo-badge.p-badge-pse {
+  padding: 0 5px;
+}
+.pay-logo-badge.p-badge-pse img {
+  height: 24px;
+  border-radius: 50%;
+}
+
+.pay-logo-badge.p-badge-banco svg {
+  height: 14px !important;
+}
+
+.pay-logo-badge.p-badge-nequi svg {
+  height: 16px !important;
+}
+
+.pay-logo-badge.p-badge-davi {
+  background: #ED1C24 !important;
+  border-color: #ED1C24 !important;
+  padding: 0 4px;
+}
+.pay-logo-badge.p-badge-davi img {
+  height: 22px;
+  border-radius: 4px;
+}
+
+.pay-logo-badge.p-badge-addi {
+  padding: 0 8px;
+}
+.pay-logo-badge.p-badge-addi img {
+  height: 16px;
+}
+
+.pay-logo-badge.p-badge-siste svg {
+  height: 13px !important;
+}
+
+.pay-logo-badge.p-badge-bre {
+  background: #3B0764 !important;
+  border-color: #3B0764 !important;
+  padding: 0 6px;
+}
+.pay-logo-badge.p-badge-bre img {
+  height: 18px;
+  border-radius: 3px;
+}
+
+.pay-logo-badge.p-badge-contra {
+  background: #FEF3C7 !important;
+  border-color: #FCD34D !important;
+  color: #92400E;
+  font-size: 10px;
+  font-weight: 800;
+  gap: 5px;
+  padding: 0 8px;
+}
+.pay-logo-badge.p-badge-contra svg {
+  height: 15px !important;
+  stroke: #D97706;
+}
+
+.p-pay-trust-subtext {
+  font-size: 11px;
+  color: #64748B;
+  margin: 10px 0 0;
+  line-height: 1.4;
+}
+
+.p-pay-break-desktop {
+  flex-basis: 100%;
+  height: 0;
+  margin: 0;
+}
+
+.p-pay-break-mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .product-payment-trust-bar {
+    margin: 14px 0 18px;
+    padding: 12px 6px;
+  }
+  .p-pay-trust-header {
+    font-size: 10.5px;
+    margin-bottom: 10px;
+  }
+  .p-pay-badges-grid {
+    gap: 5px;
+    max-width: 330px;
+  }
+  .pay-logo-badge {
+    height: 25px;
+    padding: 0 5px;
+  }
+  .pay-logo-badge svg {
+    height: 14px !important;
+  }
+  .pay-logo-badge img {
+    height: 16px;
+  }
+  .pay-logo-badge.p-badge-bold svg {
+    height: 13px !important;
+  }
+  .pay-logo-badge.p-badge-visa {
+    padding: 0 6px;
+  }
+  .pay-logo-badge.p-badge-visa svg {
+    height: 12px !important;
+  }
+  .pay-logo-badge.p-badge-mc {
+    padding: 0 4px;
+  }
+  .pay-logo-badge.p-badge-mc svg {
+    height: 18px !important;
+  }
+  .pay-logo-badge.p-badge-amex {
+    padding: 0 4px;
+  }
+  .pay-logo-badge.p-badge-amex svg {
+    height: 15px !important;
+  }
+  .pay-logo-badge.p-badge-pse {
+    padding: 0 4px;
+  }
+  .pay-logo-badge.p-badge-pse img {
+    height: 19px;
+  }
+  .pay-logo-badge.p-badge-banco svg {
+    height: 11px !important;
+  }
+  .pay-logo-badge.p-badge-nequi svg {
+    height: 13px !important;
+  }
+  .pay-logo-badge.p-badge-davi {
+    padding: 0 3px;
+  }
+  .pay-logo-badge.p-badge-davi img {
+    height: 18px;
+  }
+  .pay-logo-badge.p-badge-addi {
+    padding: 0 5px;
+  }
+  .pay-logo-badge.p-badge-addi img {
+    height: 13px;
+  }
+  .pay-logo-badge.p-badge-siste svg {
+    height: 11px !important;
+  }
+  .pay-logo-badge.p-badge-bre {
+    padding: 0 4px;
+  }
+  .pay-logo-badge.p-badge-bre img {
+    height: 15px;
+  }
+  .pay-logo-badge.p-badge-contra {
+    font-size: 8.5px;
+    padding: 0 5px;
+    gap: 3px;
+  }
+  .pay-logo-badge.p-badge-contra svg {
+    height: 12px !important;
+  }
+  .p-pay-trust-subtext {
+    font-size: 9.5px;
+    margin: 8px 0 0;
+  }
+  .p-pay-break-desktop {
+    display: none;
+  }
+  .p-pay-break-mobile {
+    display: block;
+    flex-basis: 100%;
+    height: 0;
+    margin: 0;
+  }
+}
+
+/* Panel de Métodos de Pago en Línea (Tarjeta / PSE / Nequi) */
+.online-payment-box {
+  margin-top: 14px;
+  padding: 14px;
+  background: #F8FAFC;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 10px;
+}
+
+.online-methods-pills {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.online-method-pill {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 12px;
+  font-size: 11.5px;
+  font-weight: 700;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 8px;
+  background: #fff;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.online-method-pill.active {
+  background: #1E293B;
+  color: #fff;
+  border-color: #1E293B;
+}
+
+.cod-form-notice.online-mode {
+  background: #EFF6FF;
+  border-color: #93C5FD;
+}
+
+.cod-form-notice.online-mode strong {
+  color: #1E40AF;
+}
+
+/* ============================================================================
+   BUSCADOR PREDICTIVO EN VIVO (.wtv-search-dropdown) Y MODAL LEGAL/CONTACTO
+   ============================================================================ */
+
+/* Garantizar que el Header superior y la Barra de Búsqueda estén SIEMPRE por encima de los links del nav */
+.site-header {
+  position: relative;
+  z-index: 1000;
+}
+
+.header-main {
+  position: relative;
+  z-index: 600 !important;
+}
+
+.search-bar {
+  position: relative !important;
+  z-index: 700 !important;
+}
+
+.site-header nav,
+.nav-links {
+  position: relative;
+  z-index: 10 !important;
+}
+
+.wtv-search-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  right: 0;
+  background: #FFFFFF;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 16px;
+  box-shadow: 0 22px 48px rgba(15, 23, 42, 0.18), 0 4px 12px rgba(0, 0, 0, 0.06);
+  z-index: 9999 !important;
+  max-height: 330px;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.wtv-search-dropdown::-webkit-scrollbar {
+  width: 5px;
+}
+
+.wtv-search-dropdown::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.wtv-search-dropdown::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 999px;
+}
+
+.wtv-search-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px 8px;
+  border-bottom: 1px solid #F1F5F9;
+  margin-bottom: 4px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  color: #64748B;
+  text-transform: uppercase;
+}
+
+.wtv-search-close {
+  background: none;
+  border: none;
+  font-size: 11px;
+  color: #94A3B8;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.wtv-search-close:hover {
+  color: var(--brand-red, #D90429);
+  background: #FEF2F2;
+}
+
+.wtv-search-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  transition: background 0.18s ease;
+  border-bottom: 1px solid #F8FAFC;
+}
+
+.wtv-search-item:last-child {
+  border-bottom: none;
+}
+
+.wtv-search-item:hover {
+  background: #F8FAFC;
+}
+
+.wtv-search-info {
+  cursor: pointer;
+  flex: 1;
+  min-width: 0;
+}
+
+.wtv-search-cat {
+  display: inline-block;
+  font-size: 9.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--brand-red, #D90429);
+  letter-spacing: 0.4px;
+  margin-bottom: 2px;
+}
+
+.wtv-search-info strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1A1A1A;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wtv-search-price {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  color: #15803D;
+  margin-top: 2px;
+}
+
+.wtv-search-dropdown button,
+.wtv-search-actions button,
+.wtv-s-view,
+.wtv-s-add {
+  position: static !important;
+  transform: none !important;
+  right: auto !important;
+  top: auto !important;
+  margin: 0 !important;
+}
+
+.wtv-search-actions {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  flex-shrink: 0 !important;
+}
+
+.wtv-s-view {
+  background: #F1F5F9;
+  color: #334155;
+  border: none;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.wtv-s-view:hover {
+  background: #E2E8F0;
+}
+
+.wtv-s-add {
+  background: var(--brand-red, #D90429) !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: 50% !important;
+  width: 32px !important;
+  height: 32px !important;
+  padding: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  flex-shrink: 0 !important;
+  transition: transform 0.18s ease, background 0.18s ease !important;
+}
+
+.wtv-s-add svg,
+.wtv-search-dropdown svg {
+  position: static !important;
+  transform: none !important;
+  top: auto !important;
+  right: auto !important;
+  display: block !important;
+  width: 17px !important;
+  height: 17px !important;
+  color: #FFFFFF !important;
+  stroke: #FFFFFF !important;
+  pointer-events: none !important;
+}
+
+.wtv-s-add:hover {
+  background: #B8000E !important;
+  transform: scale(1.08) !important;
+}
+
+.wtv-s-add:active {
+  transform: scale(0.95) !important;
+}
+
+.wtv-search-empty {
+  padding: 14px 12px;
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+}
+
+/* Modal Informativo de Políticas, Calidad y Contacto */
+.wtv-info-modal {
+  max-width: 640px !important;
+}
+
+.wtv-info-modal-body {
+  padding: 24px 28px;
+  font-size: 13.5px;
+  color: #333;
+  line-height: 1.65;
+  max-height: 75vh;
+  overflow-y: auto;
+}
+
+.wtv-info-modal-body h4 {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  color: #1A1A1A;
+  margin-bottom: 10px;
+}
+
+.wtv-info-modal-body p {
+  margin-bottom: 12px;
+}
+
+.wtv-info-modal-body ul {
+  padding-left: 18px;
+  margin-bottom: 12px;
+}
+
+.wtv-info-modal-body li {
+  margin-bottom: 8px;
+}
+
+/* ============================================================================
+   10. REDISEÑO RESPONSIVE INTEGRAL PARA TELÉFONO, PROPORCIÓN DE IMÁGENES
+       Y CONTRASTE DE TEXTOS SOBRE FONDOS (CERO IMÁGENES DISTORSIONADAS /
+       CERO TEXTOS PERDIDOS)
+   ============================================================================ */
+
+/* A. Protección Global contra Distorsión de Imágenes (incluso con atributos width/height HTML) */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.product-img-box,
+.beauty-card .product-img-box {
+  background-color: transparent !important;
+  border-radius: 10px !important;
+  height: 240px !important;
+  width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-bottom: 14px !important;
+  overflow: hidden !important;
+  padding: 10px !important;
+}
+
+.product-img-box img,
+.beauty-card .product-img-box img,
+.main-image-box img,
+.thumb-item img,
+.kit-image-box img,
+.ingredient-circle img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+
+.model-img-thumb {
+  background: transparent !important;
+}
+
+.model-img-thumb img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: scale(1.15) !important;
+}
+
+.model-item:hover .model-img-thumb img {
+  transform: scale(1.24) !important;
+}
+
+.pack-option img,
+.chk-pkg-card img,
+.upsell-card img {
+  width: auto !important;
+  max-width: 100% !important;
+  object-fit: contain !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: block !important;
+}
+
+.site-logo,
+.footer-logo {
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+/* C. Modal de Checkout con scroll fluido en pantallas pequeñas o medianas */
+.checkout-modal-container {
+  max-height: 92vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.checkout-modal-body {
+  overflow-y: auto !important;
+  max-height: calc(92vh - 64px) !important;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* D. Tablets y móviles (<= 992px): el hero conserva el diseño original con un velo suave del color de marca */
+/* D. Tablets y móviles (<= 992px): sin velos opacos que tapen la imagen; texto abajo y despejado */
+@media (max-width: 992px) {
+  .hero-section {
+    position: relative !important;
+    min-height: 480px !important;
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: flex-start !important;
+    padding: 0 !important;
+    background-position: center 25% !important;
+    background-size: cover !important;
+  }
+
+  .hero-section::before {
+    display: none !important;
+  }
+
+  .hero-container {
+    position: relative;
+    z-index: 1;
+    padding: 0 !important;
+    width: 100% !important;
+    grid-template-columns: 1fr !important;
+  }
+
+  .hero-content {
+    grid-column: 1 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    background: linear-gradient(to top, rgba(18, 18, 18, 0.92) 0%, rgba(18, 18, 18, 0.65) 60%, rgba(18, 18, 18, 0) 100%) !important;
+    padding: 32px 20px 24px !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero-title {
+    font-size: 24px !important;
+    line-height: 1.2 !important;
+    color: #1A1A1A !important;
+    margin-bottom: 12px !important;
+    text-shadow: none !important;
+  }
+
+  .hero-title span {
+    color: #1A1A1A !important;
+    font-weight: 800 !important;
+    display: block !important;
+  }
+
+  .hero-desc {
+    display: none !important;
+  }
+
+  .hero-checks {
+    display: none !important;
+  }
+
+  .outlet-people {
+    min-height: 240px !important;
+    background-position: center 20% !important;
+    background-size: cover !important;
+  }
+}
+
+/* E. Reglas Específicas para Teléfonos Móviles (<= 768px) */
+@media (max-width: 768px) {
+  body {
+    padding-top: 104px !important;
+    overflow-x: hidden;
+  }
+
+  .top-bar {
+    font-size: 10px !important;
+    padding: 6px 10px !important;
+    line-height: 1.3 !important;
+  }
+
+  /* Barra de búsqueda móvil desplegable SIN recortar el dropdown predictivo */
+  .expandable-search-bar.active {
+    max-height: 440px !important;
+    overflow: visible !important;
+    padding: 8px 4px 12px 4px !important;
+  }
+
+  .expandable-search-bar .search-bar {
+    position: relative !important;
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .expandable-search-bar input {
+    width: 100% !important;
+    padding: 10px 44px 10px 16px !important;
+    font-size: 13px !important;
+    border-radius: 24px !important;
+    box-sizing: border-box !important;
+  }
+
+  .expandable-search-bar .search-bar > button.search-submit-btn,
+  .expandable-search-bar .search-bar > button[type="submit"] {
+    position: absolute !important;
+    right: 14px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 24px !important;
+    height: 24px !important;
+    z-index: 5 !important;
+  }
+
+  .expandable-search-bar .search-bar > button.search-submit-btn svg,
+  .expandable-search-bar .search-bar > button[type="submit"] svg {
+    position: static !important;
+    transform: none !important;
+    width: 18px !important;
+    height: 18px !important;
+    display: block !important;
+    color: #444444 !important;
+  }
+
+  .wtv-search-dropdown {
+    max-height: 250px !important;
+    left: 0 !important;
+    right: 0 !important;
+  }
+
+  /* Hero principal en teléfono: rotativo con tarjetas limpias y flechas táctiles */
+  .hero-section {
+    min-height: 560px !important;
+    height: clamp(540px, 140vw, 640px) !important;
+    padding: 0 !important;
+    position: relative !important;
+    overflow: hidden !important;
+    background-image: none !important;
+  }
+
+  .hero-slide {
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: center !important;
+    padding: 0 0 16px 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero-slide-bg {
+    background-position: center top !important;
+    background-size: cover !important;
+  }
+
+  .hero-slide .hero-container,
+  .hero-container {
+    width: 100% !important;
+    padding: 0 16px !important;
+    grid-template-columns: 1fr !important;
+    margin: 0 !important;
+  }
+
+  .hero-slide .hero-content,
+  .hero-content {
+    grid-column: 1 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    background: #FFFFFF !important;
+    padding: 16px 14px !important;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.14) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+  }
+
+  .hero-slide .hero-title,
+  .hero-title {
+    font-size: 20px !important;
+    line-height: 1.2 !important;
+    margin-bottom: 10px !important;
+    color: #1A1A1A !important;
+    text-shadow: none !important;
+  }
+
+  .hero-slide .hero-title span,
+  .hero-title span {
+    color: #1A1A1A !important;
+    font-weight: 800 !important;
+    display: block !important;
+    font-size: 19px !important;
+  }
+
+  .hero-dots {
+    display: none !important;
+  }
+
+  .hero-arrow {
+    display: flex !important;
+    position: absolute !important;
+    top: 36% !important;
+    transform: translateY(-50%) !important;
+    z-index: 6 !important;
+    width: 38px !important;
+    height: 38px !important;
+    border-radius: 50% !important;
+    background: rgba(255, 255, 255, 0.88) !important;
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+    border: 1px solid rgba(0, 0, 0, 0.12) !important;
+    color: #111111 !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18) !important;
+    transition: all 0.2s ease !important;
+    padding: 0 !important;
+  }
+
+  .hero-arrow-prev {
+    left: 12px !important;
+  }
+
+  .hero-arrow-next {
+    right: 12px !important;
+  }
+
+  .hero-arrow:active {
+    transform: translateY(-50%) scale(0.92) !important;
+    background: #FFFFFF !important;
+  }
+
+  .hero-ctas {
+    flex-direction: column !important;
+    gap: 8px !important;
+    margin-bottom: 0 !important;
+    justify-content: center !important;
+    margin-top: 0 !important;
+  }
+
+  .hero-ctas .btn-secondary {
+    display: none !important;
+  }
+
+  .hero-ctas .btn-primary,
+  .hero-ctas .hero-btn-simple {
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: center !important;
+    justify-content: center !important;
+    padding: 13px 16px !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+  }
+
+  /* Banners de Colección en teléfono (Nutrición, Belleza, Visión, Outlet):
+     Sin párrafos largos para no tapar el producto, alineado abajo */
+  .beauty-hero-banner,
+  .vision-hero-banner,
+  .outlet-hero-banner {
+    min-height: 250px !important;
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: flex-start !important;
+    padding: 0 !important;
+    text-align: left !important;
+    background-position: center 25% !important;
+    background-size: cover !important;
+    position: relative !important;
+  }
+
+  .outlet-hero-banner {
+    min-height: 380px !important;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.45)), var(--outlet-bg-mob, url('banner_outlet_hero_mobile.png')) !important;
+    background-position: center top !important;
+  }
+
+  .nutricion-hero-banner {
+    min-height: 260px !important;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.45)), var(--nutricion-bg-mob, url('banner_nutricion_mobile.jpg')) !important;
+    background-position: center top !important;
+    background-size: cover !important;
+    position: relative !important;
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: flex-start !important;
+    padding: 0 !important;
+    text-align: left !important;
+  }
+
+  .beauty-hero-banner {
+    min-height: 380px !important;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.45)), var(--beauty-bg-mob, url('banner_belleza_mobile.png')) !important;
+    background-position: center top !important;
+  }
+
+  .nutricion-hero-content,
+  .beauty-hero-content,
+  .vision-hero-content,
+  .outlet-hero-content {
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: left !important;
+    margin: 0 !important;
+    background: linear-gradient(to top, rgba(18, 18, 18, 0.90) 0%, rgba(18, 18, 18, 0.45) 60%, transparent 100%) !important;
+    padding: 20px 16px 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  .nutricion-hero-content p,
+  .beauty-hero-content p,
+  .vision-hero-content p,
+  .outlet-hero-content p {
+    display: none !important;
+  }
+
+  .nutricion-hero-content h1,
+  .beauty-hero-content h1,
+  .vision-hero-content h1,
+  .outlet-hero-content h1 {
+    font-size: 19px !important;
+    line-height: 1.22 !important;
+    margin: 4px 0 0 !important;
+    color: #FFFFFF !important;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7) !important;
+  }
+
+  .nutricion-hero-content h1 span,
+  .beauty-hero-content h1 span,
+  .vision-hero-content h1 span,
+  .outlet-hero-content h1 span {
+    color: #FFE387 !important;
+    border-bottom: 2px solid #FFB703 !important;
+    padding-bottom: 2px !important;
+    display: inline-block !important;
+  }
+
+  .beauty-tag-top,
+  .vision-tag-top,
+  .outlet-tag-top {
+    font-size: 9px !important;
+    padding: 3px 8px !important;
+    margin-bottom: 4px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+  }
+
+  /* Tarjetas de Producto en teléfono: proporción limpia y sin recortes */
+  .products-grid,
+  .beauty-products-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+    padding: 0 14px !important;
+  }
+
+  .product-card,
+  .beauty-card {
+    padding: 14px !important;
+    border-radius: 12px !important;
+  }
+
+  .product-img-box,
+  .beauty-card .product-img-box {
+    height: 230px !important;
+    padding: 10px !important;
+    background-color: transparent !important;
+  }
+
+  /* Colección Relax Vision en teléfono */
+  .vision-section {
+    padding: 40px 14px !important;
+  }
+
+  .vision-container {
+    gap: 24px !important;
+  }
+
+  .vision-title {
+    font-size: 26px !important;
+  }
+
+  .models-box {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+    padding: 12px !important;
+  }
+
+  .model-img-thumb {
+    height: 85px !important;
+  }
+
+  .vision-container .btn-primary,
+  .vision-container .btn-dark {
+    width: 100% !important;
+    text-align: center !important;
+    justify-content: center !important;
+  }
+
+  .vision-image-card {
+    height: 310px !important;
+  }
+
+  /* Kits y Combos en teléfono */
+  .kits-section-wrapper {
+    padding: 40px 0 !important;
+  }
+
+  .kits-grid {
+    padding: 0 14px !important;
+    gap: 16px !important;
+  }
+
+  .kit-card {
+    grid-template-columns: 1fr !important;
+    padding: 16px !important;
+    gap: 14px !important;
+    text-align: center !important;
+  }
+
+  .kit-image-box {
+    height: 200px !important;
+    padding: 10px !important;
+  }
+
+  /* Página de Detalle de Producto en teléfono */
+  .product-main-container {
+    margin: 16px auto !important;
+    padding: 0 14px !important;
+  }
+
+  .product-gallery-card {
+    position: static !important;
+    padding: 14px !important;
+  }
+
+  .main-image-box {
+    height: 310px !important;
+    padding: 10px !important;
+    margin-bottom: 12px !important;
+  }
+
+  .thumbs-row {
+    gap: 8px !important;
+  }
+
+  .thumb-item {
+    height: 72px !important;
+    padding: 4px !important;
+  }
+
+  .product-title-main {
+    font-size: 25px !important;
+    line-height: 1.18 !important;
+  }
+
+  .product-subtitle-main {
+    font-size: 16px !important;
+  }
+
+  .current-price {
+    font-size: 26px !important;
+  }
+
+  /* Paquetes (1, 2, 3 unidades) en teléfono */
+  .packages-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  .pack-option {
+    padding: 12px 4px 10px !important;
+  }
+
+  .pack-title {
+    font-size: 11.5px !important;
+  }
+
+  .pack-option img {
+    height: 42px !important;
+  }
+
+  /* Círculos de Ingredientes Clave en teléfono */
+  .ingredients-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 16px 12px !important;
+  }
+
+  .ingredient-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1 !important;
+    max-width: 220px !important;
+    margin: 0 auto !important;
+  }
+
+  .ingredient-circle {
+    width: 128px !important;
+    height: 128px !important;
+    padding: 12px !important;
+    margin: 0 auto 10px !important;
+  }
+
+  .usage-card-wrapper {
+    padding: 18px !important;
+    gap: 18px !important;
+    grid-template-columns: 1fr !important;
+  }
+
+  .usage-img {
+    width: 100% !important;
+    max-width: 360px !important;
+    aspect-ratio: 1 / 1 !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+    background: transparent !important;
+  }
+  .usage-img img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 14px !important;
+  }
+
+  /* Barra flotante inferior de compra en teléfono */
+  .sticky-buy-bar {
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom)) 12px !important;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.16) !important;
+    z-index: 9999 !important;
+    background: #FFFFFF !important;
+  }
+
+  .sticky-bar-container {
+    flex-direction: column !important;
+    gap: 6px !important;
+  }
+
+  .sticky-product-info {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  .sticky-product-info img {
+    width: 36px !important;
+    height: 36px !important;
+    border-radius: 6px !important;
+    object-fit: contain !important;
+    background: #F7F7F7 !important;
+    border: 1px solid #EFEFEF !important;
+    padding: 2px !important;
+  }
+
+  .sticky-product-text {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    width: calc(100% - 46px) !important;
+  }
+
+  .sticky-title {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    max-width: 58% !important;
+    color: var(--brand-dark) !important;
+  }
+
+  .sticky-price {
+    font-size: 13px !important;
+    font-weight: 800 !important;
+    color: var(--brand-red) !important;
+    white-space: nowrap !important;
+  }
+
+  .sticky-actions-row {
+    width: 100% !important;
+    display: flex !important;
+    gap: 6px !important;
+  }
+
+  .qty-selector-sticky {
+    display: none !important;
+  }
+
+  .btn-sticky-buy {
+    flex: 1 !important;
+    padding: 11px 8px !important;
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.3px !important;
+    border-radius: 6px !important;
+    text-align: center !important;
+  }
+
+  .btn-sticky-buy.btn-pay-now-sticky {
+    background: #111111 !important;
+    color: #FFFFFF !important;
+  }
+}
+
+/* ============================================================================
+   11. ACABADO SOBRIO: SIN EMOJIS NI GLIFOS. DISEÑO MOBILE FIRST.
+   ============================================================================ */
+
+/* D. Avisos de contraentrega en la paleta de la tienda (sin verdes genéricos) */
+.cart-cod-top-banner,
+.cod-form-notice,
+.cod-product-promo-box {
+  background: var(--bg-cream);
+  border: 1px solid #E5E0D8;
+  border-radius: 8px;
+  color: var(--brand-dark);
+}
+
+.cart-cod-top-banner {
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  border-radius: 0;
+}
+
+.cod-form-notice strong,
+.cod-product-promo-box .cod-promo-text strong {
+  color: var(--brand-dark);
+}
+
+.cod-form-notice span,
+.cod-product-promo-box .cod-promo-text span {
+  color: #5A5650;
+}
+
+.btn-pay-now-main {
+  background: var(--brand-dark) !important;
+  box-shadow: none !important;
+}
+
+.btn-pay-now-main:hover {
+  background: #000000 !important;
+  transform: none;
+}
+
+/* E. Estrellas de reseña como vector (reemplaza glifos de texto) */
+.review-stars,
+.stars {
+  display: block;
+  font-size: 0 !important;
+  letter-spacing: 0 !important;
+  width: 92px;
+  height: 16px;
+  margin-bottom: 8px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='18' height='16' fill='%23C98A1B'%3E%3Cpath d='M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z'/%3E%3C/svg%3E") left center / 18.4px 16px repeat-x;
+}
+
+.hero-checks span::before {
+  content: '' !important;
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brand-burgundy);
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+/* G. Pulido móvil: zonas táctiles, formularios sin zoom, sin desbordes */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (max-width: 768px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+
+  button,
+  .btn-primary,
+  .btn-secondary,
+  .btn-dark,
+  .add-btn,
+  .btn-beauty-add,
+  .cart-checkout-btn,
+  .nav-links a {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+
+  .cart-close-btn,
+  .checkout-close-btn,
+  .item-remove,
+  .mobile-menu-btn,
+  .cart-btn,
+  .search-toggle-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .cart-drawer {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .cart-body {
+    padding: 14px 16px !important;
+  }
+
+  .cart-footer {
+    padding: 12px 16px calc(14px + env(safe-area-inset-bottom)) 16px !important;
+  }
+
+  .cart-item-card {
+    gap: 12px !important;
+    padding-bottom: 12px !important;
+    margin-bottom: 12px !important;
+  }
+
+  .cart-item-card img {
+    width: 64px !important;
+    height: 64px !important;
+  }
+
+  .cart-item-title-row h4 {
+    font-size: 14px !important;
+    line-height: 1.25 !important;
+  }
+
+  .cart-summary-row {
+    margin-bottom: 5px !important;
+    font-size: 12.5px !important;
+  }
+
+  .cart-summary-row.total-row {
+    font-size: 15.5px !important;
+    padding-top: 6px !important;
+    margin-top: 5px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .cart-dual-pay-buttons {
+    gap: 8px !important;
+    margin-bottom: 0 !important;
+  }
+
+  .cart-dual-pay-buttons .cart-checkout-btn {
+    padding: 12px 14px !important;
+    font-size: 13.5px !important;
+    margin-bottom: 0 !important;
+  }
+
+  .checkout-modal-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100% !important;
+    max-height: 100% !important;
+    top: 0 !important;
+    left: 0 !important;
+    transform: none !important;
+    border-radius: 0 !important;
+  }
+
+  .checkout-modal-body {
+    max-height: none !important;
+    flex: 1;
+    padding-bottom: calc(24px + env(safe-area-inset-bottom)) !important;
+  }
+
+  .section-header h2 {
+    font-size: 24px !important;
+    line-height: 1.2;
+  }
+
+  .trust-section {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 10px !important;
+  }
+
+  .trust-card {
+    padding: 14px 12px !important;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .sticky-buy-bar {
+    padding-bottom: calc(10px + env(safe-area-inset-bottom)) !important;
+  }
+
+  .wtv-cart-toast {
+    left: 14px;
+    right: 14px;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+  }
+
+  img {
+    -webkit-user-drag: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 23px !important;
+  }
+
+  .trust-section {
+    grid-template-columns: 1fr !important;
+  }
+
+  .packages-grid {
+    gap: 6px !important;
+  }
+}
+
+
+
+.rating-row .stars {
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+/* H. Confianza: 3 sellos */
+.trust-section {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 768px) {
+  .trust-section {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .trust-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* I. Botón COMPRAR AHORA: tiembla cada 2 segundos para incitar a la compra */
+@keyframes buyShake {
+  0%, 86%, 100% { transform: translateX(0) rotate(0); }
+  88% { transform: translateX(-4px) rotate(-1.4deg); }
+  90% { transform: translateX(4px) rotate(1.4deg); }
+  92% { transform: translateX(-3px) rotate(-1deg); }
+  94% { transform: translateX(3px) rotate(1deg); }
+  96% { transform: translateX(-1px) rotate(0); }
+}
+
+.btn-pay-now-main,
+.btn-pay-now-sticky {
+  animation: buyShake 2s ease-in-out infinite;
+  will-change: transform;
+}
+
+.btn-pay-now-main:hover,
+.btn-pay-now-sticky:hover,
+.btn-pay-now-main:active,
+.btn-pay-now-sticky:active {
+  animation-play-state: paused;
+}
+
+/* J. Aparición creativa al hacer scroll (animaciones, no transiciones, para no chocar con los hover) */
+:root {
+  --fx-dist: 56px;
+}
+
+@keyframes fxRise {
+  from { opacity: 0; transform: translateY(40px); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+
+@keyframes fxLeft {
+  from { opacity: 0; transform: translateX(calc(var(--fx-dist) * -1)); filter: blur(4px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+
+@keyframes fxRight {
+  from { opacity: 0; transform: translateX(var(--fx-dist)); filter: blur(4px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+
+@keyframes fxZoom {
+  from { opacity: 0; transform: scale(0.86); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+
+@keyframes fxPop {
+  0% { opacity: 0; transform: scale(0.78) translateY(22px); }
+  60% { opacity: 1; transform: scale(1.04) translateY(-3px); }
+  100% { opacity: 1; transform: none; }
+}
+
+@keyframes fxFlip {
+  from { opacity: 0; transform: perspective(900px) rotateX(20deg) translateY(34px); }
+  to { opacity: 1; transform: none; }
+}
+
+.reveal-item {
+  opacity: 1;
+  transform: none;
+}
+
+.js-ready .reveal-item:not(.revealed) {
+  opacity: 0;
+}
+
+.reveal-item.revealed {
+  opacity: 1;
+  animation: var(--fx, fxRise) 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  animation-delay: var(--reveal-delay, 0s);
+}
+
+.reveal-item.fx-rise { --fx: fxRise; }
+.reveal-item.fx-left { --fx: fxLeft; }
+.reveal-item.fx-right { --fx: fxRight; }
+.reveal-item.fx-zoom { --fx: fxZoom; }
+.reveal-item.fx-pop { --fx: fxPop; }
+.reveal-item.fx-flip { --fx: fxFlip; }
+
+/* Barra de progreso de lectura y header con sombra al desplazarse */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  transform-origin: left center;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, var(--brand-burgundy), var(--brand-red));
+  z-index: 3000;
+  pointer-events: none;
+}
+
+.site-header {
+  transition: box-shadow 0.35s ease;
+}
+
+.site-header.is-scrolled {
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: rgba(158, 42, 43, 0.18);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --fx-dist: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-item.revealed,
+  .btn-pay-now-main,
+  .btn-pay-now-sticky {
+    animation: none;
+  }
+}
+
+
+/* ============================================================================
+   12. BOTÓN FLOTANTE DE WHATSAPP + INSIGNIA DE DESPACHO INMEDIATO
+   ============================================================================ */
+
+/* Botón flotante de WhatsApp */
+.wtv-whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  background-color: #25D366;
+  color: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+  z-index: 998;
+  text-decoration: none;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+
+.wtv-whatsapp-float:hover {
+  transform: scale(1.08) translateY(-2px);
+  box-shadow: 0 10px 26px rgba(37, 211, 102, 0.55);
+  color: #FFFFFF;
+}
+
+.wtv-whatsapp-float svg {
+  width: 30px;
+  height: 30px;
+}
+
+.wtv-wa-tooltip {
+  position: absolute;
+  right: 66px;
+  background: #1A1A1A;
+  color: #FFFFFF;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 6px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(8px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.wtv-whatsapp-float:hover .wtv-wa-tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Insignia de stock y despacho en ficha de producto */
+.stock-dispatch-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  padding: 7px 14px;
+  border-radius: 50px;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #166534;
+}
+
+.stock-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #22C55E;
+  display: inline-block;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+}
+
+.stock-text strong {
+  color: #14532D;
+}
+
+/* Adaptación responsive para móvil */
+@media (max-width: 768px) {
+  .wtv-whatsapp-float {
+    bottom: calc(18px + env(safe-area-inset-bottom));
+    right: 16px;
+    width: 50px;
+    height: 50px;
+  }
+  
+  .wtv-whatsapp-float svg {
+    width: 26px;
+    height: 26px;
+  }
+  
+  .wtv-wa-tooltip {
+    display: none;
+  }
+  
+  /* Cuando la barra sticky esté activa en móvil, elevar el botón de WhatsApp para no taparlo */
+  body.has-sticky-bar .wtv-whatsapp-float {
+    bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+
+  .stock-dispatch-badge {
+    font-size: 11.5px;
+    padding: 6px 12px;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+
+/* Fusión limpia de productos sin fondo en tarjetas */
+.product-card,
+.beauty-card {
+  background-color: #FFFFFF !important;
+}
+
+.product-img-box,
+.beauty-card .product-img-box {
+  background-color: #FFFFFF !important;
+}
+
+
+/* Optimización de nitidez y encuadre del banner de Nutrición y Belleza */
+@media (min-width: 769px) {
+  .nutricion-hero-banner {
+    position: relative;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.38), rgba(0, 0, 0, 0.38)), var(--nutricion-bg-pc, url('banner_nutricion.jpeg')) !important;
+    background-position: center 38% !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    min-height: 400px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    padding: 40px 20px !important;
+  }
+
+  .nutricion-hero-content {
+    max-width: 800px !important;
+    text-align: center !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    background: none !important;
+  }
+
+  .nutricion-hero-content h1 {
+    font-size: 38px !important;
+    line-height: 1.15 !important;
+    color: #FFFFFF !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7) !important;
+    margin-bottom: 14px !important;
+  }
+
+  .nutricion-hero-content h1 span {
+    color: #FFE387 !important;
+    border-bottom: 3px solid #FFB703 !important;
+    padding-bottom: 2px !important;
+    display: inline-block !important;
+  }
+
+  .beauty-hero-banner {
+    background-position: center 38% !important;
+    background-repeat: no-repeat !important;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    min-height: 400px !important;
+  }
+}
+
+@media (min-width: 993px) {
+  .nutricion-hero-banner {
+    min-height: 450px !important;
+  }
+  .beauty-hero-banner {
+    min-height: 440px !important;
+  }
+}
+
+
+/* BANNER CLEANUP - SIMPLIFICACION VISUAL */
+.hero-section .pill-badge,
+.hero-section .hero-desc,
+.hero-section .hero-checks,
+.vision-section .vision-tag,
+.vision-section .vision-desc,
+.vision-hero-banner .vision-tag-top,
+.vision-hero-banner p,
+.nutricion-hero-banner .nutricion-tag-top,
+.nutricion-hero-banner p,
+.beauty-hero-banner .beauty-tag-top,
+.beauty-hero-banner p,
+.outlet-hero-banner .outlet-tag-top,
+.outlet-hero-banner p,
+.outlet-banner .outlet-badge,
+.outlet-banner .outlet-subtitle {
+  display: none !important;
+}
+
+/* ============================================================================
+   SECCIÓN DE PAGO (ACORDEÓN SHOPIFY/BOLD CON 7 MÉTODOS ACTIVOS)
+   ============================================================================ */
+.checkout-pay-header-row {
+  margin-top: 14px;
+  margin-bottom: 8px;
+}
+
+.checkout-pay-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 3px 0;
+  letter-spacing: -0.3px;
+}
+
+.checkout-pay-subtitle {
+  font-size: 12.5px;
+  color: #64748B;
+  margin: 0 0 10px 0;
+}
+
+.pay-methods-accordion {
+  border: 1px solid #D1D5DB;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #FFFFFF;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  margin-bottom: 12px;
+}
+
+.pay-acc-item {
+  border-top: 1px solid #E5E7EB;
+  transition: background-color 0.18s ease;
+}
+
+.pay-acc-item:first-child {
+  border-top: none;
+}
+
+.pay-acc-item.active {
+  background: #F8FAFC;
+}
+
+.pay-acc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  cursor: pointer;
+  user-select: none;
+  gap: 10px;
+}
+
+.pay-acc-header:hover {
+  background: rgba(0, 0, 0, 0.015);
+}
+
+.pay-acc-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pay-acc-radio {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  border: 2px solid #CBD5E1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #FFFFFF;
+  transition: all 0.18s ease;
+}
+
+.pay-acc-item.active .pay-acc-radio {
+  border-color: #005BD3;
+}
+
+.pay-acc-item.active .pay-acc-radio::after {
+  content: '';
+  width: 7.5px;
+  height: 7.5px;
+  border-radius: 50%;
+  background: #005BD3;
+}
+
+.pay-acc-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1E293B;
+  line-height: 1.3;
+}
+
+.pay-acc-badges {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.pay-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 3.5px;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.2px;
+}
+
+.badge-visa {
+  background: #1434CB;
+  color: #FFFFFF;
+  font-style: italic;
+  font-weight: 900;
+  padding: 0 7px;
+}
+
+.badge-mc {
+  background: #24292E;
+  padding: 0 4px;
+}
+
+.badge-amex {
+  background: #006FCF;
+  color: #FFFFFF;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.badge-more {
+  background: #F1F5F9;
+  color: #64748B;
+  border: 1px solid #CBD5E1;
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 0 5px;
+}
+
+.badge-addi {
+  background: #EFF6FF;
+  color: #2563EB;
+  border: 1px solid #BFDBFE;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 0 7px;
+}
+
+.badge-pse {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  color: #0284C7;
+  gap: 3px;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 0 6px;
+}
+
+.badge-sistecredito {
+  background: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  color: #059669;
+  gap: 3px;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 0 6px;
+}
+
+.badge-breb {
+  background: #581C87;
+  color: #FFFFFF;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 0 6px;
+}
+
+.badge-cod {
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FDE68A;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 0 6px;
+}
+
+.badge-bancolombia {
+  background: #FDE047;
+  color: #111827;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 0 6px;
+}
+
+.badge-qr {
+  background: #0F172A;
+  color: #FFFFFF;
+  font-size: 9.5px;
+  font-weight: 700;
+  gap: 4px;
+  padding: 0 6px;
+}
+
+.pay-acc-content {
+  padding: 13px 14px;
+  border-top: 1px solid #E5E7EB;
+  background: #FAFAFA;
+}
+
+.pay-acc-info-text {
+  font-size: 12px;
+  color: #475569;
+  margin: 0 0 10px 0;
+  line-height: 1.45;
+}
+
+.input-with-icon-right {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-with-icon-right input {
+  width: 100%;
+  padding-right: 32px !important;
+}
+
+.input-with-icon-right svg {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+
+.cvv-help-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #94A3B8;
+  color: #FFFFFF;
+  font-size: 9.5px;
+  font-weight: 700;
+  cursor: help;
+}
+
+.pay-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: #334155;
+  cursor: pointer;
+  margin-top: 8px;
+  user-select: none;
+}
+
+.pay-checkbox-label input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  accent-color: #005BD3;
+  cursor: pointer;
+  margin: 0;
+}
+
+.bold-highlight-box {
+  background: #FFFFFF;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.bold-logo-tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #0F172A;
+  margin-bottom: 6px;
+}
+
+.bold-methods-pills {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.bold-pill {
+  padding: 6px 11px;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  background: #F8FAFC;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.bold-pill.active {
+  background: #00C389;
+  color: #FFFFFF;
+  border-color: #00C389;
+}
+
+.bank-details-box {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 7px;
+  padding: 10px 12px;
+  font-size: 12px;
+  color: #1E293B;
+  line-height: 1.55;
+}
+
+.bank-note {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed #CBD5E1;
+  font-size: 11px;
+  color: #64748B;
+}
+
+/* OCULTAR COMPLETAMENTE EL SELECTOR DE PAQUETES DEL MODAL DE CHECKOUT */
+.checkout-packages-selector,
+#chkPackagesWrapper,
+.checkout-pkgs-grid,
+#chkPackagesGrid,
+#chkPackagesLabel {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* INSIGNIAS Y LOGOS OFICIALES DE PAGO (SHOPIFY / BOLD VECTOR CARDS) */
+.pay-acc-badges {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.pay-badge-card {
+  height: 24px;
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.pay-badge-card.card-mini {
+  width: 24px;
+}
+
+.pay-badge-card.card-wide {
+  width: 52px;
+}
