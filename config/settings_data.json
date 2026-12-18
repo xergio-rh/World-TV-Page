@@ -29,7 +29,7 @@
             "type": "hero_benefit",
             "settings": {
               "icon": "utensils",
-              "title": "Solo 1 dosis diaria, cero pastillas duras",
+              "title": "Solo 1 porción recomendada al día, cero pastillas duras",
               "subtitle": ""
             }
           },
@@ -37,7 +37,7 @@
             "type": "hero_benefit",
             "settings": {
               "icon": "badge",
-              "title": "Aval oficial INVIMA RSA-0012879-2021",
+              "title": "Aval oficial INVIMA RSA-0020914-2022",
               "subtitle": ""
             }
           },
@@ -54,7 +54,7 @@
             "settings": {
               "default_asset": "cloruro.png",
               "title": "Cloruro de Magnesio",
-              "desc": "Mineral maestro que fija el calcio óseo, previene calambres nocturnos y disuelve la sobrecarga muscular acumulada."
+              "desc": "Mineral maestro que apoya la función muscular y contribuye al mantenimiento óseo."
             }
           },
           "ing_2": {
@@ -62,7 +62,7 @@
             "settings": {
               "default_asset": "colageno.png",
               "title": "Colágeno Hidrolizado",
-              "desc": "Aporta los componentes estructurales para lubricar articulaciones, amortiguar impactos y restaurar cartílagos desgastados."
+              "desc": "Aporta los componentes estructurales para lubricar articulaciones y contribuir al mantenimiento de las articulaciones."
             }
           },
           "ing_3": {
@@ -70,7 +70,7 @@
             "settings": {
               "default_asset": "complejoB.png",
               "title": "Complejo B (B1, B2, B6, B12)",
-              "desc": "Complejo neuroprotector que reduce la fatiga física, protege las terminaciones nerviosas y apoya la recuperación motriz."
+              "desc": "Complejo neuroprotector que reduce la fatiga física, protege las terminaciones nerviosas y apoya el bienestar muscular motriz."
             }
           },
           "ing_4": {
@@ -78,7 +78,7 @@
             "settings": {
               "default_asset": "extractodete.png",
               "title": "Extracto de Té Verde",
-              "desc": "Elevada concentración de polifenoles antioxidantes que combaten el daño oxidativo y previenen el deterioro articular prematuro."
+              "desc": "Elevada concentración de polifenoles antioxidantes que apoyan la protección frente al estrés oxidativo y el cuidado articular."
             }
           },
           "ing_5": {
@@ -86,7 +86,7 @@
             "settings": {
               "default_asset": "uba.png",
               "title": "Delicioso Sabor a Uva Natural",
-              "desc": "Sabor agradable y refrescante. Cero regusto químico amargo, 100% amigable con tu digestión y libre de azúcares."
+              "desc": "Sabor agradable y refrescante. Cero regusto químico amargo, suave con tu digestión y libre de azúcares."
             }
           },
           "kit_1": {
@@ -107,7 +107,7 @@
               "btn_text": "COMPRAR AHORA",
               "btn_style": "dark",
               "modal_title": "1 Frasco Individual",
-              "modal_subtitle": "Tratamiento para 30 días · 30 tomas (500 ml)",
+              "modal_subtitle": "Plan de consumo para 30 días · 30 porciones (500 ml)",
               "modal_sub_color": "#94a3b8"
             }
           },
@@ -121,7 +121,7 @@
               "badge_bg": "#dbeafe",
               "badge_color": "#1d4ed8",
               "title": "Paquete x 2 Frascos",
-              "subtitle": "Ideal para consolidar alivio y flexibilidad ($101.031 c/u)",
+              "subtitle": "Ideal para consolidar bienestar y flexibilidad ($101.031 c/u)",
               "default_asset": "cloruro_pkg_2.png",
               "price": "$179.800",
               "compare_price": "$255.000",
@@ -195,7 +195,7 @@
               "stars": 4.6,
               "author": "Beatriz Elena Ospina",
               "city": "Cliente verificado · Bucaramanga",
-              "quote": "“Trabajo manejando camión varias horas al día y terminaba con la espalda baja tiesa. Desde que empecé el tratamiento con Colasteel duermo de corrido y amanezco mucho más suelto.”",
+              "quote": "“Trabajo manejando camión varias horas al día y terminaba con la espalda baja tiesa. Desde que empecé el plan de bienestar con Colasteel duermo de corrido y amanezco mucho más suelto.”",
               "avatar_preset": "avatar_p04"
             }
           },
@@ -228,7 +228,7 @@
               "stars": 4.7,
               "author": "Óscar Iván Salazar",
               "city": "Cliente verificado · Ibagué",
-              "quote": "“Los calambres nocturnos en las pantorrillas no me dejaban descansar bien. Apenas llevaba diez días tomándolo en ayunas y el alivio muscular fue impresionante. Vale cada peso.”",
+              "quote": "“Los tensión muscular nocturnos en las pantorrillas no me dejaban descansar bien. Apenas llevaba diez días tomándolo en ayunas y el bienestar muscular fue impresionante. Vale cada peso.”",
               "avatar_preset": "avatar_p07"
             }
           },
@@ -306,7 +306,7 @@
           "row_3": {
             "type": "table_row",
             "settings": {
-              "feature": "Calidad oficial",
+              "feature": "Registro sanitario vigente",
               "colasteel_has": true,
               "other_has": false
             }
@@ -339,14 +339,14 @@
             "type": "faq_question",
             "settings": {
               "question": "¿Qué beneficios específicos aporta la fórmula de Colasteel?",
-              "answer": "Es un tratamiento líquido de alta biodisponibilidad que combina Cloruro de Magnesio puro, Colágeno Hidrolizado, Complejo B y extractos naturales para cuidar articulaciones, huesos y músculos.",
+              "answer": "Es un plan de bienestar líquido de alta biodisponibilidad que combina Cloruro de Magnesio puro, Colágeno Hidrolizado, Complejo B y extractos naturales para cuidar articulaciones, huesos y músculos.",
               "open_default": true
             }
           },
           "faq_2": {
             "type": "faq_question",
             "settings": {
-              "question": "¿Cuál es el modo de consumo y dosis recomendada?",
+              "question": "¿Cuál es el modo de consumo y porción recomendada recomendada?",
               "answer": "Toma 1 cucharada dosificadora (15 ml) al día, preferiblemente por la mañana. Al ser una fórmula 100% líquida con agradable sabor a uva natural, puedes tomarla pura o diluida en medio vaso de agua o jugo sin dejar grumos.",
               "open_default": false
             }
@@ -354,15 +354,15 @@
           "faq_3": {
             "type": "faq_question",
             "settings": {
-              "question": "¿A partir de qué momento se percibe el alivio?",
-              "answer": "La mayoría de usuarios perciben menor rigidez matutina y mayor descanso muscular desde las primeras 1 a 2 semanas. Para consolidar la nutrición y flexibilidad articular a largo plazo, se recomienda el tratamiento de 2 a 3 frascos (60 a 90 días).",
+              "question": "¿A partir de qué momento se percibe el bienestar?",
+              "answer": "La mayoría de usuarios perciben menor rigidez matutina y mayor descanso muscular desde las primeras 1 a 2 semanas. Para consolidar la nutrición y flexibilidad articular a largo plazo, se recomienda el plan de bienestar de 2 a 3 frascos (60 a 90 días).",
               "open_default": false
             }
           },
           "faq_4": {
             "type": "faq_question",
             "settings": {
-              "question": "¿Existen contraindicaciones para su consumo?",
+              "question": "¿Existen precauciones de consumo para su consumo?",
               "answer": "Es un suplemento dietario natural, libre de azúcar añadida y amigable con la digestión. No se recomienda en embarazo, lactancia ni menores de edad. Si presentas alguna condición médica o renal preexistente, consulta previamente con tu médico.",
               "open_default": false
             }
@@ -371,7 +371,7 @@
             "type": "faq_question",
             "settings": {
               "question": "¿Cuenta con certificación oficial sanitaria INVIMA?",
-              "answer": "Sí. Colasteel cuenta con Registro Sanitario Oficial INVIMA RSA-0012879-2021 vigente en Colombia, lo cual respalda su calidad, pureza e inocuidad en cada frasco.",
+              "answer": "Sí. Colasteel cuenta con Registro Sanitario Oficial INVIMA RSA-0020914-2022 vigente en Colombia, lo cual respalda su calidad, pureza e inocuidad en cada frasco.",
               "open_default": false
             }
           },
@@ -470,14 +470,14 @@
           "show_faq": true,
           "show_final_cta": true,
           "show_sticky_bar": true,
-          "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · REGISTRO INVIMA RSA-0012879-2021 · ",
+          "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · REGISTRO INVIMA RSA-0020914-2022 · ",
           "logo_height": 38,
           "hero_rating": "4.9/5",
           "hero_reviews_count": "· +14.800 clientes felices",
-          "hero_invima_badge": "INVIMA RSA-0012879-2021",
-          "hero_title_highlight_pc": "Recupera tu flexibilidad y bienestar:",
+          "hero_invima_badge": "INVIMA RSA-0020914-2022",
+          "hero_title_highlight_pc": "Ayuda a mejorar tu flexibilidad y bienestar:",
           "hero_title_rest_pc": "la solución líquida con Cloruro de Magnesio y Colágeno diseñada para tu día a día",
-          "hero_title_highlight_mob": "Recupera tu flexibilidad:",
+          "hero_title_highlight_mob": "Ayuda a mejorar tu flexibilidad:",
           "hero_title_rest_mob": "Cloruro de Magnesio y Colágeno Líquido",
           "hero_desc_mob": "Fórmula sinérgica 100% líquida con Cloruro de Magnesio y Colágeno Hidrolizado que acompaña tus articulaciones todos los días. Sin polvos ni cápsulas.",
           "hero_benefits_eyebrow": "BENEFICIOS",
@@ -494,22 +494,22 @@
           "why_subtitle": "Miles de hogares en Colombia comprueban su efectividad a diario.",
           "ba_eyebrow": "¿TE IDENTIFICAS?",
           "ba_title": "¿Sientes que el desgaste frena tus días?",
-          "ba_subtitle": "Colasteel fue formulado para ayudarte a superar las molestias constantes en rodillas, hombros, espalda y manos.",
+          "ba_subtitle": "Colasteel con cloruro de magnesio, tu aliado para complementar el cuidado diario de tus músculos y articulaciones.",
           "lifestyle_eyebrow": "VIDA EN MOVIMIENTO",
           "lifestyle_title": "Redescubre el placer de",
           "lifestyle_title_highlight": "moverte a tu ritmo",
-          "lifestyle_desc": "Caminar sin temor, disfrutar cada salida con los tuyos y retomar tus proyectos cotidianos. Bríndale a tus cartílagos y huesos los nutrientes necesarios para estar activos.",
-          "lifestyle_cta": "QUIERO RECUPERAR MI MOVILIDAD",
-          "ing_eyebrow": "FÓRMULA SINÉRGICA",
+          "lifestyle_desc": "Caminar sin temor, disfrutar cada salida con los tuyos y retomar tus proyectos cotidianos. Complementa tu alimentación con magnesio para cuidar tus músculos y huesos.",
+          "lifestyle_cta": "QUIERO MEJORAR MI MOVILIDAD",
+          "ing_eyebrow": "FÓRMULA NUTRICIONAL",
           "ing_title": "El poder activo en",
           "ing_title_highlight": "cada toma diaria",
-          "ing_subtitle": "Una combinación magistral de micronutrientes biodisponibles que trabajan en sinergia para revitalizar y proteger tus tejidos conectivos.",
+          "ing_subtitle": "Una fórmula con nutrientes que complementan tu alimentación y contribuyen al cuidado diario de tus músculos y huesos.",
           "steps_title": "3 sencillos pasos en tu día",
-          "evo_title": "Así evoluciona tu experiencia con",
-          "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
-          "kits_title": "Kits de Colasteel con",
+          "evo_title": "Así acompañas tu bienestar con",
+          "kits_eyebrow": "SELECCIONA TU PLAN DE BIENESTAR",
+          "kits_title": "Kits de Cloruro de Magnesio con",
           "kits_title_highlight": "Envío Incluido",
-          "kits_subtitle": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta",
+          "kits_subtitle": "Despacho prioritario a toda Colombia · Pagas al recibir en tu puerta",
           "kit_img_height": 160,
           "reviews_summary": "4.9/5 · Más de 14.800 clientes felices en toda Colombia",
           "reviews_title": "Voces reales de personas que recuperaron su",
@@ -517,7 +517,7 @@
           "faq_title": "Preguntas habituales sobre Colasteel",
           "final_cta_title": "Regálale a tu cuerpo la",
           "final_cta_highlight": "libertad de moverte sin dolor",
-          "footer_legal": "Suplemento dietario. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. No recomendado en embarazo, lactancia ni menores de edad. Reg. San. INVIMA RSA-0012879-2021.",
+          "footer_legal": "Suplemento dietario. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. No recomendado en embarazo, lactancia ni menores de edad. Reg. San. INVIMA RSA-0020914-2022.",
           "whatsapp_number": "573170662156",
           "preview_modal": false
         }
@@ -570,7 +570,7 @@
             "settings": {
               "default_asset": "ganoderma.png",
               "title": "Ganoderma Lucidum (700 mg)",
-              "desc": "Adaptógeno milenario que regula el estrés oxidativo, promueve una mente serena pero 100% despierta y fortalece tus defensas."
+              "desc": "Adaptógeno milenario que contribuye a la regulación de el estrés oxidativo, promueve una mente serena pero 100% despierta y contribuye al fortalecimiento de tus defensas."
             }
           },
           "ml_ing_3": {
@@ -578,7 +578,7 @@
             "settings": {
               "default_asset": "complejoB.png",
               "title": "Complejo B (B1, B2, B3, B6, B12)",
-              "desc": "Vitaminas neurotrópicas esenciales que optimizan el metabolismo energético cerebral y combaten la fatiga mental."
+              "desc": "Vitaminas neurotrópicas esenciales que optimizan el metabolismo energético cerebral y ayudan a manejar la fatiga mental."
             }
           },
           "ml_ing_4": {
@@ -615,7 +615,7 @@
               "btn_text": "COMPRAR AHORA",
               "btn_style": "dark",
               "modal_title": "1 Envase Individual (450 g)",
-              "modal_subtitle": "Tratamiento para 30 días · 30 porciones",
+              "modal_subtitle": "Plan de bienestar para 30 días · 30 porciones",
               "modal_sub_color": "#cbb89d"
             }
           },
@@ -854,7 +854,7 @@
           "ml_faq_2": {
             "type": "faq_question",
             "settings": {
-              "question": "¿Cómo se prepara y cuál es la dosis diaria recomendada?",
+              "question": "¿Cómo se prepara y cuál es la porción recomendada diaria recomendada?",
               "answer": "Agrega 1 cucharada dosificadora (15 g) en un vaso o taza de agua caliente, tibia o fría (o en tu leche vegetal o tradicional favorita) y mezcla bien. Tómalo 1 vez al día, idealmente en la mañana.",
               "open_default": false
             }
@@ -978,14 +978,14 @@
           "show_faq": true,
           "show_final_cta": true,
           "show_sticky_bar": true,
-          "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · FÓRMULA ADAPTÓGENA CON REGISTRO INVIMA · ",
+          "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · FÓRMULA ADAPTÓGENA CON REGISTRO INVIMA · REGISTRO INVIMA RSA-0025047-2023 · ",
           "logo_height": 38,
           "hero_rating": "4.9/5",
           "hero_reviews_count": "· +11.400 clientes felices",
           "hero_invima_badge": "INVIMA RSA-0025047-2023",
-          "hero_title_highlight_pc": "Despierta tu concentración y claridad mental:",
-          "hero_title_rest_pc": "con nuestra fórmula única de Melena de León, Ganoderma y Shiitake diseñada para tu día a día",
-          "hero_title_highlight_mob": "Despierta tu claridad mental:",
+          "hero_title_highlight_pc": "Despierta tu concentración y claridad mental",
+          "hero_title_rest_pc": "con nuestra fórmula única de Melena de León, Ganoderma y Shiitake diseñada para tu día a día.",
+          "hero_title_highlight_mob": "Despierta tu claridad mental",
           "hero_title_rest_mob": "Melena de León Adaptógena Sabor Capuchino",
           "hero_desc_mob": "Fórmula única de Melena de León (1.500 mg), Ganoderma, Shiitake y Complejo B. Energía natural y sostenida sin recurrir a estimulantes y 0% azúcar añadida.",
           "hero_benefits_eyebrow": "BENEFICIOS",
@@ -1014,7 +1014,7 @@
           "ing_subtitle": "Una fórmula única de hongos funcionales y vitaminas que actúan en conjunto para favorecer tu memoria, concentración y vitalidad mental.",
           "steps_title": "3 sencillos pasos en tu día",
           "evo_title": "Así evoluciona tu experiencia con",
-          "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
+          "kits_eyebrow": "SELECCIONA TU PLAN DE BIENESTAR",
           "kits_title": "Kits de Melena de León con",
           "kits_title_highlight": "Envío Incluido",
           "kits_subtitle": "Disfruta nuestra fórmula instantánea sabor capuchino, lista en segundos y sin azúcar añadida. ¡Aprovecha el mejor precio en nuestros paquetes de 2 y 3 unidades, ahorra y dale continuidad a tu rutina de bienestar mental!",
@@ -1025,7 +1025,7 @@
           "faq_title": "Preguntas habituales sobre Melena de León",
           "final_cta_title": "Regálale a tu mente el",
           "final_cta_highlight": "enfoque y la claridad que merece",
-          "footer_legal": "Alimento en polvo con hongos funcionales y vitaminas. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Registro Sanitario Oficial INVIMA vigente en Colombia.",
+          "footer_legal": "Alimento en polvo con hongos funcionales y vitaminas. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Reg. San. INVIMA RSA-0025047-2023.",
           "whatsapp_number": "573170662156",
           "preview_modal": false
         }
@@ -1037,7 +1037,7 @@
             "type": "hero_benefit",
             "settings": {
               "icon": "shield",
-              "title": "Protege tus células frente al estrés oxidativo",
+              "title": "Protege tus células del daño oxidativo.",
               "subtitle": ""
             }
           },
@@ -1045,7 +1045,7 @@
             "type": "hero_benefit",
             "settings": {
               "icon": "droplet",
-              "title": "Colágeno y Biotina para piel firme, cabello y uñas",
+              "title": "Luce una piel más firme, elástica y radiante.",
               "subtitle": ""
             }
           },
@@ -1053,7 +1053,7 @@
             "type": "hero_benefit",
             "settings": {
               "icon": "badge",
-              "title": "Calidad oficial certificada con Registro INVIMA",
+              "title": "Fortalece tu cabello y tus uñas desde el interior.",
               "subtitle": ""
             }
           },
@@ -1061,7 +1061,7 @@
             "type": "hero_benefit",
             "settings": {
               "icon": "leaf",
-              "title": "Sabor natural a uva y ciruela · 0% azúcar añadida",
+              "title": "Cuida tu corazón y tu bienestar cardiovascular.",
               "subtitle": ""
             }
           },
@@ -1086,7 +1086,7 @@
             "settings": {
               "default_asset": "resveratrol_ing_biotina.png",
               "title": "Biotina",
-              "desc": "Nutriente esencial para el fortalecimiento capilar, la luminosidad de la piel y la resistencia de las uñas."
+              "desc": "Nutriente esencial para el cuidado y fortaleza capilar, la luminosidad de la piel y la resistencia de las uñas."
             }
           },
           "res_ing_4": {
@@ -1094,7 +1094,7 @@
             "settings": {
               "default_asset": "resveratrol_ing_fibra.png",
               "title": "Fibra Prebiótica",
-              "desc": "Apoya el equilibrio de la flora intestinal y mejora la asimilación de los antioxidantes y vitaminas."
+              "desc": "Apoya el bienestar digestivo y mejora la asimilación de los antioxidantes y vitaminas."
             }
           },
           "res_ing_5": {
@@ -1123,7 +1123,7 @@
               "btn_text": "COMPRAR AHORA",
               "btn_style": "dark",
               "modal_title": "1 Frasco Individual (500 ml)",
-              "modal_subtitle": "Tratamiento para 33 tomas · Envío incluido",
+              "modal_subtitle": "Plan de bienestar para 33 tomas · Envío incluido",
               "modal_sub_color": "#c4b5fd"
             }
           },
@@ -1137,11 +1137,11 @@
               "badge_bg": "#f3e8ff",
               "badge_color": "#7e22ce",
               "title": "Paquete x 2 Frascos",
-              "subtitle": "Ideal para renovar piel y cabello ($89.900 c/u)",
+              "subtitle": "Ideal para renovar piel y cabello ($72.450 c/u)",
               "default_asset": "resveratrol_pkg_2.png",
-              "price": "$179.800",
+              "price": "$144.900",
               "compare_price": "$203.000",
-              "savings_text": "Ahorras $58.100 (29% OFF · $89.900 c/u)",
+              "savings_text": "Ahorras $58.100 (29% OFF · $72.450 c/u)",
               "btn_text": "COMPRAR AHORA",
               "btn_style": "green",
               "modal_title": "Paquete x 2 Frascos (1.000 ml)",
@@ -1159,7 +1159,7 @@
               "badge_bg": "#dcfce7",
               "badge_color": "#166534",
               "title": "Paquete x 3 Frascos",
-              "subtitle": "Tratamiento antioxidante intensivo ($64.967 c/u)",
+              "subtitle": "Plan de bienestar antioxidante intensivo ($64.967 c/u)",
               "default_asset": "resveratrol_pkg_3.png",
               "price": "$194.900",
               "compare_price": "$304.500",
@@ -1306,7 +1306,7 @@
           "res_row_1": {
             "type": "table_row",
             "settings": {
-              "feature": "Fórmula líquida con absorción celular inmediata",
+              "feature": "Fórmula líquida diseñada para facilitar su absorción",
               "colasteel_has": true,
               "other_has": false
             }
@@ -1362,7 +1362,7 @@
           "res_faq_2": {
             "type": "faq_question",
             "settings": {
-              "question": "¿Cómo se toma y cuál es la dosis diaria?",
+              "question": "¿Cómo se toma y cuál es la porción recomendada diaria?",
               "answer": "Toma 1 cucharada (15 mL) al día, preferiblemente en la mañana o con tus comidas. Agita bien el frasco antes de servir; puedes tomarlo directo o disuelto en medio vaso de agua.",
               "open_default": false
             }
@@ -1371,7 +1371,7 @@
             "type": "faq_question",
             "settings": {
               "question": "¿Tiene azúcar añadida o cae pesado?",
-              "answer": "No. Es una fórmula 0% azúcar añadida endulzada naturalmente con notas de uvas y ciruelas, y enriquecida con fibra prebiótica para cuidar tu flora intestinal.",
+              "answer": "No. Es una fórmula 0% azúcar añadida endulzada naturalmente con notas de uvas y ciruelas, y enriquecida con fibra prebiótica para cuidar tu bienestar digestivo.",
               "open_default": false
             }
           },
@@ -1387,7 +1387,7 @@
             "type": "faq_question",
             "settings": {
               "question": "¿Cuenta con Registro Sanitario INVIMA en Colombia?",
-              "answer": "Sí. Resveratrol 500 ml cuenta con Registro Sanitario Oficial INVIMA vigente en Colombia, garantizando calidad, pureza y respaldo en cada frasco.",
+              "answer": "Sí. Nuestra fórmula cuenta con registro sanitario INVIMA vigente en Colombia: RSA-0020914-2022.",
               "open_default": false
             }
           },
@@ -1486,12 +1486,12 @@
           "show_faq": true,
           "show_final_cta": true,
           "show_sticky_bar": true,
-          "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · ANTIOXIDANTE CELULAR CON REGISTRO INVIMA · ",
+          "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · ANTIOXIDANTE CELULAR CON REGISTRO INVIMA · REGISTRO INVIMA RSA-0020914-2022 · ",
           "logo_height": 38,
           "hero_rating": "4.9/5",
           "hero_reviews_count": "· +9.600 clientes felices",
-          "hero_invima_badge": "REGISTRO OFICIAL INVIMA",
-          "hero_title_highlight_pc": "Protege tus células y rejuvenece tu piel:",
+          "hero_invima_badge": "INVIMA RSA-0020914-2022",
+          "hero_title_highlight_pc": "Protege tus células y favorece una apariencia más joven en tu piel:",
           "hero_title_rest_pc": "el elixir líquido con Resveratrol, Colágeno Hidrolizado y Biotina diseñado para tu bienestar diario",
           "hero_title_highlight_mob": "Protege tus células hoy:",
           "hero_title_rest_mob": "Resveratrol Líquido con Colágeno y Biotina",
@@ -1503,37 +1503,37 @@
           "hero_discount_badge": "-19%",
           "hero_savings_text": "Ahorras $23.500",
           "hero_shipping_note": "Envío incluido · Addi / Sistecrédito 6 cuotas",
-          "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
+          "hero_cta_text": "PIDE AHORA · PAGA AL RECIBIR EN CASA",
           "why_eyebrow": "POR QUÉ ELEGIRNOS",
-          "why_title": "La defensa definitiva para tu",
-          "why_title_highlight": "juventud celular",
-          "why_subtitle": "Miles de colombianos cuidan su piel, cabello y corazón todos los días.",
+          "why_title": "El poder antioxidante para cuidar tu",
+          "why_title_highlight": "juventud desde el interior",
+          "why_subtitle": "Únete a los colombianos que ya cuidan su piel, cabello y corazón todos los días.",
           "ba_eyebrow": "¿TE IDENTIFICAS?",
-          "ba_title": "¿Notas que el estrés oxidativo apaga tu vitalidad?",
-          "ba_subtitle": "Resveratrol 500 ml fue formulado para neutralizar los radicales libres, nutrir tu piel desde adentro y devolverle fuerza a tu cabello.",
+          "ba_title": "¿Notas que tu piel pierde firmeza, tu cabello se debilita y tu vitalidad disminuye?",
+          "ba_subtitle": "Nuestra fórmula única de resveratrol, colágeno hidrolizado y biotina combina el poder antioxidante con el cuidado de tu belleza. ¡Empieza hoy a cuidarte desde el interior!",
           "lifestyle_eyebrow": "BELLEZA Y LONGEVIDAD",
-          "lifestyle_title": "Refleja por fuera tu",
+          "lifestyle_title": "Que tu belleza refleje tu",
           "lifestyle_title_highlight": "vitalidad interior",
-          "lifestyle_desc": "Lucir una piel más firme e hidratada, fortalecer tu cabello y cuidar tu salud cardiovascular con una fórmula líquida rica en polifenoles.",
-          "lifestyle_cta": "QUIERO PROTEGER MIS CÉLULAS",
+          "lifestyle_desc": "Luce una piel más firme e hidratada, fortalece tu cabello y cuida tu salud cardiovascular con nuestra fórmula única de resveratrol.",
+          "lifestyle_cta": "¡QUIERO EMPEZAR A CUIDARME HOY!",
           "ing_eyebrow": "SINERGIA ANTIOXIDANTE",
-          "ing_title": "5 bioactivos celulares en",
-          "ing_title_highlight": "cada copa diaria",
-          "ing_subtitle": "Polifenoles de uvas y ciruelas junto a colágeno, biotina y fibra prebiótica para nutrir tu organismo con máxima absorción.",
+          "ing_title": "5 ingredientes, todo su poder en",
+          "ing_title_highlight": "una sola copa al día",
+          "ing_subtitle": "Polifenoles de uvas y ciruelas junto a colágeno hidrolizado, biotina y fibra prebiótica para potenciar el cuidado de tu belleza y bienestar desde el interior.",
           "steps_title": "3 sencillos pasos en tu día",
-          "evo_title": "Así evoluciona tu experiencia con",
-          "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
+          "evo_title": "Así evoluciona tu bienestar con",
+          "kits_eyebrow": "SELECCIONA TU PLAN DE BIENESTAR",
           "kits_title": "Kits de Resveratrol con",
           "kits_title_highlight": "Envío Incluido",
-          "kits_subtitle": "Despacho 100% prioritario a toda Colombia · Pagas al recibir en tu puerta",
+          "kits_subtitle": "Despacho prioritario a toda Colombia · Pagas al recibir en tu puerta",
           "kit_img_height": 160,
           "reviews_summary": "4.9/5 · Más de 9.600 clientes felices en toda Colombia",
-          "reviews_title": "Historias reales de quienes renovaron su",
+          "reviews_title": "Historias reales de quienes ya disfrutan los beneficios de",
           "comp_title": "¿Por qué Resveratrol Líquido supera a las cápsulas comunes?",
           "faq_title": "Preguntas habituales sobre Resveratrol",
-          "final_cta_title": "Regálale a tus células la",
-          "final_cta_highlight": "protección y firmeza que merecen",
-          "footer_legal": "Bebida funcional líquida con Resveratrol, Colágeno y Biotina. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Registro Sanitario Oficial INVIMA vigente en Colombia.",
+          "final_cta_title": "Dale hoy a tu cuerpo la protección antioxidante y el",
+          "final_cta_highlight": "cuidado que tu belleza merece",
+          "footer_legal": "Bebida funcional líquida con Resveratrol, Colágeno y Biotina. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Reg. San. INVIMA RSA-0020914-2022.",
           "whatsapp_number": "573170662156",
           "preview_modal": false
         }

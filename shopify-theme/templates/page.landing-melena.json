@@ -48,7 +48,7 @@
           "settings": {
             "default_asset": "ganoderma.png",
             "title": "Ganoderma Lucidum (700 mg)",
-            "desc": "Adaptógeno milenario que regula el estrés oxidativo, promueve una mente serena pero 100% despierta y fortalece tus defensas."
+            "desc": "Adaptógeno milenario que contribuye a la regulación de el estrés oxidativo, promueve una mente serena pero 100% despierta y contribuye al fortalecimiento de tus defensas."
           }
         },
         "ml_ing_3": {
@@ -56,7 +56,7 @@
           "settings": {
             "default_asset": "complejoB.png",
             "title": "Complejo B (B1, B2, B3, B6, B12)",
-            "desc": "Vitaminas neurotrópicas esenciales que optimizan el metabolismo energético cerebral y combaten la fatiga mental."
+            "desc": "Vitaminas neurotrópicas esenciales que optimizan el metabolismo energético cerebral y ayudan a manejar la fatiga mental."
           }
         },
         "ml_ing_4": {
@@ -93,7 +93,7 @@
             "btn_text": "COMPRAR AHORA",
             "btn_style": "dark",
             "modal_title": "1 Envase Individual (450 g)",
-            "modal_subtitle": "Tratamiento para 30 días · 30 porciones",
+            "modal_subtitle": "Plan de bienestar para 30 días · 30 porciones",
             "modal_sub_color": "#cbb89d"
           }
         },
@@ -332,7 +332,7 @@
         "ml_faq_2": {
           "type": "faq_question",
           "settings": {
-            "question": "¿Cómo se prepara y cuál es la dosis diaria recomendada?",
+            "question": "¿Cómo se prepara y cuál es la porción recomendada diaria recomendada?",
             "answer": "Agrega 1 cucharada dosificadora (15 g) en un vaso o taza de agua caliente, tibia o fría (o en tu leche vegetal o tradicional favorita) y mezcla bien. Tómalo 1 vez al día, idealmente en la mañana.",
             "open_default": false
           }
@@ -456,14 +456,14 @@
         "show_faq": true,
         "show_final_cta": true,
         "show_sticky_bar": true,
-        "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · FÓRMULA ADAPTÓGENA CON REGISTRO INVIMA · ",
+        "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · FÓRMULA ADAPTÓGENA CON REGISTRO INVIMA · REGISTRO INVIMA RSA-0025047-2023 · ",
         "logo_height": 38,
         "hero_rating": "4.9/5",
         "hero_reviews_count": "· +11.400 clientes felices",
         "hero_invima_badge": "INVIMA RSA-0025047-2023",
-        "hero_title_highlight_pc": "Despierta tu concentración y claridad mental:",
-        "hero_title_rest_pc": "con nuestra fórmula única de Melena de León, Ganoderma y Shiitake diseñada para tu día a día",
-        "hero_title_highlight_mob": "Despierta tu claridad mental:",
+        "hero_title_highlight_pc": "Despierta tu concentración y claridad mental",
+        "hero_title_rest_pc": "con nuestra fórmula única de Melena de León, Ganoderma y Shiitake diseñada para tu día a día.",
+        "hero_title_highlight_mob": "Despierta tu claridad mental",
         "hero_title_rest_mob": "Melena de León Adaptógena Sabor Capuchino",
         "hero_desc_mob": "Fórmula única de Melena de León (1.500 mg), Ganoderma, Shiitake y Complejo B. Energía natural y sostenida sin recurrir a estimulantes y 0% azúcar añadida.",
         "hero_benefits_eyebrow": "BENEFICIOS",
@@ -492,7 +492,7 @@
         "ing_subtitle": "Una fórmula única de hongos funcionales y vitaminas que actúan en conjunto para favorecer tu memoria, concentración y vitalidad mental.",
         "steps_title": "3 sencillos pasos en tu día",
         "evo_title": "Así evoluciona tu experiencia con",
-        "kits_eyebrow": "SELECCIONA TU TRATAMIENTO",
+        "kits_eyebrow": "SELECCIONA TU PLAN DE BIENESTAR",
         "kits_title": "Kits de Melena de León con",
         "kits_title_highlight": "Envío Incluido",
         "kits_subtitle": "Disfruta nuestra fórmula instantánea sabor capuchino, lista en segundos y sin azúcar añadida. ¡Aprovecha el mejor precio en nuestros paquetes de 2 y 3 unidades, ahorra y dale continuidad a tu rutina de bienestar mental!",
@@ -503,7 +503,7 @@
         "faq_title": "Preguntas habituales sobre Melena de León",
         "final_cta_title": "Regálale a tu mente el",
         "final_cta_highlight": "enfoque y la claridad que merece",
-        "footer_legal": "Alimento en polvo con hongos funcionales y vitaminas. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Registro Sanitario Oficial INVIMA vigente en Colombia.",
+        "footer_legal": "Alimento en polvo con hongos funcionales y vitaminas. No reemplaza una alimentación equilibrada. 0% azúcar añadida. Con Reg. San. INVIMA RSA-0025047-2023.",
         "whatsapp_number": "573170662156",
         "preview_modal": false
       }
