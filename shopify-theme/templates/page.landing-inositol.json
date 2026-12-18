@@ -7,7 +7,7 @@
           "type": "hero_benefit",
           "settings": {
             "icon": "heart",
-            "title": "Equilibrio hormonal y ciclo equilibrado",
+            "title": "Ayuda al equilibrio hormonal, al control de los antojos y a la regularidad del ciclo menstrual.",
             "subtitle": "Acompaña tu bienestar femenino diario"
           }
         },
@@ -23,7 +23,7 @@
           "type": "hero_benefit",
           "settings": {
             "icon": "shield",
-            "title": "Registro Sanitario INVIMA oficial",
+            "title": "Producto con Registro INVIMA.",
             "subtitle": "Con Biotina, B12 y Complejo B"
           }
         },
@@ -92,7 +92,7 @@
             "savings_text": "Ahorras $23.100 (20% OFF · Envío incluido)",
             "btn_text": "COMPRAR AHORA →",
             "btn_style": "dark",
-            "modal_title": "1 Frasco Orebitol (600 g)",
+            "modal_title": "1 Frasco de Inositol (600 g)",
             "modal_subtitle": "30 porciones sabor a limón · Envío incluido",
             "modal_sub_color": "#f472b6"
           }
@@ -148,7 +148,7 @@
             "stars": 4.8,
             "author": "Camila Andrea Palacio",
             "city": "Medellín",
-            "quote": "Llevaba meses con antojos terribles de dulce por las tardes y el abdomen inflamado. Con el primer tarro de Orebitol noté el cambio de forma progresiva en mi rutina.",
+            "quote": "Llevaba meses con antojos terribles de dulce por las tardes y el abdomen inflamado. Con el primer tarro de Inositol noté el cambio de forma progresiva en mi rutina.",
             "avatar_preset": "avatar_p16"
           }
         },
@@ -236,7 +236,7 @@
             "stars": 4.9,
             "author": "Karen Julieth Bautista",
             "city": "Ibagué",
-            "quote": "Compré el kit de 3 frascos para compartir con mi hermana y nos salió buenísimo. A ambas nos reguló el apetito y me ayudó con mis hábitos diarios.",
+            "quote": "Compré el kit de 3 frascos para compartir con mi hermana y nos salió buenísimo. Nos ayudó mucho en nuestra rutina diaria.",
             "avatar_preset": "avatar_p24"
           }
         },
@@ -276,7 +276,7 @@
         "ino_row_1": {
           "type": "table_row",
           "settings": {
-            "feature": "1.000 mg de Inositol por porción diaria",
+            "feature": "Fórmula en polvo de fácil disolución.",
             "colasteel_has": true,
             "other_has": false
           }
@@ -284,7 +284,7 @@
         "ino_row_2": {
           "type": "table_row",
           "settings": {
-            "feature": "400 mcg de Ácido Fólico + Biotina incluidos",
+            "feature": "Refrescante sabor a limón.",
             "colasteel_has": true,
             "other_has": false
           }
@@ -292,7 +292,7 @@
         "ino_row_3": {
           "type": "table_row",
           "settings": {
-            "feature": "Complejo B completo (B1, B2, Niacina, B6, B12)",
+            "feature": "Inositol y vitaminas esenciales en una sola bebida.",
             "colasteel_has": true,
             "other_has": false
           }
@@ -300,7 +300,7 @@
         "ino_row_4": {
           "type": "table_row",
           "settings": {
-            "feature": "Fórmula en polvo sabor a limón · 600 g (30 tomas)",
+            "feature": "Fácil de mezclar con tu bebida fría preferida.",
             "colasteel_has": true,
             "other_has": false
           }
@@ -308,7 +308,7 @@
         "ino_row_5": {
           "type": "table_row",
           "settings": {
-            "feature": "Registro Sanitario INVIMA oficial en Colombia",
+            "feature": "Sin necesidad de ingerir cápsulas.",
             "colasteel_has": true,
             "other_has": false
           }
@@ -316,7 +316,7 @@
         "ino_row_6": {
           "type": "table_row",
           "settings": {
-            "feature": "Envío incluido + Pago contraentrega en casa",
+            "feature": "Presentación de 600 g con 30 porciones de bebida.",
             "colasteel_has": true,
             "other_has": false
           }
@@ -325,7 +325,7 @@
           "type": "faq_question",
           "settings": {
             "question": "¿Para qué sirve el Inositol?",
-            "answer": "Es una mezcla nutricional en polvo con 1.000 mg de Inositol, 400 mcg de Ácido Fólico, Biotina y Vitaminas del Complejo B diseñada para apoyar el equilibrio hormonal femenino, mejorar la sensibilidad a la insulina, reducir antojos de azúcar y apoyar piel, cabello y uñas.",
+            "answer": "Diseñada para ayudar al equilibrio hormonal, contribuir a mejorar la sensibilidad a la insulina, ayudar a controlar los antojos de azúcar y favorecer el cuidado de la piel, el cabello y las uñas.",
             "open_default": true
           }
         },
@@ -341,7 +341,7 @@
           "type": "faq_question",
           "settings": {
             "question": "¿A qué sabe el Inositol?",
-            "answer": "Tiene un refrescante y suave sabor a limón que se disuelve fácilmente sin dejar grumos ni sensación pesada en el estómago.",
+            "answer": "Tiene un refrescante y suave sabor a limón, con una fórmula en polvo que se disuelve fácilmente.",
             "open_default": false
           }
         },
@@ -349,7 +349,7 @@
           "type": "faq_question",
           "settings": {
             "question": "¿En cuánto tiempo se empiezan a notar los cambios?",
-            "answer": "Muchas clientas reportan menor deseo de dulce y menos hinchazón desde las primeras 2 semanas. Los beneficios más profundos en regularidad del ciclo, piel y cabello se consolidan entre la semana 4 y la semana 8 de uso continuo.",
+            "answer": "Los resultados pueden variar según cada organismo. La constancia es fundamental para favorecer el equilibrio hormonal, ayudar a controlar los antojos y contribuir al bienestar diario.",
             "open_default": false
           }
         },
@@ -357,7 +357,7 @@
           "type": "faq_question",
           "settings": {
             "question": "¿Tiene Registro Sanitario INVIMA en Colombia?",
-            "answer": "Sí, Inositol cuenta con Registro Sanitario INVIMA vigente en Colombia y se entrega totalmente sellado de fábrica.",
+            "answer": "Sí, Inositol cuenta con Registro Sanitario INVIMA vigente en Colombia (RSA-0022203-2022) y se entrega totalmente sellado de fábrica.",
             "open_default": false
           }
         },
@@ -459,10 +459,10 @@
         "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · FÓRMULA HORMONAL Y METABÓLICA CON REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · REGISTRO INVIMA RSA-0022203-2022 · ",
         "logo_height": 38,
         "hero_rating": "4.9/5",
-        "hero_reviews_count": "· +8.900 clientas felices",
+        "hero_reviews_count": "· +8.900 clientes satisfechos",
         "hero_invima_badge": "INVIMA RSA-0022203-2022",
-        "hero_title_highlight_pc": "Ayuda a mejorar el equilibrio hormonal y a manejar tus antojos:",
-        "hero_title_rest_pc": "la fórmula en polvo con Inositol, Biotina y Ácido Fólico diseñada para tu bienestar diario",
+        "hero_title_highlight_pc": "Favorece tu equilibrio hormonal y ayuda a controlar los antojos",
+        "hero_title_rest_pc": "con nuestra fórmula única de Inositol, Biotina y Ácido Fólico en polvo, diseñada para tu bienestar diario.",
         "hero_title_highlight_mob": "Favorece el equilibrio de tus hormonas hoy:",
         "hero_title_rest_mob": "Inositol con Biotina, Ácido Fólico y B12",
         "hero_desc_mob": "Mezcla funcional en polvo a base de harina de arroz con 1.000 mg de Inositol, 400 mcg de Ácido Fólico, Biotina y Complejo B. Refrescante sabor a limón.",
@@ -477,29 +477,29 @@
         "why_eyebrow": "POR QUÉ ELEGIR INOSITOL",
         "why_title": "El aliado diario para tu",
         "why_title_highlight": "equilibrio hormonal",
-        "why_subtitle": "Miles de mujeres en Colombia disfrutan una rutina con menos antojos, mayor ligereza y ciclos más regulares.",
+        "why_subtitle": "Miles de mujeres en Colombia disfrutan una rutina diaria ayudando al equilibrio hormonal, al control de los antojos y a la regularidad del ciclo menstrual.",
         "ba_eyebrow": "¿TE IDENTIFICAS?",
         "ba_title": "¿Cansada de los antojos, la sensación de hinchazón y los cambios hormonales?",
         "ba_subtitle": "Inositol 600 g fue formulado para ayudar a mejorar la sensibilidad a la insulina, favorecer el equilibrio hormonal y contribuir al control de los antojos.",
         "lifestyle_eyebrow": "BIENESTAR QUE SE SIENTE",
         "lifestyle_title": "Vuelve a sentirte cómoda",
         "lifestyle_title_highlight": "en tu propio cuerpo",
-        "lifestyle_desc": "Disfrutar de una rutina sin antojos por azúcar, con energía pareja y una piel más luminosa empieza por favorecer el equilibrio de tu nutrición cada mañana.",
+        "lifestyle_desc": "Empieza hoy a cuidar tu equilibrio hormonal, ayudar a controlar tus antojos y potenciar tu bienestar diario con nuestra fórmula única de Inositol.",
         "lifestyle_cta": "¡QUIERO MI INOSITOL AHORA!",
         "ing_eyebrow": "FÓRMULA COMPLETA",
-        "ing_title": "5 nutrientes esenciales en",
+        "ing_title": "Con Inositol, disfruta de vitaminas esenciales en",
         "ing_title_highlight": "cada porción",
         "ing_subtitle": "1.000 mg de Inositol y 400 mcg de Ácido Fólico potenciados con Biotina, Vitamina B12 y Complejo B en mezcla en polvo sabor a limón.",
         "steps_title": "3 sencillos pasos en tu día",
-        "evo_title": "Así evoluciona tu bienestar con",
+        "evo_title": "Así puede mejorar tu bienestar con",
         "kits_eyebrow": "ELIGE TU PLAN DE BIENESTAR",
         "kits_title": "Kits de Inositol con",
         "kits_title_highlight": "Envío Incluido",
-        "kits_subtitle": "Despacho prioritario a toda Colombia · Pagas en efectivo al recibir en tu puerta",
+        "kits_subtitle": "Despacho prioritario a toda Colombia · Paga cómodamente al recibir en casa",
         "kit_img_height": 160,
-        "reviews_summary": "4.9/5 · Más de 8.900 clientas felices en toda Colombia",
-        "reviews_title": "Historias reales de quienes recuperaron su",
-        "comp_title": "¿Por qué Inositol supera a las cápsulas comunes?",
+        "reviews_summary": "4.9/5 · Más de 8.900 clientes satisfechos en toda Colombia",
+        "reviews_title": "Historias reales de quienes eligieron Inositol para",
+        "comp_title": "¿Por qué elegir nuestra fórmula única de Inositol en polvo frente a las cápsulas comunes?",
         "faq_title": "Preguntas frecuentes sobre Inositol",
         "final_cta_title": "Dale a tu cuerpo el",
         "final_cta_highlight": "equilibrio y bienestar que merece",
