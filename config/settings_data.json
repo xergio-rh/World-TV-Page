@@ -624,8 +624,8 @@
             "settings": {
               "pkg_id": 2,
               "variant_id": "46764428230830",
-              "is_featured": true,
-              "badge_text": " RECOMENDADO · 60 DÍAS",
+              "is_featured": false,
+              "badge_text": "RECOMENDADO · 60 DÍAS",
               "badge_bg": "#fef3c7",
               "badge_color": "#b45309",
               "title": "Paquete x 2 Envases",
@@ -635,7 +635,7 @@
               "compare_price": "$189.800",
               "savings_text": "Ahorras $24.900 (Envío Incluido · $82.450 c/u)",
               "btn_text": "COMPRAR AHORA",
-              "btn_style": "green",
+              "btn_style": "dark",
               "modal_title": "Paquete x 2 Envases (900 g)",
               "modal_subtitle": "RECOMENDADO · 60 días · Ahorras $24.900",
               "modal_sub_color": "#fbbf24"
@@ -661,6 +661,28 @@
               "modal_title": "Paquete x 3 Envases (1.350 g)",
               "modal_subtitle": "MÁXIMO AHORRO · 90 días · Ahorras $69.800",
               "modal_sub_color": "#34d399"
+            }
+          },
+          "ml_kit_4": {
+            "type": "kit_package",
+            "settings": {
+              "pkg_id": 4,
+              "variant_id": "68753820614830",
+              "is_featured": true,
+              "badge_text": "PLAN 4 MESES · + OBSEQUIO GRATIS",
+              "badge_bg": "#dc2626",
+              "badge_color": "#ffffff",
+              "title": "Plan 4 Meses + Masajeador",
+              "subtitle": "4 Envases (1.800 g) + Masajeador GRATIS",
+              "default_asset": "melena_pkg_4.png",
+              "price": "$289.900",
+              "compare_price": "",
+              "savings_text": "+ ENVÍO · Incluye Masajeador GRATIS",
+              "btn_text": "QUIERO PLAN + OBSEQUIO",
+              "btn_style": "green",
+              "modal_title": "Plan 4 Meses + Masajeador GRATIS",
+              "modal_subtitle": "$289.900 + ENVÍO · 4 Envases + Masajeador",
+              "modal_sub_color": "#fbbf24"
             }
           },
           "ml_rev_1": {
@@ -913,6 +935,7 @@
           "ml_kit_1",
           "ml_kit_2",
           "ml_kit_3",
+          "ml_kit_4",
           "ml_rev_1",
           "ml_rev_2",
           "ml_rev_3",

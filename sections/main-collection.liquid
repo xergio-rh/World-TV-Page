@@ -3,8 +3,10 @@
 <!-- BANNER HERO DINÁMICO SEGÚN LA COLECCIÓN DE SHOPIFY -->
 {% if col_handle contains 'lentes' or col_handle contains 'vision' %}
   {% assign vis_bg_pc = section.settings.vision_bg_pc | image_url: width: 1920 %}
-  {% if section.settings.vision_bg_pc == blank %}{% assign vis_bg_pc = 'realx_vision_premuim_uso_hombre.webp' | asset_url %}{% endif %}
-  <section class="vision-hero-banner" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('{{ vis_bg_pc }}');">
+  {% assign vis_bg_mob = section.settings.vision_bg_pc | image_url: width: 1080 %}
+  {% if section.settings.vision_bg_pc == blank %}{% assign vis_bg_pc = 'banner_vision_pc.jpg' | asset_url %}{% endif %}
+  {% if section.settings.vision_bg_pc == blank %}{% assign vis_bg_mob = 'banner_vision_mobile.jpg' | asset_url %}{% endif %}
+  <section class="vision-hero-banner" style="--vision-bg-pc: url('{{ vis_bg_pc }}'); --vision-bg-mob: url('{{ vis_bg_mob }}');">
     <div class="vision-hero-content">
       <h1>
         {{ section.settings.vision_title | default: 'PROTEGE TU MIRADA Y REDUCE LA' }}

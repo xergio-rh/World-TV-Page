@@ -2364,38 +2364,92 @@ img {
   .beauty-hero-banner,
   .vision-hero-banner,
   .outlet-hero-banner {
-    min-height: 250px !important;
+    width: calc(100% - 24px) !important;
+    margin: 12px auto 0 !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08) !important;
+    min-height: 300px !important;
     display: flex !important;
     align-items: flex-end !important;
     justify-content: flex-start !important;
     padding: 0 !important;
     text-align: left !important;
-    background-position: center 25% !important;
+    background-position: center 22% !important;
     background-size: cover !important;
     position: relative !important;
   }
 
+  .vision-hero-banner {
+    width: calc(100% - 24px) !important;
+    margin: 12px auto 0 !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08) !important;
+    min-height: 0 !important;
+    background-color: #141820 !important;
+    background-image: linear-gradient(to bottom, transparent 76%, rgba(20, 24, 32, 0.85) 94%, #141820 100%), var(--vision-bg-mob, url('banner_vision_mobile.jpg')) !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+    background-size: 100% auto !important;
+    position: relative !important;
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: flex-start !important;
+    padding: 52% 0 0 !important;
+    text-align: left !important;
+  }
+
+  .vision-hero-banner .vision-hero-content {
+    background: linear-gradient(to bottom, rgba(20, 24, 32, 0.78) 0%, #141820 26%) !important;
+    padding: 12px 16px 14px !important;
+  }
+
+  .vision-hero-banner .vision-hero-content h1 {
+    font-size: clamp(15px, 4.2vw, 18px) !important;
+    line-height: 1.25 !important;
+    margin: 0 !important;
+  }
+
   .outlet-hero-banner {
-    min-height: 380px !important;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.45)), var(--outlet-bg-mob, url('banner_outlet_hero_mobile.png')) !important;
+    min-height: 360px !important;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.45)), var(--outlet-bg-mob, url('banner_outlet_hero_mobile.png')) !important;
     background-position: center top !important;
   }
 
   .nutricion-hero-banner {
-    min-height: 260px !important;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.45)), var(--nutricion-bg-mob, url('banner_nutricion_mobile.jpg')) !important;
+    width: calc(100% - 24px) !important;
+    margin: 12px auto 0 !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08) !important;
+    min-height: 0 !important;
+    background-color: #141820 !important;
+    background-image: linear-gradient(to bottom, transparent 76%, rgba(20, 24, 32, 0.85) 94%, #141820 100%), var(--nutricion-bg-mob, url('banner_nutricion_mobile.jpg')) !important;
     background-position: center top !important;
-    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-size: 100% auto !important;
     position: relative !important;
     display: flex !important;
     align-items: flex-end !important;
     justify-content: flex-start !important;
-    padding: 0 !important;
+    padding: 52% 0 0 !important;
     text-align: left !important;
   }
 
+  .nutricion-hero-banner .nutricion-hero-content {
+    background: linear-gradient(to bottom, rgba(20, 24, 32, 0.78) 0%, #141820 26%) !important;
+    padding: 12px 16px 14px !important;
+  }
+
+  .nutricion-hero-banner .nutricion-hero-content h1 {
+    font-size: clamp(15px, 4.2vw, 18px) !important;
+    line-height: 1.25 !important;
+    margin: 0 !important;
+  }
+
   .beauty-hero-banner {
-    min-height: 380px !important;
+    min-height: 360px !important;
     background-image: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.45)), var(--beauty-bg-mob, url('banner_belleza_mobile.png')) !important;
     background-position: center top !important;
   }
@@ -3206,58 +3260,192 @@ html {
 @media (min-width: 769px) {
   .nutricion-hero-banner {
     position: relative;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.38), rgba(0, 0, 0, 0.38)), var(--nutricion-bg-pc, url('banner_nutricion.jpeg')) !important;
-    background-position: center 38% !important;
+    width: calc(100% - 48px) !important;
+    max-width: 1240px !important;
+    margin: 18px auto 0 !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08) !important;
+    aspect-ratio: 8 / 3;
+    min-height: 0 !important;
+    background-color: transparent !important;
+    background-image: var(--nutricion-bg-pc, url('banner_nutricion.jpeg')) !important;
+    background-position: center center !important;
     background-repeat: no-repeat !important;
     background-size: cover !important;
     image-rendering: -webkit-optimize-contrast;
-    image-rendering: crisp-edges;
-    min-height: 400px !important;
     display: flex !important;
     align-items: center !important;
-    justify-content: center !important;
-    text-align: center !important;
-    padding: 40px 20px !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    padding: 28px clamp(24px, 3.8vw, 52px) !important;
+    box-sizing: border-box !important;
   }
 
-  .nutricion-hero-content {
-    max-width: 800px !important;
-    text-align: center !important;
-    margin: 0 auto !important;
+  .nutricion-hero-banner .nutricion-hero-content {
+    width: 34% !important;
+    min-width: 260px !important;
+    max-width: 370px !important;
+    text-align: left !important;
+    margin: 0 !important;
     padding: 0 !important;
-    background: none !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
   }
 
-  .nutricion-hero-content h1 {
-    font-size: 38px !important;
-    line-height: 1.15 !important;
-    color: #FFFFFF !important;
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7) !important;
-    margin-bottom: 14px !important;
+  .nutricion-hero-banner .nutricion-hero-content::before,
+  .vision-hero-banner .vision-hero-content::before,
+  .beauty-hero-banner .beauty-hero-content::before,
+  .outlet-hero-banner .outlet-hero-content::before {
+    content: "ENVÍO INCLUIDO · CONTRAENTREGA";
+    display: inline-block;
+    background: #D90429;
+    color: #FFFFFF;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    margin-bottom: 12px;
   }
 
-  .nutricion-hero-content h1 span {
+  .nutricion-hero-banner .nutricion-hero-content h1 {
+    font-size: clamp(20px, 2.15vw, 31px) !important;
+    line-height: 1.18 !important;
+    color: #1A1F2B !important;
+    text-shadow: none !important;
+    margin: 0 !important;
+    font-weight: 800 !important;
+    white-space: normal !important;
+  }
+
+  .nutricion-hero-banner .nutricion-hero-content h1 span {
+    color: #C8102E !important;
+    border-bottom: 3px solid #FFB703 !important;
+    padding-bottom: 2px !important;
+    display: inline-block !important;
+  }
+
+  .vision-hero-banner .vision-hero-content h1 {
+    font-size: clamp(20px, 2.15vw, 31px) !important;
+    line-height: 1.18 !important;
+    color: #1A1F2B !important;
+    text-shadow: none !important;
+    margin: 0 !important;
+    font-weight: 800 !important;
+    white-space: normal !important;
+  }
+
+  .vision-hero-banner .vision-hero-content h1 span {
+    color: #C8102E !important;
+    border-bottom: 3px solid #FFB703 !important;
+    padding-bottom: 2px !important;
+    display: inline-block !important;
+  }
+
+  .nutricion-hero-content h1 span,
+  .beauty-hero-content h1 span,
+  .outlet-hero-content h1 span {
     color: #FFE387 !important;
     border-bottom: 3px solid #FFB703 !important;
     padding-bottom: 2px !important;
     display: inline-block !important;
   }
 
-  .beauty-hero-banner {
-    background-position: center 38% !important;
+  .vision-hero-banner {
+    position: relative;
+    width: calc(100% - 48px) !important;
+    max-width: 1240px !important;
+    margin: 18px auto 0 !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08) !important;
+    aspect-ratio: 8 / 3;
+    min-height: 0 !important;
+    background-color: transparent !important;
+    background-image: var(--vision-bg-pc, url('banner_vision_pc.jpg')) !important;
+    background-position: center center !important;
     background-repeat: no-repeat !important;
+    background-size: cover !important;
     image-rendering: -webkit-optimize-contrast;
-    image-rendering: crisp-edges;
-    min-height: 400px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    padding: 28px clamp(24px, 3.8vw, 52px) !important;
+    box-sizing: border-box !important;
   }
-}
 
-@media (min-width: 993px) {
-  .nutricion-hero-banner {
-    min-height: 450px !important;
+  .vision-hero-banner .vision-hero-content {
+    width: 32% !important;
+    min-width: 260px !important;
+    max-width: 380px !important;
+    text-align: left !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
   }
+
+  .beauty-hero-banner,
+  .outlet-hero-banner {
+    position: relative;
+    width: calc(100% - 48px) !important;
+    max-width: 1240px !important;
+    margin: 18px auto 0 !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08) !important;
+    aspect-ratio: 8 / 3;
+    min-height: 0 !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    image-rendering: -webkit-optimize-contrast;
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    padding: 28px clamp(24px, 3.8vw, 52px) !important;
+    box-sizing: border-box !important;
+  }
+
   .beauty-hero-banner {
-    min-height: 440px !important;
+    background-image: linear-gradient(to top, rgba(10, 14, 24, 0.84) 0%, rgba(10, 14, 24, 0.34) 36%, transparent 64%), var(--beauty-bg-pc, url('banner_belleza_pc.png')) !important;
+    background-position: center center !important;
+  }
+
+  .outlet-hero-banner {
+    background-image: linear-gradient(to top, rgba(10, 14, 24, 0.84) 0%, rgba(10, 14, 24, 0.34) 36%, transparent 64%), var(--outlet-bg-pc, url('banner_outlet_hero_pc.png')) !important;
+    background-position: center top !important;
+  }
+
+  .beauty-hero-banner .beauty-hero-content,
+  .outlet-hero-banner .outlet-hero-content {
+    max-width: 620px !important;
+    text-align: left !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .beauty-hero-banner .beauty-hero-content h1,
+  .outlet-hero-banner .outlet-hero-content h1 {
+    font-size: clamp(20px, 2.15vw, 31px) !important;
+    line-height: 1.18 !important;
+    color: #FFFFFF !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.78) !important;
+    margin: 0 !important;
+    font-weight: 800 !important;
   }
 }
 

@@ -3,6 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html.wtv-early-landing #headerWrapper,
+    html.wtv-early-landing #MainContent,
+    html.wtv-early-landing #shopify-section-footer,
+    html.wtv-early-landing .site-footer {
+      display: none !important;
+    }
+    html.wtv-early-melena #wtv-view-melena,
+    html.wtv-early-colasteel #wtv-view-colasteel,
+    html.wtv-early-resveratrol #wtv-view-resveratrol,
+    html.wtv-early-inositol #wtv-view-inositol,
+    html.wtv-early-amalaki #wtv-view-amalaki,
+    html.wtv-early-colageno #wtv-view-colageno-marino,
+    html.wtv-early-citrato #wtv-view-citrato,
+    html.wtv-early-serum #wtv-view-serum,
+    html.wtv-early-cannabix #wtv-view-cannabix {
+      display: block !important;
+    }
+  </style>
+  <script>
+    (function() {
+      try {
+        var p = (window.location.pathname || '').toLowerCase().replace(/\/+$/, '');
+        if (p.indexOf('/products/') !== -1 || p.indexOf('/collections/') !== -1) return;
+        var routes = {
+          '/cloruro-de-magnesio': ['colasteel', 'Cloruro de Magnesio Líquido con Colágeno | Colasteel® – World TV Colombia'],
+          '/pages/cloruro-de-magnesio': ['colasteel', 'Cloruro de Magnesio Líquido con Colágeno | Colasteel® – World TV Colombia'],
+          '/melena': ['melena', 'Melena de León Cappuccino | Elixir Cognitivo y Enfoque Láser – World TV Colombia'],
+          '/pages/melena': ['melena', 'Melena de León Cappuccino | Elixir Cognitivo y Enfoque Láser – World TV Colombia'],
+          '/melena-de-leon': ['melena', 'Melena de León Cappuccino | Elixir Cognitivo y Enfoque Láser – World TV Colombia'],
+          '/pages/melena-de-leon': ['melena', 'Melena de León Cappuccino | Elixir Cognitivo y Enfoque Láser – World TV Colombia'],
+          '/resveratrol': ['resveratrol', 'Resveratrol 500 ml | Fórmula Antioxidante y Antiedad – World TV Colombia'],
+          '/pages/resveratrol': ['resveratrol', 'Resveratrol 500 ml | Fórmula Antioxidante y Antiedad – World TV Colombia'],
+          '/inositol': ['inositol', 'Inositol 600 g | Equilibrio Hormonal y Bienestar – World TV Colombia'],
+          '/pages/inositol': ['inositol', 'Inositol 600 g | Equilibrio Hormonal y Bienestar – World TV Colombia'],
+          '/amalaki': ['amalaki', 'Amalaki | Bebida Funcional con Colágeno y Antioxidantes – World TV Colombia'],
+          '/pages/amalaki': ['amalaki', 'Amalaki | Bebida Funcional con Colágeno y Antioxidantes – World TV Colombia'],
+          '/colageno-marino': ['colageno', 'Colágeno Marino con Cúrcuma y Jengibre | Articulaciones y Piel – World TV Colombia'],
+          '/pages/colageno-marino': ['colageno', 'Colágeno Marino con Cúrcuma y Jengibre | Articulaciones y Piel – World TV Colombia'],
+          '/colageno': ['colageno', 'Colágeno Marino con Cúrcuma y Jengibre | Articulaciones y Piel – World TV Colombia'],
+          '/citrato-de-magnesio': ['citrato', 'Citrato de Magnesio Líquido con Manzanilla y Menta | Relajación y Descanso – World TV Colombia'],
+          '/pages/citrato-de-magnesio': ['citrato', 'Citrato de Magnesio Líquido con Manzanilla y Menta | Relajación y Descanso – World TV Colombia'],
+          '/citrato': ['citrato', 'Citrato de Magnesio Líquido con Manzanilla y Menta | Relajación y Descanso – World TV Colombia'],
+          '/serum': ['serum', 'Sérum Facial Vitamina C y Ácido Hialurónico | Piel Luminosa y Firme – World TV Colombia'],
+          '/pages/serum': ['serum', 'Sérum Facial Vitamina C y Ácido Hialurónico | Piel Luminosa y Firme – World TV Colombia'],
+          '/cannabix': ['cannabix', 'Cannabix Crema Tópica con CBD, Árnica y Magnesio | Alivio Muscular – World TV Colombia'],
+          '/pages/cannabix': ['cannabix', 'Cannabix Crema Tópica con CBD, Árnica y Magnesio | Alivio Muscular – World TV Colombia']
+        };
+        var match = routes[p];
+        if (match) {
+          document.documentElement.classList.add('wtv-early-landing', 'wtv-early-' + match[0]);
+          window.__wtvEarlyTitle = match[1];
+          document.title = match[1];
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="icon" type="image/png" sizes="32x32" href="{{ 'favicon-32x32.png' | asset_url }}">
   <link rel="icon" type="image/png" sizes="16x16" href="{{ 'favicon-16x16.png' | asset_url }}">
   <link rel="shortcut icon" href="{{ 'favicon.ico' | asset_url }}">
@@ -103,6 +160,7 @@
       {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
     {%- endif -%}
   </title>
+  <script>if(window.__wtvEarlyTitle)document.title=window.__wtvEarlyTitle;</script>
 
   {% if page_description %}
     <meta name="description" content="{{ page_description | escape }}">
