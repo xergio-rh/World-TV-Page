@@ -7,8 +7,8 @@
           "type": "hero_benefit",
           "settings": {
             "icon": "heart",
-            "title": "Ayuda al equilibrio hormonal, al control de los antojos y a la regularidad del ciclo menstrual.",
-            "subtitle": "Acompaña tu bienestar femenino diario"
+            "title": "Fórmula en polvo diseñada para acompañar tu rutina diaria y bienestar femenino.",
+            "subtitle": "Acompaña tu bienestar diario"
           }
         },
         "ino_hb_2": {
@@ -31,8 +31,8 @@
           "type": "hero_benefit",
           "settings": {
             "icon": "sparkles",
-            "title": "Menos antojos, piel y cabello fuertes",
-            "subtitle": "30 porciones · Cero azúcar añadida"
+            "title": "Con Biotina, Ácido Fólico y Complejo B",
+            "subtitle": "30 porciones · Sin azúcar añadida"
           }
         },
         "ino_ing_1": {
@@ -40,7 +40,7 @@
           "settings": {
             "default_asset": "inositol_ing_inositol.png",
             "title": "Inositol (1.000 mg)",
-            "desc": "Favorece la sensibilidad a la insulina, ayuda a disminuir los antojos de dulce y favorece el equilibrio hormonal."
+            "desc": "Nutriente de uso tradicional, seleccionado para acompañar tu rutina diaria de bienestar."
           }
         },
         "ino_ing_2": {
@@ -48,7 +48,7 @@
           "settings": {
             "default_asset": "inositol_ing_folico.png",
             "title": "Ácido Fólico (400 mcg)",
-            "desc": "Vitamina B9 esencial para la renovación celular, la salud reproductiva y la estabilidad del ciclo mensual."
+            "desc": "Vitamina esencial del complejo B que contribuye al metabolismo normal y complementa tu alimentación diaria."
           }
         },
         "ino_ing_3": {
@@ -56,7 +56,7 @@
           "settings": {
             "default_asset": "inositol_ing_biotina.png",
             "title": "Biotina",
-            "desc": "Nutriente clave para frenar la caída del cabello, apoyar las uñas y mantener una piel más luminosa."
+            "desc": "Vitamina esencial que contribuye al mantenimiento normal del cabello, la piel y las uñas."
           }
         },
         "ino_ing_4": {
@@ -64,7 +64,7 @@
           "settings": {
             "default_asset": "inositol_ing_b12.png",
             "title": "Vitamina B12",
-            "desc": "Apoya la producción de energía celular, reduce el cansancio y contribuye al bienestar del sistema nervioso."
+            "desc": "Vitamina esencial que contribuye al metabolismo energético normal y al funcionamiento del sistema nervioso."
           }
         },
         "ino_ing_5": {
@@ -72,7 +72,7 @@
           "settings": {
             "default_asset": "inositol_ing_complejob.png",
             "title": "Complejo B (B1, B2, Niacina, B6)",
-            "desc": "Sinergia vitamínica que optimiza el metabolismo energético y potencia la asimilación diaria del Inositol."
+            "desc": "Vitaminas esenciales que contribuyen al metabolismo energético normal como parte de una alimentación equilibrada."
           }
         },
         "ino_kit_1": {
@@ -107,7 +107,7 @@
             "badge_bg": "#fbcfe8",
             "badge_color": "#9d174d",
             "title": "Paquete x 2 Frascos",
-            "subtitle": "Ideal para consolidar tu equilibrio hormonal ($82.450 c/u)",
+            "subtitle": "Ideal para darle continuidad a tu rutina ($82.450 c/u)",
             "default_asset": "inositol_pkg_2.png",
             "price": "$164.900",
             "compare_price": "$236.000",
@@ -141,6 +141,28 @@
             "modal_sub_color": "#34d399"
           }
         },
+        "ino_kit_4": {
+          "type": "kit_package",
+          "settings": {
+            "pkg_id": 4,
+            "variant_id": "68769864974510",
+            "is_featured": true,
+            "badge_text": "PLAN 4 MESES · + OBSEQUIO GRATIS",
+            "badge_bg": "#dc2626",
+            "badge_color": "#ffffff",
+            "title": "Plan 4 Meses + Masajeador",
+            "subtitle": "4 Frascos (2.400 g) + Masajeador GRATIS",
+            "default_asset": "inositol_pkg_4.png",
+            "price": "$309.900",
+            "compare_price": "",
+            "savings_text": "ENVÍO INCLUIDO · Incluye Masajeador GRATIS",
+            "btn_text": "QUIERO OBSEQUIO CON MI PLAN DE 4 MESES YA MISMO →",
+            "btn_style": "gradient",
+            "modal_title": "Plan 4 Meses + Masajeador GRATIS",
+            "modal_subtitle": "$309.900 · ENVÍO INCLUIDO · 4 Frascos + Masajeador",
+            "modal_sub_color": "#fca5a5"
+          }
+        },
         "ino_rev_1": {
           "type": "review_item",
           "settings": {
@@ -148,7 +170,7 @@
             "stars": 4.8,
             "author": "Camila Andrea Palacio",
             "city": "Medellín",
-            "quote": "Llevaba meses con antojos terribles de dulce por las tardes y el abdomen inflamado. Con el primer tarro de Inositol noté el cambio de forma progresiva en mi rutina.",
+            "quote": "Lo incorporé en mis mañanas y me encantó lo fácil que se disuelve. El sabor a limón es suave y se ha vuelto parte de mi rutina diaria.",
             "avatar_preset": "avatar_p16"
           }
         },
@@ -159,7 +181,7 @@
             "stars": 5,
             "author": "Laura Valentina Ríos",
             "city": "Bogotá",
-            "quote": "Mi ginecóloga me recomendó tomar inositol con ácido fólico y este viene completísimo. El sabor a limón es súper suave y me ayudó muchísimo con mi ciclo.",
+            "quote": "Me encantó que trae inositol, ácido fólico y biotina en un solo polvo. El sabor a limón es súper suave y práctico para tomar todos los días.",
             "avatar_preset": "avatar_p17"
           }
         },
@@ -170,7 +192,7 @@
             "stars": 4.6,
             "author": "María Fernanda Escobar",
             "city": "Cali",
-            "quote": "Me encantó que trae biotina y complejo B en la misma fórmula. Se me dejó de caer tanto el cabello y me siento con energía estable todo el día.",
+            "quote": "Me encantó que trae biotina y complejo B en la misma fórmula. Llegó súper rápido y lo disfruto todos los días después del desayuno.",
             "avatar_preset": "avatar_p18"
           }
         },
@@ -192,7 +214,7 @@
             "stars": 5,
             "author": "Angélica María Beltrán",
             "city": "Pereira",
-            "quote": "Sufro de SOP y siempre batallaba con brotes en el mentón. Desde que empecé mi segundo frasco la piel se me ve mucho más limpia y tranquila.",
+            "quote": "Me gusta mucho su presentación de 600 gramos y que no tengo que tomar cápsulas. Tiene un sabor a limón muy refrescante.",
             "avatar_preset": "avatar_p20"
           }
         },
@@ -203,7 +225,7 @@
             "stars": 4.7,
             "author": "Yuliana Andrea Lozano",
             "city": "Bucaramanga",
-            "quote": "Lo disuelvo en agua fría después del desayuno y sabe delicioso. Ya no me da ese bajón de sueño ni ganas de comer harinas a las 4 pm.",
+            "quote": "Lo disuelvo en agua fría después del desayuno y sabe delicioso. Es muy práctico para preparar en segundos.",
             "avatar_preset": "avatar_p21"
           }
         },
@@ -225,7 +247,7 @@
             "stars": 5,
             "author": "Daniela Sofía Cortés",
             "city": "Cartagena",
-            "quote": "Tenía mucha retención de líquidos antes del periodo y con Inositol me siento súper desinflamada. Lo recomiendo a ojo cerrado.",
+            "quote": "Muy buena atención y entrega puntual contraentrega. Me gusta tomarlo frío en las mañanas como parte de mi rutina.",
             "avatar_preset": "avatar_p23"
           }
         },
@@ -236,7 +258,7 @@
             "stars": 4.9,
             "author": "Karen Julieth Bautista",
             "city": "Ibagué",
-            "quote": "Compré el kit de 3 frascos para compartir con mi hermana y nos salió buenísimo. Nos ayudó mucho en nuestra rutina diaria.",
+            "quote": "Compré el kit de 3 frascos para compartir con mi hermana y nos salió buenísimo. Excelente opción para nuestra rutina diaria.",
             "avatar_preset": "avatar_p24"
           }
         },
@@ -258,7 +280,7 @@
             "stars": 5,
             "author": "Lina Marcela Pacheco",
             "city": "Villavicencio",
-            "quote": "La diferencia en mi estado de ánimo y mis uñas ha sido increíble. La mezcla de inositol con B12 y biotina realmente se nota.",
+            "quote": "Excelente fórmula en polvo con B12 y biotina. El tarro rinde bastante y el sabor a limón es muy agradable.",
             "avatar_preset": "avatar_p26"
           }
         },
@@ -269,7 +291,7 @@
             "stars": 4.7,
             "author": "Melissa Andrea Fajardo",
             "city": "Pasto",
-            "quote": "Ya voy por mi tercer tarro y no lo cambio. Mi metabolismo volvió a responder y ya no sufro de antojos nocturna por comida.",
+            "quote": "Ya voy por mi tercer tarro y me encanta la comodidad de prepararlo en agua fría. Llega sellado y muy bien empacado.",
             "avatar_preset": "avatar_p27"
           }
         },
@@ -324,8 +346,8 @@
         "ino_faq_1": {
           "type": "faq_question",
           "settings": {
-            "question": "¿Para qué sirve el Inositol?",
-            "answer": "Diseñada para ayudar al equilibrio hormonal, contribuir a mejorar la sensibilidad a la insulina, ayudar a controlar los antojos de azúcar y favorecer el cuidado de la piel, el cabello y las uñas.",
+            "question": "¿Qué es Inositol World TV?",
+            "answer": "Es una mezcla en polvo a base de harina de arroz con 1.000 mg de Inositol, 400 mcg de Ácido Fólico, Biotina y Vitaminas del Complejo B, diseñada para complementar tu alimentación equilibrada y acompañar tu rutina de bienestar diario.",
             "open_default": true
           }
         },
@@ -348,8 +370,8 @@
         "ino_faq_4": {
           "type": "faq_question",
           "settings": {
-            "question": "¿En cuánto tiempo se empiezan a notar los cambios?",
-            "answer": "Los resultados pueden variar según cada organismo. La constancia es fundamental para favorecer el equilibrio hormonal, ayudar a controlar los antojos y contribuir al bienestar diario.",
+            "question": "¿Por cuánto tiempo se recomienda disfrutarlo?",
+            "answer": "Puedes incorporarlo en tu rutina diaria por 30, 60 o 90 días para darle continuidad a tu plan de bienestar, acompañado de una alimentación equilibrada.",
             "open_default": false
           }
         },
@@ -391,6 +413,7 @@
         "ino_kit_1",
         "ino_kit_2",
         "ino_kit_3",
+        "ino_kit_4",
         "ino_rev_1",
         "ino_rev_2",
         "ino_rev_3",
@@ -440,6 +463,7 @@
         "card_radius": 24,
         "section_py": 88,
         "enable_animations": true,
+        "prep_video_url": "https://cdn.shopify.com/videos/c/o/v/f4577f9508c84b549a4ca93ea465c39a.mp4",
         "show_topbar": true,
         "show_header": true,
         "show_hero": true,
@@ -456,16 +480,16 @@
         "show_faq": true,
         "show_final_cta": true,
         "show_sticky_bar": true,
-        "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · FÓRMULA HORMONAL Y METABÓLICA CON REGISTRO INVIMA · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · REGISTRO INVIMA RSA-0022203-2022 · ",
+        "topbar_text": " +50.000 ENVÍOS EN COLOMBIA · ENVÍO INCLUIDO · ADDI Y SISTECRÉDITO HASTA 6 CUOTAS · REGISTRO INVIMA · ALIMENTO EN POLVO CON INOSITOL, BIOTINA Y ÁCIDO FÓLICO · ENVÍO INCLUIDO A TODA COLOMBIA · PAGA AL RECIBIR EN CASA · REGISTRO INVIMA RSA-0022203-2022 · ",
         "logo_height": 38,
         "hero_rating": "4.9/5",
         "hero_reviews_count": "· +8.900 clientes satisfechos",
         "hero_invima_badge": "INVIMA RSA-0022203-2022",
-        "hero_title_highlight_pc": "Favorece tu equilibrio hormonal y ayuda a controlar los antojos",
-        "hero_title_rest_pc": "con nuestra fórmula única de Inositol, Biotina y Ácido Fólico en polvo, diseñada para tu bienestar diario.",
-        "hero_title_highlight_mob": "Favorece el equilibrio de tus hormonas hoy:",
+        "hero_title_highlight_pc": "Acompaña tu rutina diaria y bienestar femenino",
+        "hero_title_rest_pc": "con nuestra fórmula única de Inositol, Biotina y Ácido Fólico en polvo, pensada para complementar tu alimentación equilibrada.",
+        "hero_title_highlight_mob": "Acompaña tu bienestar diario:",
         "hero_title_rest_mob": "Inositol con Biotina, Ácido Fólico y B12",
-        "hero_desc_mob": "Mezcla funcional en polvo a base de harina de arroz con 1.000 mg de Inositol, 400 mcg de Ácido Fólico, Biotina y Complejo B. Refrescante sabor a limón.",
+        "hero_desc_mob": "Mezcla en polvo a base de harina de arroz con 1.000 mg de Inositol, 400 mcg de Ácido Fólico, Biotina y Complejo B. Refrescante sabor a limón.",
         "hero_benefits_eyebrow": "BENEFICIOS",
         "hero_price_label": "PRECIO ESPECIAL DE HOY",
         "hero_price_main": "$94.900",
@@ -476,15 +500,15 @@
         "hero_cta_text": "Pedir ahora · Paga al recibir en casa",
         "why_eyebrow": "POR QUÉ ELEGIR INOSITOL",
         "why_title": "El aliado diario para tu",
-        "why_title_highlight": "equilibrio hormonal",
-        "why_subtitle": "Miles de mujeres en Colombia disfrutan una rutina diaria ayudando al equilibrio hormonal, al control de los antojos y a la regularidad del ciclo menstrual.",
+        "why_title_highlight": "bienestar diario",
+        "why_subtitle": "Miles de mujeres en Colombia disfrutan una bebida práctica sabor a limón para complementar su rutina diaria de bienestar.",
         "ba_eyebrow": "¿TE IDENTIFICAS?",
-        "ba_title": "¿Cansada de los antojos, la sensación de hinchazón y los cambios hormonales?",
-        "ba_subtitle": "Inositol 600 g fue formulado para ayudar a mejorar la sensibilidad a la insulina, favorecer el equilibrio hormonal y contribuir al control de los antojos.",
+        "ba_title": "¿Buscas una bebida práctica para acompañar tu rutina diaria?",
+        "ba_subtitle": "Inositol 600 g es una mezcla en polvo con vitaminas esenciales diseñada para complementar tu alimentación equilibrada cada día.",
         "lifestyle_eyebrow": "BIENESTAR QUE SE SIENTE",
-        "lifestyle_title": "Vuelve a sentirte cómoda",
-        "lifestyle_title_highlight": "en tu propio cuerpo",
-        "lifestyle_desc": "Empieza hoy a cuidar tu equilibrio hormonal, ayudar a controlar tus antojos y potenciar tu bienestar diario con nuestra fórmula única de Inositol.",
+        "lifestyle_title": "Disfruta una rutina práctica",
+        "lifestyle_title_highlight": "para tu bienestar diario",
+        "lifestyle_desc": "Empieza hoy a complementar tu alimentación diaria con nuestra fórmula única de Inositol, Ácido Fólico, Biotina y Complejo B.",
         "lifestyle_cta": "¡QUIERO MI INOSITOL AHORA!",
         "ing_eyebrow": "FÓRMULA COMPLETA",
         "ing_title": "Con Inositol, disfruta de vitaminas esenciales en",
@@ -502,8 +526,8 @@
         "comp_title": "¿Por qué elegir nuestra fórmula única de Inositol en polvo frente a las cápsulas comunes?",
         "faq_title": "Preguntas frecuentes sobre Inositol",
         "final_cta_title": "Dale a tu cuerpo el",
-        "final_cta_highlight": "equilibrio y bienestar que merece",
-        "footer_legal": "Suplemento dietario. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. No recomendado en embarazo, lactancia ni menores de edad. Reg. San. INVIMA RSA-0022203-2022.",
+        "final_cta_highlight": "cuidado y bienestar que merece",
+        "footer_legal": "Alimento en polvo con Inositol, Ácido Fólico, Biotina y Vitaminas del Complejo B. No reemplaza una alimentación equilibrada. Consulte a su médico si tiene alguna condición de salud preexistente. Reg. San. INVIMA RSA-0022203-2022.",
         "whatsapp_number": "573170662156",
         "preview_modal": false
       }

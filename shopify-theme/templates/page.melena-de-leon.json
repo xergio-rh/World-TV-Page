@@ -23,7 +23,7 @@
           "type": "hero_benefit",
           "settings": {
             "icon": "badge",
-            "title": "Calidad oficial certificada con Registro INVIMA",
+            "title": "Fórmula con registro sanitario INVIMA",
             "subtitle": ""
           }
         },
@@ -40,7 +40,7 @@
           "settings": {
             "default_asset": "melena.png",
             "title": "Melena de León (1.500 mg)",
-            "desc": "Hongo nootrópico maestro que estimula el Factor de Crecimiento Nervioso (NGF), apoyando la memoria, la neuroplasticidad y el enfoque diario."
+            "desc": "Hongo funcional de doble extracción, estudiado por su potencial para favorecer el bienestar cognitivo."
           }
         },
         "ml_ing_2": {
@@ -48,7 +48,7 @@
           "settings": {
             "default_asset": "ganoderma.png",
             "title": "Ganoderma Lucidum (700 mg)",
-            "desc": "Adaptógeno milenario que contribuye a la regulación de el estrés oxidativo, promueve una mente serena pero 100% despierta y contribuye al fortalecimiento de tus defensas."
+            "desc": "Hongo funcional de uso tradicional, seleccionado para complementar tu bienestar diario."
           }
         },
         "ml_ing_3": {
@@ -56,7 +56,7 @@
           "settings": {
             "default_asset": "complejoB.png",
             "title": "Complejo B (B1, B2, B3, B6, B12)",
-            "desc": "Vitaminas neurotrópicas esenciales que optimizan el metabolismo energético cerebral y ayudan a manejar la fatiga mental."
+            "desc": "Vitaminas esenciales que contribuyen al metabolismo energético y al funcionamiento normal del sistema nervioso."
           }
         },
         "ml_ing_4": {
@@ -64,7 +64,7 @@
           "settings": {
             "default_asset": "image_30.png",
             "title": "Hongo Shiitake (3.000 mg)",
-            "desc": "Concentrado rico en beta-glucanos bioactivos que favorecen la vitalidad celular, la oxigenación y el soporte inmunológico."
+            "desc": "Concentrado de hongo Shiitake que complementa nuestra fórmula de bienestar diario."
           }
         },
         "ml_ing_5": {
@@ -153,13 +153,13 @@
             "title": "Plan 4 Meses + Masajeador",
             "subtitle": "4 Envases (1.800 g) + Masajeador GRATIS",
             "default_asset": "melena_pkg_4.png",
-            "price": "$289.900",
+            "price": "$309.900",
             "compare_price": "",
-            "savings_text": "+ ENVÍO · Incluye Masajeador GRATIS",
-            "btn_text": "QUIERO PLAN + OBSEQUIO",
+            "savings_text": "ENVÍO INCLUIDO · Incluye Masajeador GRATIS",
+            "btn_text": "QUIERO OBSEQUIO CON MI PLAN DE 4 MESES YA MISMO",
             "btn_style": "green",
             "modal_title": "Plan 4 Meses + Masajeador GRATIS",
-            "modal_subtitle": "$289.900 + ENVÍO · 4 Envases + Masajeador",
+            "modal_subtitle": "$309.900 · ENVÍO INCLUIDO · 4 Envases + Masajeador",
             "modal_sub_color": "#fbbf24"
           }
         },
@@ -354,7 +354,7 @@
         "ml_faq_2": {
           "type": "faq_question",
           "settings": {
-            "question": "¿Cómo se prepara y cuál es la porción recomendada diaria recomendada?",
+            "question": "¿Cómo se prepara y cuál es la porción diaria recomendada?",
             "answer": "Agrega 1 cucharada dosificadora (15 g) en un vaso o taza de agua caliente, tibia o fría (o en tu leche vegetal o tradicional favorita) y mezcla bien. Tómalo 1 vez al día, idealmente en la mañana.",
             "open_default": false
           }
@@ -362,7 +362,7 @@
         "ml_faq_3": {
           "type": "faq_question",
           "settings": {
-            "question": "¿Produce taquicardia o nervios como el café convencional?",
+            "question": "¿Qué diferencia a nuestra fórmula del café tradicional?",
             "answer": "Nuestra fórmula está diseñada para favorecer la energía natural y sostenida durante el día, así como la concentración, sin recurrir a estimulantes.",
             "open_default": false
           }
@@ -414,16 +414,12 @@
         "ml_kit_2",
         "ml_kit_3",
         "ml_kit_4",
-        "ml_rev_1",
         "ml_rev_2",
         "ml_rev_3",
         "ml_rev_4",
-        "ml_rev_5",
-        "ml_rev_6",
         "ml_rev_7",
         "ml_rev_8",
         "ml_rev_9",
-        "ml_rev_10",
         "ml_rev_11",
         "ml_rev_12",
         "ml_row_1",
@@ -522,7 +518,7 @@
         "kit_img_height": 160,
         "reviews_summary": "4.9/5 · Más de 11.400 clientes felices en toda Colombia",
         "reviews_title": "Experiencias reales de quienes despertaron su",
-        "comp_title": "¿Por qué nuestra fórmula única de Melena de León, supera el café tradicional o las cápsulas convencionales?",
+        "comp_title": "¿Por qué elegir nuestra fórmula única de Melena de León, Ganoderma y Shiitake en lugar del café tradicional o las cápsulas?",
         "faq_title": "Preguntas habituales sobre Melena de León",
         "final_cta_title": "Regálale a tu mente el",
         "final_cta_highlight": "enfoque y la claridad que merece",

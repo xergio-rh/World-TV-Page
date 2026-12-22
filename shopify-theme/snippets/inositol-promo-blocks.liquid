@@ -1,0 +1,263 @@
+{%- if mode == 'promo' -%}
+<section id="inoPromoDesktopSection" class="bg-ice px-4 pt-8 pb-2 md:py-10">
+  <div id="inoPromoDesktopHost" class="mx-auto max-w-6xl">
+    <div id="ino-promo-bundle" class="flex flex-col gap-5">
+      <div id="ino-promo-obsequio" class="rounded-3xl p-5 sm:p-7 shadow-xl overflow-hidden" style="background: linear-gradient(135deg, #160d26 0%, #2a143d 100%) !important; border: 2px solid #ec4899 !important;">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-6 relative rounded-2xl overflow-hidden shadow-lg" style="position: relative !important; background-color: #0e0718;">
+            <video id="inoPromoVideo" class="w-full h-auto block" autoplay muted loop playsinline preload="metadata" onclick="inoToggleSound('inoPromoVideo','inoPromoMuteBtn')" style="aspect-ratio: 16 / 9; object-fit: cover; cursor: pointer;">
+              <source src="{{ 'melena_masajeador_obsequio.mp4' | asset_url }}" type="video/mp4">
+            </video>
+            <button type="button" id="inoPromoMuteBtn" onclick="inoToggleSound('inoPromoVideo','inoPromoMuteBtn')" aria-label="Activar o silenciar sonido" style="position: absolute !important; bottom: 12px !important; right: 12px !important; z-index: 25 !important; width: 38px !important; height: 38px !important; padding: 0 !important; border-radius: 9999px !important; background-color: rgba(0, 0, 0, 0.62) !important; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); color: #ffffff !important; border: 1px solid rgba(255, 255, 255, 0.25) !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; cursor: pointer !important;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg></button>
+          </div>
+          <div class="lg:col-span-6 text-left">
+            <span class="inline-block rounded-full px-3.5 py-1 text-[11px] font-black uppercase tracking-wider mb-3" style="background-color: #dc2626; color: #ffffff;">OBSEQUIO DE TEMPORADA · PLAN 4 MESES</span>
+            <h3 class="text-2xl sm:text-3xl font-black leading-tight" style="color: #ffffff !important;">Lleva <span style="color: #f472b6;">GRATIS</span> este Masajeador Muscular</h3>
+            <p class="mt-2.5 text-sm sm:text-base leading-relaxed" style="color: #f3e8ff !important;">Al elegir tu <strong>Plan de 4 Meses (4 frascos de Inositol 600 g)</strong>, recibes de obsequio nuestro masajeador profesional para complementar tu bienestar.</p>
+            <ul class="mt-4 space-y-2 text-xs sm:text-sm" style="color: #faf5ff !important;">
+              <li class="flex items-center gap-2"><span style="color: #f472b6; font-weight: 900;">✓</span> <span><strong>4 cabezales intercambiables</strong> para cuello, espalda, piernas y articulaciones</span></li>
+              <li class="flex items-center gap-2"><span style="color: #f472b6; font-weight: 900;">✓</span> <span><strong>Masaje y relajación muscular</strong> en la comodidad de tu hogar</span></li>
+              <li class="flex items-center gap-2"><span style="color: #f472b6; font-weight: 900;">✓</span> <span><strong>Envío incluido</strong> + pago contraentrega en toda Colombia</span></li>
+            </ul>
+            <div class="mt-5">
+              <button type="button" onclick="openInositolOrderModal(4)" class="cursor-pointer w-full sm:w-auto rounded-2xl py-3.5 px-7 text-center text-sm sm:text-base font-black uppercase text-white shadow-cta transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] cs-btn-shine inline-flex items-center justify-center gap-2 bg-cta-gradient" style="min-height: 50px; font-weight: 900;">
+                <span>QUIERO OBSEQUIO CON MI PLAN DE 4 MESES YA MISMO</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative flex flex-col justify-between rounded-3xl p-6 sm:p-7 shadow-xl text-left" style="background-color: #ffffff !important; border: 2.5px solid var(--cs-brand) !important;">
+        <div>
+          <div class="mb-3">
+            <span class="inline-block rounded-full px-3 py-1 text-xs uppercase tracking-wider" style="background-color: #dc2626; color: #ffffff; font-weight: 900;">PLAN 4 MESES · + OBSEQUIO GRATIS</span>
+          </div>
+          <div class="text-2xl sm:text-3xl leading-tight" style="color: var(--cs-text-dark) !important; font-weight: 900 !important;">Plan 4 Meses + Masajeador</div>
+          <p class="text-xs sm:text-sm mt-1" style="color: #4c3b66 !important; font-weight: 700;">4 Frascos (2.400 g) + Masajeador GRATIS</p>
+          <div class="my-4 flex items-center justify-center" style="height: calc(var(--cs-kit-img-h) + 16px);">
+            <img src="{{ 'inositol_pkg_4.png' | asset_url }}" alt="Plan 4 Meses + Masajeador" class="w-auto object-contain" style="max-height: var(--cs-kit-img-h); max-width: 100%;">
+          </div>
+        </div>
+        <div class="mt-auto pt-4" style="border-top: 1px solid #f3e8ff !important;">
+          <div class="flex items-baseline gap-2">
+            <span class="text-3xl sm:text-4xl" style="color: var(--cs-brand) !important; font-weight: 900 !important;">$309.900</span>
+          </div>
+          <div class="mt-1 text-xs sm:text-sm" style="color: var(--cs-savings) !important; font-weight: 900 !important;">ENVÍO INCLUIDO · Incluye Masajeador GRATIS</div>
+          <button type="button" onclick="openInositolOrderModal(4)" class="cursor-pointer mt-5 w-full rounded-2xl py-3.5 sm:py-4 px-6 text-center text-sm sm:text-base font-black uppercase text-white shadow-cta transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] cs-btn-shine flex items-center justify-center gap-2 bg-cta-gradient" style="display: flex !important; width: 100% !important; min-height: 52px !important; font-weight: 900 !important;">
+            <span>QUIERO OBSEQUIO CON MI PLAN DE 4 MESES YA MISMO</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function() {
+  var box = document.getElementById('ino-promo-bundle');
+  var deskSection = document.getElementById('inoPromoDesktopSection');
+  var deskHost = document.getElementById('inoPromoDesktopHost');
+  var mobHost = document.getElementById('inoPromoMobileHost');
+  if (!box || !deskSection || !deskHost || !mobHost) return;
+  function placeInoPromo() {
+    var isMob = window.innerWidth < 768;
+    var target = isMob ? mobHost : deskHost;
+    if (box.parentNode !== target) target.appendChild(box);
+    deskSection.style.display = isMob ? 'none' : '';
+  }
+  placeInoPromo();
+  window.addEventListener('resize', placeInoPromo, { passive: true });
+})();
+</script>
+{%- elsif mode == 'prep' -%}
+<section id="inositol-video-preparacion" class="bg-ice px-4" style="padding-bottom: 56px !important; padding-top: 12px !important;">
+  <style>
+    #inositol-video-preparacion .ino-prep-grid { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
+    @media (min-width: 768px) { #inositol-video-preparacion .ino-prep-grid { grid-template-columns: 270px 1fr; gap: 36px; } }
+  </style>
+  <div class="mx-auto rounded-3xl p-5 sm:p-8 shadow-xl" style="max-width: 920px; background-color: #ffffff; border: 1.5px solid #f3e8ff;">
+    <div class="ino-prep-grid">
+      <div class="flex justify-center">
+        <div class="relative w-full rounded-3xl overflow-hidden shadow-2xl" style="position: relative !important; max-width: 270px; background-color: #0e0718; border: 2px solid #ec4899;">
+          <video id="inoPrepVideo" class="w-full h-auto block" autoplay muted loop playsinline preload="metadata" onclick="inoToggleSound('inoPrepVideo','inoPrepMuteBtn')" style="aspect-ratio: 9 / 16; max-height: 480px; object-fit: cover; cursor: pointer;">
+            <source src="{{ section.settings.prep_video_url | default: 'https://cdn.shopify.com/videos/c/o/v/f4577f9508c84b549a4ca93ea465c39a.mp4' }}" type="video/mp4">
+          </video>
+          <button type="button" id="inoPrepMuteBtn" onclick="inoToggleSound('inoPrepVideo','inoPrepMuteBtn')" aria-label="Activar o silenciar sonido" style="position: absolute !important; bottom: 12px !important; right: 12px !important; z-index: 25 !important; width: 38px !important; height: 38px !important; padding: 0 !important; border-radius: 9999px !important; background-color: rgba(0, 0, 0, 0.62) !important; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); color: #ffffff !important; border: 1px solid rgba(255, 255, 255, 0.25) !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; cursor: pointer !important;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg></button>
+        </div>
+      </div>
+      <div class="text-left">
+        <span class="inline-block rounded-full px-3.5 py-1 text-[11px] font-black uppercase tracking-wider mb-3" style="background-color: #fce7f3; color: #9d174d;">PREPARACIÓN Y PROMOCIÓN</span>
+        <h3 class="text-2xl sm:text-3xl font-black leading-tight" style="color: var(--cs-text-dark) !important;">Descubre cómo disfrutar tu <span style="color: var(--cs-brand);">Inositol 600 g</span></h3>
+        <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color: #475569 !important;">Mezcla en polvo de fácil disolución con refrescante <strong>sabor a limón</strong>. Fórmula con <strong>1.000 mg de Inositol</strong>, Ácido Fólico, Biotina y Vitamina B12 para complementar tu rutina diaria.</p>
+        <ul class="mt-4 space-y-2 text-xs sm:text-sm" style="color: #334155 !important;">
+          <li class="flex items-center gap-2"><span style="color: #16a34a; font-weight: 900;">✓</span> <span><strong>Fórmula con registro sanitario INVIMA</strong></span></li>
+          <li class="flex items-center gap-2"><span style="color: #16a34a; font-weight: 900;">✓</span> <span><strong>Bebida instantánea sabor a limón</strong> · sin cápsulas</span></li>
+          <li class="flex items-center gap-2"><span style="color: #16a34a; font-weight: 900;">✓</span> <span><strong>Plan 4 Meses con Masajeador GRATIS</strong> + Envío incluido</span></li>
+        </ul>
+        <div class="mt-5">
+          <button type="button" onclick="openInositolOrderModal(4)" class="cursor-pointer w-full sm:w-auto rounded-2xl py-3.5 px-7 text-center text-sm sm:text-base font-black uppercase text-white shadow-cta transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] cs-btn-shine inline-flex items-center justify-center gap-2 bg-cta-gradient" style="min-height: 50px; font-weight: 900;">
+            <span>QUIERO OBSEQUIO CON MI PLAN DE 4 MESES YA MISMO</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mx-auto mt-6 relative flex flex-col justify-between rounded-3xl p-6 sm:p-7 shadow-xl text-left" style="max-width: 920px; background-color: #ffffff !important; border: 2.5px solid var(--cs-brand) !important;">
+    <div>
+      <div class="mb-3">
+        <span class="inline-block rounded-full px-3 py-1 text-xs uppercase tracking-wider" style="background-color: #dc2626; color: #ffffff; font-weight: 900;">PLAN 4 MESES · + OBSEQUIO GRATIS</span>
+      </div>
+      <div class="text-2xl sm:text-3xl leading-tight" style="color: var(--cs-text-dark) !important; font-weight: 900 !important;">Plan 4 Meses + Masajeador</div>
+      <p class="text-xs sm:text-sm mt-1" style="color: #4c3b66 !important; font-weight: 700;">4 Frascos (2.400 g) + Masajeador GRATIS</p>
+      <div class="my-4 flex items-center justify-center" style="height: calc(var(--cs-kit-img-h) + 16px);">
+        <img src="{{ 'inositol_pkg_4.png' | asset_url }}" alt="Plan 4 Meses + Masajeador" class="w-auto object-contain" style="max-height: var(--cs-kit-img-h); max-width: 100%;">
+      </div>
+    </div>
+    <div class="mt-auto pt-4" style="border-top: 1px solid #f3e8ff !important;">
+      <div class="flex items-baseline gap-2">
+        <span class="text-3xl sm:text-4xl" style="color: var(--cs-brand) !important; font-weight: 900 !important;">$309.900</span>
+      </div>
+      <div class="mt-1 text-xs sm:text-sm" style="color: var(--cs-savings) !important; font-weight: 900 !important;">ENVÍO INCLUIDO · Incluye Masajeador GRATIS</div>
+      <button type="button" onclick="openInositolOrderModal(4)" class="cursor-pointer mt-5 w-full rounded-2xl py-3.5 sm:py-4 px-6 text-center text-sm sm:text-base font-black uppercase text-white shadow-cta transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] cs-btn-shine flex items-center justify-center gap-2 bg-cta-gradient" style="display: flex !important; width: 100% !important; min-height: 52px !important; font-weight: 900 !important;">
+        <span>QUIERO OBSEQUIO CON MI PLAN DE 4 MESES YA MISMO</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+<script>
+function inoToggleSound(vidId, btnId) {
+  var v = document.getElementById(vidId), b = document.getElementById(btnId);
+  if (!v || !b) return;
+  v.muted = !v.muted;
+  if (!v.muted && v.paused) v.play();
+  b.innerHTML = v.muted
+    ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>'
+    : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
+}
+</script>
+{%- elsif mode == 'floating' -%}
+<style>
+  @keyframes inoPromoPulse { 0%, 100% { box-shadow: 0 10px 28px rgba(219, 39, 119, 0.45), 0 0 0 0 rgba(236, 72, 153, 0.55); } 50% { box-shadow: 0 14px 36px rgba(236, 72, 153, 0.72), 0 0 0 6px rgba(236, 72, 153, 0); } }
+  @keyframes inoPromoShine { 0% { transform: translateX(-140%) skewX(-20deg); } 35%, 100% { transform: translateX(240%) skewX(-20deg); } }
+  #inoPromoFloatBtn { position: fixed; bottom: 92px; left: 12px; z-index: 1000000 !important; display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px 8px 10px; border-radius: 18px; background: linear-gradient(135deg, #160d26 0%, #4c0519 55%, #9d174d 100%); border: 2px solid #f472b6; color: #ffffff; cursor: pointer; overflow: hidden; animation: inoPromoPulse 2.2s infinite; transition: transform 0.2s ease; }
+  #inoPromoFloatBtn:hover { transform: translateY(-2px) scale(1.03); }
+  #inoPromoFloatBtn::after { content: ''; position: absolute; top: 0; left: 0; width: 45%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.26), transparent); animation: inoPromoShine 3.2s infinite; pointer-events: none; }
+  #inoPromoFloatBtn .ino-float-thumb { position: relative; width: 42px; height: 42px; border-radius: 12px; background: radial-gradient(circle, rgba(236, 72, 153, 0.28) 0%, rgba(14, 7, 24, 0.9) 100%); border: 1px solid rgba(244, 114, 182, 0.55); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  #inoPromoFloatBtn .ino-float-thumb img { width: 38px; height: 38px; object-fit: contain; }
+  #inoPromoFloatBtn .ino-float-tag { position: absolute; top: -6px; right: -6px; background-color: #dc2626; color: #ffffff; font-size: 8px; font-weight: 900; padding: 2px 5px; border-radius: 9999px; letter-spacing: 0.4px; border: 1px solid #f472b6; }
+  @media (min-width: 769px) {
+    #inoPromoFloatBtn { bottom: 96px; left: 24px; padding: 10px 18px 10px 12px; gap: 12px; }
+    #inoPromoFloatBtn .ino-float-thumb { width: 48px; height: 48px; }
+    #inoPromoFloatBtn .ino-float-thumb img { width: 44px; height: 44px; }
+  }
+  #inoPromoModal { position: fixed; inset: 0; z-index: 1000005 !important; display: flex; align-items: center; justify-content: center; padding: 16px; background-color: rgba(14, 7, 24, 0.78); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); opacity: 0; pointer-events: none; transition: opacity 0.28s ease; }
+  #inoPromoModal.is-visible { opacity: 1; pointer-events: auto; }
+  #inoPromoModal .ino-promo-card { width: 100%; max-width: 460px; max-height: 92vh; overflow-y: auto; border-radius: 24px; background-color: #ffffff; box-shadow: 0 28px 75px rgba(0, 0, 0, 0.8); display: flex; flex-direction: column; position: relative; transform: scale(0.94) translateY(12px); transition: transform 0.28s ease; }
+  #inoPromoModal.is-visible .ino-promo-card { transform: scale(1) translateY(0); }
+  #inoPromoModal .ino-promo-top { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px 24px 16px; background: linear-gradient(155deg, #160d26 0%, #4c0519 60%, #9d174d 100%); text-align: center; }
+  #inoPromoModal .ino-promo-close { position: absolute; top: 12px; right: 12px; width: 34px; height: 34px; border-radius: 9999px; border: 1.5px solid rgba(255, 255, 255, 0.35); background-color: rgba(15, 10, 5, 0.65); color: #ffffff; font-size: 15px; font-weight: 800; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background-color 0.2s ease; }
+  #inoPromoModal .ino-promo-close:hover { background-color: rgba(220, 38, 38, 0.9); }
+  #inoPromoModal .ino-promo-body { padding: 20px 24px 22px; background-color: #ffffff; text-align: center; display: flex; flex-direction: column; align-items: center; }
+  #inoPromoModal .ino-promo-cta { margin-top: 16px; width: 100%; min-height: 54px; padding: 14px 24px; border-radius: 14px; border: none; background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%); color: #ffffff; font-size: 15px; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; box-shadow: 0 10px 24px rgba(220, 38, 38, 0.38); display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+  #inoPromoModal .ino-promo-cta:hover { transform: translateY(-1px) scale(1.015); box-shadow: 0 14px 28px rgba(220, 38, 38, 0.48); }
+</style>
+
+<button type="button" id="inoPromoFloatBtn" onclick="inoGoToPromo()" aria-label="Ver Súper Promo Kit x4">
+  <span class="ino-float-thumb">
+    <img src="{{ 'melena_masajeador_thumb.png' | asset_url }}" alt="Masajeador Gratis">
+    <span class="ino-float-tag">GRATIS</span>
+  </span>
+  <span style="display: flex; flex-direction: column; align-items: flex-start; text-align: left; line-height: 1.15;">
+    <span style="font-size: 10px; font-weight: 900; color: #f9a8d4; letter-spacing: 0.6px; text-transform: uppercase;">🔥 SÚPER PROMO HOY</span>
+    <span style="font-size: 13px; font-weight: 900; color: #ffffff; margin-top: 2px;">Kit x4 + Masajeador &rsaquo;</span>
+  </span>
+</button>
+
+<div id="inoPromoModal" role="dialog" aria-modal="true" aria-label="Súper Promoción Plan 4 Meses" onclick="if(event.target===this)inoDismissPromoModal()">
+  <div class="ino-promo-card">
+    <div class="ino-promo-top">
+      <button type="button" onclick="inoDismissPromoModal()" aria-label="Cerrar promoción" class="ino-promo-close">✕</button>
+      <span style="display: inline-block; border-radius: 9999px; padding: 4px 14px; font-size: 11px; font-weight: 900; letter-spacing: 0.7px; text-transform: uppercase; background-color: #dc2626; color: #ffffff; margin-bottom: 10px;">🔥 OBSEQUIO DE TEMPORADA</span>
+      <img src="{{ 'inositol_pkg_4.png' | asset_url }}" alt="Plan 4 Meses + Masajeador" style="max-height: 185px; width: auto; max-width: 100%; object-fit: contain; filter: drop-shadow(0 12px 20px rgba(0,0,0,0.6));">
+    </div>
+    <div class="ino-promo-body">
+      <img src="{{ 'worldtv-logo-25.png' | asset_url }}" alt="World TV Colombia" style="height: 28px; width: auto; object-fit: contain; margin-bottom: 10px;">
+      <p style="font-size: 14px; font-weight: 700; color: #334155; margin: 0;">¡No te pierdas esta</p>
+      <h3 style="font-size: 28px; font-weight: 900; line-height: 1.1; color: #c8102e; margin: 2px 0;">SÚPER PROMO!</h3>
+      <p style="font-size: 13.5px; line-height: 1.45; color: #475569; margin: 8px 0 0;">Lleva el <strong>Plan 4 Meses</strong> de Inositol 600 g y recibe <strong>GRATIS</strong> un <strong>Masajeador Muscular</strong> (4 cabezales).</p>
+      <div style="margin-top: 12px; display: inline-flex; align-items: baseline; gap: 6px; border-radius: 12px; padding: 7px 14px; background-color: #fce7f3;">
+        <span style="font-size: 22px; font-weight: 900; color: #9d174d;">$309.900</span>
+        <span style="font-size: 13px; font-weight: 900; text-transform: uppercase; color: #166534;">· ENVÍO INCLUIDO</span>
+      </div>
+      <button type="button" onclick="inoGoToPromo()" class="ino-promo-cta cs-btn-shine">
+        <span>VER PROMO + OBSEQUIO</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+      </button>
+      <button type="button" onclick="inoDismissPromoModal()" style="margin-top: 10px; font-size: 12px; font-weight: 600; color: #64748b; text-decoration: underline; background: transparent; border: none; cursor: pointer;">Seguir viendo la página</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function inoGoToPromo() {
+  var m = document.getElementById('inoPromoModal');
+  if (m) m.classList.remove('is-visible');
+  try { sessionStorage.setItem('ino_promo_modal_closed', '1'); } catch (e) {}
+  var el = document.getElementById('ino-promo-obsequio');
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+function inoDismissPromoModal() {
+  var m = document.getElementById('inoPromoModal');
+  if (m) m.classList.remove('is-visible');
+  try { sessionStorage.setItem('ino_promo_modal_closed', '1'); } catch (e) {}
+}
+(function() {
+  var shown = false, ready = false, maxScrollY = 0, lastScrollY = 0, lastScrollTime = 0, idleTimer = null;
+  function canShow() {
+    if (shown) return false;
+    try { if (sessionStorage.getItem('ino_promo_modal_closed') === '1') return false; } catch (e) {}
+    var om = document.getElementById('inoOrderModal');
+    if (om && !om.classList.contains('hidden')) return false;
+    return true;
+  }
+  function showExitModal() {
+    if (!canShow()) return;
+    var m = document.getElementById('inoPromoModal');
+    if (!m) return;
+    shown = true;
+    m.classList.add('is-visible');
+    try { sessionStorage.setItem('ino_promo_modal_closed', '1'); } catch (e) {}
+    if (idleTimer) clearTimeout(idleTimer);
+  }
+  setTimeout(function() { ready = true; }, 2500);
+  document.addEventListener('mouseout', function(e) {
+    if (!ready || !canShow()) return;
+    e = e || window.event;
+    var from = e.relatedTarget || e.toElement;
+    if ((!from || from.nodeName === 'HTML') && e.clientY <= 12) showExitModal();
+  });
+  function resetIdle() {
+    if (idleTimer) clearTimeout(idleTimer);
+    if (!canShow()) return;
+    var docH = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+    if (maxScrollY / docH >= 0.30) idleTimer = setTimeout(showExitModal, 25000);
+  }
+  window.addEventListener('scroll', function() {
+    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+    if (y > maxScrollY) maxScrollY = y;
+    var now = Date.now();
+    var docH = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+    if (ready && canShow() && maxScrollY / docH >= 0.25 && lastScrollTime > 0) {
+      if (now - lastScrollTime < 260 && y - lastScrollY < -70) showExitModal();
+    }
+    lastScrollY = y; lastScrollTime = now; resetIdle();
+  }, { passive: true });
+  window.addEventListener('touchstart', resetIdle, { passive: true });
+})();
+</script>
+{%- endif -%}
